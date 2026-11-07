@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خريطة الدروس — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl">
+  <header class="mast">
+    <div class="duo"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+    <nav aria-label="الصفحات">
+      <a href="01-map.html" aria-current="page">الخريطة</a>
+      <a href="02-lesson-scene.html">الدرس</a>
+      <a href="03-hotspots.html">الصورة التفاعلية</a>
+      <a href="04-dialogue.html">الحوار المصوّر</a>
+      <a href="05-picture-cards.html">بطاقات المراجعة</a>
+      <a href="index.html">كل الأفكار</a>
+    </nav>
+    <div class="end-side"><span class="who" aria-label="الحساب">أ</span></div>
+  </header>
+
+  <main class="wrap">
+    <div class="row">
+      <div class="grow">
+        <p class="kicker">الوحدة الأولى · الحياة الجامعية</p>
+        <h1 class="big">خريطة دروسك</h1>
+        <p class="lead">كل درس مكان في الحرم الجامعي. اضغط على مكان لترى درسه.</p>
+      </div>
+      <div class="legend" aria-label="مفتاح الألوان">
+        <span><i style="background:var(--pom)"></i>الدرس الحالي</span>
+        <span><i style="background:var(--shell)"></i>متاح</span>
+        <span><i style="background:#C9D3D3"></i>مقفل</span>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <div class="stage map" id="stage">
+        <img id="mapimg" alt="">
+      </div>
+
+      <aside class="panel lcard" id="card" aria-live="polite"></aside>
+    </div>
+
+    <section class="panel">
+      <h2 style="font-size:18px">الدروس بالترتيب</h2>
+      <p class="mute small" style="margin-bottom:10px">القائمة نفسها بلا خريطة، لمن يستخدم قارئ الشاشة أو شاشة صغيرة.</p>
+      <div class="lessonlist" id="list"></div>
+    </section>
+  </main>
+</div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var L = [
+    { id: 1, x: 47, y: 54, ru: 'В университе́те', ar: 'في الجامعة', place: 'الحرم الرئيسي', st: 'now', pct: 60, img: ['cover', 50, 50, 1], href: '02-lesson-scene.html',
+      sub: 'العمادة، القاعة، الإفادة. حوار أمير مع السكرتيرة.' },
+    { id: 2, x: 25, y: 31, ru: 'В библиоте́ке', ar: 'في المكتبة', place: 'المكتبة', st: 'open', pct: 0, img: ['library', 50, 50, 1],
+      sub: 'استعارة كتاب، أوقات العمل، أسماء الكتب والمجلات.' },
+    { id: 3, x: 66, y: 16, ru: 'В общежи́тии', ar: 'في السكن الجامعي', place: 'السكن', st: 'lock', pct: 0, img: ['dorm', 50, 50, 1],
+      sub: 'الغرفة والجيران والمطبخ المشترك.' },
+    { id: 4, x: 80, y: 44, ru: 'В столо́вой', ar: 'في المطعم الجامعي', place: 'المطعم', st: 'lock', pct: 0,
+      sub: 'الطلب والدفع وأسماء الأطعمة.' },
+    { id: 5, x: 44, y: 18, ru: 'В поликли́нике', ar: 'في العيادة', place: 'العيادة', st: 'lock', pct: 0,
+      sub: 'حجز موعد ووصف ما يؤلمك.' },
+    { id: 6, x: 32, y: 68, ru: 'В метро́', ar: 'في المترو', place: 'محطة المترو', st: 'lock', pct: 0,
+      sub: 'شراء التذكرة والسؤال عن الطريق.' }
+  ];
+  var ST = { now: 'الدرس الحالي', open: 'متاح', done: 'أنهيته', lock: 'مقفل' };
+  var cur = 1;
+  var stage = document.getElementById('stage'), card = document.getElementById('card'), list = document.getElementById('list');
+  var img = document.getElementById('mapimg');
+  img.src = PN.IMG.map.src; img.alt = PN.IMG.map.alt + '، عليها ستة دروس';
+
+  L.forEach(function (l) {
+    var b = document.createElement('button');
+    b.className = 'pin'; b.type = 'button'; b.dataset.st = l.st; b.dataset.id = l.id;
+    b.style.left = l.x + '%'; b.style.top = l.y + '%';
+    b.setAttribute('aria-label', 'الدرس ' + l.id + ': ' + l.ar + '، ' + ST[l.st]);
+    b.innerHTML = '<span class="lb"><span class="n">' + l.id + '</span><span class="t">' + PN.esc(l.place) + '</span></span><span class="stem"></span><span class="bt"></span>';
+    b.onclick = function () { show(l.id); };
+    stage.appendChild(b);
+
+    var r = document.createElement('button');
+    r.type = 'button'; r.dataset.id = l.id;
+    r.innerHTML = '<span class="chip">' + l.id + '</span><span class="grow"><b>' + PN.esc(l.ar) + '</b> <span class="ru mute">' + PN.esc(l.ru) + '</span></span><span class="chip ' + (l.st === 'now' ? 'chip-work' : l.st === 'lock' ? '' : 'chip-ru') + '">' + ST[l.st] + '</span>';
+    r.onclick = function () { show(l.id); };
+    list.appendChild(r);
+  });
+
+  function show(id) {
+    cur = id;
+    var l = L[id - 1];
+    document.querySelectorAll('.pin, .lessonlist button').forEach(function (p) { p.setAttribute('aria-pressed', String(+p.dataset.id === id)); });
+    var pic = l.img ? '<div class="ph wide" id="lph"></div>' : '<div class="noimg">صورة هذا المكان لم تُضف بعد.<br>في المنصة: تُرفع من لوحة إدارة المحتوى.</div>';
+    var act;
+    if (l.st === 'now') act = '<a class="btn btn-act" href="' + l.href + '">تابع الدرس</a>';
+    else if (l.st === 'open') act = '<button class="btn btn-pri" type="button" disabled>ابدأ الدرس (قريبًا في النموذج)</button>';
+    else act = '<button class="btn btn-ghost" type="button" disabled>يُفتح بعد الدرس ' + (id - 1) + '</button>';
+    card.innerHTML =
+      '<p class="kicker">الدرس ' + id + ' · ' + PN.esc(l.place) + '</p>' + pic +
+      '<div><h2 style="font-size:22px">' + PN.esc(l.ar) + '</h2><p class="ru" style="font-size:22px;color:var(--petrol)">' + PN.esc(l.ru) + '</p></div>' +
+      '<p class="lead">' + PN.esc(l.sub) + '</p>' +
+      '<div><div class="row small mute" style="justify-content:space-between"><span>التقدّم</span><span class="num">' + l.pct + '%</span></div><div class="bar' + (l.st === 'now' ? ' work' : '') + '"><span style="width:' + l.pct + '%"></span></div></div>' +
+      '<div class="row">' + act + (l.img ? '<button class="icon" type="button" id="say" aria-label="استمع إلى اسم الدرس">' + PN.SPK + '</button>' : '') + '</div>';
+    if (l.img) {
+      PN.crop(document.getElementById('lph'), l.img[0], l.img[1], l.img[2], l.img[3]);
+      document.getElementById('lph').setAttribute('aria-label', PN.IMG[l.img[0]].alt);
+    }
+    var s = document.getElementById('say'); if (s) s.onclick = function () { PN.speak(l.ru); };
+  }
+  show(1);
+})();
+</script>
+</body>
+</html>

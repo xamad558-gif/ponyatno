@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Параллель بالصور — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+<style>.idea img{ width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; border-bottom:1px solid var(--line); }</style>
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var I = [
+    ['01-home.html', 'previews/01-home.jpg', 'الرئيسية والخريطة', 'استكمال الدرس كما في Параллель، وتحته خريطة الحرم الجامعي: كل وحدة من وحدات A1 التسع مكان عليها.'],
+    ['02-lesson.html', 'previews/02-lesson.jpg', 'الدرس: ثماني خطوات ونتيجة', 'مقدمة بصورة المشهد والشخصيات، ثم الخطوات الثماني نفسها. صورة القاعة التفاعلية في الخطوة 1، واختبار أماكنها في الخطوة 7، والحوار المصوّر في الخطوة 5.'],
+    ['03-vocabulary.html', 'previews/03-vocabulary.jpg', 'المفردات', 'القائمة المتوازية مع صورة لكل كلمة محسوسة، وعرض «بالصور»، ومرشّح الكلمات المصوّرة.'],
+    ['04-verb.html', 'previews/04-verb.jpg', 'الفعل', 'التصريف مقابل العربية كما هو، مع صورة الموقف: أمير يدرس في المكتبة، ويسكن في السكن الجامعي.'],
+    ['05-grammar.html', 'previews/05-grammar.jpg', 'القواعد', 'جدول النهايات بصورة لكل مكان، وجزء جديد: в أم на على صورة القاعة.'],
+    ['06-teacher.html', 'previews/06-teacher.jpg', 'المعلّم', 'كما في Параллель، مع جزء جديد لإدارة صور الدرس: الوصف البديل لكل لغة، ومحرّر نقاط الصورة التفاعلية.'],
+    ['08-university.html', 'previews/08-university.jpg', 'داخل الجامعة', 'من الخريطة إلى داخل المبنى: البهو، والعمادة، والقاعة 105، والبوفيه. كل غرفة موقف.'],
+    ['09-situation.html?s=aud', 'previews/09-situation.jpg', 'موقف: التأخّر عن المحاضرة', 'بالخطوات الثماني للدرس: الكلمات والجمل والأفعال والقاعدة أولًا، ثم الحوار المصوّر، ثم التكرار والتمرين والاختبار.'],
+    ['07-review-mobile.html', 'previews/07-review-mobile.jpg', 'المراجعة على الهاتف', 'بطاقات الكلمات المحسوسة تبدأ بالصورة، وبطاقات الفعل والحالة تبقى نصًا.']
+  ];
+  document.getElementById('app').innerHTML = PN.header('') + '<main class="wrap"><div><p class="kicker">TestDesigns · الاتجاه الموحّد</p><h1 class="big">Параллель بالصور</h1>' +
+    '<p class="lead" style="max-width:860px">تسلسل Параллель وشاشاته السبع كما هي، ومعها من نماذج الصور: صورة المشهد والشخصيات، والصورة التفاعلية، والحوار المصوّر، والخريطة، وبطاقات الصورة أولًا. المحتوى درس «في الجامعة» التجريبي نفسه.</p></div>' +
+    '<div class="ideas">' + I.map(function (x, i) { return '<a class="idea" href="' + x[0] + '"><img src="' + x[1] + '" alt="معاينة: ' + x[2] + '" loading="lazy"><span class="t"><b>' + (i + 1) + ' · ' + x[2] + '</b><span class="mute">' + x[3] + '</span></span></a>'; }).join('') + '</div>' +
+    '<section class="panel" style="display:flex;flex-direction:column;gap:8px"><h2 style="font-size:18px">قواعد الصور في هذا الاتجاه</h2><ul style="margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px">' +
+    '<li>الصورة للكلمة المحسوسة فقط. «محاضرة» والعبارات بلا صورة عن قصد.</li><li>لا نص داخل الصور؛ الروسية والعربية نص حي في الصفحة.</li><li>صورة المقدمة متوسطة الارتفاع، وداخل الخطوات صور مصغّرة.</li><li>الصورة نفسها تعود: في الدرس، ثم في التمرين، ثم في المراجعة.</li><li>الصور مولّدة للتجربة؛ النهائية تحتاج ورقة مرجعية للشخصيات أو تصويرًا حقيقيًا.</li></ul></section></main>';
+})();
+</script>
+</body>
+</html>

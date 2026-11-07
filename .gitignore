@@ -1,0 +1,34 @@
+# Local recovery copy of the accidentally cloned legacy prototype.
+_legacy_russian_life_clone_backup/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+
+# Never in the repository: source archives, review
+# evidence with a live data directory, and scratch space.
+_import/
+books/
+reports/
+tmp/
+
+# Node
+node_modules/
+dist/

@@ -1,0 +1,38 @@
+# Те же проверки, что и локально. Падение любого слоя останавливает сборку.
+name: quality
+
+on: [push, pull_request]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        # 15+ обязателен: UNIQUE NULLS NOT DISTINCT в verb_form
+        image: postgres:16
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: lingualife_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U app"
+          --health-interval 5s --health-retries 10
+
+    env:
+      # Только тестовая база: tests/_safety.py отвергает всё остальное.
+      TEST_DATABASE_URL: postgresql+psycopg://app:app@localhost:5432/lingualife_test
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Один head в линии миграций
+        run: test "$(alembic heads | wc -l)" -eq 1
+
+      - name: Все тесты, включая 003 и интеграцию
+        run: pytest -q -rxX

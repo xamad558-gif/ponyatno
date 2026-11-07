@@ -1,0 +1,57 @@
+name: Shared contract or infrastructure task
+description: Cross-track work with one named primary owner and both specialist reviews.
+title: "[S-___] "
+labels:
+  - "track:shared"
+assignees: []
+body:
+  - type: dropdown
+    id: primary_owner
+    attributes:
+      label: Primary owner
+      description: Only one account leads the implementation; both accounts review cross-track impact.
+      options:
+        - "@xamad558-gif"
+        - "@abouelkomsan10"
+    validations:
+      required: true
+  - type: input
+    id: traceability
+    attributes:
+      label: Traceability requirement and current status
+      description: Identify every affected row in docs/REQUIREMENTS_TRACEABILITY.md and its current evidence status.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Shared outcome and acceptance evidence
+      description: State the outcome, checks, rollback/recovery, and proof required before merge.
+    validations:
+      required: true
+  - type: textarea
+    id: contracts
+    attributes:
+      label: Contract and migration impact
+      description: Identify authentication, infrastructure, database, public API, or frozen-baseline impact. Link an ADR when a contract changes.
+    validations:
+      required: true
+  - type: textarea
+    id: track_impact
+    attributes:
+      label: Content and training impact
+      description: Explain the effect on each academic track and name the required reviewers.
+    validations:
+      required: true
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Completion gates
+      options:
+        - label: One primary owner is named and the branch uses `shared/<issue-id>-<topic>`.
+          required: true
+        - label: Both reviewers reviewed concrete evidence.
+          required: true
+        - label: The joint review approved identity, architecture, contracts, and integration risk.
+          required: true
+

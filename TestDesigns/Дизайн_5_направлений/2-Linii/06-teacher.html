@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Линии — кабинет преподавателя</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Readex+Pro:wght@300;400;500;600&amp;display=swap">
+<style>body{margin:0} [dir="ltr"] .metro li[data-s="now"]::before{background:linear-gradient(to right,var(--trk) 50%,color-mix(in srgb,var(--trk) 28%,#fff) 50%)}.who{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 8px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;margin-top:6px}</style>
+<style>
+/* Понятно · Direction 2 «Линии» — the Moscow metro map.
+   Every kind of content is a line with its own colour, used everywhere it appears:
+   Лексика light blue · Глаголы yellow · Падежи brown (the ring) · Диалоги violet · Тест orange · Повторение green.
+   A lesson is a line of stations; endings take the brown of the case ring. */
+.app{
+  --bg:#FFFFFF; --surface:#F3F4F6; --surface2:#E8EAEE;
+  --ink:#15171C; --ink2:#3F444E; --ink3:#5A606B; --line:#E1E4E9;
+  --blue:#0B5FA8; --blue-deep:#084A84; --blue-wash:#E6EFF8;
+  --l-lex:#1C9AD6; --l-lex-ink:#0A6A99;
+  --l-verb:#F2B705; --l-verb-wash:#FDF3D0;
+  --l-case:#8A4B2E; --l-case-wash:#F3E8E2;
+  --l-dlg:#8B3F9C;
+  --l-test:#E46A0C; --l-test-ink:#B0500A;
+  --l-rev:#2F9A4B; --l-rev-ink:#1F7537; --l-rev-wash:#E2F3E7;
+  --err:#C8202A; --err-wash:#FBE5E6;
+  --ar:'Readex Pro',system-ui,sans-serif;
+  --ru:'Golos Text',system-ui,sans-serif;
+  background:var(--bg); color:var(--ink); font-family:var(--ar);
+  font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased;
+}
+.app[dir="ltr"]{ font-family:var(--ru); line-height:1.5; }
+.app *{ box-sizing:border-box; }
+.app p{ margin:0; }
+.app h1,.app h2,.app h3,.app h4{ margin:0; line-height:1.25; letter-spacing:0; font-weight:600; }
+.app h4{ font-size:13px; font-weight:500; color:var(--ink3); }
+:where(.app) a{ color:var(--blue); text-underline-offset:3px; }
+.app ::selection{ background:var(--blue-wash); }
+.app :focus-visible{ outline:3px solid var(--blue); outline-offset:2px; border-radius:6px; }
+.sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+.ru{ font-family:var(--ru); direction:ltr; unicode-bidi:isolate; }
+.ru-ui{ font-family:var(--ru); direction:ltr; unicode-bidi:isolate; }
+.num{ font-family:var(--ru); direction:ltr; unicode-bidi:isolate; font-variant-numeric:tabular-nums; }
+.end{ color:var(--l-case); box-shadow:inset 0 -4px 0 var(--l-case-wash); border-bottom:3px solid var(--l-case); }
+.zero{ color:var(--l-case); font-size:.55em; vertical-align:super; margin-inline-start:1px; }
+.meta{ color:var(--ink3); font-size:14px; }
+
+/* Shell: side rail on the start side (right in Arabic) */
+.shell{ display:flex; flex-wrap:wrap; min-height:100%; }
+.rail{ flex:0 0 248px; background:var(--surface); border-inline-end:1px solid var(--line); padding:22px 16px; display:flex; flex-direction:column; gap:18px; }
+.brand{ font-family:var(--ru); font-weight:700; font-size:22px; direction:ltr; display:flex; align-items:center; gap:10px; color:var(--ink); }
+.brand .m{ width:30px; height:30px; border-radius:50%; background:var(--err); color:#fff; display:grid; place-items:center; font-size:15px; }
+.rnav{ display:flex; flex-direction:column; gap:2px; }
+.rnav a{ display:flex; align-items:center; gap:12px; min-height:44px; padding:0 12px; border-radius:10px; color:var(--ink2); text-decoration:none; font-size:15px; }
+.rnav a:hover{ background:var(--surface2); color:var(--ink); }
+.rnav a[aria-current="page"]{ background:var(--bg); color:var(--ink); font-weight:500; box-shadow:0 1px 2px rgba(21,23,28,.08); }
+.ldot{ width:14px; height:14px; border-radius:50%; flex:0 0 auto; border:4px solid currentColor; background:#fff; }
+.content{ flex:999 1 640px; min-width:0; padding:30px 36px 64px; display:flex; flex-direction:column; gap:24px; }
+.content-in{ width:100%; max-width:1060px; display:flex; flex-direction:column; gap:24px; }
+.cols{ display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; }
+
+.panel{ background:var(--bg); border:1px solid var(--line); border-radius:16px; padding:22px 24px; }
+.panel.soft{ background:var(--surface); border-color:transparent; }
+
+/* Controls */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:46px; padding:0 22px; border:1px solid transparent; border-radius:999px; font:inherit; font-size:15px; font-weight:500; cursor:pointer; text-decoration:none; white-space:nowrap; }
+.btn-act,.btn-pri{ background:var(--blue); color:#fff; }
+.btn-act:hover,.btn-pri:hover{ background:var(--blue-deep); color:#fff; }
+.btn-ghost{ background:var(--bg); border-color:#C9CDD5; color:var(--ink); }
+.btn-ghost:hover{ background:var(--surface); }
+.icon{ width:44px; height:44px; border-radius:50%; border:1px solid #C9CDD5; background:var(--bg); color:var(--ink); display:grid; place-items:center; cursor:pointer; padding:0; flex:0 0 auto; }
+.icon:hover{ background:var(--surface); }
+.chip{ display:inline-flex; align-items:center; gap:6px; height:26px; padding:0 10px; border-radius:999px; background:var(--surface); color:var(--ink2); font-size:13px; white-space:nowrap; }
+.chip-ru{ font-family:var(--ru); direction:ltr; }
+.chip-ok{ background:var(--l-rev-wash); color:var(--l-rev-ink); }
+.chip-work{ background:var(--err-wash); color:var(--err); }
+.chip-case{ background:var(--l-case-wash); color:var(--l-case); }
+.bar{ height:6px; border-radius:3px; background:var(--surface2); overflow:hidden; }
+.bar>span{ display:block; height:100%; background:var(--blue); }
+.bar.ok>span{ background:var(--l-rev); }
+.bar.work>span{ background:var(--err); }
+.bar.case>span{ background:var(--l-case); }
+.bar.verb>span{ background:var(--l-verb); }
+.seg{ min-height:42px; padding:0 16px; border:1px solid #C9CDD5; border-radius:999px; background:var(--bg); color:var(--ink2); font:inherit; font-size:14px; cursor:pointer; display:inline-flex; align-items:center; gap:8px; white-space:nowrap; }
+.seg[aria-pressed="true"],.seg[aria-selected="true"]{ background:var(--ink); border-color:var(--ink); color:#fff; }
+.seg[disabled]{ opacity:.45; cursor:not-allowed; }
+.field{ display:flex; align-items:center; gap:8px; height:46px; padding:0 16px; border:1px solid #C9CDD5; border-radius:999px; background:var(--bg); color:var(--ink3); }
+.field input,.field select{ border:0; background:transparent; font:inherit; font-size:15px; color:var(--ink); height:100%; width:100%; min-width:0; flex:1 1 auto; outline:none; }
+.field{ min-width:0; }
+
+/* Signature: a line of stations */
+.metro{ --trk:var(--l-case); display:flex; list-style:none; margin:0; padding:0; }
+.metro li{ flex:1 1 0; min-width:0; position:relative; padding-top:34px; text-align:center; font-size:14px; color:var(--ink2); }
+.metro li::before{ content:""; position:absolute; top:11px; height:8px; inset-inline:0; background:var(--trk); }
+.metro li:first-child::before{ inset-inline-start:50%; }
+.metro li:last-child::before{ inset-inline-end:50%; }
+.metro li[data-s="todo"]::before{ opacity:.28; }
+.metro li[data-s="now"]::before{ background:linear-gradient(to left,var(--trk) 50%,color-mix(in srgb,var(--trk) 28%,#fff) 50%); }
+.metro .dot{ position:absolute; top:3px; left:50%; transform:translateX(-50%); width:24px; height:24px; border-radius:50%; background:#fff; border:6px solid var(--trk); }
+.metro li[data-s="todo"] .dot{ border-color:color-mix(in srgb,var(--trk) 35%,#fff); }
+.metro li[data-s="now"] .dot{ width:34px; height:34px; top:-2px; border-width:8px; box-shadow:0 0 0 4px #fff,0 0 0 6px var(--ink); }
+.metro li[data-s="now"]{ color:var(--ink); font-weight:600; }
+.metro li[data-s="todo"]{ color:var(--ink3); }
+
+.vmetro{ --trk:var(--l-case); list-style:none; margin:0; padding:0; }
+.vmetro li{ position:relative; padding:10px 0 14px; padding-inline-start:46px; }
+.vmetro li::before{ content:""; position:absolute; inset-inline-start:15px; top:0; bottom:0; width:8px; background:var(--trk); }
+.vmetro li:first-child::before{ top:20px; }
+.vmetro li:last-child::before{ bottom:calc(100% - 20px); }
+.vmetro li[data-s="todo"]::before{ opacity:.28; }
+.vmetro .dot{ position:absolute; inset-inline-start:7px; top:10px; width:24px; height:24px; border-radius:50%; background:#fff; border:6px solid var(--trk); }
+.vmetro li[data-s="todo"] .dot{ border-color:color-mix(in srgb,var(--trk) 35%,#fff); }
+.vmetro li[data-s="now"] .dot{ box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink); }
+.xfer{ display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--ink2); }
+.xfer i{ width:12px; height:12px; border-radius:50%; border:3px solid currentColor; display:inline-block; }
+
+/* Exercise */
+.opt{ display:flex; align-items:center; gap:12px; width:100%; min-height:54px; padding:10px 18px; border:2px solid var(--line); border-radius:14px; background:var(--bg); font:inherit; color:var(--ink); cursor:pointer; text-align:start; }
+.opt:hover{ border-color:var(--blue); }
+.opt[data-s="right"]{ border-color:var(--l-rev); background:var(--l-rev-wash); }
+.opt[data-s="wrong"]{ border-color:var(--err); background:var(--err-wash); }
+.opt .mk{ margin-inline-start:auto; font-size:14px; font-family:var(--ar); }
+.opt[data-s="right"] .mk{ color:var(--l-rev-ink); }
+.opt[data-s="wrong"] .mk{ color:var(--err); }
+.opt[disabled]{ cursor:default; }
+
+.conj{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 32px; direction:ltr; }
+.conj > div{ display:flex; align-items:baseline; gap:14px; padding:11px 0; border-bottom:1px solid var(--line); }
+.conj .p{ flex:0 0 66px; font-size:14px; color:var(--ink3); font-family:var(--ru); }
+.conj .f{ font-family:var(--ru); font-size:26px; font-weight:500; }
+.tbl{ width:100%; border-collapse:collapse; font-size:15px; }
+.tbl th{ text-align:start; font-weight:500; font-size:13px; color:var(--ink3); padding:10px 12px; border-bottom:1px solid var(--line); }
+.tbl td{ padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:middle; text-align:start; }
+.scroll{ overflow-x:auto; }
+
+@media (max-width:760px){
+  .rail{ flex:1 1 100%; flex-direction:row; flex-wrap:wrap; align-items:center; padding:10px 14px; gap:8px; border-inline-end:0; border-bottom:1px solid var(--line); }
+  .rnav{ flex-direction:row; overflow-x:auto; width:100%; }
+  .content{ padding:20px 16px 48px; }
+  .conj{ grid-template-columns:minmax(0,1fr); }
+}
+@media (prefers-reduced-motion:reduce){ .app *{ transition:none !important; animation:none !important; } }
+
+</style>
+</head>
+<body>
+<div id="dc-root">
+<div class="app shell" dir="ltr" lang="ru" style="width: 100%; min-height: 1200px">
+<aside class="rail">
+<span class="brand"><span class="m" aria-hidden="true">П</span>Понятно</span>
+<nav class="rnav" aria-label="Навигация">
+<a href="#" aria-current="page"><span class="ldot" style="color: var(--ink)"></span>Группы</a>
+<a href="#"><span class="ldot" style="color: var(--l-lex)"></span>Материалы</a>
+<a href="#"><span class="ldot" style="color: var(--l-test)"></span>Тесты</a>
+<a href="#"><span class="ldot" style="color: var(--l-dlg)"></span>Проверка контента</a>
+</nav>
+<div style="margin-top: auto"><p style="font-size: 14px">Елена Викторовна</p><p class="meta" style="font-size: 12px">преподаватель РКИ</p></div>
+</aside>
+
+<main class="content">
+<div class="content-in" style="max-width: 1120px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+<div>
+<p class="meta">Группа · A1 · 14 студентов</p>
+<h1 style="font-size: 34px">ИДБ-23-19</h1>
+</div>
+<div style="display: flex; gap: 10px">
+<button class="btn btn-ghost" type="button">Пригласить</button>
+<a class="btn btn-act" href="#builder">Создать тест</a>
+</div>
+</div>
+
+<section class="panel" aria-labelledby="line-h">
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline">
+<h2 id="line-h" style="font-size: 20px">Где группа на линии A1</h2>
+<p class="meta">Активны 11 из 14 · ответов за неделю 1 284 · средний прогресс 42%</p>
+</div>
+<ol class="metro" style="--trk: var(--blue); margin-top: 16px" aria-label="Станции линии A1">
+<li data-s="done"><span class="dot"></span>Знакомство</li>
+<li data-s="done"><span class="dot"></span>Семья<br><span class="who">1</span></li>
+<li data-s="done"><span class="dot"></span>Дом<br><span class="who">4</span></li>
+<li data-s="now"><span class="dot"></span>В университете<br><span class="who">7</span></li>
+<li data-s="todo"><span class="dot"></span>В городе<br><span class="who">2</span></li>
+<li data-s="todo"><span class="dot"></span>В магазине</li>
+<li data-s="todo"><span class="dot"></span>Время</li>
+</ol>
+<p class="meta" style="margin-top: 12px">Число — сколько студентов сейчас на станции. Задание «В деканате» сдали 9 из 14.</p>
+</section>
+
+<div class="cols">
+<section class="panel" style="flex: 1.4 1 480px" aria-labelledby="err-h">
+<h2 id="err-h" style="font-size: 20px">Частые ошибки группы</h2>
+<p class="meta">Доля неверных ответов · 30 дней · цвет линии = раздел</p>
+<div style="display: flex; flex-direction: column; gap: 16px; margin-top: 14px">
+
+<div>
+<p style="display: flex; justify-content: space-between; gap: 12px"><span style="display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: var(--l-case)"></span>Предложный падеж: место</span><span class="num">58% · 12 студ.</span></p>
+<div style="height: 8px; border-radius: 4px; background: var(--surface2); overflow: hidden; margin-top: 4px"><span style="display: block; height: 100%; width: 58%; background: var(--l-case)"></span></div>
+<p class="meta" style="margin-top: 4px">Типично: <span style="color: var(--err)">в университет</span> → <span style="color: var(--ink)">в университете</span></p>
+</div>
+
+<div>
+<p style="display: flex; justify-content: space-between; gap: 12px"><span style="display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: var(--l-verb)"></span>Глаголы: настоящее время</span><span class="num">47% · 9 студ.</span></p>
+<div style="height: 8px; border-radius: 4px; background: var(--surface2); overflow: hidden; margin-top: 4px"><span style="display: block; height: 100%; width: 47%; background: var(--l-verb)"></span></div>
+<p class="meta" style="margin-top: 4px">Типично: <span style="color: var(--err)">ты учи́шься</span> → <span style="color: var(--ink)">ты у́чишься</span></p>
+</div>
+
+<div>
+<p style="display: flex; justify-content: space-between; gap: 12px"><span style="display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: var(--l-case)"></span>Винительный падеж: объект</span><span class="num">24% · 5 студ.</span></p>
+<div style="height: 8px; border-radius: 4px; background: var(--surface2); overflow: hidden; margin-top: 4px"><span style="display: block; height: 100%; width: 24%; background: var(--l-case)"></span></div>
+<p class="meta" style="margin-top: 4px">Типично: <span style="color: var(--err)">читаю книга</span> → <span style="color: var(--ink)">читаю книгу</span></p>
+</div>
+
+<div>
+<p style="display: flex; justify-content: space-between; gap: 12px"><span style="display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: var(--l-lex)"></span>Род существительных</span><span class="num">16% · 3 студ.</span></p>
+<div style="height: 8px; border-radius: 4px; background: var(--surface2); overflow: hidden; margin-top: 4px"><span style="display: block; height: 100%; width: 16%; background: var(--l-lex)"></span></div>
+<p class="meta" style="margin-top: 4px">Типично: <span style="color: var(--err)">мой тетрадь</span> → <span style="color: var(--ink)">моя тетрадь</span></p>
+</div>
+
+</div>
+</section>
+
+<section class="panel soft" id="builder" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px" aria-labelledby="b-h">
+<h2 id="b-h" style="font-size: 20px; display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: var(--l-test)"></span>Собрать тест</h2>
+<label style="display: flex; flex-direction: column; gap: 4px"><span class="meta">Тема</span><span class="field"><select><option>Предложный падеж: место</option><option>Глаголы: настоящее время</option></select></span></label>
+<div style="display: flex; gap: 10px">
+<label style="flex: 1 1 0; display: flex; flex-direction: column; gap: 4px"><span class="meta">Вопросов</span><span class="field"><input type="number" value="10"></span></label>
+<label style="flex: 1 1 0; display: flex; flex-direction: column; gap: 4px"><span class="meta">Seed</span><span class="field"><input type="text" value="4172"></span></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 4px"><span class="meta">Кому</span><span class="field"><select><option>Доля ошибок выше 50% · 7 студентов</option><option>Вся группа · 14</option></select></span></label>
+<p class="meta">Вопросы — из упражнений темы, дистракторы — из той же части речи. Тот же seed — тот же набор. Без ИИ.</p>
+<button class="btn btn-pri" type="button">Собрать 10 вопросов</button>
+</section>
+</div>
+
+<section class="panel" aria-labelledby="st-h">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<h2 id="st-h" style="font-size: 20px">Студенты</h2>
+<a href="#">Все 14 →</a>
+</div>
+<div class="scroll" style="margin-top: 8px">
+<table class="tbl" style="min-width: 760px">
+<thead><tr><th>Студент</th><th>Станция</th><th>Прогресс</th><th>Предложный</th><th>«В деканате»</th></tr></thead>
+<tbody>
+
+<tr><td>Хамад Абдалла</td><td>В университете</td><td style="width: 200px"><div style="display: flex; align-items: center; gap: 8px"><div class="bar" style="flex: 1 1 auto"><span style="width: 38%"></span></div><span class="num">38%</span></div></td><td class="num">62%</td><td><span class="chip chip-ok">сдал</span></td></tr>
+
+<tr><td>Ахмед Абуэлькомсан</td><td>В университете</td><td style="width: 200px"><div style="display: flex; align-items: center; gap: 8px"><div class="bar" style="flex: 1 1 auto"><span style="width: 44%"></span></div><span class="num">44%</span></div></td><td class="num">48%</td><td><span class="chip chip-ok">сдал</span></td></tr>
+
+<tr><td>Ли Вэй</td><td>В городе</td><td style="width: 200px"><div style="display: flex; align-items: center; gap: 8px"><div class="bar" style="flex: 1 1 auto"><span style="width: 51%"></span></div><span class="num">51%</span></div></td><td class="num">22%</td><td><span class="chip chip-ok">сдал</span></td></tr>
+
+<tr><td>Мария Сантос</td><td>Дом</td><td style="width: 200px"><div style="display: flex; align-items: center; gap: 8px"><div class="bar" style="flex: 1 1 auto"><span style="width: 29%"></span></div><span class="num">29%</span></div></td><td class="num">71%</td><td><span class="chip">начал</span></td></tr>
+
+<tr><td>Жан Дюпон</td><td>Семья</td><td style="width: 200px"><div style="display: flex; align-items: center; gap: 8px"><div class="bar" style="flex: 1 1 auto"><span style="width: 17%"></span></div><span class="num">17%</span></div></td><td class="num">80%</td><td><span class="chip chip-work">не начал</span></td></tr>
+
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+<script type="text/plain" id="dc-tpl">
+
+<div class="app shell" dir="ltr" lang="ru" style="width: 100%; min-height: 1200px">
+<aside class="rail">
+<span class="brand"><span class="m" aria-hidden="true">П</span>Понятно</span>
+<nav class="rnav" aria-label="Навигация">
+<a href="#" aria-current="page"><span class="ldot" style="color: var(--ink)"></span>Группы</a>
+<a href="#"><span class="ldot" style="color: var(--l-lex)"></span>Материалы</a>
+<a href="#"><span class="ldot" style="color: var(--l-test)"></span>Тесты</a>
+<a href="#"><span class="ldot" style="color: var(--l-dlg)"></span>Проверка контента</a>
+</nav>
+<div style="margin-top: auto"><p style="font-size: 14px">Елена Викторовна</p><p class="meta" style="font-size: 12px">преподаватель РКИ</p></div>
+</aside>
+
+<main class="content">
+<div class="content-in" style="max-width: 1120px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+<div>
+<p class="meta">Группа · A1 · 14 студентов</p>
+<h1 style="font-size: 34px">ИДБ-23-19</h1>
+</div>
+<div style="display: flex; gap: 10px">
+<button class="btn btn-ghost" type="button">Пригласить</button>
+<a class="btn btn-act" href="#builder">Создать тест</a>
+</div>
+</div>
+
+<section class="panel" aria-labelledby="line-h">
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline">
+<h2 id="line-h" style="font-size: 20px">Где группа на линии A1</h2>
+<p class="meta">Активны 11 из 14 · ответов за неделю 1 284 · средний прогресс 42%</p>
+</div>
+<ol class="metro" style="--trk: var(--blue); margin-top: 16px" aria-label="Станции линии A1">
+<li data-s="done"><span class="dot"></span>Знакомство</li>
+<li data-s="done"><span class="dot"></span>Семья<br><span class="who">1</span></li>
+<li data-s="done"><span class="dot"></span>Дом<br><span class="who">4</span></li>
+<li data-s="now"><span class="dot"></span>В университете<br><span class="who">7</span></li>
+<li data-s="todo"><span class="dot"></span>В городе<br><span class="who">2</span></li>
+<li data-s="todo"><span class="dot"></span>В магазине</li>
+<li data-s="todo"><span class="dot"></span>Время</li>
+</ol>
+<p class="meta" style="margin-top: 12px">Число — сколько студентов сейчас на станции. Задание «В деканате» сдали 9 из 14.</p>
+</section>
+
+<div class="cols">
+<section class="panel" style="flex: 1.4 1 480px" aria-labelledby="err-h">
+<h2 id="err-h" style="font-size: 20px">Частые ошибки группы</h2>
+<p class="meta">Доля неверных ответов · 30 дней · цвет линии = раздел</p>
+<div style="display: flex; flex-direction: column; gap: 16px; margin-top: 14px">
+<sc-for list="{{errs}}" as="e" hint-placeholder-count="4">
+<div>
+<p style="display: flex; justify-content: space-between; gap: 12px"><span style="display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: {{e.c}}"></span>{{e.t}}</span><span class="num">{{e.p}}% · {{e.n}}</span></p>
+<div style="height: 8px; border-radius: 4px; background: var(--surface2); overflow: hidden; margin-top: 4px"><span style="display: block; height: 100%; width: {{e.p}}%; background: {{e.c}}"></span></div>
+<p class="meta" style="margin-top: 4px">Типично: <span style="color: var(--err)">{{e.wrong}}</span> → <span style="color: var(--ink)">{{e.right}}</span></p>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="panel soft" id="builder" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px" aria-labelledby="b-h">
+<h2 id="b-h" style="font-size: 20px; display: flex; align-items: center; gap: 8px"><span class="ldot" style="color: var(--l-test)"></span>Собрать тест</h2>
+<label style="display: flex; flex-direction: column; gap: 4px"><span class="meta">Тема</span><span class="field"><select><option>Предложный падеж: место</option><option>Глаголы: настоящее время</option></select></span></label>
+<div style="display: flex; gap: 10px">
+<label style="flex: 1 1 0; display: flex; flex-direction: column; gap: 4px"><span class="meta">Вопросов</span><span class="field"><input type="number" value="10"></span></label>
+<label style="flex: 1 1 0; display: flex; flex-direction: column; gap: 4px"><span class="meta">Seed</span><span class="field"><input type="text" value="4172"></span></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 4px"><span class="meta">Кому</span><span class="field"><select><option>Доля ошибок выше 50% · 7 студентов</option><option>Вся группа · 14</option></select></span></label>
+<p class="meta">Вопросы — из упражнений темы, дистракторы — из той же части речи. Тот же seed — тот же набор. Без ИИ.</p>
+<button class="btn btn-pri" type="button">Собрать 10 вопросов</button>
+</section>
+</div>
+
+<section class="panel" aria-labelledby="st-h">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<h2 id="st-h" style="font-size: 20px">Студенты</h2>
+<a href="#">Все 14 →</a>
+</div>
+<div class="scroll" style="margin-top: 8px">
+<table class="tbl" style="min-width: 760px">
+<thead><tr><th>Студент</th><th>Станция</th><th>Прогресс</th><th>Предложный</th><th>«В деканате»</th></tr></thead>
+<tbody>
+<sc-for list="{{students}}" as="s" hint-placeholder-count="5">
+<tr><td>{{s.name}}</td><td>{{s.station}}</td><td style="width: 200px"><div style="display: flex; align-items: center; gap: 8px"><div class="bar" style="flex: 1 1 auto"><span style="width: {{s.p}}%"></span></div><span class="num">{{s.p}}%</span></div></td><td class="num">{{s.prep}}%</td><td><span class="{{s.cls}}">{{s.st}}</span></td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</script>
+<script type="text/plain" id="dc-code">
+var E = [
+  ['Предложный падеж: место', 58, '12 студ.', 'в университет', 'в университете', 'var(--l-case)'],
+  ['Глаголы: настоящее время', 47, '9 студ.', 'ты учи́шься', 'ты у́чишься', 'var(--l-verb)'],
+  ['Винительный падеж: объект', 24, '5 студ.', 'читаю книга', 'читаю книгу', 'var(--l-case)'],
+  ['Род существительных', 16, '3 студ.', 'мой тетрадь', 'моя тетрадь', 'var(--l-lex)']
+];
+var S = [
+  ['Хамад Абдалла', 'В университете', 38, 62, 'сдал', 'chip chip-ok'],
+  ['Ахмед Абуэлькомсан', 'В университете', 44, 48, 'сдал', 'chip chip-ok'],
+  ['Ли Вэй', 'В городе', 51, 22, 'сдал', 'chip chip-ok'],
+  ['Мария Сантос', 'Дом', 29, 71, 'начал', 'chip'],
+  ['Жан Дюпон', 'Семья', 17, 80, 'не начал', 'chip chip-work']
+];
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      errs: E.map(function (e) { return { t: e[0], p: e[1], n: e[2], wrong: e[3], right: e[4], c: e[5] }; }),
+      students: S.map(function (s) { return { name: s[0], station: s[1], p: s[2], prep: s[3], st: s[4], cls: s[5] }; })
+    };
+  }
+}
+</script>
+<script type="application/json" id="dc-props">{}</script>
+<script type="application/json" id="dc-links">{"Compare.dc.html":"../index.html","Tet-Home.dc.html":"../1-Tetrad/01-home.html","Tet-Lesson.dc.html":"../1-Tetrad/02-lesson.html","Tet-Vocab.dc.html":"../1-Tetrad/03-vocabulary.html","Tet-Verb.dc.html":"../1-Tetrad/04-verb.html","Tet-Grammar.dc.html":"../1-Tetrad/05-grammar.html","Tet-Teacher.dc.html":"../1-Tetrad/06-teacher.html","Tet-Review.dc.html":"../1-Tetrad/07-review-mobile.html","Lin-Home.dc.html":"01-home.html","Lin-Lesson.dc.html":"02-lesson.html","Lin-Vocab.dc.html":"03-vocabulary.html","Lin-Verb.dc.html":"04-verb.html","Lin-Grammar.dc.html":"05-grammar.html","Lin-Teacher.dc.html":"06-teacher.html","Lin-Review.dc.html":"07-review-mobile.html","Zal-Home.dc.html":"../3-Chitalnyi-zal/01-home.html","Zal-Lesson.dc.html":"../3-Chitalnyi-zal/02-lesson.html","Zal-Vocab.dc.html":"../3-Chitalnyi-zal/03-vocabulary.html","Zal-Verb.dc.html":"../3-Chitalnyi-zal/04-verb.html","Zal-Grammar.dc.html":"../3-Chitalnyi-zal/05-grammar.html","Zal-Teacher.dc.html":"../3-Chitalnyi-zal/06-teacher.html","Zal-Review.dc.html":"../3-Chitalnyi-zal/07-review-mobile.html","Raz-Home.dc.html":"../4-Razbor/01-home.html","Raz-Lesson.dc.html":"../4-Razbor/02-lesson.html","Raz-Vocab.dc.html":"../4-Razbor/03-vocabulary.html","Raz-Verb.dc.html":"../4-Razbor/04-verb.html","Raz-Grammar.dc.html":"../4-Razbor/05-grammar.html","Raz-Teacher.dc.html":"../4-Razbor/06-teacher.html","Raz-Review.dc.html":"../4-Razbor/07-review-mobile.html","Par-Home.dc.html":"../5-Parallel/01-home.html","Par-Lesson.dc.html":"../5-Parallel/02-lesson.html","Par-Vocab.dc.html":"../5-Parallel/03-vocabulary.html","Par-Verb.dc.html":"../5-Parallel/04-verb.html","Par-Grammar.dc.html":"../5-Parallel/05-grammar.html","Par-Teacher.dc.html":"../5-Parallel/06-teacher.html","Par-Review.dc.html":"../5-Parallel/07-review-mobile.html"}</script>
+<script>
+/* Минимальный исполнитель шаблонов прототипа «Понятно».
+   Страница уже содержит готовую разметку (её видят импорт в Figma и браузер без JS).
+   Этот скрипт оживляет её: {{…}}, sc-for, sc-if, onClick/onChange и setState. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var root = $('dc-root');
+  if (!root || !window.DOMParser) return;
+  var TPL = $('dc-tpl').textContent;
+  var CODE = $('dc-code').textContent;
+  var PROPS = JSON.parse($('dc-props').textContent);
+  var LINKS = JSON.parse($('dc-links').textContent);
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  var BOOL = { disabled: 1, hidden: 1, checked: 1, selected: 1, readonly: 1, required: 1 };
+
+  var xml = TPL
+    .replace(/<(input|br|img|hr|meta|link|source|wbr)\b([^<>]*?)\s*\/?>/gi, function (m, t, a) { return '<' + t + a + '/>'; })
+    .replace(/&nbsp;/g, '&#160;');
+  var doc = new DOMParser().parseFromString('<root>' + xml + '</root>', 'application/xml');
+  if (doc.getElementsByTagName('parsererror').length) { console.warn('Понятно: шаблон не разобран, оставлен статичный вид'); return; }
+  var TREE = doc.documentElement;
+
+  function DCLogic(props) { this.props = props || {}; }
+  var comp, pending = false;
+  DCLogic.prototype.setState = function (p) {
+    if (typeof p === 'function') p = p(this.state, this.props);
+    this.state = Object.assign({}, this.state || {}, p);
+    schedule();
+  };
+  DCLogic.prototype.forceUpdate = function () { schedule(); };
+  function schedule() { if (pending) return; pending = true; Promise.resolve().then(function () { pending = false; paint(); }); }
+
+  function lookup(expr, scopes) {
+    var e = expr.trim();
+    if (e === 'true') return true;
+    if (e === 'false') return false;
+    if (/^-?\d+(\.\d+)?$/.test(e)) return Number(e);
+    var parts = e.split('.');
+    for (var i = 0; i < scopes.length; i++) {
+      var sc = scopes[i];
+      if (sc && Object.prototype.hasOwnProperty.call(sc, parts[0])) {
+        var v = sc[parts[0]];
+        for (var j = 1; j < parts.length; j++) v = v == null ? undefined : v[parts[j]];
+        return v;
+      }
+    }
+    return undefined;
+  }
+  var HOLE = /\{\{([^}]+)\}\}/g, WHOLE = /^\s*\{\{([^}]+)\}\}\s*$/;
+  function interp(s, scopes) { return s.replace(HOLE, function (_, p) { var v = lookup(p, scopes); return v == null ? '' : String(v); }); }
+
+  function kids(list, scopes, svg, parent) { for (var i = 0; i < list.length; i++) node(list[i], scopes, svg, parent); }
+  function node(n, scopes, svg, parent) {
+    if (n.nodeType === 3) { parent.appendChild(document.createTextNode(interp(n.nodeValue, scopes))); return; }
+    if (n.nodeType !== 1) return;
+    var name = n.localName;
+    if (name === 'sc-for') {
+      var items = lookup((n.getAttribute('list') || '').replace(/[{}]/g, ''), scopes) || [];
+      var as = n.getAttribute('as') || 'item';
+      items.forEach(function (it, i) { var sc = { $index: i }; sc[as] = it; kids(n.childNodes, [sc].concat(scopes), svg, parent); });
+      return;
+    }
+    if (name === 'sc-if') {
+      if (lookup((n.getAttribute('value') || '').replace(/[{}]/g, ''), scopes)) kids(n.childNodes, scopes, svg, parent);
+      return;
+    }
+    var isSvg = svg || name === 'svg';
+    var el = isSvg ? document.createElementNS(SVGNS, name) : document.createElement(name);
+    var valueProp;
+    for (var i = 0; i < n.attributes.length; i++) {
+      var a = n.attributes[i], k = a.name, raw = a.value, whole = raw.match(WHOLE);
+      if (k.indexOf('hint-') === 0) continue;
+      if (/^on[A-Za-z]/.test(k)) {
+        var fn = whole ? lookup(whole[1], scopes) : null;
+        if (typeof fn === 'function') {
+          var ev = k.slice(2).toLowerCase();
+          if (ev === 'change' && (name === 'input' || name === 'textarea')) ev = 'input';
+          el.addEventListener(ev, (function (f) { return function (e) { f(e); }; })(fn));
+        }
+        continue;
+      }
+      var val;
+      if (whole) {
+        var v = lookup(whole[1], scopes);
+        if (BOOL[k.toLowerCase()]) { if (v) el.setAttribute(k, ''); continue; }
+        if (v == null || typeof v === 'function' || typeof v === 'object') continue;
+        val = String(v);
+      } else val = interp(raw, scopes);
+      if (name === 'a' && k === 'href' && /\.dc\.html$/.test(val)) val = LINKS[val] || '#';
+      if (k === 'value' && (name === 'input' || name === 'select' || name === 'textarea')) valueProp = val;
+      el.setAttribute(k, val);
+    }
+    kids(n.childNodes, scopes, isSvg, el);
+    if (valueProp !== undefined) el.value = valueProp;
+    parent.appendChild(el);
+  }
+
+  var FOCUSABLE = 'input,select,textarea,button,a[href]';
+  function paint() {
+    var vals = comp.renderVals();
+    var ae = document.activeElement, idx = -1, sel = null;
+    if (ae && root.contains(ae)) {
+      idx = Array.prototype.indexOf.call(root.querySelectorAll(FOCUSABLE), ae);
+      try { if (typeof ae.selectionStart === 'number') sel = [ae.selectionStart, ae.selectionEnd]; } catch (e) {}
+    }
+    var frag = document.createDocumentFragment();
+    kids(TREE.childNodes, [vals], false, frag);
+    root.replaceChildren(frag);
+    if (idx >= 0) {
+      var el = root.querySelectorAll(FOCUSABLE)[idx];
+      if (el) { el.focus({ preventScroll: true }); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} }
+    }
+  }
+
+  try {
+    var Component = new Function('DCLogic', CODE + '\n;return Component;')(DCLogic);
+    comp = new Component(PROPS);
+    paint();
+    if (typeof comp.componentDidMount === 'function') comp.componentDidMount();
+    window.addEventListener('pagehide', function () { if (typeof comp.componentWillUnmount === 'function') comp.componentWillUnmount(); });
+  } catch (e) { console.error('Понятно: интерактив не запущен', e); }
+})();
+
+</script>
+</body>
+</html>

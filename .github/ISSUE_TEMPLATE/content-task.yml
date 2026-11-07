@@ -1,0 +1,70 @@
+name: Content track task
+description: Work owned end to end by @xamad558-gif in the content subsystem.
+title: "[C-___] "
+labels:
+  - "track:content"
+assignees:
+  - xamad558-gif
+body:
+  - type: markdown
+    attributes:
+      value: "Use a `content/<issue-id>-<topic>` branch. Russian Life is a data source only, never a runtime dependency."
+  - type: input
+    id: traceability
+    attributes:
+      label: Traceability requirement and current status
+      description: Identify the matching row in docs/REQUIREMENTS_TRACEABILITY.md and its current evidence status.
+    validations:
+      required: true
+  - type: input
+    id: outcome
+    attributes:
+      label: Learner or administrator outcome
+      description: State the observable outcome, not an implementation layer.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and acceptance evidence
+      description: Include content rules, locales, API/UI/data work, tests, and relevant quality gates.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and contracts
+      description: Link prerequisite issues and identify any database or frozen lesson-contract impact.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Content provenance and validation
+      description: For imports, record source, attribution/license, normalization, duplicates, rejected rows, stress, and е/ё handling.
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification commands and results
+      description: Record each relevant check as RAN/PASSED, RAN/FAILED, or NOT RUN with a reason.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Shared-boundary check
+      options:
+        - label: If this work changes authentication, shared infrastructure, a cross-track database contract, or a public API contract, I will reclassify it as `shared/`, add an ADR for contract changes, and request both specialist reviews before the joint review review.
+          required: true
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Completion gates
+      options:
+        - label: I did not introduce a runtime dependency on Russian Life or copy its branding/application shell.
+          required: true
+        - label: Multilingual, Arabic RTL, accessibility, security, and privacy impacts are recorded.
+          required: true
+        - label: The content reviewer and joint review review route is requested.
+          required: true
+

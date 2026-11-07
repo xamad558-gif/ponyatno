@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Читальный зал — الدرس</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Almarai:wght@400;700&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;700&amp;display=swap">
+<style>body{margin:0;background:#0E1814}</style>
+<style>
+/* Понятно · Direction 3 «Читальный зал» — the reading room at night.
+   Deep library green, cream paper text, brass for endings. One lamp per screen:
+   the item you are studying is the only lit surface; everything else stays in the dark. */
+.app{
+  --bg:#0E1814; --panel:#14211C; --panel2:#1A2B24; --lit:#213629;
+  --ink:#EEE8D8; --ink2:#C9C2AE; --ink3:#A59F8B; --line:#2A3D34; --line2:#3A5246;
+  --brass:#D9AE55; --brass-ink:#E8C67C; --brass-wash:#33301F;
+  --lamp:#6CC48F; --lamp-wash:#173426;
+  --rose:#EE9381; --rose-wash:#3B231E;
+  --on-brass:#1A1508;
+  --ar:'Almarai','Noto Sans Arabic',system-ui,sans-serif;
+  --ar-head:'Amiri','Noto Naskh Arabic',serif;
+  --ru:'Spectral',Georgia,serif;
+  --ui:'Manrope',system-ui,sans-serif;
+  background:var(--bg); color:var(--ink); font-family:var(--ar);
+  font-size:16px; line-height:1.8; -webkit-font-smoothing:antialiased; color-scheme:dark;
+}
+.app[dir="ltr"]{ font-family:var(--ui); line-height:1.55; }
+.app *{ box-sizing:border-box; }
+.app p{ margin:0; }
+.app h1,.app h2,.app h3{ margin:0; line-height:1.3; letter-spacing:0; font-weight:700; }
+.app[dir="rtl"] h1,.app[dir="rtl"] h2{ font-family:var(--ar-head); }
+.app[dir="ltr"] h1,.app[dir="ltr"] h2{ font-family:var(--ru); font-weight:600; }
+.app h3{ font-size:15px; font-weight:700; color:var(--ink2); }
+:where(.app) a{ color:var(--brass-ink); text-underline-offset:3px; }
+.app ::selection{ background:var(--brass); color:var(--on-brass); }
+.app :focus-visible{ outline:2px solid var(--brass); outline-offset:3px; }
+.sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+.ru{ font-family:var(--ru); direction:ltr; unicode-bidi:isolate; }
+.ru-ui{ font-family:var(--ui); direction:ltr; unicode-bidi:isolate; }
+.num{ font-family:var(--ui); direction:ltr; unicode-bidi:isolate; font-variant-numeric:tabular-nums; }
+.end{ color:var(--brass-ink); text-decoration:underline; text-decoration-color:var(--brass); text-decoration-thickness:2px; text-underline-offset:5px; }
+.zero{ color:var(--brass-ink); font-family:var(--ui); font-size:.5em; vertical-align:super; margin-inline-start:1px; }
+.meta{ color:var(--ink3); font-size:14px; }
+
+/* Shell */
+.top{ display:flex; align-items:center; gap:24px; min-height:64px; padding:0 32px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.brand{ font-family:var(--ru); font-style:italic; font-size:24px; color:var(--brass-ink); direction:ltr; }
+.topnav{ display:flex; gap:2px; flex:1 1 320px; justify-content:center; min-width:0; overflow-x:auto; }
+.topnav a{ display:flex; align-items:center; min-height:44px; padding:0 14px; color:var(--ink2); text-decoration:none; font-size:15px; border-radius:22px; white-space:nowrap; }
+.topnav a:hover{ color:var(--ink); background:var(--panel); }
+.topnav a[aria-current="page"]{ color:var(--on-brass); background:var(--brass); }
+.who{ width:36px; height:36px; border-radius:50%; border:1px solid var(--line2); color:var(--ink2); display:grid; place-items:center; font-size:14px; flex:0 0 auto; }
+.room{ width:100%; max-width:1180px; margin-inline:auto; padding:36px 32px 72px; }
+.cols{ display:flex; flex-wrap:wrap; gap:32px; align-items:flex-start; }
+.reading{ flex:999 1 620px; min-width:0; display:flex; flex-direction:column; gap:24px; }
+.shelf{ flex:1 1 260px; max-width:330px; display:flex; flex-direction:column; gap:20px; }
+
+/* Surfaces: dark by default, one lamp */
+.panel{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px 24px; }
+.lamp{ background:var(--lit); border:1px solid var(--line2); border-top:2px solid var(--brass); border-radius:12px; padding:26px 28px;
+  box-shadow:0 30px 60px -36px rgba(217,174,85,.30),0 2px 6px rgba(0,0,0,.35); }
+.dim{ opacity:.78; }
+.slip{ border-top:1px solid var(--line); padding-top:14px; }
+
+/* Controls */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:46px; padding:0 22px; border:1px solid transparent; border-radius:23px; font:inherit; font-size:15px; font-weight:700; cursor:pointer; text-decoration:none; white-space:nowrap; }
+.btn-act{ background:var(--brass); color:var(--on-brass); }
+.btn-act:hover{ background:var(--brass-ink); color:var(--on-brass); }
+.btn-pri{ background:var(--ink); color:var(--bg); }
+.btn-ghost{ background:transparent; border-color:var(--line2); color:var(--ink); font-weight:400; }
+.btn-ghost:hover{ background:var(--panel2); }
+.icon{ width:44px; height:44px; border-radius:50%; border:1px solid var(--line2); background:transparent; color:var(--brass-ink); display:grid; place-items:center; cursor:pointer; padding:0; flex:0 0 auto; }
+.icon:hover{ background:var(--panel2); }
+.chip{ display:inline-flex; align-items:center; gap:6px; height:26px; padding:0 10px; border-radius:13px; border:1px solid var(--line2); color:var(--ink2); font-size:13px; white-space:nowrap; }
+.chip-ru{ font-family:var(--ui); direction:ltr; }
+.chip-ok{ border-color:transparent; background:var(--lamp-wash); color:var(--lamp); }
+.chip-work{ border-color:transparent; background:var(--rose-wash); color:var(--rose); }
+.chip-brass{ border-color:transparent; background:var(--brass-wash); color:var(--brass-ink); }
+.bar{ height:4px; border-radius:2px; background:var(--line); overflow:hidden; }
+.bar>span{ display:block; height:100%; background:var(--ink2); }
+.bar.ok>span{ background:var(--lamp); }
+.bar.work>span{ background:var(--rose); }
+.bar.brass>span{ background:var(--brass); }
+.seg{ min-height:42px; padding:0 16px; border:1px solid var(--line2); border-radius:21px; background:transparent; color:var(--ink2); font:inherit; font-size:14px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; white-space:nowrap; }
+.seg[aria-pressed="true"],.seg[aria-selected="true"]{ background:var(--ink); border-color:var(--ink); color:var(--bg); }
+.seg[disabled]{ opacity:.45; cursor:not-allowed; }
+.field{ display:flex; align-items:center; gap:8px; height:46px; padding:0 16px; border:1px solid var(--line2); border-radius:23px; background:var(--panel); color:var(--ink3); }
+.field input,.field select{ border:0; background:transparent; font:inherit; font-size:15px; color:var(--ink); height:100%; width:100%; min-width:0; flex:1 1 auto; outline:none; }
+.field{ min-width:0; }
+.field select option{ background:var(--panel); color:var(--ink); }
+
+/* Card catalogue index */
+.drawer{ display:flex; flex-wrap:wrap; gap:4px; direction:ltr; }
+.drawer a,.drawer span{ min-width:36px; height:40px; display:grid; place-items:center; border:1px solid var(--line2); border-radius:6px 6px 2px 2px; font-family:var(--ru); font-size:17px; color:var(--ink2); text-decoration:none; }
+.drawer a:hover{ border-color:var(--brass); color:var(--ink); }
+.drawer [aria-current="true"]{ background:var(--brass); border-color:var(--brass); color:var(--on-brass); }
+.drawer span{ opacity:.35; }
+.card-c{ background:var(--panel); border:1px solid var(--line); border-radius:4px 4px 10px 10px; padding:16px 18px 14px; display:flex; flex-direction:column; gap:6px; position:relative; min-width:0; }
+.card-c::after{ content:""; position:absolute; bottom:10px; left:50%; width:14px; height:14px; margin-left:-7px; border-radius:50%; border:1px solid var(--line2); background:var(--bg); }
+
+.steps{ display:flex; list-style:none; margin:0; padding:0; gap:6px; flex-wrap:wrap; }
+.steps li{ display:flex; align-items:center; gap:8px; height:34px; padding:0 12px; border-radius:17px; font-size:14px; color:var(--ink3); border:1px solid var(--line); }
+.steps li[data-s="done"]{ color:var(--lamp); border-color:transparent; background:var(--lamp-wash); }
+.steps li[data-s="now"]{ color:var(--on-brass); background:var(--brass); border-color:var(--brass); font-weight:700; }
+
+.opt{ display:flex; align-items:center; gap:12px; width:100%; min-height:54px; padding:10px 18px; border:1px solid var(--line2); border-radius:12px; background:var(--panel); font:inherit; color:var(--ink); cursor:pointer; text-align:start; }
+.opt:hover{ border-color:var(--brass); }
+.opt[data-s="right"]{ border-color:var(--lamp); background:var(--lamp-wash); }
+.opt[data-s="wrong"]{ border-color:var(--rose); background:var(--rose-wash); }
+.opt .mk{ margin-inline-start:auto; font-size:14px; font-family:var(--ar); }
+.opt[data-s="right"] .mk{ color:var(--lamp); }
+.opt[data-s="wrong"] .mk{ color:var(--rose); }
+.opt[disabled]{ cursor:default; }
+
+.conj{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 36px; direction:ltr; }
+.conj > div{ display:flex; align-items:baseline; gap:14px; padding:11px 0; border-bottom:1px solid var(--line2); }
+.conj .p{ flex:0 0 66px; font-family:var(--ui); font-size:14px; color:var(--ink3); }
+.conj .f{ font-family:var(--ru); font-size:28px; }
+.tbl{ width:100%; border-collapse:collapse; font-size:15px; }
+.tbl th{ text-align:start; font-weight:700; font-size:13px; color:var(--ink3); padding:10px 12px; border-bottom:1px solid var(--line2); }
+.tbl td{ padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:middle; text-align:start; }
+.scroll{ overflow-x:auto; }
+
+@media (max-width:700px){
+  .top{ padding:8px 16px; gap:8px; }
+  .topnav{ order:3; width:100%; justify-content:flex-start; }
+  .room{ padding:24px 16px 56px; }
+  .conj{ grid-template-columns:minmax(0,1fr); }
+}
+@media (prefers-reduced-motion:reduce){ .app *{ transition:none !important; animation:none !important; } }
+
+</style>
+</head>
+<body>
+<div id="dc-root">
+<div class="app" dir="rtl" lang="ar" style="width: 100%; min-height: 1550px">
+<header class="top">
+<span class="brand">Понятно</span>
+<nav class="topnav" aria-label="التنقّل الرئيسي">
+<a href="01-home.html">الرئيسية</a>
+<a href="#" aria-current="page">الدروس</a>
+<a href="03-vocabulary.html">المفردات</a>
+<a href="04-verb.html">الأفعال</a>
+<a href="05-grammar.html">القواعد</a>
+<a href="07-review-mobile.html">المراجعة</a>
+</nav>
+<div class="who" aria-hidden="true">ح</div>
+</header>
+
+<div class="room" style="max-width: 860px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p class="meta"><span class="ru-ui">A1</span> · الوحدة 4 · <span class="ru" style="font-style: italic">В университе́те</span></p>
+<ol class="steps" aria-label="خطوات الدرس">
+<li data-s="done">المفردات</li><li data-s="done">الجمل</li><li data-s="done">الأفعال</li><li data-s="now" aria-current="step">القاعدة</li><li>الاستماع</li><li>التكرار</li><li>التمرين</li><li>الاختبار</li>
+</ol>
+</div>
+
+<section class="panel" aria-labelledby="r-h" style="display: flex; flex-direction: column; gap: 14px">
+<h1 id="r-h" class="ru" style="font-family: var(--ru); font-weight: 500; font-size: 34px; text-align: right">Где? — предло́жный паде́ж</h1>
+<p style="font-size: 18px">للدلالة على المكان نستخدم <span class="ru-ui">в</span> أو <span class="ru-ui">на</span>، وتتغيّر نهاية الاسم.</p>
+<p class="ru" style="font-size: 32px; text-align: center; padding: 12px 0">университе́т <span class="meta ru-ui">→</span> в университе́т<span class="end">е</span></p>
+<div class="slip" style="display: flex; flex-direction: column; gap: 12px">
+<div><p class="ru" style="font-size: 22px; text-align: right">Я учу́сь в университе́т<span class="end">е</span>.</p><p class="meta">أدرس في الجامعة.</p></div>
+<div><p class="ru" style="font-size: 22px; text-align: right">Докуме́нты в декана́т<span class="end">е</span>.</p><p class="meta">الأوراق في العمادة.</p></div>
+<div><p class="ru" style="font-size: 22px; text-align: right">Студе́нты на ле́кци<span class="end">и</span>.</p><p class="meta">الطلاب في المحاضرة.</p></div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="d-h">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<button class="icon" type="button" aria-label="شغّل الحوار"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+<div style="flex: 1 1 auto"><h2 id="d-h" style="font-size: 22px">الحوار: <span class="ru" style="font-style: italic; font-weight: 400">В декана́те</span></h2><p class="meta num" style="text-align: right">0:41</p></div>
+<button class="seg" type="button" aria-pressed="false">أخفِ النص</button>
+</div>
+
+<div class="slip" style="margin-top: 14px; display: flex; flex-direction: column; gap: 12px">
+<div><p class="meta">طالب</p><p class="ru" style="font-size: 19px; text-align: right">Здра́вствуйте! Я хочу́ взять спра́вку.</p><p class="meta">مرحبًا! أريد أن آخذ إفادة.</p></div>
+<div><p class="meta">السكرتيرة</p><p class="ru" style="font-size: 19px; text-align: right">Хорошо́. Ваш студе́нческий биле́т, пожа́луйста.</p><p class="meta">حسنًا. بطاقتك الجامعية من فضلك.</p></div>
+</div>
+
+</section>
+
+<section class="lamp" aria-labelledby="e-h" style="display: flex; flex-direction: column; gap: 14px">
+<h2 id="e-h" style="font-size: 22px">تمرين</h2>
+<p class="ru" style="font-size: 30px; text-align: right">Я учу́сь <span style="display: inline-block; min-width: 160px; border-bottom: 2px dotted var(--brass)">​</span>.</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+
+<button class="opt" type="button" data-s="idle"><span class="ru" style="font-size: 21px">в университе́т</span><span class="mk"></span></button>
+
+<button class="opt" type="button" data-s="idle"><span class="ru" style="font-size: 21px">в университе́те</span><span class="mk"></span></button>
+
+<button class="opt" type="button" data-s="idle"><span class="ru" style="font-size: 21px">на университе́те</span><span class="mk"></span></button>
+
+</div>
+
+
+
+
+</section>
+
+<section class="panel dim" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap" aria-label="الخطوة التالية">
+<div><p style="font-weight: 700">التالي: الاستماع</p><p class="meta">حوار <span class="ru-ui">В декана́те</span> كاملًا، بلا نص أولًا.</p></div>
+<div style="display: flex; gap: 10px"><a class="btn btn-ghost" href="01-home.html">احفظ واخرج</a><a class="btn btn-act" href="#">تابع</a></div>
+</section>
+</div>
+</div>
+</div>
+<script type="text/plain" id="dc-tpl">
+
+<div class="app" dir="rtl" lang="ar" style="width: 100%; min-height: 1550px">
+<header class="top">
+<span class="brand">Понятно</span>
+<nav class="topnav" aria-label="التنقّل الرئيسي">
+<a href="Zal-Home.dc.html">الرئيسية</a>
+<a href="#" aria-current="page">الدروس</a>
+<a href="Zal-Vocab.dc.html">المفردات</a>
+<a href="Zal-Verb.dc.html">الأفعال</a>
+<a href="Zal-Grammar.dc.html">القواعد</a>
+<a href="Zal-Review.dc.html">المراجعة</a>
+</nav>
+<div class="who" aria-hidden="true">ح</div>
+</header>
+
+<div class="room" style="max-width: 860px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p class="meta"><span class="ru-ui">A1</span> · الوحدة 4 · <span class="ru" style="font-style: italic">В университе́те</span></p>
+<ol class="steps" aria-label="خطوات الدرس">
+<li data-s="done">المفردات</li><li data-s="done">الجمل</li><li data-s="done">الأفعال</li><li data-s="now" aria-current="step">القاعدة</li><li>الاستماع</li><li>التكرار</li><li>التمرين</li><li>الاختبار</li>
+</ol>
+</div>
+
+<section class="panel" aria-labelledby="r-h" style="display: flex; flex-direction: column; gap: 14px">
+<h1 id="r-h" class="ru" style="font-family: var(--ru); font-weight: 500; font-size: 34px; text-align: right">Где? — предло́жный паде́ж</h1>
+<p style="font-size: 18px">للدلالة على المكان نستخدم <span class="ru-ui">в</span> أو <span class="ru-ui">на</span>، وتتغيّر نهاية الاسم.</p>
+<p class="ru" style="font-size: 32px; text-align: center; padding: 12px 0">университе́т <span class="meta ru-ui">→</span> в университе́т<span class="end">е</span></p>
+<div class="slip" style="display: flex; flex-direction: column; gap: 12px">
+<div><p class="ru" style="font-size: 22px; text-align: right">Я учу́сь в университе́т<span class="end">е</span>.</p><p class="meta">أدرس في الجامعة.</p></div>
+<div><p class="ru" style="font-size: 22px; text-align: right">Докуме́нты в декана́т<span class="end">е</span>.</p><p class="meta">الأوراق في العمادة.</p></div>
+<div><p class="ru" style="font-size: 22px; text-align: right">Студе́нты на ле́кци<span class="end">и</span>.</p><p class="meta">الطلاب في المحاضرة.</p></div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="d-h">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<button class="icon" type="button" aria-label="شغّل الحوار"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></button>
+<div style="flex: 1 1 auto"><h2 id="d-h" style="font-size: 22px">الحوار: <span class="ru" style="font-style: italic; font-weight: 400">В декана́те</span></h2><p class="meta num" style="text-align: right">0:41</p></div>
+<button class="seg" type="button" aria-pressed="{{hideText}}" onClick="{{toggleText}}">{{textLabel}}</button>
+</div>
+<sc-if value="{{showText}}" hint-placeholder-val="{{ true }}">
+<div class="slip" style="margin-top: 14px; display: flex; flex-direction: column; gap: 12px">
+<div><p class="meta">طالب</p><p class="ru" style="font-size: 19px; text-align: right">Здра́вствуйте! Я хочу́ взять спра́вку.</p><p class="meta">مرحبًا! أريد أن آخذ إفادة.</p></div>
+<div><p class="meta">السكرتيرة</p><p class="ru" style="font-size: 19px; text-align: right">Хорошо́. Ваш студе́нческий биле́т, пожа́луйста.</p><p class="meta">حسنًا. بطاقتك الجامعية من فضلك.</p></div>
+</div>
+</sc-if>
+</section>
+
+<section class="{{exCls}}" aria-labelledby="e-h" style="display: flex; flex-direction: column; gap: 14px">
+<h2 id="e-h" style="font-size: 22px">تمرين</h2>
+<p class="ru" style="font-size: 30px; text-align: right">Я учу́сь <span style="display: inline-block; min-width: 160px; border-bottom: 2px dotted var(--brass)">&#8203;</span>.</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{opts}}" as="o" hint-placeholder-count="3">
+<button class="opt" type="button" data-s="{{o.s}}" disabled="{{o.dis}}" onClick="{{o.pick}}"><span class="ru" style="font-size: 21px">{{o.pre}}<sc-if value="{{o.plain}}" hint-placeholder-val="{{ true }}">{{o.end}}</sc-if><sc-if value="{{o.mark}}" hint-placeholder-val="{{ false }}"><span class="end">{{o.end}}</span></sc-if></span><span class="mk">{{o.mk}}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{isRight}}" hint-placeholder-val="{{ false }}"><p><span class="chip chip-ok">صحيح</span> بعد <span class="ru-ui">в</span> للمكان تأخذ الكلمة <span class="ru-ui">-е</span>.</p></sc-if>
+<sc-if value="{{wrongA}}" hint-placeholder-val="{{ false }}"><p><span class="chip chip-work">ناقص</span> بدون <span class="ru-ui">-е</span> يصير المعنى «إلى الجامعة». الصحيح: <span class="ru">в университе́т<span class="end">е</span></span>.</p></sc-if>
+<sc-if value="{{wrongC}}" hint-placeholder-val="{{ false }}"><p><span class="chip chip-work">حرف الجرّ</span> الجامعة مكان مغلق، فنقول <span class="ru-ui">в</span> لا <span class="ru-ui">на</span>.</p></sc-if>
+<sc-if value="{{isWrong}}" hint-placeholder-val="{{ false }}"><button class="btn btn-ghost" type="button" onClick="{{reset}}" style="align-self: flex-start">حاول مرة أخرى</button></sc-if>
+</section>
+
+<section class="{{nextCls}}" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap" aria-label="الخطوة التالية">
+<div><p style="font-weight: 700">التالي: الاستماع</p><p class="meta">حوار <span class="ru-ui">В декана́те</span> كاملًا، بلا نص أولًا.</p></div>
+<div style="display: flex; gap: 10px"><a class="btn btn-ghost" href="Zal-Home.dc.html">احفظ واخرج</a><a class="btn btn-act" href="#">تابع</a></div>
+</section>
+</div>
+</div>
+</script>
+<script type="text/plain" id="dc-code">
+var OPTS = [
+  { id: 'a', pre: 'в университе́т', end: '' },
+  { id: 'b', pre: 'в университе́т', end: 'е' },
+  { id: 'c', pre: 'на университе́т', end: 'е' }
+];
+class Component extends DCLogic {
+  renderVals() {
+    var self = this;
+    var s = Object.assign({ pick: null, hide: false }, this.state || {});
+    var answered = s.pick !== null;
+    var right = s.pick === 'b';
+    return {
+      opts: OPTS.map(function (o) {
+        var st = 'idle';
+        if (answered && o.id === 'b') st = 'right';
+        else if (answered && o.id === s.pick) st = 'wrong';
+        return { pre: o.pre, end: o.end, mark: answered && o.id === 'b', plain: !(answered && o.id === 'b') && !!o.end,
+          s: st, mk: st === 'right' ? 'صحيح' : (st === 'wrong' ? 'خطأ' : ''), dis: answered,
+          pick: function () { self.setState({ pick: o.id }); } };
+      }),
+      exCls: right ? 'panel' : 'lamp', nextCls: right ? 'lamp' : 'panel dim',
+      isRight: right, wrongA: s.pick === 'a', wrongC: s.pick === 'c', isWrong: s.pick === 'a' || s.pick === 'c',
+      reset: function () { self.setState({ pick: null }); },
+      showText: !s.hide, hideText: s.hide ? 'true' : 'false', textLabel: s.hide ? 'أظهر النص' : 'أخفِ النص',
+      toggleText: function () { self.setState({ hide: !s.hide }); }
+    };
+  }
+}
+</script>
+<script type="application/json" id="dc-props">{}</script>
+<script type="application/json" id="dc-links">{"Compare.dc.html":"../index.html","Tet-Home.dc.html":"../1-Tetrad/01-home.html","Tet-Lesson.dc.html":"../1-Tetrad/02-lesson.html","Tet-Vocab.dc.html":"../1-Tetrad/03-vocabulary.html","Tet-Verb.dc.html":"../1-Tetrad/04-verb.html","Tet-Grammar.dc.html":"../1-Tetrad/05-grammar.html","Tet-Teacher.dc.html":"../1-Tetrad/06-teacher.html","Tet-Review.dc.html":"../1-Tetrad/07-review-mobile.html","Lin-Home.dc.html":"../2-Linii/01-home.html","Lin-Lesson.dc.html":"../2-Linii/02-lesson.html","Lin-Vocab.dc.html":"../2-Linii/03-vocabulary.html","Lin-Verb.dc.html":"../2-Linii/04-verb.html","Lin-Grammar.dc.html":"../2-Linii/05-grammar.html","Lin-Teacher.dc.html":"../2-Linii/06-teacher.html","Lin-Review.dc.html":"../2-Linii/07-review-mobile.html","Zal-Home.dc.html":"01-home.html","Zal-Lesson.dc.html":"02-lesson.html","Zal-Vocab.dc.html":"03-vocabulary.html","Zal-Verb.dc.html":"04-verb.html","Zal-Grammar.dc.html":"05-grammar.html","Zal-Teacher.dc.html":"06-teacher.html","Zal-Review.dc.html":"07-review-mobile.html","Raz-Home.dc.html":"../4-Razbor/01-home.html","Raz-Lesson.dc.html":"../4-Razbor/02-lesson.html","Raz-Vocab.dc.html":"../4-Razbor/03-vocabulary.html","Raz-Verb.dc.html":"../4-Razbor/04-verb.html","Raz-Grammar.dc.html":"../4-Razbor/05-grammar.html","Raz-Teacher.dc.html":"../4-Razbor/06-teacher.html","Raz-Review.dc.html":"../4-Razbor/07-review-mobile.html","Par-Home.dc.html":"../5-Parallel/01-home.html","Par-Lesson.dc.html":"../5-Parallel/02-lesson.html","Par-Vocab.dc.html":"../5-Parallel/03-vocabulary.html","Par-Verb.dc.html":"../5-Parallel/04-verb.html","Par-Grammar.dc.html":"../5-Parallel/05-grammar.html","Par-Teacher.dc.html":"../5-Parallel/06-teacher.html","Par-Review.dc.html":"../5-Parallel/07-review-mobile.html"}</script>
+<script>
+/* Минимальный исполнитель шаблонов прототипа «Понятно».
+   Страница уже содержит готовую разметку (её видят импорт в Figma и браузер без JS).
+   Этот скрипт оживляет её: {{…}}, sc-for, sc-if, onClick/onChange и setState. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var root = $('dc-root');
+  if (!root || !window.DOMParser) return;
+  var TPL = $('dc-tpl').textContent;
+  var CODE = $('dc-code').textContent;
+  var PROPS = JSON.parse($('dc-props').textContent);
+  var LINKS = JSON.parse($('dc-links').textContent);
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  var BOOL = { disabled: 1, hidden: 1, checked: 1, selected: 1, readonly: 1, required: 1 };
+
+  var xml = TPL
+    .replace(/<(input|br|img|hr|meta|link|source|wbr)\b([^<>]*?)\s*\/?>/gi, function (m, t, a) { return '<' + t + a + '/>'; })
+    .replace(/&nbsp;/g, '&#160;');
+  var doc = new DOMParser().parseFromString('<root>' + xml + '</root>', 'application/xml');
+  if (doc.getElementsByTagName('parsererror').length) { console.warn('Понятно: шаблон не разобран, оставлен статичный вид'); return; }
+  var TREE = doc.documentElement;
+
+  function DCLogic(props) { this.props = props || {}; }
+  var comp, pending = false;
+  DCLogic.prototype.setState = function (p) {
+    if (typeof p === 'function') p = p(this.state, this.props);
+    this.state = Object.assign({}, this.state || {}, p);
+    schedule();
+  };
+  DCLogic.prototype.forceUpdate = function () { schedule(); };
+  function schedule() { if (pending) return; pending = true; Promise.resolve().then(function () { pending = false; paint(); }); }
+
+  function lookup(expr, scopes) {
+    var e = expr.trim();
+    if (e === 'true') return true;
+    if (e === 'false') return false;
+    if (/^-?\d+(\.\d+)?$/.test(e)) return Number(e);
+    var parts = e.split('.');
+    for (var i = 0; i < scopes.length; i++) {
+      var sc = scopes[i];
+      if (sc && Object.prototype.hasOwnProperty.call(sc, parts[0])) {
+        var v = sc[parts[0]];
+        for (var j = 1; j < parts.length; j++) v = v == null ? undefined : v[parts[j]];
+        return v;
+      }
+    }
+    return undefined;
+  }
+  var HOLE = /\{\{([^}]+)\}\}/g, WHOLE = /^\s*\{\{([^}]+)\}\}\s*$/;
+  function interp(s, scopes) { return s.replace(HOLE, function (_, p) { var v = lookup(p, scopes); return v == null ? '' : String(v); }); }
+
+  function kids(list, scopes, svg, parent) { for (var i = 0; i < list.length; i++) node(list[i], scopes, svg, parent); }
+  function node(n, scopes, svg, parent) {
+    if (n.nodeType === 3) { parent.appendChild(document.createTextNode(interp(n.nodeValue, scopes))); return; }
+    if (n.nodeType !== 1) return;
+    var name = n.localName;
+    if (name === 'sc-for') {
+      var items = lookup((n.getAttribute('list') || '').replace(/[{}]/g, ''), scopes) || [];
+      var as = n.getAttribute('as') || 'item';
+      items.forEach(function (it, i) { var sc = { $index: i }; sc[as] = it; kids(n.childNodes, [sc].concat(scopes), svg, parent); });
+      return;
+    }
+    if (name === 'sc-if') {
+      if (lookup((n.getAttribute('value') || '').replace(/[{}]/g, ''), scopes)) kids(n.childNodes, scopes, svg, parent);
+      return;
+    }
+    var isSvg = svg || name === 'svg';
+    var el = isSvg ? document.createElementNS(SVGNS, name) : document.createElement(name);
+    var valueProp;
+    for (var i = 0; i < n.attributes.length; i++) {
+      var a = n.attributes[i], k = a.name, raw = a.value, whole = raw.match(WHOLE);
+      if (k.indexOf('hint-') === 0) continue;
+      if (/^on[A-Za-z]/.test(k)) {
+        var fn = whole ? lookup(whole[1], scopes) : null;
+        if (typeof fn === 'function') {
+          var ev = k.slice(2).toLowerCase();
+          if (ev === 'change' && (name === 'input' || name === 'textarea')) ev = 'input';
+          el.addEventListener(ev, (function (f) { return function (e) { f(e); }; })(fn));
+        }
+        continue;
+      }
+      var val;
+      if (whole) {
+        var v = lookup(whole[1], scopes);
+        if (BOOL[k.toLowerCase()]) { if (v) el.setAttribute(k, ''); continue; }
+        if (v == null || typeof v === 'function' || typeof v === 'object') continue;
+        val = String(v);
+      } else val = interp(raw, scopes);
+      if (name === 'a' && k === 'href' && /\.dc\.html$/.test(val)) val = LINKS[val] || '#';
+      if (k === 'value' && (name === 'input' || name === 'select' || name === 'textarea')) valueProp = val;
+      el.setAttribute(k, val);
+    }
+    kids(n.childNodes, scopes, isSvg, el);
+    if (valueProp !== undefined) el.value = valueProp;
+    parent.appendChild(el);
+  }
+
+  var FOCUSABLE = 'input,select,textarea,button,a[href]';
+  function paint() {
+    var vals = comp.renderVals();
+    var ae = document.activeElement, idx = -1, sel = null;
+    if (ae && root.contains(ae)) {
+      idx = Array.prototype.indexOf.call(root.querySelectorAll(FOCUSABLE), ae);
+      try { if (typeof ae.selectionStart === 'number') sel = [ae.selectionStart, ae.selectionEnd]; } catch (e) {}
+    }
+    var frag = document.createDocumentFragment();
+    kids(TREE.childNodes, [vals], false, frag);
+    root.replaceChildren(frag);
+    if (idx >= 0) {
+      var el = root.querySelectorAll(FOCUSABLE)[idx];
+      if (el) { el.focus({ preventScroll: true }); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} }
+    }
+  }
+
+  try {
+    var Component = new Function('DCLogic', CODE + '\n;return Component;')(DCLogic);
+    comp = new Component(PROPS);
+    paint();
+    if (typeof comp.componentDidMount === 'function') comp.componentDidMount();
+    window.addEventListener('pagehide', function () { if (typeof comp.componentWillUnmount === 'function') comp.componentWillUnmount(); });
+  } catch (e) { console.error('Понятно: интерактив не запущен', e); }
+})();
+
+</script>
+</body>
+</html>

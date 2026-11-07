@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بطاقات المراجعة بالصور — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+<style>
+  .pics{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .pics button{ padding:0; border:3px solid transparent; border-radius:12px; overflow:hidden; cursor:pointer; background:none; }
+  .pics button:hover{ border-color:var(--petrol); }
+  .pics button[data-s="right"]{ border-color:var(--ok); }
+  .pics button[data-s="wrong"]{ border-color:var(--pom); opacity:.7; }
+  .pics .ph{ border-radius:0; aspect-ratio:4/3; }
+</style>
+</head>
+<body>
+<div class="app" dir="rtl">
+  <header class="mast">
+    <div class="duo"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+    <nav aria-label="الصفحات">
+      <a href="01-map.html">الخريطة</a>
+      <a href="02-lesson-scene.html">الدرس</a>
+      <a href="03-hotspots.html">الصورة التفاعلية</a>
+      <a href="04-dialogue.html">الحوار المصوّر</a>
+      <a href="05-picture-cards.html" aria-current="page">بطاقات المراجعة</a>
+      <a href="index.html">كل الأفكار</a>
+    </nav>
+    <div class="end-side"><span class="who" aria-label="الحساب">أ</span></div>
+  </header>
+
+  <main class="wrap">
+    <div class="deck">
+      <div class="row">
+        <div class="grow">
+          <p class="kicker">مراجعة اليوم · الدرس 1</p>
+          <h1 style="font-size:26px">الصورة أولًا</h1>
+        </div>
+        <div class="row" role="group" aria-label="طريقة المراجعة">
+          <button class="seg" type="button" id="mA" aria-pressed="true">صورة ← كلمة</button>
+          <button class="seg" type="button" id="mB" aria-pressed="false">كلمة ← صورة</button>
+        </div>
+      </div>
+      <div class="progress" id="prog" aria-hidden="true"></div>
+      <div id="stage"></div>
+    </div>
+  </main>
+</div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  // c = [image, cx, cy, zoom]; src = where the student met the picture.
+  var D = [
+    { pre: 'университе́т', end: '', ar: 'الجامعة', c: ['cover', 50, 45, 1], src: 'بداية الدرس' },
+    { pre: 'декана́т', end: '', ar: 'العمادة', c: ['dek1', 55, 45, 1], src: 'الحوار المصوّر' },
+    { pre: 'аудито́ри', end: 'я', ar: 'قاعة دراسية', c: ['auditoria', 50, 50, 1], src: 'الصورة التفاعلية' },
+    { pre: 'библиоте́к', end: 'а', ar: 'المكتبة', c: ['library', 50, 50, 1], src: 'أماكن الدرس' },
+    { pre: 'общежи́ти', end: 'е', ar: 'السكن الجامعي', c: ['dorm', 50, 50, 1], src: 'أماكن الدرس' },
+    { pre: 'студе́нческий биле́т', end: '', ar: 'البطاقة الجامعية', c: ['dek1', 56, 80, 4], src: 'الحوار: السطر 2' },
+    { pre: 'спра́вк', end: 'а', ar: 'إفادة', c: ['dek1', 68, 92, 3.2], src: 'الحوار: السطر 1' },
+    { pre: 'доск', end: 'а́', ar: 'سبورة', c: ['auditoria', 38, 38, 2.4], src: 'الصورة التفاعلية' },
+    { pre: 'окн', end: 'о́', ar: 'نافذة', c: ['auditoria', 75, 33, 3], src: 'الصورة التفاعلية' },
+    { pre: 'рюкза́к', end: '', ar: 'حقيبة ظهر', c: ['auditoria', 69, 60, 6], src: 'الصورة التفاعلية' },
+    { pre: 'кни́г', end: 'а', ar: 'كتاب', c: ['auditoria', 43, 64.5, 7], src: 'الصورة التفاعلية' },
+    { pre: 'ле́кци', end: 'я', ar: 'محاضرة', c: null, ctx: 'Ле́кция в аудито́рии сто пять.', ctxAr: 'المحاضرة في القاعة 105.', src: 'الجمل' }
+  ];
+  var NEXT = { again: 'بعد 10 دقائق', hard: 'غدًا', easy: 'بعد 3 أيام' };
+  var S;
+  function reset(mode) {
+    S = { mode: mode, queue: D.map(function (_, i) { return i; }), pos: 0, open: false, res: {}, hint: false, picked: false };
+    $('mA').setAttribute('aria-pressed', String(mode === 'A')); $('mB').setAttribute('aria-pressed', String(mode === 'B'));
+    if (mode === 'B') S.queue = S.queue.filter(function (i) { return D[i].c; }); // needs pictures
+    render();
+  }
+  function full(d) { return d.pre + d.end; }
+  function picHtml(d, id) {
+    if (d.c) return '<span class="ph" id="' + id + '"></span>';
+    return '<div class="noimg"><span class="chip">كلمة بلا صورة</span><p class="mute small">«محاضرة» حدث لا شيء نراه، فالصورة هنا تشوّش. نعرض جملة من الدرس بدلًا منها:</p><p class="ru">' + PN.esc(d.ctx).replace('Ле́кция', '<b>_____</b>') + '</p><p class="small mute">' + d.ctxAr + '</p></div>';
+  }
+  function paintCrop(id, d) { var el = $(id); if (el && d.c) { PN.crop(el, d.c[0], d.c[1], d.c[2], d.c[3]); el.setAttribute('aria-label', 'صورة الكلمة'); } }
+  function progress() {
+    $('prog').innerHTML = S.queue.map(function (k, i) {
+      var st = i < S.pos ? (S.res[k] === 'again' ? 'again' : 'done') : i === S.pos ? 'now' : '';
+      return '<i data-s="' + st + '"></i>';
+    }).join('');
+  }
+
+  function render() {
+    progress();
+    if (S.pos >= S.queue.length) return summary();
+    var k = S.queue[S.pos], d = D[k];
+    if (S.mode === 'B') return renderB(k, d);
+    var back = '';
+    if (S.open) {
+      back = '<div class="w">' + PN.word(d.pre, d.end) + '</div>' +
+        '<p style="text-align:center;font-size:19px">' + d.ar + '</p>' +
+        '<div class="row" style="justify-content:center"><button class="btn btn-ghost" type="button" id="say">' + PN.SPK + ' استمع</button></div>' +
+        '<div class="src">' + (d.c ? '<span class="ph" id="srcph"></span>' : '') + '<span>رأيتها في: <b>' + d.src + '</b></span></div>' +
+        '<p class="small mute" style="text-align:center">كيف كان تذكّرك؟</p>' +
+        '<div class="rate"><button class="btn btn-act" type="button" data-r="again">مرة أخرى</button><button class="btn btn-ghost" type="button" data-r="hard">صعبة</button><button class="btn btn-pri" type="button" data-r="easy">سهلة</button></div>';
+    } else {
+      back = '<p style="text-align:center;font-size:18px">ما الكلمة الروسية؟</p>' +
+        '<p class="mute small" style="text-align:center">قلها بصوت مسموع، ثم اكشف البطاقة.</p>' +
+        (S.hint ? '<p class="ru" style="text-align:center;font-size:24px;color:var(--petrol)">' + PN.esc(d.pre.slice(0, 2)) + '…</p>' : '') +
+        '<div class="row" style="justify-content:center"><button class="btn btn-act" type="button" id="flip">اكشف</button>' + (S.hint ? '' : '<button class="btn btn-ghost" type="button" id="hint">أول حرفين</button>') + '</div>';
+    }
+    $('stage').innerHTML = '<article class="card"><div>' + picHtml(d, 'pic') + '</div><div class="body">' +
+      '<p class="kicker">البطاقة <span class="num">' + (S.pos + 1) + '/' + S.queue.length + '</span></p>' + back + '</div></article>';
+    paintCrop('pic', d);
+    if (S.open) {
+      paintCrop('srcph', { c: [d.c ? d.c[0] : 'cover', 50, 50, 1] });
+      $('say').onclick = function () { PN.speak(full(d)); };
+      document.querySelectorAll('[data-r]').forEach(function (b) { b.onclick = function () { rate(k, b.dataset.r); }; });
+      PN.speak(full(d));
+    } else {
+      $('flip').onclick = function () { S.open = true; render(); };
+      if ($('hint')) $('hint').onclick = function () { S.hint = true; render(); };
+    }
+  }
+  function rate(k, r) {
+    if (!S.res[k] || r === 'again') S.res[k] = r;
+    if (r === 'again') S.queue.push(k);
+    S.pos++; S.open = false; S.hint = false; S.picked = false; render();
+  }
+
+  function renderB(k, d) {
+    var pool = S.queue.filter(function (x, i, a) { return a.indexOf(x) === i && x !== k; });
+    var opts = PN.shuffle([k].concat(PN.shuffle(pool).slice(0, 3)));
+    $('stage').innerHTML = '<article class="card"><div class="body">' +
+      '<p class="kicker">البطاقة <span class="num">' + (S.pos + 1) + '/' + S.queue.length + '</span></p>' +
+      '<div class="w">' + PN.word(d.pre, d.end) + '</div>' +
+      '<div class="row" style="justify-content:center"><button class="btn btn-ghost" type="button" id="say">' + PN.SPK + ' استمع</button></div>' +
+      '<p style="text-align:center">اختر الصورة المناسبة</p>' +
+      '<div class="pics">' + opts.map(function (o, i) { return '<button type="button" data-k="' + o + '" aria-label="الصورة ' + (i + 1) + '"><span class="ph" id="o' + i + '"></span></button>'; }).join('') + '</div>' +
+      '<div id="fb"></div></div></article>';
+    opts.forEach(function (o, i) { paintCrop('o' + i, D[o]); });
+    $('say').onclick = function () { PN.speak(full(d)); };
+    PN.speak(full(d));
+    document.querySelectorAll('.pics button').forEach(function (b) {
+      b.onclick = function () {
+        if (S.picked) return; S.picked = true;
+        var ok = +b.dataset.k === k;
+        b.dataset.s = ok ? 'right' : 'wrong';
+        if (!ok) document.querySelector('.pics button[data-k="' + k + '"]').dataset.s = 'right';
+        $('fb').innerHTML = '<p class="fb ' + (ok ? 'ok' : 'no') + '">' + (ok ? 'صحيح: ' : 'الصحيحة محاطة بالأخضر: ') + '<span class="ru">⁦' + PN.esc(full(d)) + '⁩</span> = ' + d.ar + '</p>' +
+          '<div class="row" style="margin-top:10px;justify-content:center"><button class="btn btn-act" type="button" id="nx">التالية</button></div>';
+        $('nx').onclick = function () { rate(k, ok ? 'easy' : 'again'); };
+      };
+    });
+  }
+
+  function summary() {
+    var uniq = D.map(function (_, i) { return i; }).filter(function (i) { return S.res[i]; });
+    var cnt = { again: 0, hard: 0, easy: 0 };
+    uniq.forEach(function (i) { cnt[S.res[i]]++; });
+    $('stage').innerHTML = '<section class="panel" style="display:flex;flex-direction:column;gap:14px">' +
+      '<h2 style="font-size:22px">راجعت <span class="num">' + uniq.length + '</span> بطاقة</h2>' +
+      '<div class="row"><span class="chip chip-work">مرة أخرى: <span class="num">' + cnt.again + '</span></span><span class="chip">صعبة: <span class="num">' + cnt.hard + '</span></span><span class="chip chip-ok">سهلة: <span class="num">' + cnt.easy + '</span></span></div>' +
+      '<div class="sum">' + uniq.map(function (i) {
+        var d = D[i];
+        return '<div class="it">' + (d.c ? '<span class="ph" id="s' + i + '"></span>' : '<div class="ph" style="display:grid;place-items:center;font-size:12px;color:var(--ink3)">بلا صورة</div>') +
+          '<div><span class="ru">' + PN.word(d.pre, d.end) + '</span><br><span class="mute">' + NEXT[S.res[i]] + '</span></div></div>';
+      }).join('') + '</div>' +
+      '<div class="row"><button class="btn btn-act" type="button" id="again">راجع مرة أخرى</button><a class="btn btn-ghost" href="01-map.html">إلى الخريطة</a></div></section>';
+    uniq.forEach(function (i) { paintCrop('s' + i, D[i]); });
+    $('again').onclick = function () { reset(S.mode); };
+  }
+
+  $('mA').onclick = function () { reset('A'); };
+  $('mB').onclick = function () { reset('B'); };
+  reset('A');
+})();
+</script>
+</body>
+</html>

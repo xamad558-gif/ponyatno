@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المفردات — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  var W = [
+    ['u', 'университе́т', '', 'м', 'университе́ты', 'جامعة', 'known'],
+    ['f', 'факульте́т', '', 'м', 'факульте́ты', 'كلية', ''],
+    ['d', 'декана́т', '', 'м', 'декана́ты', 'العمادة', ''],
+    ['p', 'преподава́тел', 'ь', 'м', 'преподава́тели', 'أستاذ، مدرّس', 'review'],
+    ['sl', 'слова́р', 'ь', 'м', 'словари́', 'قاموس', ''],
+    ['l', 'ле́кци', 'я', 'ж', 'ле́кции', 'محاضرة', 'known'],
+    ['a', 'аудито́ри', 'я', 'ж', 'аудито́рии', 'قاعة دراسية', 'review'],
+    ['b', 'библиоте́к', 'а', 'ж', 'библиоте́ки', 'مكتبة', 'known'],
+    ['s', 'спра́вк', 'а', 'ж', 'спра́вки', 'إفادة (وثيقة رسمية)', ''],
+    ['t', 'тетра́д', 'ь', 'ж', 'тетра́ди', 'دفتر', 'review'],
+    ['r', 'расписа́ни', 'е', 'ср', 'расписа́ния', 'جدول الحصص', ''],
+    ['z', 'зада́ни', 'е', 'ср', 'зада́ния', 'واجب، مهمّة', ''],
+    ['o', 'общежи́ти', 'е', 'ср', 'общежи́тия', 'سكن جامعي', 'known']
+  ];
+  var GF = [['all', 'الكل'], ['м', 'м مذكّر'], ['ж', 'ж مؤنّث'], ['ср', 'ср محايد']];
+  function norm(t) { return String(t || '').toLowerCase().replace(/́/g, '').replace(/ё/g, 'е').replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').trim(); }
+  var S = { q: '', g: 'all', st: {}, play: null, view: 'list', pics: false };
+  var stOf = function (r) { return S.st[r[0]] !== undefined ? S.st[r[0]] : r[6]; };
+  var pic = function (r) { return PN.picFor(r[1] + r[2]); };
+
+  function list() {
+    var q = norm(S.q);
+    return W.filter(function (r) {
+      if (S.g !== 'all' && r[3] !== S.g) return false;
+      if (S.pics && !pic(r)) return false;
+      if (!q) return true;
+      return norm(r[1] + r[2]).indexOf(q) >= 0 || norm(r[5]).indexOf(q) >= 0 || norm(r[4]).indexOf(q) >= 0;
+    });
+  }
+  function rowsHTML(L) {
+    return '<div class="plist"><div class="phead"><span>العربية</span><span></span><span>Ру́сский · род · мн. ч.</span></div>' + L.map(function (r) {
+      var st = stOf(r), key = 'w' + r[0], c = pic(r);
+      return '<div class="prow" data-cur="' + (S.play === key) + '"><div class="a" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">' + (c ? PN.ph(c, 'thumb', r[5]) : '<span class="nopic">بلا صورة</span>') +
+        '<span style="font-size:18px;flex:1 1 auto">' + E(r[5]) + '</span><button class="tg" type="button" aria-pressed="' + (st === 'known') + '" data-act="know" data-arg="' + r[0] + '">أعرفها</button><button class="tg" type="button" aria-pressed="' + (st === 'review') + '" data-act="rev" data-arg="' + r[0] + '">للمراجعة</button></div><div class="s"><i></i></div>' +
+        '<div class="r"><button class="icon" type="button" data-on="' + (S.play === key) + '" aria-label="استمع: ' + E(PN.plain(r[1] + r[2])) + '" data-act="say" data-arg="' + r[0] + '" style="width:40px;height:40px">' + PN.SPK + '</button><span style="font-size:23px;flex:0 0 auto">' + PN.word(r[1], r[2]) + '</span><span class="chip chip-ru">' + r[3] + '</span><span class="meta" style="font-family:var(--ui);flex:1 1 auto">' + E(r[4]) + '</span></div></div>';
+    }).join('') + '</div>';
+  }
+  function gridHTML(L) {
+    return '<div class="picgrid">' + L.map(function (r) {
+      var st = stOf(r), c = pic(r);
+      return '<div class="pcard">' + (c ? PN.ph(c, '', r[5]) : '<span class="nopic">بلا صورة: كلمة لا تُرى</span>') + '<div class="cap"><div class="row" style="justify-content:space-between"><span>' + PN.word(r[1], r[2]) + '</span><button class="icon" type="button" style="width:36px;height:36px" aria-label="استمع" data-act="say" data-arg="' + r[0] + '">' + PN.SPK + '</button></div>' +
+        '<span class="meta">' + E(r[5]) + ' · <span class="ru-ui">' + r[3] + '</span></span><button class="tg" type="button" aria-pressed="' + (st === 'known') + '" data-act="know" data-arg="' + r[0] + '" style="align-self:flex-start">أعرفها</button></div></div>';
+    }).join('') + '</div>';
+  }
+  function view() {
+    var L = list(), counts = { known: 0, review: 0, learning: 0 };
+    W.forEach(function (r) { var x = stOf(r); counts[x === 'known' ? 'known' : x === 'review' ? 'review' : 'learning']++; });
+    var withPic = W.filter(pic).length;
+    return PN.header('03-vocabulary.html') + '<main class="wrap">' +
+      '<section class="spread" aria-label="عنوان الوحدة"><div class="ar-side"><p class="meta"><span class="ru-ui">A1</span> · الوحدة 4 · <span class="num">' + W.length + '</span> كلمة · <span class="num">' + withPic + '</span> بصورة</p><h1 style="font-size:28px">مفردات: في الجامعة</h1><p class="meta" style="margin-top:4px">تعرف <span class="num">' + counts.known + '</span> · للمراجعة <span class="num">' + counts.review + '</span> · قيد التعلّم <span class="num">' + counts.learning + '</span></p></div>' +
+      '<div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru"><p class="meta" style="font-family:var(--ui)">Ле́ксика · уро́к 4</p><p class="ru" style="font-size:32px;font-weight:600">В университе́те</p></div></section>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><label class="field" style="flex:1 1 260px"><span class="sr">ابحث في الكلمات</span><input id="q" type="search" placeholder="ابحث بالروسية أو بالعربية — ё = е، والنبر لا يهم" value="' + E(S.q) + '" data-act="q" data-ev="input"></label>' +
+      '<div role="group" aria-label="الجنس" style="display:flex;gap:6px;flex-wrap:wrap">' + GF.map(function (f) { return '<button class="seg" type="button" aria-pressed="' + (S.g === f[0]) + '" data-act="g" data-arg="' + f[0] + '">' + f[1] + '</button>'; }).join('') + '</div>' +
+      '<div role="group" aria-label="طريقة العرض" style="display:flex;gap:6px"><button class="seg" type="button" aria-pressed="' + (S.view === 'list') + '" data-act="view" data-arg="list">قائمة متوازية</button><button class="seg" type="button" aria-pressed="' + (S.view === 'grid') + '" data-act="view" data-arg="grid">بالصور</button></div>' +
+      '<button class="tg" type="button" aria-pressed="' + S.pics + '" data-act="pics">الكلمات المصوّرة فقط</button><a class="btn btn-act" href="07-review-mobile.html">تدرّب على البطاقات</a></div>' +
+      (L.length === 0 ? '<div class="panel" style="text-align:center;padding:40px 24px"><p style="font-size:18px">لا كلمة تطابق «' + E(S.q) + '».</p><p class="meta" style="margin-top:6px">جرّب الكلمة بلا علامة النبر، أو ابحث بالعربية.</p><button class="btn btn-ghost" type="button" data-act="clear" style="margin-top:14px">امسح البحث</button></div>' : (S.view === 'list' ? rowsHTML(L) : gridHTML(L))) +
+      '<section class="spread" aria-labelledby="t-h"><div class="ar-side"><h2 id="t-h" style="font-size:19px">فخّ الحرف <span class="ru-ui">ь</span></h2><p style="margin-top:6px">النهاية نفسها والجنس مختلف. احفظ الجنس مع الكلمة، أو اسمعه في الكلمة التي قبلها.</p></div><div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru"><p class="ru" style="font-size:22px">мой преподава́тел<span class="end">ь</span> <span class="chip chip-ru">м</span></p><p class="ru" style="font-size:22px;margin-top:6px">моя́ тетра́д<span class="end">ь</span> <span class="chip chip-ru">ж</span></p></div></section>' +
+      '<section class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">' + PN.ph(['auditoria', 50, 50, 1], 'thumb lg', PN.IMG.auditoria.alt) + '<div class="grow"><h2 style="font-size:18px">كلمات صورة القاعة</h2><p class="meta">عشر كلمات أخرى تعلّمتها بالضغط على صورة القاعة في الخطوة الأولى من الدرس.</p><div class="seenlist" style="margin-top:6px">' + PN.SCENE.map(function (w) { return '<span class="chip chip-ru">' + PN.esc(w.pre + w.end) + '</span>'; }).join('') + '</div></div><a class="btn btn-ghost" href="02-lesson.html?step=1">افتح الصورة</a></section>' +
+      '</main>';
+  }
+  var setSt = function (id, v) { S.st[id] = v; R(); };
+  var A = {
+    q: function (_, el) { S.q = el.value; R(); }, clear: function () { S.q = ''; R(); },
+    g: function (g) { S.g = g; R(); }, view: function (v) { S.view = v; R(); }, pics: function () { S.pics = !S.pics; R(); },
+    know: function (id) { var r = W.filter(function (x) { return x[0] === id; })[0]; setSt(id, stOf(r) === 'known' ? '' : 'known'); },
+    rev: function (id) { var r = W.filter(function (x) { return x[0] === id; })[0]; setSt(id, stOf(r) === 'review' ? '' : 'review'); },
+    say: function (id) { var r = W.filter(function (x) { return x[0] === id; })[0], key = 'w' + id; S.play = key; R(); PN.speak(r[1] + r[2]).then(function () { if (S.play === key) { S.play = null; R(); } }); }
+  };
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>

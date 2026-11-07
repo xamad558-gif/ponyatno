@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المراجعة — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+<style>
+  .rv-card{ flex:1 1 auto; display:flex; flex-direction:column; min-height:0; margin:14px; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:var(--page); }
+  .rv-front{ flex:1 1 0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:16px; text-align:center; }
+  .rv-front .ph{ width:100%; max-width:360px; aspect-ratio:4/3; }
+  .rv-back{ flex:1 1 0; background:var(--ru-page); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:16px; text-align:center; }
+  .rv-mid{ height:2px; background:var(--petrol); position:relative; }
+  .rv-mid span{ position:absolute; left:50%; top:-6px; width:14px; height:14px; margin-left:-7px; border-radius:50%; background:var(--page); border:2px solid var(--petrol); }
+</style>
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  // c = picture: the card starts from the picture (concrete words only).
+  var CARDS = [
+    { kind: 'المعنى · من الصورة إلى الروسية', front: 'مكتبة', c: ['library', 50, 50, 1], pre: 'библиоте́к', end: 'а', g: 'ж', ex: 'Я в библиоте́ке.' },
+    { kind: 'المعنى · من الصورة إلى الروسية', front: 'إفادة', c: ['dek1', 68, 92, 3.2], pre: 'спра́вк', end: 'а', g: 'ж', ex: 'Мне нужна́ спра́вка.' },
+    { kind: 'تصريف الفعل', front: 'أنتَ تدرس', cue: 'ты … (учи́ться)', pre: 'ты у́ч', end: 'ишься', ex: 'Ты у́чишься в университе́те?' },
+    { kind: 'المعنى · من الصورة إلى الروسية', front: 'سكن جامعي', c: ['dorm', 50, 50, 1], pre: 'общежи́ти', end: 'е', g: 'ср', ex: 'Я живу́ в общежи́тии.' },
+    { kind: 'حالة المكان · أين؟', front: 'في المحاضرة', cue: '… (ле́кция)', pre: 'на ле́кци', end: 'и', ex: 'Студе́нты на ле́кции.' },
+    { kind: 'من صورة القاعة', front: 'حقيبة ظهر', c: ['auditoria', 69, 60, 6], pre: 'рюкза́к', end: '', g: 'м', ex: 'Рюкза́к на па́рте.' },
+    { kind: 'تصريف الفعل', front: 'نحن نسكن', cue: 'мы … (жить)', pre: 'мы жив', end: 'ём', ex: 'Мы живём в общежи́тии.' }
+  ];
+  var GR = [['مرة أخرى', '‎<1 د', 'btn btn-ghost'], ['صعب', '6 د', 'btn btn-ghost'], ['جيد', '3 أيام', 'btn btn-pri'], ['سهل', '8 أيام', 'btn btn-ghost']];
+  function base() { return { queue: CARDS.map(function (_, i) { return i; }), flip: false, grades: {}, play: false, hint: false }; }
+  var S = base();
+  function view() {
+    var done = Object.keys(S.grades).filter(function (k) { return S.grades[k] !== 0; }).length, active = S.queue.length > 0, k = active ? CARDS[S.queue[0]] : null;
+    var head = '<header style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--shell);color:var(--on-shell)"><a href="01-home.html" aria-label="إنهاء المراجعة والعودة إلى الرئيسية" style="width:44px;height:44px;display:grid;place-items:center;color:#fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>' +
+      '<div style="flex:1 1 auto;height:6px;border-radius:3px;background:rgba(255,255,255,.2);overflow:hidden"><span style="display:block;height:100%;width:' + Math.round(done / CARDS.length * 100) + '%;background:#F08A9B"></span></div><span class="num" style="font-size:14px">' + done + ' / ' + CARDS.length + '</span></header>';
+    if (!active) {
+      return '<div class="mobile-shell">' + head + '<div style="flex:1 1 auto;padding:22px 18px;display:flex;flex-direction:column;gap:14px"><p class="meta">انتهت مراجعة اليوم</p><h1 style="font-size:26px">راجعت ' + CARDS.length + ' بطاقات</h1><div class="plist">' +
+        CARDS.map(function (c, i) { var g = S.grades[i]; return '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line)">' + (c.c ? PN.ph(c.c, 'thumb') : '<span class="nopic">نص</span>') + '<span class="ru" style="font-size:17px;flex:1 1 auto">' + E(c.pre + c.end) + '</span><span class="' + (g === 3 || g === 2 ? 'chip chip-ok' : 'chip chip-work') + '">' + (g === undefined ? '—' : ['اليوم', 'بعد 6 دقائق', 'بعد 3 أيام', 'بعد 8 أيام'][g]) + '</span></div>'; }).join('') +
+        '</div><p class="meta">«مرة أخرى» تعيد البطاقة اليوم، والباقي يُجدول حسب تقييمك.</p><div style="display:flex;gap:8px;margin-top:auto"><button class="btn btn-ghost" type="button" data-act="restart" style="flex:1 1 0">أعد المراجعة</button><a class="btn btn-act" href="01-home.html" style="flex:1 1 0">الرئيسية</a></div></div></div>';
+    }
+    var front = '<div class="rv-front"><p class="meta">' + E(k.kind) + '</p>' +
+      (k.c ? PN.ph(k.c, '', 'صورة البطاقة') + (S.hint || S.flip ? '<p style="font-family:var(--ar-head);font-size:22px;font-weight:700">' + E(k.front) + '</p>' : '<button class="tg" type="button" data-act="hint">تلميح بالعربية</button>')
+        : '<p style="font-family:var(--ar-head);font-size:30px;font-weight:700">' + E(k.front) + '</p>' + (k.cue ? '<p class="ru" style="font-size:22px">' + E(k.cue) + '</p>' : '')) + '</div>';
+    var back = S.flip ? '<div class="rv-back" lang="ru" dir="ltr"><p class="ru" style="font-size:38px;font-weight:600">' + E(k.pre) + (k.end ? '<span class="end">' + E(k.end) + '</span>' : '<span class="zero">∅</span>') + '</p>' + (k.g ? '<span class="chip chip-ru">' + k.g + '</span>' : '') + '<p class="ru" style="font-size:18px">' + E(k.ex) + '</p><button class="icon" type="button" data-on="' + S.play + '" aria-label="استمع" data-act="play">' + PN.SPK + '</button></div>'
+      : '<div class="veilru" style="flex:1 1 0;display:flex;align-items:center;justify-content:center;padding:16px"><p class="meta" style="background:var(--ru-page);padding:4px 10px;border-radius:6px">' + (k.c ? 'قل اسم ما في الصورة بالروسية' : 'تذكّر الجهة الروسية أولًا') + '</p></div>';
+    var foot = S.flip ? '<p class="meta" style="text-align:center;margin-bottom:6px">كم كان التذكّر سهلًا؟ الرقم = موعد المراجعة التالية</p><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px">' + GR.map(function (g, gi) { return '<button type="button" class="' + g[2] + '" style="flex-direction:column;gap:0;min-height:60px;padding:0 4px" data-act="grade" data-arg="' + gi + '"><span>' + g[0] + '</span><span class="num" style="font-size:12px;opacity:.8;font-weight:400">' + g[1] + '</span></button>'; }).join('') + '</div>'
+      : '<button class="btn btn-act" type="button" style="width:100%;min-height:54px;font-size:17px" data-act="flip">اكشف الجهة الروسية</button>';
+    return '<div class="mobile-shell">' + head + '<div class="rv-card">' + front + '<div class="rv-mid" aria-hidden="true"><span></span></div>' + back + '</div><div style="padding:0 14px 20px">' + foot + '</div></div>';
+  }
+  var A = {
+    flip: function () { S.flip = true; R(); }, hint: function () { S.hint = true; R(); },
+    play: function () { var k = CARDS[S.queue[0]]; S.play = true; R(); PN.speak(k.ex).then(function () { S.play = false; R(); }); },
+    grade: function (gi) { gi = +gi; var id = S.queue.shift(); if (gi === 0) S.queue.push(id); S.grades[id] = gi; S.flip = false; S.hint = false; R(); },
+    restart: function () { S = base(); R(); }
+  };
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>

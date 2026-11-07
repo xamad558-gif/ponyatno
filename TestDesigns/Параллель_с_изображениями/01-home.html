@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الرئيسية — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  // A1 units, placed on the campus map. x,y = pin foot in % of the map image.
+  var U = [
+    { n: 1, ar: 'من أنا هنا؟', ru: 'Кто я здесь?', place: 'الاستقبال', x: 62, y: 38, st: 'done', sub: 'التحية، الاسم، من أين أنت، وطلب الإعادة.' },
+    { n: 2, ar: 'أتعلم داخل القاعة', ru: 'Учу́сь на заня́тии', place: 'المبنى الرئيسي', x: 47, y: 52, st: 'done', c: ['auditoria', 50, 50, 1], sub: 'أدوات الدراسة، وتعليمات المعلّم، و«لا أفهم».' },
+    { n: 3, ar: 'متى أبدأ؟', ru: 'Когда́ начина́ется заня́тие?', place: 'مبنى المحاضرات', x: 24, y: 30, st: 'done', sub: 'الأرقام والأيام والأوقات وجدول المحاضرات.' },
+    { n: 4, ar: 'أجد مكاني', ru: 'Нахожу́ ну́жное ме́сто', place: 'الحرم الجامعي', x: 37, y: 47, st: 'now', c: ['cover', 50, 40, 1], href: '02-lesson.html', les: 'الدرس الحالي: «في الجامعة» · <span class="ru">В университе́те</span>', sub: 'ادخل المبنى: البهو والعمادة والقاعة والبوفيه، ولكل غرفة موقف وحوار وأفعاله.' },
+    { n: 5, ar: 'مساحتي اليومية', ru: 'Моё ме́сто до́ма', place: 'السكن', x: 66, y: 14, st: 'lock', c: ['dorm', 50, 50, 1], sub: 'الغرفة والجيران والأشياء اليومية.' },
+    { n: 6, ar: 'أختار وأطلب', ru: 'Выбира́ю и прошу́', place: 'المطعم', x: 80, y: 42, st: 'lock', sub: 'الطلب والدفع وأسماء الأطعمة.' },
+    { n: 7, ar: 'وقتي مع الناس', ru: 'Вре́мя с друзья́ми', place: 'الحديقة', x: 67, y: 66, st: 'lock', sub: 'لقاء الأصدقاء والاتفاق على موعد.' },
+    { n: 8, ar: 'عندما أحتاج مساعدة', ru: 'Когда́ нужна́ по́мощь', place: 'العيادة', x: 44, y: 17, st: 'lock', sub: 'حجز موعد ووصف ما يؤلمك.' },
+    { n: 9, ar: 'يوم أستطيع تدبيره', ru: 'Справля́юсь с дела́ми', place: 'المترو', x: 31, y: 66, st: 'lock', sub: 'التنقّل في المدينة وقضاء الحاجات.' }
+  ];
+  var ST = { done: 'أنهيتها', now: 'الوحدة الحالية', lock: 'مقفلة' };
+  var S = { sel: 4, play: false };
+
+  function pins() {
+    return U.map(function (u) {
+      return '<button type="button" class="pin" data-st="' + u.st + '" data-act="sel" data-arg="' + u.n + '" aria-pressed="' + (S.sel === u.n) + '" style="left:' + u.x + '%;top:' + u.y + '%" aria-label="الوحدة ' + u.n + ': ' + E(u.ar) + '، ' + ST[u.st] + '">' +
+        '<span class="lb"><span class="n' + (u.st === 'done' ? ' ok' : '') + '">' + (u.st === 'done' ? '✓' : u.n) + '</span><span class="t">' + E(u.place) + '</span></span><span class="stem"></span><span class="bt"></span></button>';
+    }).join('');
+  }
+  function card() {
+    var u = U[S.sel - 1];
+    var pic = u.c ? PN.ph(u.c, 'wide') : '<div class="noimg" style="aspect-ratio:16/9;border-radius:12px;display:grid;place-items:center;background:#EEF2F2;color:var(--ink3);font-size:14px;text-align:center;padding:12px">صورة المكان تُضاف مع محتوى الوحدة.</div>';
+    var act = u.st === 'now' ? '<a class="btn btn-act" href="08-university.html">ادخل الجامعة</a><a class="btn btn-ghost" href="' + u.href + '">تابع الدرس</a>' : u.st === 'done' ? '<button class="btn btn-ghost" type="button" disabled>راجع الوحدة (في المنصة)</button>' : '<button class="btn btn-ghost" type="button" disabled>تُفتح بعد الوحدة ' + (u.n - 1) + '</button>';
+    return '<p class="kicker">الوحدة ' + u.n + ' · ' + E(u.place) + ' · ' + ST[u.st] + '</p>' + pic +
+      '<div><h2 style="font-size:22px">' + E(u.ar) + '</h2><p class="ru" style="font-size:20px;color:var(--petrol)">' + E(u.ru) + '</p></div>' +
+      (u.les ? '<p style="font-weight:600">' + u.les + '</p>' : '') + '<p style="color:var(--ink2)">' + E(u.sub) + '</p><div class="row">' + act + '</div>';
+  }
+  function view() {
+    return PN.header('01-home.html') + '<main class="wrap">' +
+      '<section class="spread" aria-labelledby="c-h"><div class="ar-side" style="display:flex;flex-direction:column;gap:14px">' +
+      '<div class="ctxrow">' + PN.ph(['cover', 50, 40, 1], 'thumb lg', 'أمير وآنا في بهو الجامعة') + '<div><p class="meta">درس جديد · الوحدة 4 · 8 خطوات · نحو 15 دقيقة</p><h1 id="c-h" style="font-size:30px">في الجامعة</h1></div></div>' +
+      '<p style="font-size:17px;color:var(--ink2)">ثماني كلمات للجامعة والعمادة، وصورة القاعة، والفعلان «يدرس» و«يسكن»، وقاعدة «أين؟»، وحوار مصوّر في العمادة.</p>' +
+      '<ol class="steps" aria-label="خطوات الدرس"><li>المفردات</li><li>الجمل</li><li>الأفعال</li><li>القاعدة</li><li>الاستماع</li><li>التكرار</li><li>التمرين</li><li>الاختبار</li></ol>' +
+      '<a class="btn btn-act" href="02-lesson.html" style="align-self:flex-start">ابدأ الدرس</a></div><div class="spine" aria-hidden="true"></div>' +
+      '<div class="ru-side" lang="ru" style="display:flex;flex-direction:column;gap:14px"><p class="meta" style="font-family:var(--ui)">Уро́к 4</p><p class="ru" style="font-size:38px;font-weight:600;line-height:1.2">В университе́те</p><p class="meta" style="font-family:var(--ui)" lang="ar" dir="rtl">في نهاية الدرس ستقول:</p>' +
+      '<div style="display:flex;align-items:center;gap:12px"><button class="icon" type="button" data-on="' + S.play + '" aria-label="استمع إلى الجملة" data-act="play">' + PN.SPK + '</button><p class="ru" style="font-size:28px">Я учу́сь в университе́т<span class="end">е</span>.</p></div></div></section>' +
+
+      '<section style="display:flex;flex-direction:column;gap:10px" aria-labelledby="m-h"><div class="section-h"><div><h2 id="m-h" style="font-size:20px">خريطة المستوى <span class="ru-ui">A1</span></h2><p class="meta">كل وحدة مكان في الحرم الجامعي. اضغط على مكان لترى وحدته.</p></div>' +
+      '<div class="legend"><span><i style="background:var(--ok)"></i>أنهيتها</span><span><i style="background:var(--pom)"></i>الحالية</span><span><i style="background:#C9D3D3"></i>مقفلة</span></div></div>' +
+      '<div class="map-wrap"><div class="stage map minimap"><img src="' + PN.IMG.map.src + '" alt="' + E(PN.IMG.map.alt) + '، عليها تسع وحدات">' + pins() + '</div><aside class="panel lcard" aria-live="polite">' + card() + '</aside></div></section>' +
+
+      '<div class="cols"><section style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px" aria-labelledby="w-h"><h2 id="w-h" style="font-size:20px">ما يحتاج عملًا</h2><div class="plist"><div class="phead"><span>الموضوع</span><span></span><span>Тема · ошибки за 30 дней</span></div>' +
+      '<div class="prow"><div class="a">حالة المكان</div><div class="s"><i></i></div><div class="r"><span class="ru" style="flex:1 1 auto">Предло́жный: ме́сто</span><span class="num" style="color:var(--pom);font-weight:600">62%</span><a class="tg" href="05-grammar.html" lang="ar" dir="rtl" style="text-decoration:none">راجع القاعدة</a></div></div>' +
+      '<div class="prow"><div class="a">المضارع</div><div class="s"><i></i></div><div class="r"><span class="ru" style="flex:1 1 auto">Глаго́лы: настоя́щее</span><span class="num" style="color:var(--pom);font-weight:600">41%</span><a class="tg" href="04-verb.html" lang="ar" dir="rtl" style="text-decoration:none">افتح الفعل</a></div></div>' +
+      '<div class="prow"><div class="a">الكلمات الجديدة</div><div class="s"><i></i></div><div class="r"><span class="ru" style="flex:1 1 auto">Ле́ксика: уро́к 4</span><span class="num">12</span><a class="tg" href="03-vocabulary.html" lang="ar" dir="rtl" style="text-decoration:none">افتح الكلمات</a></div></div></div>' +
+      '<h2 style="font-size:20px;margin-top:12px">من مدرّستك</h2><div class="plist"><div class="prow"><div class="a">قائمة كلمات «في العمادة»، 15 كلمة، حتى الجمعة</div><div class="s"><i></i></div><div class="r"><span class="ru" style="flex:1 1 auto">«В декана́те» · Еле́на Ви́кторовна</span><a class="tg" href="03-vocabulary.html" lang="ar" dir="rtl" style="text-decoration:none">افتح</a></div></div></div>' +
+      '<p class="meta">الأرقام في هذه الصفحة بيانات تجريبية لاختبار الواجهة.</p></section>' +
+      '<aside style="flex:1 1 280px;max-width:340px;display:flex;flex-direction:column;gap:18px;padding-top:44px"><section class="panel" aria-labelledby="r-h" style="display:flex;flex-direction:column;gap:10px"><h2 id="r-h" style="font-size:18px">مراجعة اليوم</h2>' +
+      '<div class="row" style="gap:6px">' + [['library', 50, 50, 1], ['dek1', 68, 92, 3.2], ['dorm', 50, 50, 1]].map(function (c) { return PN.ph(c, 'thumb'); }).join('') + '</div>' +
+      '<p><span class="num" style="font-size:36px;font-weight:600">6</span> بطاقات · <span class="meta">كلمات الجامعة وتصريف <span class="ru-ui">учи́ться</span></span></p><a class="btn btn-pri" href="07-review-mobile.html" style="align-self:flex-start">ابدأ المراجعة</a></section>' +
+      '<section class="panel" aria-labelledby="p-h"><h2 id="p-h" style="font-size:18px">تقدّمك في <span class="ru-ui">A1</span></h2><p style="font-size:26px;font-weight:600;color:var(--ok)"><span class="num">3</span> من <span class="num">9</span> وحدات</p><div class="bar ok"><span style="width:33%"></span></div><p class="meta" style="margin-top:6px">أنهيتها · 147 كلمة متقنة</p></section>' +
+      '<a class="tg" href="06-teacher.html" style="align-self:flex-start;text-decoration:none">واجهة المعلّم (للتجربة)</a></aside></div></main>';
+  }
+  var A = {
+    sel: function (n) { S.sel = +n; R(); },
+    play: function () { S.play = true; R(); PN.speak('Я учу́сь в университе́те.').then(function () { S.play = false; R(); }); }
+  };
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>

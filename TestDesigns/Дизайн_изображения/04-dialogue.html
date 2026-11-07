@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحوار المصوّر — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl">
+  <header class="mast">
+    <div class="duo"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+    <nav aria-label="الصفحات">
+      <a href="01-map.html">الخريطة</a>
+      <a href="02-lesson-scene.html">الدرس</a>
+      <a href="03-hotspots.html">الصورة التفاعلية</a>
+      <a href="04-dialogue.html" aria-current="page">الحوار المصوّر</a>
+      <a href="05-picture-cards.html">بطاقات المراجعة</a>
+      <a href="index.html">كل الأفكار</a>
+    </nav>
+    <div class="end-side"><span class="who" aria-label="الحساب">أ</span></div>
+  </header>
+
+  <main class="wrap">
+    <div class="row">
+      <div class="grow">
+        <p class="kicker">الدرس 1 · الاستماع · <span class="ru">в декана́те</span></p>
+        <h1 class="big">أمير في العمادة</h1>
+        <p class="lead">شاهد واستمع. الدائرة على الصورة تدلّك على من يتكلّم الآن.</p>
+      </div>
+      <div class="row">
+        <button class="btn btn-act" type="button" id="play">شغّل الحوار كاملًا</button>
+        <button class="tg" type="button" id="hideRu" aria-pressed="false">أخفِ النص الروسي</button>
+        <button class="tg" type="button" id="hideAr" aria-pressed="false">أخفِ الترجمة</button>
+      </div>
+    </div>
+
+    <div class="dlg-wrap">
+      <div class="frame">
+        <div class="stage" id="stage">
+          <img id="f0" alt=""><img id="f1" alt="" style="opacity:0">
+          <span class="ring" id="ring"></span>
+        </div>
+        <div class="frames" role="group" aria-label="المشاهد">
+          <button type="button" id="t0" aria-pressed="true" aria-label="المشهد الأول"><span class="ph" id="th0"></span></button>
+          <button type="button" id="t1" aria-pressed="false" aria-label="المشهد الثاني"><span class="ph" id="th1"></span></button>
+        </div>
+        <p class="small mute" id="cap"></p>
+      </div>
+      <div class="lines" id="lines"></div>
+    </div>
+
+    <section class="panel">
+      <h2 style="font-size:18px">هل فهمت؟</h2>
+      <p class="mute small" style="margin-bottom:12px">بعد كل إجابة يقفز الحوار إلى السطر الذي فيه الجواب، مع صورته.</p>
+      <div id="quiz" style="display:flex;flex-direction:column;gap:16px"></div>
+    </section>
+  </main>
+</div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  // Frame 0 = handing the card; frame 1 = "ready tomorrow", thanks.
+  var FR = [
+    { key: 'dek1', cap: 'المشهد 1: أمير يعطي بطاقته الجامعية.', face: { a: [40, 21], s: [74, 44] } },
+    { key: 'dek2', cap: 'المشهد 2: الإفادة جاهزة غدًا، وأمير يشكرها.', face: { a: [66, 29], s: [35, 30] } }
+  ];
+  var DLG = [
+    { w: 'a', f: 0, ru: 'Здра́вствуйте! Я хочу́ взять спра́вку.', ar: 'مرحبًا! أريد أن آخذ إفادة.' },
+    { w: 's', f: 0, ru: 'Хорошо́. Ваш студе́нческий биле́т, пожа́луйста.', ar: 'حسنًا. بطاقتك الجامعية من فضلك.' },
+    { w: 'a', f: 0, ru: 'Вот, пожа́луйста.', ar: 'تفضّلي.' },
+    { w: 's', f: 1, ru: 'Вы у́читесь на пе́рвом ку́рсе?', ar: 'هل تدرس في السنة الأولى؟' },
+    { w: 'a', f: 1, ru: 'Нет, на второ́м.', ar: 'لا، في السنة الثانية.' },
+    { w: 's', f: 1, ru: 'Спра́вка бу́дет гото́ва за́втра.', ar: 'ستكون الإفادة جاهزة غدًا.' },
+    { w: 'a', f: 1, ru: 'Спаси́бо! До свида́ния.', ar: 'شكرًا! إلى اللقاء.' }
+  ];
+  var WHO = { a: { ar: 'أمير', ru: 'Ами́р', c: ['cover', 27, 26, 5] }, s: { ar: 'السكرتيرة', ru: 'Секрета́рь', c: ['dek2', 36, 30, 5] } };
+  var Q = [
+    { ar: 'ماذا يريد أمير؟', o: ['بطاقة جامعية', 'إفادة', 'جدول المحاضرات'], ok: 1, line: 0 },
+    { ar: 'في أي سنة يدرس أمير؟', o: ['الأولى', 'الثانية', 'الثالثة'], ok: 1, line: 4 },
+    { ar: 'متى تكون الإفادة جاهزة؟', o: ['اليوم', 'غدًا', 'بعد أسبوع'], ok: 1, line: 5 }
+  ];
+  var S = { f: 0, cur: -1, playing: false, hideRu: false, hideAr: false };
+
+  [0, 1].forEach(function (i) {
+    var im = $('f' + i); im.src = PN.IMG[FR[i].key].src; im.alt = PN.IMG[FR[i].key].alt;
+    PN.crop($('th' + i), FR[i].key, 50, 50, 1);
+    $('t' + i).onclick = function () { setFrame(i); ring(null); };
+  });
+
+  function setFrame(i) {
+    S.f = i;
+    $('f0').style.opacity = i === 0 ? 1 : 0; $('f1').style.opacity = i === 1 ? 1 : 0;
+    $('t0').setAttribute('aria-pressed', String(i === 0)); $('t1').setAttribute('aria-pressed', String(i === 1));
+    $('cap').textContent = FR[i].cap;
+  }
+  function ring(w) {
+    var r = $('ring');
+    if (!w) { r.dataset.on = 'false'; return; }
+    var p = FR[S.f].face[w]; r.style.left = p[0] + '%'; r.style.top = p[1] + '%'; r.dataset.on = 'true';
+  }
+
+  var rows = DLG.map(function (d, i) {
+    var el = document.createElement('div');
+    el.className = 'ln'; el.dataset.side = d.w; el.tabIndex = 0; el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', 'السطر ' + (i + 1) + '، ' + WHO[d.w].ar);
+    el.innerHTML = '<span class="ava sm ph"></span><span><span class="spk">' + WHO[d.w].ar + ' · <span class="ru">' + WHO[d.w].ru + '</span></span>' +
+      '<span class="r" style="display:block">' + PN.esc(d.ru) + '</span><span class="veil hidden" style="width:70%"></span>' +
+      '<span class="a" style="display:block">' + d.ar + '</span></span>' +
+      '<button class="icon" type="button" aria-label="استمع إلى السطر">' + PN.SPK + '</button>';
+    var a = el.querySelector('.ava'); PN.crop(a, WHO[d.w].c[0], WHO[d.w].c[1], WHO[d.w].c[2], WHO[d.w].c[3]);
+    var go = function (e) { if (e) e.stopPropagation(); S.playing = false; say(i); };
+    el.querySelector('button').onclick = go;
+    el.onclick = function () { focusLine(i); };
+    el.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
+    $('lines').appendChild(el);
+    return el;
+  });
+
+  function focusLine(i) {
+    S.cur = i; var d = DLG[i];
+    rows.forEach(function (r, k) { r.dataset.cur = String(k === i); });
+    setFrame(d.f); ring(d.w);
+  }
+  function clearLine() { S.cur = -1; rows.forEach(function (r) { r.dataset.cur = 'false'; }); ring(null); }
+  function say(i) { focusLine(i); return PN.speak(DLG[i].ru); }
+
+  $('play').onclick = async function () {
+    if (S.playing) { S.playing = false; PN.stop(); this.textContent = 'شغّل الحوار كاملًا'; clearLine(); return; }
+    S.playing = true; this.textContent = 'أوقف';
+    for (var i = 0; i < DLG.length && S.playing; i++) { await say(i); await new Promise(function (r) { setTimeout(r, 350); }); }
+    S.playing = false; this.textContent = 'شغّل الحوار كاملًا'; clearLine();
+  };
+  function paintHide() {
+    rows.forEach(function (r) {
+      r.querySelector('.r').classList.toggle('hidden', S.hideRu);
+      r.querySelector('.veil').classList.toggle('hidden', !S.hideRu);
+      r.querySelector('.a').classList.toggle('hidden', S.hideAr);
+    });
+  }
+  $('hideRu').onclick = function () { S.hideRu = !S.hideRu; this.setAttribute('aria-pressed', String(S.hideRu)); paintHide(); };
+  $('hideAr').onclick = function () { S.hideAr = !S.hideAr; this.setAttribute('aria-pressed', String(S.hideAr)); paintHide(); };
+
+  Q.forEach(function (q, qi) {
+    var box = document.createElement('div');
+    box.innerHTML = '<p style="font-weight:600;margin-bottom:8px">' + (qi + 1) + '. ' + q.ar + '</p><div class="optgrid"></div><div class="fbx" style="margin-top:8px"></div>';
+    q.o.forEach(function (t, oi) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.innerHTML = '<span>' + t + '</span><span class="mk"></span>';
+      b.onclick = function () {
+        box.querySelectorAll('.opt').forEach(function (x) { x.disabled = true; });
+        var ok = oi === q.ok;
+        b.dataset.s = ok ? 'right' : 'wrong'; b.querySelector('.mk').textContent = ok ? 'صحيح' : 'خطأ';
+        if (!ok) { var r = box.querySelectorAll('.opt')[q.ok]; r.dataset.s = 'right'; r.querySelector('.mk').textContent = 'الصحيح'; }
+        box.querySelector('.fbx').innerHTML = '<p class="fb ' + (ok ? 'ok' : 'no') + '">' + (WHO[DLG[q.line].w].ar === 'أمير' ? 'قال أمير' : 'قالت السكرتيرة') + ': <span class="ru">⁦' + PN.esc(DLG[q.line].ru) + '⁩</span></p>';
+        focusLine(q.line); rows[q.line].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      };
+      box.querySelector('.optgrid').appendChild(b);
+    });
+    $('quiz').appendChild(box);
+  });
+
+  setFrame(0);
+})();
+</script>
+</body>
+</html>

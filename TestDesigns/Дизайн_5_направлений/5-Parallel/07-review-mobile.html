@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Параллель — المراجعة</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&amp;family=Noto+Sans+Arabic:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+<style>body{margin:0} .veilru{background:repeating-linear-gradient(-45deg,#E2EDEE 0 8px,#D6E6E8 8px 16px)}</style>
+<style>
+/* Понятно · Direction 5 «Параллель» — the bilingual parallel edition.
+   Arabic reads from the right, Russian from the left, and they meet at a spine in the middle.
+   Every pair sits on one row, so the eye crosses the spine instead of hunting for a translation.
+   Petrol shell, white Arabic page, pale petrol Russian page, pomegranate for endings. */
+.app{
+  --shell:#0D3B43; --shell2:#155059; --on-shell:#EAF3F3; --on-shell2:#A9C6C9;
+  --bg:#F6F8F8; --page:#FFFFFF; --ru-page:#EAF2F3; --ru-line:#C5DADD;
+  --ink:#12201F; --ink2:#354847; --ink3:#526565; --line:#DFE7E7;
+  --petrol:#0D5E6B; --petrol-wash:#DDEEF0;
+  --pom:#B0243C; --pom-deep:#8D1B2F; --pom-wash:#F9E3E7;
+  --ok:#1D7A4B; --ok-wash:#DFF2E7;
+  --ar:'Noto Sans Arabic',system-ui,sans-serif;
+  --ar-head:'Noto Kufi Arabic','Noto Sans Arabic',sans-serif;
+  --ru:'Source Serif 4',Georgia,serif;
+  --ui:'Source Sans 3',system-ui,sans-serif;
+  background:var(--bg); color:var(--ink); font-family:var(--ar);
+  font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+.app[dir="ltr"]{ font-family:var(--ui); line-height:1.5; }
+.app *{ box-sizing:border-box; }
+.app p{ margin:0; }
+.app h1,.app h2,.app h3{ margin:0; line-height:1.35; letter-spacing:0; font-weight:700; }
+.app[dir="rtl"] h1,.app[dir="rtl"] h2,.app[dir="rtl"] h3{ font-family:var(--ar-head); }
+.app[dir="ltr"] h1,.app[dir="ltr"] h2{ font-family:var(--ru); font-weight:600; }
+.app h3{ font-size:15px; color:var(--ink2); }
+:where(.app) a{ color:var(--petrol); text-underline-offset:3px; }
+.app ::selection{ background:var(--pom-wash); color:var(--ink); }
+.app :focus-visible{ outline:2px solid var(--petrol); outline-offset:2px; }
+.sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+.ru{ font-family:var(--ru); direction:ltr; unicode-bidi:isolate; }
+.ru-ui{ font-family:var(--ui); direction:ltr; unicode-bidi:isolate; }
+.num{ font-family:var(--ui); direction:ltr; unicode-bidi:isolate; font-variant-numeric:tabular-nums; }
+.end{ color:var(--pom); font-weight:600; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+.zero{ color:var(--pom); font-family:var(--ui); font-size:.55em; vertical-align:super; margin-inline-start:1px; }
+.meta{ color:var(--ink3); font-size:14px; }
+
+/* Shell: bilingual masthead meeting at the spine */
+.mast{ display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:16px; min-height:64px; padding:0 24px; background:var(--shell); color:var(--on-shell); }
+.mast nav{ display:flex; gap:2px; overflow-x:auto; min-width:0; }
+.mast nav a{ display:flex; align-items:center; min-height:64px; padding:0 12px; color:var(--on-shell2); text-decoration:none; font-size:15px; white-space:nowrap; border-bottom:3px solid transparent; }
+.mast nav a:hover{ color:#fff; }
+.mast nav a[aria-current="page"]{ color:#fff; border-bottom-color:#F08A9B; }
+.duo{ display:flex; align-items:center; gap:12px; white-space:nowrap; }
+.duo .a{ font-family:var(--ar-head); font-weight:700; font-size:20px; }
+.duo .r{ font-family:var(--ru); font-size:21px; font-weight:600; direction:ltr; }
+.duo .sp{ width:2px; height:28px; background:#F08A9B; }
+.mast .end-side{ display:flex; justify-content:flex-end; align-items:center; gap:10px; }
+.who{ width:36px; height:36px; border-radius:50%; background:var(--shell2); color:#fff; display:grid; place-items:center; font-size:14px; }
+
+.wrap{ width:100%; max-width:1240px; margin-inline:auto; padding:28px 24px 64px; display:flex; flex-direction:column; gap:24px; }
+
+/* Signature: the parallel spread */
+.spread{ display:grid; grid-template-columns:minmax(0,1fr) 2px minmax(0,1fr); background:var(--page); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.spread > .ar-side{ padding:24px 28px; background:var(--page); min-width:0; }
+.spread > .spine{ background:var(--petrol); opacity:.85; }
+.spread > .ru-side{ padding:24px 28px; background:var(--ru-page); direction:ltr; text-align:left; min-width:0; }
+.prow{ display:grid; grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr); align-items:center; }
+.prow > .a{ padding:12px 22px 12px 18px; text-align:right; min-width:0; }
+.prow > .s{ align-self:stretch; position:relative; }
+.prow > .s::before{ content:""; position:absolute; top:0; bottom:0; left:50%; width:2px; margin-left:-1px; background:var(--petrol); opacity:.85; }
+.prow > .s i{ position:absolute; top:50%; left:50%; width:10px; height:10px; margin:-5px 0 0 -5px; border-radius:50%; background:var(--page); border:2px solid var(--petrol); }
+.prow > .r{ padding:12px 18px 12px 22px; direction:ltr; text-align:left; background:var(--ru-page); align-self:stretch; display:flex; align-items:center; gap:10px; min-width:0; }
+.prow + .prow > .a,.prow + .prow > .r{ border-top:1px solid var(--line); }
+.prow + .prow > .r{ border-top-color:var(--ru-line); }
+.prow:hover > .a{ background:#F3F8F8; }
+.prow:hover > .r{ background:#DDECEE; }
+.plist{ background:var(--page); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.phead{ display:grid; grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr); font-size:13px; color:var(--ink3); }
+.phead > *{ padding:10px 22px 8px; }
+.phead > :last-child{ direction:ltr; text-align:left; background:var(--ru-page); font-family:var(--ui); }
+
+.panel{ background:var(--page); border:1px solid var(--line); border-radius:14px; padding:22px 24px; min-width:0; }
+.panel.ru-p{ background:var(--ru-page); border-color:var(--ru-line); }
+.cols{ display:flex; flex-wrap:wrap; gap:22px; align-items:flex-start; }
+
+/* Controls */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:46px; padding:0 22px; border:1px solid transparent; border-radius:8px; font:inherit; font-size:15px; font-weight:600; cursor:pointer; text-decoration:none; white-space:nowrap; }
+.btn-act{ background:var(--pom); color:#fff; }
+.btn-act:hover{ background:var(--pom-deep); color:#fff; }
+.btn-pri{ background:var(--shell); color:#fff; }
+.btn-pri:hover{ background:var(--shell2); color:#fff; }
+.btn-ghost{ background:var(--page); border-color:#C3D0D0; color:var(--ink); font-weight:400; }
+.btn-ghost:hover{ background:var(--petrol-wash); }
+.icon{ width:44px; height:44px; border-radius:50%; border:1px solid #C3D0D0; background:var(--page); color:var(--petrol); display:grid; place-items:center; cursor:pointer; padding:0; flex:0 0 auto; }
+.icon:hover{ background:var(--petrol-wash); }
+.chip{ display:inline-flex; align-items:center; gap:6px; height:26px; padding:0 9px; border-radius:6px; background:#E9EEEE; color:var(--ink2); font-size:13px; white-space:nowrap; }
+.chip-ru{ font-family:var(--ui); direction:ltr; background:var(--petrol-wash); color:var(--petrol); }
+.chip-ok{ background:var(--ok-wash); color:var(--ok); }
+.chip-work{ background:var(--pom-wash); color:var(--pom); }
+.bar{ height:6px; border-radius:3px; background:#E1E9E9; overflow:hidden; }
+.bar>span{ display:block; height:100%; background:var(--petrol); }
+.bar.ok>span{ background:var(--ok); }
+.bar.work>span{ background:var(--pom); }
+.seg{ min-height:42px; padding:0 15px; border:1px solid #C3D0D0; border-radius:8px; background:var(--page); color:var(--ink2); font:inherit; font-size:14px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; white-space:nowrap; }
+.seg[aria-pressed="true"],.seg[aria-selected="true"]{ background:var(--shell); border-color:var(--shell); color:#fff; }
+.seg[disabled]{ opacity:.45; cursor:not-allowed; }
+.field{ display:flex; align-items:center; gap:8px; height:46px; padding:0 14px; border:1px solid #C3D0D0; border-radius:8px; background:var(--page); color:var(--ink3); }
+.field input,.field select{ border:0; background:transparent; font:inherit; font-size:15px; color:var(--ink); height:100%; width:100%; min-width:0; flex:1 1 auto; outline:none; }
+.field{ min-width:0; }
+
+.steps{ display:flex; list-style:none; margin:0; padding:0; border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--page); flex-wrap:wrap; }
+.steps li{ flex:1 1 100px; padding:9px 10px; font-size:14px; color:var(--ink3); text-align:center; border-inline-start:1px solid var(--line); }
+.steps li:first-child{ border-inline-start:0; }
+.steps li[data-s="done"]{ color:var(--ok); background:#F2FAF5; }
+.steps li[data-s="now"]{ color:#fff; background:var(--shell); font-weight:600; }
+
+.opt{ display:flex; align-items:center; gap:12px; width:100%; min-height:54px; padding:10px 18px; border:1px solid #C3D0D0; border-radius:10px; background:var(--page); font:inherit; color:var(--ink); cursor:pointer; text-align:start; }
+.opt:hover{ border-color:var(--petrol); }
+.opt[data-s="right"]{ border-color:var(--ok); background:var(--ok-wash); }
+.opt[data-s="wrong"]{ border-color:var(--pom); background:var(--pom-wash); }
+.opt .mk{ margin-inline-start:auto; font-size:14px; font-family:var(--ar); }
+.opt[data-s="right"] .mk{ color:var(--ok); }
+.opt[data-s="wrong"] .mk{ color:var(--pom); }
+.opt[disabled]{ cursor:default; }
+
+.conj{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 32px; direction:ltr; }
+.conj > div{ display:flex; align-items:baseline; gap:14px; padding:10px 0; border-bottom:1px solid var(--ru-line); }
+.conj .p{ flex:0 0 66px; font-family:var(--ui); font-size:14px; color:var(--ink3); }
+.conj .f{ font-family:var(--ru); font-size:26px; }
+.tbl{ width:100%; border-collapse:collapse; font-size:15px; }
+.tbl th{ text-align:start; font-weight:600; font-size:13px; color:var(--ink3); padding:10px 12px; border-bottom:1px solid var(--line); }
+.tbl td{ padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:middle; text-align:start; }
+.scroll{ overflow-x:auto; }
+
+/* v2 — working prototype pieces */
+.tg{ display:inline-flex; align-items:center; gap:6px; min-height:40px; padding:0 14px; border:1px solid #C3D0D0; border-radius:20px; background:var(--page); font:inherit; font-size:13px; color:var(--ink2); cursor:pointer; white-space:nowrap; }
+.tg:hover{ border-color:var(--petrol); }
+.tg[aria-pressed="true"]{ background:var(--ok-wash); border-color:var(--ok); color:var(--ok); }
+.icon[data-on="true"]{ background:var(--shell); border-color:var(--shell); color:#fff; }
+.prow[data-cur="true"] > .a{ background:#F0F7F7; }
+.prow[data-cur="true"] > .r{ background:#D3E7EA; }
+.fb{ padding:12px 16px; border-radius:10px; font-size:15px; }
+.fb.ok{ background:var(--ok-wash); color:#145233; }
+.fb.no{ background:var(--pom-wash); color:#7A1426; }
+.veil{ display:inline-block; height:12px; border-radius:6px; background:repeating-linear-gradient(-45deg,#D6E6E8 0 6px,#C2D8DB 6px 12px); vertical-align:middle; }
+.endin{ width:64px; height:46px; margin:0 2px; padding:0; border:0; border-bottom:3px solid var(--pom); border-radius:6px 6px 0 0; background:var(--page); font-family:var(--ru); font-size:26px; text-align:center; color:var(--pom); direction:ltr; }
+.endin:focus-visible{ outline:2px solid var(--petrol); outline-offset:2px; }
+.endin[data-s="right"]{ border-bottom-color:var(--ok); background:var(--ok-wash); color:var(--ok); }
+.endin[data-s="wrong"]{ background:var(--pom-wash); }
+.stp{ display:flex; border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--page); }
+.stp button{ flex:1 1 0; min-width:0; min-height:52px; padding:4px 6px; border:0; border-inline-start:1px solid var(--line); background:transparent; font:inherit; font-size:14px; color:var(--ink3); cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.3; }
+.stp button:first-child{ border-inline-start:0; }
+.stp button .n{ font-family:var(--ui); font-size:11px; opacity:.85; }
+.stp button:hover{ background:var(--petrol-wash); }
+.stp button[data-s="done"]{ color:var(--ok); background:#F2FAF5; }
+.stp button[data-s="now"]{ color:#fff; background:var(--shell); font-weight:600; }
+.stp button[data-s="now"]:hover{ background:var(--shell2); }
+.optgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px; }
+.bigscore{ font-family:var(--ru); font-size:76px; font-weight:600; line-height:1; direction:ltr; unicode-bidi:isolate; }
+.btn[disabled]{ opacity:.45; cursor:not-allowed; }
+
+@media (max-width:760px){
+  .stp{ overflow-x:auto; }
+  .stp button{ flex:0 0 auto; padding:4px 12px; }
+  .mast{ grid-template-columns:1fr; padding:10px 16px; gap:6px; }
+  .mast nav a{ min-height:44px; }
+  .mast .end-side{ display:none; }
+  .wrap{ padding:20px 14px 48px; }
+  .spread{ grid-template-columns:minmax(0,1fr); }
+  .spread > .spine{ height:2px; }
+  .prow,.phead{ grid-template-columns:minmax(0,1fr); }
+  .prow > .s,.phead > :nth-child(2){ display:none; }
+  .conj{ grid-template-columns:minmax(0,1fr); }
+}
+@media (prefers-reduced-motion:reduce){ .app *{ transition:none !important; animation:none !important; } }
+
+</style>
+</head>
+<body>
+<div id="dc-root">
+<div class="app" dir="rtl" lang="ar" style="width: 390px; height: 844px; display: flex; flex-direction: column; overflow: hidden">
+<header style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--shell); color: var(--on-shell)">
+<a href="01-home.html" aria-label="إنهاء المراجعة والعودة إلى الرئيسية" style="width: 44px; height: 44px; display: grid; place-items: center; color: #fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+<div style="flex: 1 1 auto; height: 6px; border-radius: 3px; background: rgba(255,255,255,.2); overflow: hidden"><span style="display: block; height: 100%; width: 0%; background: #F08A9B"></span></div>
+<span class="num" style="font-size: 14px">0 / 6</span>
+</header>
+
+
+<div style="flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; margin: 14px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden">
+<div style="flex: 1 1 0; background: var(--page); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 18px; text-align: center">
+<p class="meta">المعنى · من العربية إلى الروسية</p>
+<p style="font-family: var(--ar-head); font-size: 30px; font-weight: 700">مكتبة</p>
+
+</div>
+<div style="height: 2px; background: var(--petrol); position: relative" aria-hidden="true"><span style="position: absolute; left: 50%; top: -6px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--page); border: 2px solid var(--petrol)"></span></div>
+
+<div class="veilru" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; padding: 18px">
+<p class="meta" style="background: var(--ru-page); padding: 4px 10px; border-radius: 6px">تذكّر الجهة الروسية أولًا</p>
+</div>
+
+
+</div>
+
+<div style="padding: 0 14px 20px">
+
+<button class="btn btn-act" type="button" style="width: 100%; min-height: 54px; font-size: 17px">اكشف الجهة الروسية</button>
+
+
+</div>
+
+
+
+</div>
+</div>
+<script type="text/plain" id="dc-tpl">
+
+<div class="app" dir="rtl" lang="ar" style="width: 390px; height: 844px; display: flex; flex-direction: column; overflow: hidden">
+<header style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--shell); color: var(--on-shell)">
+<a href="Par-Home.dc.html" aria-label="إنهاء المراجعة والعودة إلى الرئيسية" style="width: 44px; height: 44px; display: grid; place-items: center; color: #fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+<div style="flex: 1 1 auto; height: 6px; border-radius: 3px; background: rgba(255,255,255,.2); overflow: hidden"><span style="display: block; height: 100%; width: {{pct}}%; background: #F08A9B"></span></div>
+<span class="num" style="font-size: 14px">{{done}} / {{total}}</span>
+</header>
+
+<sc-if value="{{active}}" hint-placeholder-val="{{ true }}">
+<div style="flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; margin: 14px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden">
+<div style="flex: 1 1 0; background: var(--page); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 18px; text-align: center">
+<p class="meta">{{c.kind}}</p>
+<p style="font-family: var(--ar-head); font-size: 30px; font-weight: 700">{{c.front}}</p>
+<sc-if value="{{c.hasCue}}" hint-placeholder-val="{{ false }}"><p class="ru" style="font-size: 22px">{{c.cue}}</p></sc-if>
+</div>
+<div style="height: 2px; background: var(--petrol); position: relative" aria-hidden="true"><span style="position: absolute; left: 50%; top: -6px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--page); border: 2px solid var(--petrol)"></span></div>
+<sc-if value="{{front}}" hint-placeholder-val="{{ true }}">
+<div class="veilru" style="flex: 1 1 0; display: flex; align-items: center; justify-content: center; padding: 18px">
+<p class="meta" style="background: var(--ru-page); padding: 4px 10px; border-radius: 6px">تذكّر الجهة الروسية أولًا</p>
+</div>
+</sc-if>
+<sc-if value="{{back}}" hint-placeholder-val="{{ false }}">
+<div lang="ru" dir="ltr" style="flex: 1 1 0; background: var(--ru-page); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 18px; text-align: center">
+<p class="ru" style="font-size: 38px; font-weight: 600">{{c.pre}}<span class="end">{{c.end}}</span></p>
+<sc-if value="{{c.hasG}}" hint-placeholder-val="{{ true }}"><span class="chip chip-ru">{{c.g}}</span></sc-if>
+<p class="ru" style="font-size: 18px">{{c.ex}}</p>
+<button class="icon" type="button" data-on="{{playing}}" aria-label="استمع" onClick="{{play}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg></button>
+</div>
+</sc-if>
+</div>
+
+<div style="padding: 0 14px 20px">
+<sc-if value="{{front}}" hint-placeholder-val="{{ true }}">
+<button class="btn btn-act" type="button" style="width: 100%; min-height: 54px; font-size: 17px" onClick="{{show}}">اكشف الجهة الروسية</button>
+</sc-if>
+<sc-if value="{{back}}" hint-placeholder-val="{{ false }}">
+<p class="meta" style="text-align: center; margin-bottom: 6px">كم كان التذكّر سهلًا؟ الرقم = موعد المراجعة التالية</p>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{grades}}" as="g" hint-placeholder-count="4">
+<button type="button" class="{{g.cls}}" style="flex-direction: column; gap: 0; min-height: 60px; padding: 0 4px" onClick="{{g.pick}}"><span>{{g.ar}}</span><span class="num" style="font-size: 12px; opacity: .8; font-weight: 400">{{g.t}}</span></button>
+</sc-for>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{finished}}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1 1 auto; padding: 22px 18px; display: flex; flex-direction: column; gap: 14px">
+<p class="meta">انتهت مراجعة اليوم</p>
+<h1 style="font-size: 26px">راجعت {{total}} بطاقات</h1>
+<div class="plist">
+<sc-for list="{{summary}}" as="x" hint-placeholder-count="6">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--line)"><span class="ru" style="font-size: 17px">{{x.ru}}</span><span class="{{x.cls}}">{{x.next}}</span></div>
+</sc-for>
+</div>
+<p class="meta">«مرة أخرى» تعيد البطاقة اليوم، والباقي يُجدول حسب تقييمك.</p>
+<div style="display: flex; gap: 8px; margin-top: auto">
+<button class="btn btn-ghost" type="button" onClick="{{restart}}" style="flex: 1 1 0">أعد المراجعة</button>
+<a class="btn btn-act" href="Par-Home.dc.html" style="flex: 1 1 0">الرئيسية</a>
+</div>
+</div>
+</sc-if>
+</div>
+</script>
+<script type="text/plain" id="dc-code">
+var CARDS = [
+  { kind: 'المعنى · من العربية إلى الروسية', front: 'مكتبة', pre: 'библиоте́к', end: 'а', g: 'ж', ex: 'Я в библиоте́ке.' },
+  { kind: 'المعنى · من العربية إلى الروسية', front: 'إفادة', pre: 'спра́вк', end: 'а', g: 'ж', ex: 'Мне нужна́ спра́вка.' },
+  { kind: 'تصريف الفعل', front: 'أنتَ تدرس', cue: 'ты … (учи́ться)', pre: 'ты у́ч', end: 'ишься', ex: 'Ты у́чишься в университе́те?' },
+  { kind: 'المعنى · من العربية إلى الروسية', front: 'سكن جامعي', pre: 'общежи́ти', end: 'е', g: 'ср', ex: 'Я живу́ в общежи́тии.' },
+  { kind: 'حالة المكان · أين؟', front: 'في المحاضرة', cue: '… (ле́кция)', pre: 'на ле́кци', end: 'и', ex: 'Студе́нты на ле́кции.' },
+  { kind: 'تصريف الفعل', front: 'نحن نسكن', cue: 'мы … (жить)', pre: 'мы жив', end: 'ём', ex: 'Мы живём в общежи́тии.' }
+];
+var GR = [['مرة أخرى', '‎<1 د', 'btn btn-ghost'], ['صعب', '6 د', 'btn btn-ghost'], ['جيد', '3 أيام', 'btn btn-pri'], ['سهل', '8 أيام', 'btn btn-ghost']];
+function speak(text, done) {
+  try {
+    var s = window.speechSynthesis; if (!s) { if (done) done(); return; }
+    s.cancel();
+    var u = new SpeechSynthesisUtterance(String(text).replace(/́/g, ''));
+    u.lang = 'ru-RU'; u.rate = 0.9;
+    var vs = s.getVoices ? s.getVoices() : [];
+    for (var i = 0; i < vs.length; i++) { if (/^ru/i.test(vs[i].lang)) { u.voice = vs[i]; break; } }
+    u.onend = function () { if (done) done(); }; u.onerror = u.onend;
+    s.speak(u);
+  } catch (e) { if (done) done(); }
+}
+function base() { return { queue: [0, 1, 2, 3, 4, 5], flip: false, grades: {}, play: false }; }
+class Component extends DCLogic {
+  renderVals() {
+    var self = this;
+    var s = Object.assign(base(), this.state || {});
+    var doneCount = Object.keys(s.grades).filter(function (k) { return s.grades[k] !== 0; }).length;
+    var active = s.queue.length > 0;
+    var k = active ? CARDS[s.queue[0]] : CARDS[0];
+    return {
+      total: CARDS.length, done: doneCount, pct: Math.round(doneCount / CARDS.length * 100),
+      active: active, finished: !active,
+      front: active && !s.flip, back: active && s.flip,
+      c: { kind: k.kind, front: k.front, cue: k.cue || '', hasCue: !!k.cue, pre: k.pre, end: k.end, g: k.g || '', hasG: !!k.g, ex: k.ex },
+      show: function () { self.setState({ flip: true }); },
+      playing: s.play ? 'true' : 'false',
+      play: function () { self.setState({ play: true }); speak(k.ex, function () { self.setState({ play: false }); }); },
+      grades: GR.map(function (g, gi) {
+        return { ar: g[0], t: g[1], cls: g[2], pick: function () {
+          var q = s.queue.slice(); var id = q.shift();
+          if (gi === 0) q.push(id);
+          var o = Object.assign({}, s.grades); o[id] = gi;
+          self.setState({ queue: q, flip: false, grades: o });
+        } };
+      }),
+      summary: CARDS.map(function (c, i) {
+        var g = s.grades[i];
+        return { ru: c.pre + c.end, next: g === undefined ? '—' : ['اليوم', 'بعد 6 دقائق', 'بعد 3 أيام', 'بعد 8 أيام'][g], cls: g === 3 || g === 2 ? 'chip chip-ok' : 'chip chip-work' };
+      }),
+      restart: function () { self.setState(base()); }
+    };
+  }
+}
+</script>
+<script type="application/json" id="dc-props">{}</script>
+<script type="application/json" id="dc-links">{"Compare.dc.html":"../index.html","Tet-Home.dc.html":"../1-Tetrad/01-home.html","Tet-Lesson.dc.html":"../1-Tetrad/02-lesson.html","Tet-Vocab.dc.html":"../1-Tetrad/03-vocabulary.html","Tet-Verb.dc.html":"../1-Tetrad/04-verb.html","Tet-Grammar.dc.html":"../1-Tetrad/05-grammar.html","Tet-Teacher.dc.html":"../1-Tetrad/06-teacher.html","Tet-Review.dc.html":"../1-Tetrad/07-review-mobile.html","Lin-Home.dc.html":"../2-Linii/01-home.html","Lin-Lesson.dc.html":"../2-Linii/02-lesson.html","Lin-Vocab.dc.html":"../2-Linii/03-vocabulary.html","Lin-Verb.dc.html":"../2-Linii/04-verb.html","Lin-Grammar.dc.html":"../2-Linii/05-grammar.html","Lin-Teacher.dc.html":"../2-Linii/06-teacher.html","Lin-Review.dc.html":"../2-Linii/07-review-mobile.html","Zal-Home.dc.html":"../3-Chitalnyi-zal/01-home.html","Zal-Lesson.dc.html":"../3-Chitalnyi-zal/02-lesson.html","Zal-Vocab.dc.html":"../3-Chitalnyi-zal/03-vocabulary.html","Zal-Verb.dc.html":"../3-Chitalnyi-zal/04-verb.html","Zal-Grammar.dc.html":"../3-Chitalnyi-zal/05-grammar.html","Zal-Teacher.dc.html":"../3-Chitalnyi-zal/06-teacher.html","Zal-Review.dc.html":"../3-Chitalnyi-zal/07-review-mobile.html","Raz-Home.dc.html":"../4-Razbor/01-home.html","Raz-Lesson.dc.html":"../4-Razbor/02-lesson.html","Raz-Vocab.dc.html":"../4-Razbor/03-vocabulary.html","Raz-Verb.dc.html":"../4-Razbor/04-verb.html","Raz-Grammar.dc.html":"../4-Razbor/05-grammar.html","Raz-Teacher.dc.html":"../4-Razbor/06-teacher.html","Raz-Review.dc.html":"../4-Razbor/07-review-mobile.html","Par-Home.dc.html":"01-home.html","Par-Lesson.dc.html":"02-lesson.html","Par-Vocab.dc.html":"03-vocabulary.html","Par-Verb.dc.html":"04-verb.html","Par-Grammar.dc.html":"05-grammar.html","Par-Teacher.dc.html":"06-teacher.html","Par-Review.dc.html":"07-review-mobile.html"}</script>
+<script>
+/* Минимальный исполнитель шаблонов прототипа «Понятно».
+   Страница уже содержит готовую разметку (её видят импорт в Figma и браузер без JS).
+   Этот скрипт оживляет её: {{…}}, sc-for, sc-if, onClick/onChange и setState. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var root = $('dc-root');
+  if (!root || !window.DOMParser) return;
+  var TPL = $('dc-tpl').textContent;
+  var CODE = $('dc-code').textContent;
+  var PROPS = JSON.parse($('dc-props').textContent);
+  var LINKS = JSON.parse($('dc-links').textContent);
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  var BOOL = { disabled: 1, hidden: 1, checked: 1, selected: 1, readonly: 1, required: 1 };
+
+  var xml = TPL
+    .replace(/<(input|br|img|hr|meta|link|source|wbr)\b([^<>]*?)\s*\/?>/gi, function (m, t, a) { return '<' + t + a + '/>'; })
+    .replace(/&nbsp;/g, '&#160;');
+  var doc = new DOMParser().parseFromString('<root>' + xml + '</root>', 'application/xml');
+  if (doc.getElementsByTagName('parsererror').length) { console.warn('Понятно: шаблон не разобран, оставлен статичный вид'); return; }
+  var TREE = doc.documentElement;
+
+  function DCLogic(props) { this.props = props || {}; }
+  var comp, pending = false;
+  DCLogic.prototype.setState = function (p) {
+    if (typeof p === 'function') p = p(this.state, this.props);
+    this.state = Object.assign({}, this.state || {}, p);
+    schedule();
+  };
+  DCLogic.prototype.forceUpdate = function () { schedule(); };
+  function schedule() { if (pending) return; pending = true; Promise.resolve().then(function () { pending = false; paint(); }); }
+
+  function lookup(expr, scopes) {
+    var e = expr.trim();
+    if (e === 'true') return true;
+    if (e === 'false') return false;
+    if (/^-?\d+(\.\d+)?$/.test(e)) return Number(e);
+    var parts = e.split('.');
+    for (var i = 0; i < scopes.length; i++) {
+      var sc = scopes[i];
+      if (sc && Object.prototype.hasOwnProperty.call(sc, parts[0])) {
+        var v = sc[parts[0]];
+        for (var j = 1; j < parts.length; j++) v = v == null ? undefined : v[parts[j]];
+        return v;
+      }
+    }
+    return undefined;
+  }
+  var HOLE = /\{\{([^}]+)\}\}/g, WHOLE = /^\s*\{\{([^}]+)\}\}\s*$/;
+  function interp(s, scopes) { return s.replace(HOLE, function (_, p) { var v = lookup(p, scopes); return v == null ? '' : String(v); }); }
+
+  function kids(list, scopes, svg, parent) { for (var i = 0; i < list.length; i++) node(list[i], scopes, svg, parent); }
+  function node(n, scopes, svg, parent) {
+    if (n.nodeType === 3) { parent.appendChild(document.createTextNode(interp(n.nodeValue, scopes))); return; }
+    if (n.nodeType !== 1) return;
+    var name = n.localName;
+    if (name === 'sc-for') {
+      var items = lookup((n.getAttribute('list') || '').replace(/[{}]/g, ''), scopes) || [];
+      var as = n.getAttribute('as') || 'item';
+      items.forEach(function (it, i) { var sc = { $index: i }; sc[as] = it; kids(n.childNodes, [sc].concat(scopes), svg, parent); });
+      return;
+    }
+    if (name === 'sc-if') {
+      if (lookup((n.getAttribute('value') || '').replace(/[{}]/g, ''), scopes)) kids(n.childNodes, scopes, svg, parent);
+      return;
+    }
+    var isSvg = svg || name === 'svg';
+    var el = isSvg ? document.createElementNS(SVGNS, name) : document.createElement(name);
+    var valueProp;
+    for (var i = 0; i < n.attributes.length; i++) {
+      var a = n.attributes[i], k = a.name, raw = a.value, whole = raw.match(WHOLE);
+      if (k.indexOf('hint-') === 0) continue;
+      if (/^on[A-Za-z]/.test(k)) {
+        var fn = whole ? lookup(whole[1], scopes) : null;
+        if (typeof fn === 'function') {
+          var ev = k.slice(2).toLowerCase();
+          if (ev === 'change' && (name === 'input' || name === 'textarea')) ev = 'input';
+          el.addEventListener(ev, (function (f) { return function (e) { f(e); }; })(fn));
+        }
+        continue;
+      }
+      var val;
+      if (whole) {
+        var v = lookup(whole[1], scopes);
+        if (BOOL[k.toLowerCase()]) { if (v) el.setAttribute(k, ''); continue; }
+        if (v == null || typeof v === 'function' || typeof v === 'object') continue;
+        val = String(v);
+      } else val = interp(raw, scopes);
+      if (name === 'a' && k === 'href' && /\.dc\.html$/.test(val)) val = LINKS[val] || '#';
+      if (k === 'value' && (name === 'input' || name === 'select' || name === 'textarea')) valueProp = val;
+      el.setAttribute(k, val);
+    }
+    kids(n.childNodes, scopes, isSvg, el);
+    if (valueProp !== undefined) el.value = valueProp;
+    parent.appendChild(el);
+  }
+
+  var FOCUSABLE = 'input,select,textarea,button,a[href]';
+  function paint() {
+    var vals = comp.renderVals();
+    var ae = document.activeElement, idx = -1, sel = null;
+    if (ae && root.contains(ae)) {
+      idx = Array.prototype.indexOf.call(root.querySelectorAll(FOCUSABLE), ae);
+      try { if (typeof ae.selectionStart === 'number') sel = [ae.selectionStart, ae.selectionEnd]; } catch (e) {}
+    }
+    var frag = document.createDocumentFragment();
+    kids(TREE.childNodes, [vals], false, frag);
+    root.replaceChildren(frag);
+    if (idx >= 0) {
+      var el = root.querySelectorAll(FOCUSABLE)[idx];
+      if (el) { el.focus({ preventScroll: true }); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} }
+    }
+  }
+
+  try {
+    var Component = new Function('DCLogic', CODE + '\n;return Component;')(DCLogic);
+    comp = new Component(PROPS);
+    paint();
+    if (typeof comp.componentDidMount === 'function') comp.componentDidMount();
+    window.addEventListener('pagehide', function () { if (typeof comp.componentWillUnmount === 'function') comp.componentWillUnmount(); });
+  } catch (e) { console.error('Понятно: интерактив не запущен', e); }
+})();
+
+</script>
+</body>
+</html>

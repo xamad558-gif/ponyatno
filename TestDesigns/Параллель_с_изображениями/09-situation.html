@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقف — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+<style>
+  .crumbs{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:14px; color:var(--ink3); }
+  .crumbs a{ color:var(--petrol); }
+  mark.hit{ background:#FFE7A3; color:inherit; border-radius:4px; padding:0 2px; box-shadow:0 0 0 1px #E8C25A; }
+  .vtabs{ display:flex; gap:6px; flex-wrap:wrap; }
+  .vtabs .seg .ar{ font-family:var(--ar); font-size:13px; opacity:.85; margin-inline-start:4px; }
+  .initial{ display:grid; place-items:center; background:var(--petrol-wash); color:var(--petrol); font-weight:600; aspect-ratio:1; }
+  .phrase{ font-size:12px; }
+  .quote{ display:flex; gap:10px; align-items:center; padding:8px 12px; border-radius:10px; background:var(--page); border:1px solid var(--ru-line); }
+  .quote .ru{ font-size:18px; }
+</style>
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script src="js/situations.js"></script>
+<script>
+(function () {
+  var E = PN.esc, W = PN.word;
+  var ORDER = ['hall', 'dek', 'aud', 'buf'];
+  var STEPS = ['المفردات', 'الجمل', 'الأفعال', 'القاعدة', 'الاستماع', 'التكرار', 'التمرين', 'الاختبار'];
+  var id = (/[?&]s=(\w+)/.exec(location.search) || [])[1];
+  if (!SIT[id]) id = 'aud';
+  var X = SIT[id];
+  function base() { return { step: 0, seen: {}, frame: 0, ring: null, cur: -1, play: null, show: false, marks: true, verb: 0, tab: 0,
+    known: {}, rev: {}, rq: null, lq: {}, said: {}, ex: {}, tq: {}, ti: 0 }; }
+  var S = base(), tok = 0;
+
+  // ---------- helpers ----------
+  function ava(w, cls) {
+    var p = X.who[w];
+    return p.c ? PN.ph(p.c, 'ava ' + (cls || 'sm') + ' round', p.ar) : '<span class="ava ' + (cls || 'sm') + ' round initial" aria-hidden="true">' + E(p.ar.replace(/^ال/, '').charAt(0)) + '</span>';
+  }
+  function hl(text, hits) {
+    var h = E(text);
+    if (!hits || !hits.length) return h;
+    var re = new RegExp('(' + hits.slice().sort(function (a, b) { return b.length - a.length; }).map(function (f) { return E(f).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'g');
+    return h.replace(re, '<mark class="hit">$1</mark>');
+  }
+  var allHits = function () { var a = []; X.verbs.forEach(function (v) { a = a.concat(v.hits); }); return a; };
+  function focus(i) { var l = X.dlg[i]; S.cur = i; if (X.frames.length) { S.frame = l.f || 0; S.ring = l.w; } }
+  function say(key, text, rate) {
+    if (S.play === key) { tok++; PN.stop(); S.play = null; R(); return; }
+    var t = ++tok; S.play = key; R();
+    PN.speak(String(text).replace('…', ''), rate).then(function () { if (t === tok) { S.play = null; R(); } });
+  }
+  function go(n) { tok++; PN.stop(); S.step = n; S.seen[n] = true; S.play = null; S.ring = null; S.cur = -1; R(); window.scrollTo(0, 0); }
+  function qHTML(d, picked, act, idx) {
+    var ans = picked !== undefined && picked !== null, right = ans && picked === d.ok;
+    var o = d.opts.map(function (t, i) {
+      var st = 'idle'; if (ans && i === d.ok) st = 'right'; else if (ans && i === picked) st = 'wrong';
+      return '<button class="opt" type="button" data-s="' + st + '"' + (ans ? ' disabled' : '') + ' data-act="' + act + '" data-arg="' + idx + ':' + i + '"><span class="' + (d.ar_opts || /^[^А-яЁё]*$/.test(t) ? '' : 'ru') + '" style="font-size:19px">' + E(t) + '</span><span class="mk">' + (st === 'right' ? 'صحيح' : st === 'wrong' ? 'خطأ' : '') + '</span></button>';
+    }).join('');
+    return '<div class="optgrid">' + o + '</div>' + (ans ? '<p class="fb ' + (right ? 'ok' : 'no') + '">' + (right ? 'صحيح. ' : 'الصحيح: ⁦' + E(d.opts[d.ok]) + '⁩. ') + E(d.why) + '</p>' : '');
+  }
+  function spread(n, title, arBody, ruBody) {
+    return '<section class="spread"><div class="ar-side" style="display:flex;flex-direction:column;gap:8px"><p class="meta">الخطوة ' + n + ' من 8</p><h1 style="font-size:28px">' + title + '</h1>' + arBody + '</div><div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru" style="display:flex;flex-direction:column;gap:10px;align-items:flex-start">' + ruBody + '</div></section>';
+  }
+  var ruHead = function (k, t) { return '<p class="meta" style="font-family:var(--ui)">' + k + '</p><p class="ru" style="font-size:28px;font-weight:600">' + E(t) + '</p>'; };
+
+  // ---------- 0 · intro ----------
+  function step0() {
+    var cast = Object.keys(X.who).map(function (k) { var p = X.who[k]; return '<div class="c">' + ava(k) + '<span><b>' + E(p.ar) + '</b><span class="ru meta" style="display:block">' + E(p.ru) + '</span></span></div>'; }).join('');
+    var pic = X.frames.length ? '<span class="ph" data-crop="' + X.frames[0].key + ',50,40,1" role="img" aria-label="' + E(PN.IMG[X.frames[0].key].alt) + '"></span>'
+      : '<span class="ph" style="display:grid;place-items:center;background:repeating-linear-gradient(-45deg,#F1F6F6 0 12px,#EAF2F3 12px 24px);font-size:56px;color:#9FB5B7" aria-hidden="true">☕</span>';
+    return '<section class="intro">' + pic + '<div class="txt"><p class="meta">' + E(X.room) + ' · <span class="ru">' + E(X.roomRu) + '</span></p><h1 style="font-size:28px">' + E(X.title) + '</h1><p class="ru" style="font-size:22px;color:var(--petrol);direction:ltr;text-align:end">' + E(X.titleRu) + '</p>' +
+      '<p style="color:var(--ink2)">' + E(X.intro) + '</p><p><b>بعد الموقف:</b> ' + E(X.goal) + '</p><div class="row"><button class="btn btn-act" type="button" data-act="go" data-arg="1">ابدأ: المفردات</button><a href="08-university.html?room=' + id + '">العودة إلى الجامعة</a></div></div></section>' +
+      '<section class="spread"><div class="ar-side"><p class="meta">ترتيب الموقف</p><p style="margin-top:6px">تتعلّم أولًا الكلمات والجمل والأفعال والقاعدة، ثم تستمع إلى الحوار وأنت تفهم معناه، ثم تتكلّم وتتدرّب.</p></div><div class="spine" aria-hidden="true"></div><div class="ru-side"><p class="meta" style="font-family:var(--ui)">В диало́ге</p><p class="ru" style="font-size:20px">' + X.dlg.length + ' реплик · ' + X.verbs.length + ' глаго́ла</p></div></section>' +
+      '<section><h2 style="font-size:18px;margin-bottom:10px">شخصيات الموقف</h2><div class="cast mini" style="grid-template-columns:repeat(' + Object.keys(X.who).length + ',minmax(0,1fr))">' + cast + '</div></section>';
+  }
+  // ---------- 1 · words ----------
+  function step1() {
+    var known = X.words.filter(function (w, i) { return S.known[i]; }).length;
+    var rows = X.words.map(function (w, i) {
+      var key = 'w' + i, pic = w.c ? PN.ph(w.c, 'thumb', w.ar) : '<span class="nopic">' + (w.phrase ? 'عبارة' : 'بلا صورة') + '</span>';
+      return '<div class="prow" data-cur="' + (S.play === key) + '"><div class="a" style="display:flex;align-items:center;gap:10px">' + pic + '<span style="font-size:18px;flex:1 1 auto">' + E(w.ar) + '</span><button class="tg" type="button" aria-pressed="' + !!S.known[i] + '" data-act="know" data-arg="' + i + '">أعرفها</button></div><div class="s"><i></i></div>' +
+        '<div class="r"><button class="icon" type="button" data-on="' + (S.play === key) + '" aria-label="استمع" data-act="sayW" data-arg="' + i + '">' + PN.SPK + '</button><span style="font-size:23px">' + (w.phrase ? '<span class="ru">' + E(w.pre) + '</span>' : W(w.pre, w.end)) + '</span>' + (w.phrase ? '<span class="chip phrase">عبارة</span>' : '<span class="chip chip-ru">' + w.g + '</span>') + '</div></div>';
+    }).join('');
+    return spread(1, 'كلمات الموقف', '<p>هذه الكلمات ستسمعها في الحوار. استمع إلى كل واحدة وكرّرها، وعلّم ما تعرفه.</p><p class="meta">تعرف <span class="num">' + known + '</span> من ' + X.words.length + '</p>', ruHead('Ле́ксика', X.titleRu)) +
+      '<div class="plist"><div class="phead"><span>العربية</span><span></span><span>Ру́сский · род</span></div>' + rows + '</div>';
+  }
+  // ---------- 2 · sentences ----------
+  function step2() {
+    var rows = X.sents.map(function (x, i) {
+      var key = 's' + i;
+      return '<div class="prow" data-cur="' + (S.play === key) + '"><div class="a">' + (S.rev[i] ? '<span style="font-size:17px">' + E(x.ar) + '</span>' : '<button class="tg" type="button" data-act="rev" data-arg="' + i + '">أظهر الترجمة</button>') + '</div><div class="s"><i></i></div>' +
+        '<div class="r"><button class="icon" type="button" data-on="' + (S.play === key) + '" aria-label="استمع" data-act="sayS" data-arg="' + i + '">' + PN.SPK + '</button><span class="ru" style="font-size:21px">' + E(x.ru) + '</span></div></div>';
+    }).join('');
+    return spread(2, 'جمل الموقف', '<p>جمل من الحوار نفسه. اقرأها واستمع، وحاول أن تفهمها قبل أن تكشف الترجمة.</p><button class="tg" type="button" data-act="revAll" style="align-self:flex-start">أظهر كل الترجمات</button>', ruHead('Предложе́ния', X.titleRu)) +
+      '<div class="plist"><div class="phead"><span>الترجمة</span><span></span><span>Предложе́ние</span></div>' + rows + '</div>';
+  }
+  // ---------- 3 · verbs ----------
+  function step3() {
+    var v = X.verbs[S.verb], ti = Math.min(S.tab, v.tabs.length - 1), t = v.tabs[ti];
+    var quotes = X.dlg.filter(function (l) { return v.hits.some(function (h) { return l.ru.indexOf(h) >= 0; }); });
+    return spread(3, 'أفعال الموقف', '<p>كل فعل هنا ستسمعه في الحوار. اختر فعلًا لترى صيغه، والجملة التي سيأتي فيها.</p>', ruHead('Глаго́лы', X.titleRu)) +
+      '<div class="vtabs" role="tablist" aria-label="الأفعال">' + X.verbs.map(function (x, i) { return '<button class="seg" type="button" role="tab" aria-selected="' + (i === S.verb) + '" data-act="verb" data-arg="' + i + '"><span class="ru-ui">' + E(x.inf) + '</span><span class="ar">' + E(x.ar) + '</span></button>'; }).join('') + '</div>' +
+      '<section class="spread"><div class="ar-side" style="display:flex;flex-direction:column;gap:8px"><h2 style="font-size:24px">' + E(v.ar) + '</h2><p>' + E(v.note) + '</p></div><div class="spine" aria-hidden="true"></div>' +
+      '<div class="ru-side" lang="ru" style="display:flex;flex-direction:column;gap:8px"><p class="ru" style="font-size:30px;font-weight:600">' + E(v.inf) + '</p><p class="meta" lang="ar" dir="rtl" style="font-family:var(--ar);text-align:left">في الحوار ستسمع:</p>' +
+      quotes.map(function (l) { return '<div class="quote">' + ava(l.w) + '<span class="ru">' + hl(l.ru, v.hits) + '</span></div>'; }).join('') + '</div></section>' +
+      (v.tabs.length > 1 ? '<div role="tablist" aria-label="الصيغ" style="display:flex;gap:6px">' + v.tabs.map(function (x, i) { return '<button class="seg" type="button" role="tab" aria-selected="' + (i === ti) + '" data-act="tab" data-arg="' + i + '">' + E(x.ar) + '</button>'; }).join('') + '</div>' : '') +
+      '<div class="plist">' + t.rows.map(function (r, i) {
+        var form = r[2] + r[3], used = v.hits.some(function (h) { return h.toLowerCase() === form.replace(/[?]/g, '').toLowerCase(); });
+        return '<div class="prow" data-cur="' + used + '"><div class="a" style="font-size:18px">' + E(r[0]) + (used ? ' <span class="chip chip-work" style="margin-inline-start:6px">في الحوار</span>' : '') + '</div><div class="s"><i></i></div><div class="r"><button class="icon" type="button" aria-label="استمع" data-act="form" data-arg="' + i + '" style="width:40px;height:40px">' + PN.SPK + '</button><span class="meta" style="font-family:var(--ui);flex:0 0 80px">' + E(r[1]) + '</span><span class="ru" style="font-size:24px">' + E(r[2]) + (r[3] ? '<span class="end">' + E(r[3]) + '</span>' : '<span class="zero">∅</span>') + '</span></div></div>';
+      }).join('') + '</div>';
+  }
+  // ---------- 4 · rule ----------
+  function step4() {
+    var r = X.rule;
+    return spread(4, E(r.title), '<p style="font-size:17px">' + E(r.text) + '</p><p class="meta">' + E(r.note) + '</p>', '<p class="meta" style="font-family:var(--ui)">Пра́вило</p><p class="ru" style="font-size:28px;font-weight:600">' + E(r.titleRu) + '</p>') +
+      '<div class="plist"><div class="phead"><span>العربية</span><span></span><span>Приме́р</span></div>' + r.rows.map(function (x, i) {
+        var key = 'r' + i;
+        return '<div class="prow" data-cur="' + (S.play === key) + '"><div class="a" style="font-size:18px">' + E(x[0]) + '</div><div class="s"><i></i></div><div class="r"><button class="icon" type="button" data-on="' + (S.play === key) + '" aria-label="استمع" data-act="sayR" data-arg="' + i + '" style="width:40px;height:40px">' + PN.SPK + '</button><span class="ru" style="font-size:22px">' + E(x[1]) + '<span class="end">' + E(x[2]) + '</span>' + E(x[3]) + '</span></div></div>';
+      }).join('') + '</div>' +
+      '<div class="panel" style="display:flex;flex-direction:column;gap:12px"><h2 style="font-size:19px">تمرين: ' + E(r.q.ar) + '</h2>' + (r.q.ru ? '<p class="ru" dir="ltr" style="font-size:26px;text-align:left">' + E(r.q.ru) + '</p>' : '') + qHTML(r.q, S.rq, 'rq', 0) +
+      (S.rq !== null && S.rq !== r.q.ok ? '<button class="btn btn-ghost" type="button" data-act="rqReset" style="align-self:flex-start">حاول مرة أخرى</button>' : '') + '</div>';
+  }
+  // ---------- 5 · listening ----------
+  function step5() {
+    var stage;
+    if (X.frames.length) {
+      var f = X.frames[S.frame], ring = '';
+      if (S.ring && f.face[S.ring]) ring = '<span class="ring" data-on="true" style="left:' + f.face[S.ring][0] + '%;top:' + f.face[S.ring][1] + '%"></span>';
+      stage = '<div class="frame"><div class="stage">' + X.frames.map(function (fr, i) { return '<img src="' + PN.IMG[fr.key].src + '" alt="' + E(PN.IMG[fr.key].alt) + '" style="opacity:' + (i === S.frame ? 1 : 0) + '">'; }).join('') + ring + '</div>' +
+        (X.frames.length > 1 ? '<div class="frames" role="group" aria-label="المشاهد">' + X.frames.map(function (fr, i) { return '<button type="button" data-act="frame" data-arg="' + i + '" aria-pressed="' + (i === S.frame) + '" aria-label="المشهد ' + (i + 1) + '">' + PN.ph([fr.key, 50, 50, 1], '', fr.cap) + '</button>'; }).join('') + '</div>' : '') +
+        '<p class="meta">' + E(f.cap) + ' الدائرة تدلّ على المتكلّم.</p></div>';
+    } else {
+      stage = '<div class="frame"><div class="panel" style="aspect-ratio:16/9;display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(-45deg,#F1F6F6 0 12px,#EAF2F3 12px 24px)"><div><p style="font-size:48px">☕</p><p class="meta">صورة البوفيه تُضاف لاحقًا.</p></div></div></div>';
+    }
+    var lines = X.dlg.map(function (l, i) {
+      return '<div class="prow" data-cur="' + (S.cur === i) + '"><div class="a" style="display:flex;gap:10px;align-items:center">' + ava(l.w) + '<span><span class="meta">' + E(X.who[l.w].ar) + ': </span>' + (S.show ? E(l.ar) : '<span class="veil" style="width:110px"></span>') + '</span></div><div class="s"><i></i></div>' +
+        '<div class="r"><button class="icon" type="button" data-on="' + (S.play === 'l' + i || S.play === 'all' + i) + '" aria-label="استمع إلى هذا السطر" data-act="line" data-arg="' + i + '" style="width:40px;height:40px">' + PN.PLAY + '</button>' +
+        (S.show ? '<span class="ru" style="font-size:19px">' + hl(l.ru, S.marks ? allHits() : []) + '</span>' : '<span class="veil" style="width:70%"></span>') + '</div></div>';
+    }).join('');
+    var running = typeof S.play === 'string' && S.play.indexOf('all') === 0;
+    var qs = X.listen.map(function (q, i) { return '<div class="panel" style="display:flex;flex-direction:column;gap:10px"><p style="font-size:17px;font-weight:600">' + E(q.ar) + '</p>' + qHTML(Object.assign({ ar_opts: true }, q), S.lq[i], 'lq', i) + '</div>'; }).join('');
+    return spread(5, 'الاستماع: الحوار كاملًا', '<p>الآن تعرف الكلمات والجمل والأفعال. استمع إلى الحوار والنص مخفي، ثم أجب عن الأسئلة. اكشف النص إن احتجت.</p><div class="row"><button class="btn btn-pri" type="button" data-act="all">' + (running ? 'أوقف' : 'شغّل الحوار كاملًا') + '</button><button class="tg" type="button" aria-pressed="' + S.show + '" data-act="show">' + (S.show ? 'أخفِ النص' : 'أظهر النص') + '</button>' + (S.show ? '<button class="tg" type="button" aria-pressed="' + S.marks + '" data-act="marks">ظلّل الأفعال</button>' : '') + '</div>',
+        '<p class="meta" style="font-family:var(--ui)">Диало́г · ' + X.dlg.length + ' реплик</p><p class="ru" style="font-size:28px;font-weight:600">' + E(X.titleRu) + '</p>') +
+      '<div class="dlg-wrap">' + stage + '<div class="plist"><div class="phead"><span>الترجمة</span><span></span><span>Диало́г</span></div>' + lines + '</div></div>' +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px">' + qs + '</div>';
+  }
+  // ---------- 6 · repetition ----------
+  function step6() {
+    var n = X.say.filter(function (x, i) { return S.said[i]; }).length;
+    return spread(6, 'قلها بصوتك', '<p>أنت الآن في مكان أمير. استمع إلى الجملة، ثم قلها بصوت عالٍ واضغط «قلتها».</p><p class="meta">قلت <span class="num">' + n + '</span> من ' + X.say.length + '</p>', ruHead('Повторе́ние', 'Слу́шайте и повторя́йте')) +
+      '<div class="plist">' + X.say.map(function (x, i) { return '<div class="prow" data-cur="' + (S.play === 'p' + i) + '"><div class="a" style="display:flex;gap:10px;align-items:center;justify-content:space-between"><span style="display:flex;gap:10px;align-items:center">' + ava('a') + '<span style="font-size:17px">' + E(x.ar) + '</span></span><button class="tg" type="button" aria-pressed="' + !!S.said[i] + '" data-act="said" data-arg="' + i + '">قلتها</button></div><div class="s"><i></i></div><div class="r"><button class="icon" type="button" data-on="' + (S.play === 'p' + i) + '" aria-label="استمع" data-act="sayP" data-arg="' + i + '">' + PN.SPK + '</button><button class="tg" type="button" lang="ar" dir="rtl" data-act="slowP" data-arg="' + i + '">أبطأ</button><span class="ru" style="font-size:23px">' + E(x.ru) + '</span></div></div>'; }).join('') + '</div>';
+  }
+  // ---------- 7 · exercise ----------
+  function step7() {
+    var right = X.ex.filter(function (q, i) { return S.ex[i] === q.ok; }).length;
+    return spread(7, 'ماذا تقول؟', '<p>مواقف قصيرة من الغرفة نفسها. اختر ما تقوله أنت، أو الصيغة الصحيحة.</p><p class="meta">صحيح <span class="num">' + right + '</span> من ' + X.ex.length + '</p>', ruHead('Упражне́ние', 'Что вы ска́жете?')) +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px">' + X.ex.map(function (q, qi) {
+        return '<div class="panel" style="display:flex;flex-direction:column;gap:10px"><p style="font-weight:600">' + E(q.ar) + '</p>' + (q.ru ? '<p class="ru" dir="ltr" style="font-size:22px;text-align:left">' + E(q.ru) + '</p>' : '') + qHTML(q, S.ex[qi], 'ex', qi) + '</div>';
+      }).join('') + '</div>';
+  }
+  // ---------- 8 · test ----------
+  function step8() {
+    var d = X.test[S.ti], n = X.test.length, pct = Math.round((S.ti + (S.tq[S.ti] !== undefined ? 1 : 0)) / n * 100);
+    return '<section class="spread"><div class="ar-side" style="display:flex;flex-direction:column;gap:8px"><p class="meta">الخطوة 8 من 8 · السؤال <span class="num">' + (S.ti + 1) + '</span> من ' + n + '</p><h1 style="font-size:28px">الاختبار</h1><div class="bar"><span style="width:' + pct + '%"></span></div></div><div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru">' + ruHead('Тест', X.titleRu) + '</div></section>' +
+      '<div class="panel" style="display:flex;flex-direction:column;gap:16px;max-width:760px;margin-inline:auto;width:100%"><p style="font-size:19px;font-weight:600">' + E(d.ar) + '</p>' + (d.c ? PN.ph(d.c, 'wide', 'صورة السؤال') : '') +
+      (d.ru ? '<p class="ru" dir="ltr" style="font-size:30px;text-align:center">' + E(d.ru) + '</p>' : '') + (d.audio ? '<button class="btn btn-pri" type="button" data-act="tPlay" style="align-self:center">' + PN.SPK + 'استمع</button>' : '') +
+      qHTML(d, S.tq[S.ti], 'tq', S.ti) +
+      '<div style="display:flex;justify-content:space-between;gap:10px"><button class="btn btn-ghost" type="button" data-act="tPrev"' + (S.ti === 0 ? ' disabled' : '') + '>السؤال السابق</button><button class="btn btn-act" type="button" data-act="tNext"' + (S.tq[S.ti] === undefined ? ' disabled' : '') + '>' + (S.ti < n - 1 ? 'السؤال التالي' : 'أنهِ الاختبار') + '</button></div></div>';
+  }
+  // ---------- 9 · result ----------
+  function step9() {
+    var tScore = X.test.filter(function (q, i) { return S.tq[i] === q.ok; }).length, exR = X.ex.filter(function (q, i) { return S.ex[i] === q.ok; }).length;
+    var lR = X.listen.filter(function (q, i) { return S.lq[i] === q.ok; }).length, said = X.say.filter(function (x, i) { return S.said[i]; }).length, known = X.words.filter(function (w, i) { return S.known[i]; }).length;
+    var nxt = ORDER[(ORDER.indexOf(id) + 1) % ORDER.length], n = X.test.length;
+    return '<section class="spread"><div class="ar-side" style="display:flex;flex-direction:column;gap:10px"><p class="meta">انتهى الموقف</p><h1 style="font-size:30px">' + (tScore === n ? 'تستطيع ذلك الآن' : tScore >= n - 1 ? 'عمل جيد' : 'تحتاج مراجعة قصيرة') + '</h1><p>' + E(X.goal) + '</p>' +
+      '<div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:6px">' + [[known + '/' + X.words.length, 'كلمات تعرفها'], [lR + '/' + X.listen.length, 'أسئلة الاستماع'], [said + '/' + X.say.length, 'جمل قلتها'], [exR + '/' + X.ex.length, 'ماذا تقول؟']].map(function (x) { return '<div><p class="num" style="font-size:26px;font-weight:600">' + x[0] + '</p><p class="meta">' + x[1] + '</p></div>'; }).join('') + '</div></div>' +
+      '<div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru" style="display:flex;flex-direction:column;gap:6px"><p class="meta" style="font-family:var(--ui)">Результа́т те́ста</p><p class="bigscore">' + tScore + '/' + n + '</p><p class="ru" style="font-size:22px">' + (tScore === n ? 'Отли́чно!' : tScore >= n - 1 ? 'Хорошо́!' : 'Ну́жно повтори́ть') + '</p></div></section>' +
+      '<div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><p class="meta">' + (X.grammar ? E(X.grammar.ar) + ' · <a href="' + X.grammar.href + '">القاعدة</a>' : 'الكلمات والأسئلة التي أخطأت فيها تُضاف إلى المراجعة.') + '</p>' +
+      '<div class="row"><button class="btn btn-ghost" type="button" data-act="restart">أعد الموقف</button><a class="btn btn-ghost" href="08-university.html?room=' + id + '">العودة إلى الجامعة</a><a class="btn btn-act" href="09-situation.html?s=' + nxt + '">الموقف التالي: ' + E(SIT[nxt].room) + '</a></div></div>';
+  }
+
+  function view() {
+    var st = STEPS.map(function (n, i) { var k = i + 1; return '<button type="button" data-s="' + (k === S.step ? 'now' : S.seen[k] ? 'done' : 'todo') + '"' + (k === S.step ? ' aria-current="step"' : '') + ' data-act="go" data-arg="' + k + '"><span class="n">' + k + '</span>' + n + '</button>'; }).join('');
+    var body = [step0, step1, step2, step3, step4, step5, step6, step7, step8, step9][S.step]();
+    var foot = S.step >= 1 && S.step <= 7 ? '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px"><button class="btn btn-ghost" type="button" data-act="prev">السابق</button><button class="btn btn-act" type="button" data-act="next">التالي: ' + STEPS[S.step] + '</button></div>' : '';
+    return PN.header('01-home.html') + '<main class="wrap"><nav class="crumbs" aria-label="المسار"><a href="01-home.html">خريطة الحرم</a><span aria-hidden="true">‹</span><a href="08-university.html?room=' + id + '">الجامعة</a><span aria-hidden="true">‹</span><span>' + E(X.room) + ': ' + E(X.title) + '</span></nav>' +
+      '<nav class="stp" aria-label="خطوات الموقف">' + st + '</nav>' + body + foot + '</main>';
+  }
+  var pickIn = function (obj, a) { var p = a.split(':'); obj[p[0]] = +p[1]; return +p[0]; };
+  var A = {
+    go: function (n) { go(+n); }, prev: function () { go(Math.max(1, S.step - 1)); }, next: function () { go(S.step + 1); },
+    know: function (i) { S.known[i] = !S.known[i]; R(); },
+    sayW: function (i) { say('w' + i, X.words[i].pre + (X.words[i].end || '')); },
+    rev: function (i) { S.rev[i] = true; R(); }, revAll: function () { X.sents.forEach(function (x, i) { S.rev[i] = true; }); R(); },
+    sayS: function (i) { say('s' + i, X.sents[i].ru); },
+    verb: function (i) { S.verb = +i; S.tab = 0; R(); }, tab: function (i) { S.tab = +i; R(); },
+    form: function (i) { var v = X.verbs[S.verb], t = v.tabs[Math.min(S.tab, v.tabs.length - 1)], r = t.rows[i]; PN.speak((r[1] + ' ' + r[2] + r[3]).replace('+', '')); },
+    sayR: function (i) { var x = X.rule.rows[i]; say('r' + i, x[1] + x[2] + x[3]); },
+    rq: function (a) { S.rq = +a.split(':')[1]; R(); }, rqReset: function () { S.rq = null; R(); },
+    frame: function (i) { S.frame = +i; S.ring = null; R(); },
+    show: function () { S.show = !S.show; R(); }, marks: function () { S.marks = !S.marks; R(); },
+    line: function (i) { focus(+i); say('l' + i, X.dlg[i].ru); },
+    all: function () {
+      if (typeof S.play === 'string' && S.play.indexOf('all') === 0) { tok++; PN.stop(); S.play = null; S.ring = null; S.cur = -1; R(); return; }
+      var t = ++tok;
+      (function nx(i) { if (t !== tok) return; if (i >= X.dlg.length) { S.play = null; S.ring = null; S.cur = -1; R(); return; } focus(i); S.play = 'all' + i; R(); PN.speak(X.dlg[i].ru).then(function () { setTimeout(function () { nx(i + 1); }, 250); }); })(0);
+    },
+    lq: function (a) { var q = pickIn(S.lq, a); focus(X.listen[q].line); R(); },
+    said: function (i) { S.said[i] = !S.said[i]; R(); },
+    sayP: function (i) { say('p' + i, X.say[i].ru); }, slowP: function (i) { say('p' + i, X.say[i].ru, 0.6); },
+    ex: function (a) { pickIn(S.ex, a); R(); },
+    tq: function (a) { pickIn(S.tq, a); R(); },
+    tPlay: function () { say('t', X.test[S.ti].audio); },
+    tPrev: function () { PN.stop(); S.ti = Math.max(0, S.ti - 1); R(); },
+    tNext: function () { if (S.ti < X.test.length - 1) { PN.stop(); S.ti++; R(); } else go(9); },
+    restart: function () { tok++; PN.stop(); S = base(); R(); window.scrollTo(0, 0); }
+  };
+  document.title = X.title + ' — Понятно';
+  var R = PN.mount(document.getElementById('app'), view, A);
+  var st = /[?&]step=(\d)/.exec(location.search); if (st) go(+st[1]);
+})();
+</script>
+</body>
+</html>

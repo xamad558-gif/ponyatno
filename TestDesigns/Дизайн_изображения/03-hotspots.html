@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الصورة التفاعلية — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl">
+  <header class="mast">
+    <div class="duo"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+    <nav aria-label="الصفحات">
+      <a href="01-map.html">الخريطة</a>
+      <a href="02-lesson-scene.html">الدرس</a>
+      <a href="03-hotspots.html" aria-current="page">الصورة التفاعلية</a>
+      <a href="04-dialogue.html">الحوار المصوّر</a>
+      <a href="05-picture-cards.html">بطاقات المراجعة</a>
+      <a href="index.html">كل الأفكار</a>
+    </nav>
+    <div class="end-side"><span class="who" aria-label="الحساب">أ</span></div>
+  </header>
+
+  <main class="wrap">
+    <div class="row">
+      <div class="grow">
+        <p class="kicker">الدرس 1 · المفردات · <span class="ru">в аудито́рии</span></p>
+        <h1 class="big">ماذا يوجد في القاعة؟</h1>
+        <p class="lead" id="lead"></p>
+      </div>
+      <div class="row" role="group" aria-label="الوضع">
+        <button class="seg" type="button" id="mExplore" aria-pressed="true">اكتشف</button>
+        <button class="seg" type="button" id="mTest" aria-pressed="false">اختبر نفسك</button>
+      </div>
+    </div>
+
+    <div class="scene-wrap">
+      <div>
+        <div class="stage" id="stage"><img id="scene" alt=""></div>
+        <div class="row" style="margin-top:10px" id="exTools">
+          <button class="tg" type="button" id="labels" aria-pressed="false">أظهر كل الأسماء</button>
+          <button class="tg" type="button" id="playAll">استمع إلى الكل بالترتيب</button>
+          <span class="mute small grow" id="seenTxt"></span>
+        </div>
+      </div>
+      <aside class="panel" id="side" aria-live="polite"></aside>
+    </div>
+
+    <p class="mute small">الصورة تجريبية مولّدة بالذكاء الاصطناعي. في المنصة تُحفظ إحداثيات كل نقطة مع الكلمة في قاعدة البيانات (x و y كنسبة مئوية)، فيبقى مكان النقطة صحيحًا على أي شاشة.</p>
+  </main>
+</div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var W = [
+    { pre: 'двер', end: 'ь', g: 'ж', ar: 'باب', x: 9, y: 45 },
+    { pre: 'доск', end: 'а́', g: 'ж', ar: 'سبورة', x: 33, y: 37 },
+    { pre: 'час', end: 'ы́', g: 'мн', ar: 'ساعة حائط', x: 38.5, y: 21.5, note: 'تأتي بصيغة الجمع دائمًا: ⁦часы́⁩.' },
+    { pre: 'окн', end: 'о́', g: 'ср', ar: 'نافذة', x: 75, y: 33 },
+    { pre: 'ноутбу́к', end: '', g: 'м', ar: 'حاسوب محمول', x: 44.5, y: 50.5 },
+    { pre: 'стол', end: '', g: 'м', ar: 'طاولة', x: 51, y: 57 },
+    { pre: 'рюкза́к', end: '', g: 'м', ar: 'حقيبة ظهر', x: 69, y: 60 },
+    { pre: 'кни́г', end: 'а', g: 'ж', ar: 'كتاب', x: 43, y: 64.5 },
+    { pre: 'стул', end: '', g: 'м', ar: 'كرسي', x: 63, y: 69.5 },
+    { pre: 'па́рт', end: 'а', g: 'ж', ar: 'طاولة دراسية', x: 22, y: 78 }
+  ];
+  var G = { 'м': 'مذكّر', 'ж': 'مؤنّث', 'ср': 'محايد', 'мн': 'جمع' };
+  var $ = function (id) { return document.getElementById(id); };
+  var stage = $('stage'), side = $('side');
+  $('scene').src = PN.IMG.auditoria.src; $('scene').alt = PN.IMG.auditoria.alt;
+
+  var S = { mode: 'explore', cur: -1, seen: {}, labels: false, order: [], q: 0, score: 0, wrong: [], answered: false };
+  var dots = [], tags = [];
+  var full = function (w) { return w.pre + w.end; };
+
+  W.forEach(function (w, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'dot'; b.style.left = w.x + '%'; b.style.top = w.y + '%';
+    b.onclick = function () { S.mode === 'explore' ? pick(i) : answer(i); };
+    stage.appendChild(b); dots.push(b);
+    var t = document.createElement('span'); t.className = 'tag hidden'; t.style.left = w.x + '%'; t.style.top = w.y + '%';
+    t.innerHTML = PN.word(w.pre, w.end); stage.appendChild(t); tags.push(t);
+  });
+
+  function paintDots() {
+    dots.forEach(function (b, i) {
+      var w = W[i];
+      if (S.mode === 'explore') {
+        b.textContent = i + 1;
+        b.dataset.seen = String(!!S.seen[i]); b.dataset.cur = String(S.cur === i);
+        b.setAttribute('aria-label', 'النقطة ' + (i + 1) + (S.seen[i] ? '، ' + w.ar : ''));
+      } else {
+        b.textContent = ''; b.dataset.seen = 'false'; b.dataset.cur = 'false';
+        b.setAttribute('aria-label', 'مكان رقم ' + (i + 1));
+      }
+      if (!S.answered) { delete b.dataset.s; delete b.dataset.hint; }
+      tags[i].classList.toggle('hidden', !(S.mode === 'explore' && (S.labels || S.cur === i)));
+    });
+  }
+
+  // ---------- Explore ----------
+  function pick(i) {
+    S.cur = i; S.seen[i] = true;
+    var w = W[i];
+    side.innerHTML =
+      '<div class="wcard">' +
+      '<span class="ph" id="zoom"></span>' +
+      '<div class="row"><span class="w grow">' + PN.word(w.pre, w.end) + '</span><button class="icon" type="button" id="say" aria-label="استمع">' + PN.SPK + '</button></div>' +
+      '<p style="font-size:20px">' + w.ar + '</p>' +
+      '<div class="row"><span class="chip">' + G[w.g] + '</span><span class="chip chip-ru">' + w.g + '</span>' +
+      (w.end ? '<span class="chip chip-work">النهاية: <span class="ru">' + w.end + '</span></span>' : '<span class="chip chip-work">نهاية صفرية ∅</span>') + '</div>' +
+      (w.note ? '<p class="small mute">' + w.note + '</p>' : '') +
+      '<div class="row"><button class="btn btn-ghost" type="button" id="prev">السابقة</button><button class="btn btn-pri" type="button" id="next">الكلمة التالية</button></div>' +
+      '</div>';
+    PN.crop($('zoom'), 'auditoria', w.x, w.y, 4.5); $('zoom').setAttribute('aria-label', 'صورة مقرّبة: ' + w.ar);
+    $('say').onclick = function () { PN.speak(full(w)); };
+    $('prev').onclick = function () { pick((i + W.length - 1) % W.length); };
+    $('next').onclick = function () { pick((i + 1) % W.length); };
+    PN.speak(full(w));
+    paintDots(); seenTxt();
+  }
+  function seenTxt() {
+    var n = Object.keys(S.seen).length;
+    $('seenTxt').textContent = 'اكتشفت ' + n + ' من ' + W.length;
+    if (n === W.length && S.mode === 'explore' && !S.toldDone) {
+      S.toldDone = true;
+      PN.toast('اكتشفت كل الكلمات. جرّب «اختبر نفسك».');
+    }
+  }
+  function exploreIntro() {
+    side.innerHTML = '<div class="wcard"><p style="font-size:18px"><b>اضغط على أي رقم في الصورة.</b></p><p class="mute">تسمع الكلمة، وترى صورة مقرّبة للشيء، ونهاية الكلمة ملوّنة.</p><p class="mute">عشر كلمات. الأرقام تتلوّن كلما اكتشفت واحدة.</p></div>';
+  }
+
+  // ---------- Test ----------
+  function startTest() {
+    S.order = PN.shuffle(W.map(function (_, i) { return i; })); S.q = 0; S.score = 0; S.wrong = []; S.answered = false;
+    ask();
+  }
+  function ask() {
+    S.answered = false; paintDots();
+    if (S.q >= S.order.length) return result();
+    var w = W[S.order[S.q]];
+    side.innerHTML =
+      '<p class="kicker">السؤال <span class="num">' + (S.q + 1) + '/' + W.length + '</span> · الصحيح <span class="num">' + S.score + '</span></p>' +
+      '<div class="prompt" style="margin:10px 0"><p class="mute small">أين في الصورة…</p><div class="w">' + PN.word(w.pre, w.end) + '</div>' +
+      '<button class="tg" type="button" id="say" style="margin-top:8px">' + PN.SPK + ' استمع</button></div>' +
+      '<p class="mute small" id="hintAr">اضغط على المكان الصحيح في الصورة. <button class="tg" type="button" id="showAr" style="min-height:30px">تلميح بالعربية</button></p>' +
+      '<div id="fb"></div>';
+    $('say').onclick = function () { PN.speak(full(w)); };
+    $('showAr').onclick = function () { $('hintAr').innerHTML = 'التلميح: <b>' + w.ar + '</b>'; };
+    PN.speak(full(w));
+  }
+  function answer(i) {
+    if (S.answered || S.q >= S.order.length) return;
+    S.answered = true;
+    var k = S.order[S.q], w = W[k];
+    dots.forEach(function (b) { delete b.dataset.s; delete b.dataset.hint; });
+    if (i === k) {
+      S.score++; dots[i].dataset.s = 'right';
+      $('fb').innerHTML = '<p class="fb ok">صحيح: <span class="ru">' + PN.esc(full(w)) + '</span> = ' + w.ar + '.</p>';
+    } else {
+      S.wrong.push(k);
+      dots[i].dataset.s = 'wrong'; dots[k].dataset.s = 'right'; dots[k].dataset.hint = 'true';
+      $('fb').innerHTML = '<p class="fb no">هذا ' + W[i].ar + ' (<span class="ru">' + PN.esc(full(W[i])) + '</span>). المكان الصحيح يومض بالأخضر.</p>';
+    }
+    $('fb').insertAdjacentHTML('beforeend', '<div class="row" style="margin-top:10px"><button class="btn btn-act" type="button" id="nx">' + (S.q + 1 < W.length ? 'التالي' : 'النتيجة') + '</button></div>');
+    $('nx').onclick = function () { S.q++; ask(); };
+    $('nx').focus();
+  }
+  function result() {
+    var miss = S.wrong.map(function (k) { return '<li><span class="ru">' + PN.word(W[k].pre, W[k].end) + '</span> — ' + W[k].ar + '</li>'; }).join('');
+    side.innerHTML =
+      '<p class="kicker">النتيجة</p><p class="bigscore">' + S.score + '/' + W.length + '</p>' +
+      '<p class="lead">' + (S.score === W.length ? 'كل الأماكن صحيحة. القاعة صارت مألوفة لك.' : S.score >= 7 ? 'جيد جدًا. راجع الكلمات التي أخطأت مكانها.' : 'حاول مرة أخرى بعد جولة في وضع «اكتشف».') + '</p>' +
+      (miss ? '<p class="small mute" style="margin-top:8px">أضيفت إلى بطاقاتك:</p><ul style="margin:4px 0 0;padding-inline-start:18px">' + miss + '</ul>' : '') +
+      '<div class="row" style="margin-top:14px"><button class="btn btn-act" type="button" id="again">أعد الاختبار</button><a class="btn btn-ghost" href="04-dialogue.html">إلى الحوار</a></div>';
+    $('again').onclick = startTest;
+  }
+
+  // ---------- Modes ----------
+  function setMode(m) {
+    S.mode = m; S.cur = -1; S.answered = false; PN.stop(); stage.dataset.mode = m;
+    $('mExplore').setAttribute('aria-pressed', String(m === 'explore'));
+    $('mTest').setAttribute('aria-pressed', String(m === 'test'));
+    $('exTools').classList.toggle('hidden', m !== 'explore');
+    $('lead').textContent = m === 'explore' ? 'اضغط على الأرقام لتسمع اسم كل شيء وتراه مقرّبًا.' : 'تسمع كلمة وتراها، وأنت تضغط على مكانها في الصورة.';
+    if (m === 'explore') { exploreIntro(); paintDots(); seenTxt(); } else startTest();
+  }
+  $('mExplore').onclick = function () { setMode('explore'); };
+  $('mTest').onclick = function () { setMode('test'); };
+  $('labels').onclick = function () { S.labels = !S.labels; this.setAttribute('aria-pressed', String(S.labels)); paintDots(); };
+  $('playAll').onclick = async function () {
+    for (var i = 0; i < W.length; i++) {
+      if (S.mode !== 'explore') break;
+      S.cur = i; S.seen[i] = true; paintDots(); seenTxt();
+      await PN.speak(full(W[i]));
+    }
+    S.cur = -1; paintDots();
+  };
+  setMode('explore');
+})();
+</script>
+</body>
+</html>

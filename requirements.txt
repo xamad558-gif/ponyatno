@@ -1,0 +1,22 @@
+# Сервер
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+pydantic==2.9.*
+pydantic-settings==2.6.*
+
+# База данных
+SQLAlchemy==2.0.*
+alembic==1.14.*
+psycopg[binary]==3.2.*
+
+# Аутентификация
+argon2-cffi==23.1.*
+pyjwt==2.9.*
+
+# Хранилище файлов
+boto3==1.35.*          # S3-совместимый доступ к MinIO
+
+# Тесты
+pytest==8.3.*
+httpx==0.27.*
+playwright==1.48.*

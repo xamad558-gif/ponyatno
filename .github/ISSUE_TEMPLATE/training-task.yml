@@ -1,0 +1,77 @@
+name: Training track task
+description: Work owned end to end by @abouelkomsan10 in the training subsystem.
+title: "[T-___] "
+labels:
+  - "track:training"
+assignees:
+  - abouelkomsan10
+body:
+  - type: markdown
+    attributes:
+      value: "Use a `training/<issue-id>-<topic>` branch and preserve the frozen lesson contract consumed from the content track."
+  - type: input
+    id: traceability
+    attributes:
+      label: Traceability requirement and current status
+      description: Identify the matching row in docs/REQUIREMENTS_TRACEABILITY.md and its current evidence status.
+    validations:
+      required: true
+  - type: input
+    id: outcome
+    attributes:
+      label: Learner or teacher outcome
+      description: State the observable training outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and acceptance evidence
+      description: Include UI/API/data work, state transitions, authorization, and tests.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and contracts
+      description: Link prerequisites and identify frozen lesson, database, migration, or shared-service impact.
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: Learning-state behavior
+      description: Record time/timezone, retries, idempotency, concurrency, and adaptive-review impact where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Audio, privacy, and authorization impact
+      description: Record consent, retention/deletion, permission failures, roles, and ownership checks where relevant.
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification commands and results
+      description: Record invariant, negative-authorization, failure-path, UX/accessibility, migration, and rollback evidence as applicable; mark each RAN/PASSED, RAN/FAILED, or NOT RUN.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Shared-boundary check
+      options:
+        - label: If this work changes authentication, shared infrastructure, a cross-track database contract, or a public API contract, I will reclassify it as `shared/`, add an ADR for contract changes, and request both specialist reviews before the joint review review.
+          required: true
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Completion gates
+      options:
+        - label: State transitions and failure paths have deterministic tests.
+          required: true
+        - label: Multilingual, Arabic RTL, accessibility, security, and privacy impacts are recorded.
+          required: true
+        - label: The training reviewer and joint review review route is requested.
+          required: true
+

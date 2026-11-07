@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Параллель — درس «في الجامعة»</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&amp;family=Noto+Sans+Arabic:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap">
+<style>body{margin:0}</style>
+<style>
+/* Понятно · Direction 5 «Параллель» — the bilingual parallel edition.
+   Arabic reads from the right, Russian from the left, and they meet at a spine in the middle.
+   Every pair sits on one row, so the eye crosses the spine instead of hunting for a translation.
+   Petrol shell, white Arabic page, pale petrol Russian page, pomegranate for endings. */
+.app{
+  --shell:#0D3B43; --shell2:#155059; --on-shell:#EAF3F3; --on-shell2:#A9C6C9;
+  --bg:#F6F8F8; --page:#FFFFFF; --ru-page:#EAF2F3; --ru-line:#C5DADD;
+  --ink:#12201F; --ink2:#354847; --ink3:#526565; --line:#DFE7E7;
+  --petrol:#0D5E6B; --petrol-wash:#DDEEF0;
+  --pom:#B0243C; --pom-deep:#8D1B2F; --pom-wash:#F9E3E7;
+  --ok:#1D7A4B; --ok-wash:#DFF2E7;
+  --ar:'Noto Sans Arabic',system-ui,sans-serif;
+  --ar-head:'Noto Kufi Arabic','Noto Sans Arabic',sans-serif;
+  --ru:'Source Serif 4',Georgia,serif;
+  --ui:'Source Sans 3',system-ui,sans-serif;
+  background:var(--bg); color:var(--ink); font-family:var(--ar);
+  font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+.app[dir="ltr"]{ font-family:var(--ui); line-height:1.5; }
+.app *{ box-sizing:border-box; }
+.app p{ margin:0; }
+.app h1,.app h2,.app h3{ margin:0; line-height:1.35; letter-spacing:0; font-weight:700; }
+.app[dir="rtl"] h1,.app[dir="rtl"] h2,.app[dir="rtl"] h3{ font-family:var(--ar-head); }
+.app[dir="ltr"] h1,.app[dir="ltr"] h2{ font-family:var(--ru); font-weight:600; }
+.app h3{ font-size:15px; color:var(--ink2); }
+:where(.app) a{ color:var(--petrol); text-underline-offset:3px; }
+.app ::selection{ background:var(--pom-wash); color:var(--ink); }
+.app :focus-visible{ outline:2px solid var(--petrol); outline-offset:2px; }
+.sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+.ru{ font-family:var(--ru); direction:ltr; unicode-bidi:isolate; }
+.ru-ui{ font-family:var(--ui); direction:ltr; unicode-bidi:isolate; }
+.num{ font-family:var(--ui); direction:ltr; unicode-bidi:isolate; font-variant-numeric:tabular-nums; }
+.end{ color:var(--pom); font-weight:600; text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+.zero{ color:var(--pom); font-family:var(--ui); font-size:.55em; vertical-align:super; margin-inline-start:1px; }
+.meta{ color:var(--ink3); font-size:14px; }
+
+/* Shell: bilingual masthead meeting at the spine */
+.mast{ display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:16px; min-height:64px; padding:0 24px; background:var(--shell); color:var(--on-shell); }
+.mast nav{ display:flex; gap:2px; overflow-x:auto; min-width:0; }
+.mast nav a{ display:flex; align-items:center; min-height:64px; padding:0 12px; color:var(--on-shell2); text-decoration:none; font-size:15px; white-space:nowrap; border-bottom:3px solid transparent; }
+.mast nav a:hover{ color:#fff; }
+.mast nav a[aria-current="page"]{ color:#fff; border-bottom-color:#F08A9B; }
+.duo{ display:flex; align-items:center; gap:12px; white-space:nowrap; }
+.duo .a{ font-family:var(--ar-head); font-weight:700; font-size:20px; }
+.duo .r{ font-family:var(--ru); font-size:21px; font-weight:600; direction:ltr; }
+.duo .sp{ width:2px; height:28px; background:#F08A9B; }
+.mast .end-side{ display:flex; justify-content:flex-end; align-items:center; gap:10px; }
+.who{ width:36px; height:36px; border-radius:50%; background:var(--shell2); color:#fff; display:grid; place-items:center; font-size:14px; }
+
+.wrap{ width:100%; max-width:1240px; margin-inline:auto; padding:28px 24px 64px; display:flex; flex-direction:column; gap:24px; }
+
+/* Signature: the parallel spread */
+.spread{ display:grid; grid-template-columns:minmax(0,1fr) 2px minmax(0,1fr); background:var(--page); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.spread > .ar-side{ padding:24px 28px; background:var(--page); min-width:0; }
+.spread > .spine{ background:var(--petrol); opacity:.85; }
+.spread > .ru-side{ padding:24px 28px; background:var(--ru-page); direction:ltr; text-align:left; min-width:0; }
+.prow{ display:grid; grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr); align-items:center; }
+.prow > .a{ padding:12px 22px 12px 18px; text-align:right; min-width:0; }
+.prow > .s{ align-self:stretch; position:relative; }
+.prow > .s::before{ content:""; position:absolute; top:0; bottom:0; left:50%; width:2px; margin-left:-1px; background:var(--petrol); opacity:.85; }
+.prow > .s i{ position:absolute; top:50%; left:50%; width:10px; height:10px; margin:-5px 0 0 -5px; border-radius:50%; background:var(--page); border:2px solid var(--petrol); }
+.prow > .r{ padding:12px 18px 12px 22px; direction:ltr; text-align:left; background:var(--ru-page); align-self:stretch; display:flex; align-items:center; gap:10px; min-width:0; }
+.prow + .prow > .a,.prow + .prow > .r{ border-top:1px solid var(--line); }
+.prow + .prow > .r{ border-top-color:var(--ru-line); }
+.prow:hover > .a{ background:#F3F8F8; }
+.prow:hover > .r{ background:#DDECEE; }
+.plist{ background:var(--page); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.phead{ display:grid; grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr); font-size:13px; color:var(--ink3); }
+.phead > *{ padding:10px 22px 8px; }
+.phead > :last-child{ direction:ltr; text-align:left; background:var(--ru-page); font-family:var(--ui); }
+
+.panel{ background:var(--page); border:1px solid var(--line); border-radius:14px; padding:22px 24px; min-width:0; }
+.panel.ru-p{ background:var(--ru-page); border-color:var(--ru-line); }
+.cols{ display:flex; flex-wrap:wrap; gap:22px; align-items:flex-start; }
+
+/* Controls */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:46px; padding:0 22px; border:1px solid transparent; border-radius:8px; font:inherit; font-size:15px; font-weight:600; cursor:pointer; text-decoration:none; white-space:nowrap; }
+.btn-act{ background:var(--pom); color:#fff; }
+.btn-act:hover{ background:var(--pom-deep); color:#fff; }
+.btn-pri{ background:var(--shell); color:#fff; }
+.btn-pri:hover{ background:var(--shell2); color:#fff; }
+.btn-ghost{ background:var(--page); border-color:#C3D0D0; color:var(--ink); font-weight:400; }
+.btn-ghost:hover{ background:var(--petrol-wash); }
+.icon{ width:44px; height:44px; border-radius:50%; border:1px solid #C3D0D0; background:var(--page); color:var(--petrol); display:grid; place-items:center; cursor:pointer; padding:0; flex:0 0 auto; }
+.icon:hover{ background:var(--petrol-wash); }
+.chip{ display:inline-flex; align-items:center; gap:6px; height:26px; padding:0 9px; border-radius:6px; background:#E9EEEE; color:var(--ink2); font-size:13px; white-space:nowrap; }
+.chip-ru{ font-family:var(--ui); direction:ltr; background:var(--petrol-wash); color:var(--petrol); }
+.chip-ok{ background:var(--ok-wash); color:var(--ok); }
+.chip-work{ background:var(--pom-wash); color:var(--pom); }
+.bar{ height:6px; border-radius:3px; background:#E1E9E9; overflow:hidden; }
+.bar>span{ display:block; height:100%; background:var(--petrol); }
+.bar.ok>span{ background:var(--ok); }
+.bar.work>span{ background:var(--pom); }
+.seg{ min-height:42px; padding:0 15px; border:1px solid #C3D0D0; border-radius:8px; background:var(--page); color:var(--ink2); font:inherit; font-size:14px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; white-space:nowrap; }
+.seg[aria-pressed="true"],.seg[aria-selected="true"]{ background:var(--shell); border-color:var(--shell); color:#fff; }
+.seg[disabled]{ opacity:.45; cursor:not-allowed; }
+.field{ display:flex; align-items:center; gap:8px; height:46px; padding:0 14px; border:1px solid #C3D0D0; border-radius:8px; background:var(--page); color:var(--ink3); }
+.field input,.field select{ border:0; background:transparent; font:inherit; font-size:15px; color:var(--ink); height:100%; width:100%; min-width:0; flex:1 1 auto; outline:none; }
+.field{ min-width:0; }
+
+.steps{ display:flex; list-style:none; margin:0; padding:0; border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--page); flex-wrap:wrap; }
+.steps li{ flex:1 1 100px; padding:9px 10px; font-size:14px; color:var(--ink3); text-align:center; border-inline-start:1px solid var(--line); }
+.steps li:first-child{ border-inline-start:0; }
+.steps li[data-s="done"]{ color:var(--ok); background:#F2FAF5; }
+.steps li[data-s="now"]{ color:#fff; background:var(--shell); font-weight:600; }
+
+.opt{ display:flex; align-items:center; gap:12px; width:100%; min-height:54px; padding:10px 18px; border:1px solid #C3D0D0; border-radius:10px; background:var(--page); font:inherit; color:var(--ink); cursor:pointer; text-align:start; }
+.opt:hover{ border-color:var(--petrol); }
+.opt[data-s="right"]{ border-color:var(--ok); background:var(--ok-wash); }
+.opt[data-s="wrong"]{ border-color:var(--pom); background:var(--pom-wash); }
+.opt .mk{ margin-inline-start:auto; font-size:14px; font-family:var(--ar); }
+.opt[data-s="right"] .mk{ color:var(--ok); }
+.opt[data-s="wrong"] .mk{ color:var(--pom); }
+.opt[disabled]{ cursor:default; }
+
+.conj{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 32px; direction:ltr; }
+.conj > div{ display:flex; align-items:baseline; gap:14px; padding:10px 0; border-bottom:1px solid var(--ru-line); }
+.conj .p{ flex:0 0 66px; font-family:var(--ui); font-size:14px; color:var(--ink3); }
+.conj .f{ font-family:var(--ru); font-size:26px; }
+.tbl{ width:100%; border-collapse:collapse; font-size:15px; }
+.tbl th{ text-align:start; font-weight:600; font-size:13px; color:var(--ink3); padding:10px 12px; border-bottom:1px solid var(--line); }
+.tbl td{ padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:middle; text-align:start; }
+.scroll{ overflow-x:auto; }
+
+/* v2 — working prototype pieces */
+.tg{ display:inline-flex; align-items:center; gap:6px; min-height:40px; padding:0 14px; border:1px solid #C3D0D0; border-radius:20px; background:var(--page); font:inherit; font-size:13px; color:var(--ink2); cursor:pointer; white-space:nowrap; }
+.tg:hover{ border-color:var(--petrol); }
+.tg[aria-pressed="true"]{ background:var(--ok-wash); border-color:var(--ok); color:var(--ok); }
+.icon[data-on="true"]{ background:var(--shell); border-color:var(--shell); color:#fff; }
+.prow[data-cur="true"] > .a{ background:#F0F7F7; }
+.prow[data-cur="true"] > .r{ background:#D3E7EA; }
+.fb{ padding:12px 16px; border-radius:10px; font-size:15px; }
+.fb.ok{ background:var(--ok-wash); color:#145233; }
+.fb.no{ background:var(--pom-wash); color:#7A1426; }
+.veil{ display:inline-block; height:12px; border-radius:6px; background:repeating-linear-gradient(-45deg,#D6E6E8 0 6px,#C2D8DB 6px 12px); vertical-align:middle; }
+.endin{ width:64px; height:46px; margin:0 2px; padding:0; border:0; border-bottom:3px solid var(--pom); border-radius:6px 6px 0 0; background:var(--page); font-family:var(--ru); font-size:26px; text-align:center; color:var(--pom); direction:ltr; }
+.endin:focus-visible{ outline:2px solid var(--petrol); outline-offset:2px; }
+.endin[data-s="right"]{ border-bottom-color:var(--ok); background:var(--ok-wash); color:var(--ok); }
+.endin[data-s="wrong"]{ background:var(--pom-wash); }
+.stp{ display:flex; border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--page); }
+.stp button{ flex:1 1 0; min-width:0; min-height:52px; padding:4px 6px; border:0; border-inline-start:1px solid var(--line); background:transparent; font:inherit; font-size:14px; color:var(--ink3); cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.3; }
+.stp button:first-child{ border-inline-start:0; }
+.stp button .n{ font-family:var(--ui); font-size:11px; opacity:.85; }
+.stp button:hover{ background:var(--petrol-wash); }
+.stp button[data-s="done"]{ color:var(--ok); background:#F2FAF5; }
+.stp button[data-s="now"]{ color:#fff; background:var(--shell); font-weight:600; }
+.stp button[data-s="now"]:hover{ background:var(--shell2); }
+.optgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px; }
+.bigscore{ font-family:var(--ru); font-size:76px; font-weight:600; line-height:1; direction:ltr; unicode-bidi:isolate; }
+.btn[disabled]{ opacity:.45; cursor:not-allowed; }
+
+@media (max-width:760px){
+  .stp{ overflow-x:auto; }
+  .stp button{ flex:0 0 auto; padding:4px 12px; }
+  .mast{ grid-template-columns:1fr; padding:10px 16px; gap:6px; }
+  .mast nav a{ min-height:44px; }
+  .mast .end-side{ display:none; }
+  .wrap{ padding:20px 14px 48px; }
+  .spread{ grid-template-columns:minmax(0,1fr); }
+  .spread > .spine{ height:2px; }
+  .prow,.phead{ grid-template-columns:minmax(0,1fr); }
+  .prow > .s,.phead > :nth-child(2){ display:none; }
+  .conj{ grid-template-columns:minmax(0,1fr); }
+}
+@media (prefers-reduced-motion:reduce){ .app *{ transition:none !important; animation:none !important; } }
+
+</style>
+</head>
+<body>
+<div id="dc-root">
+<div class="app" dir="rtl" lang="ar" style="width: 100%; min-height: 1500px">
+<header class="mast">
+<nav aria-label="التنقّل الرئيسي">
+<a href="01-home.html">الرئيسية</a>
+<a href="#" aria-current="page">الدروس</a>
+<a href="03-vocabulary.html">المفردات</a>
+<a href="04-verb.html">الأفعال</a>
+<a href="05-grammar.html">القواعد</a>
+<a href="07-review-mobile.html">المراجعة</a>
+</nav>
+<div class="duo" aria-label="Понятно — مفهوم"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+<div class="end-side"><span class="who" aria-hidden="true">ح</span></div>
+</header>
+
+<div class="wrap">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<p class="meta"><span class="ru-ui">A1</span> · الوحدة 4 · <span class="ru">В университе́те</span> · نحو 15 دقيقة</p>
+<a href="01-home.html">احفظ واخرج</a>
+</div>
+
+<nav class="stp" aria-label="خطوات الدرس">
+
+<button type="button" data-s="now" aria-current="step"><span class="n">1</span>المفردات</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">2</span>الجمل</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">3</span>الأفعال</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">4</span>القاعدة</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">5</span>الاستماع</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">6</span>التكرار</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">7</span>التمرين</button>
+
+<button type="button" data-s="todo" aria-current="false"><span class="n">8</span>الاختبار</button>
+
+</nav>
+
+
+
+<section class="spread" aria-labelledby="h1">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 1 من 8</p>
+<h1 id="h1" style="font-size: 28px">كلمات الدرس</h1>
+<p>استمع إلى كل كلمة وكرّرها بصوت عالٍ. الحرف الملوّن في آخر الكلمة هو النهاية، ومنها تعرف الجنس.</p>
+<p class="meta">تعرف <span class="num">0</span> من 8 كلمات</p>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru" style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+<p class="meta" style="font-family: var(--ui)">Ле́ксика</p>
+<p class="ru" style="font-size: 32px; font-weight: 600">В университе́те</p>
+<button class="btn btn-ghost" type="button" lang="ar" dir="rtl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>استمع إلى الكل</button>
+</div>
+</section>
+<div class="plist">
+<div class="phead"><span>العربية</span><span></span><span>Ру́сский · род</span></div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">جامعة</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: университет"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">университе́т<span class="zero">∅</span></span>
+<span class="chip chip-ru">м</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">العمادة</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: деканат"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">декана́т<span class="zero">∅</span></span>
+<span class="chip chip-ru">м</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">البطاقة الجامعية</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: студенческий билет"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">студе́нческий биле́т<span class="zero">∅</span></span>
+<span class="chip chip-ru">м</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">محاضرة</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: лекция"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">ле́кци<span class="end">я</span></span>
+<span class="chip chip-ru">ж</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">قاعة دراسية</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: аудитория"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">аудито́ри<span class="end">я</span></span>
+<span class="chip chip-ru">ж</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">مكتبة</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: библиотека"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">библиоте́к<span class="end">а</span></span>
+<span class="chip chip-ru">ж</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">إفادة (وثيقة رسمية)</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: справка"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">спра́вк<span class="end">а</span></span>
+<span class="chip chip-ru">ж</span>
+</div>
+</div>
+
+<div class="prow" data-cur="false">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">سكن جامعي</span><button class="tg" type="button" aria-pressed="false">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="false" aria-label="استمع: общежитие"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+<span class="ru" style="font-size: 24px">общежи́ти<span class="end">е</span></span>
+<span class="chip chip-ru">ср</span>
+</div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 18px">
+<button class="btn btn-ghost" type="button" disabled>السابق</button>
+<button class="btn btn-act" type="button">التالي: الجمل</button>
+</div>
+
+</div>
+</div>
+</div>
+<script type="text/plain" id="dc-tpl">
+
+<div class="app" dir="rtl" lang="ar" style="width: 100%; min-height: 1500px">
+<header class="mast">
+<nav aria-label="التنقّل الرئيسي">
+<a href="Par-Home.dc.html">الرئيسية</a>
+<a href="#" aria-current="page">الدروس</a>
+<a href="Par-Vocab.dc.html">المفردات</a>
+<a href="Par-Verb.dc.html">الأفعال</a>
+<a href="Par-Grammar.dc.html">القواعد</a>
+<a href="Par-Review.dc.html">المراجعة</a>
+</nav>
+<div class="duo" aria-label="Понятно — مفهوم"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+<div class="end-side"><span class="who" aria-hidden="true">ح</span></div>
+</header>
+
+<div class="wrap">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<p class="meta"><span class="ru-ui">A1</span> · الوحدة 4 · <span class="ru">В университе́те</span> · نحو 15 دقيقة</p>
+<a href="Par-Home.dc.html">احفظ واخرج</a>
+</div>
+
+<nav class="stp" aria-label="خطوات الدرس">
+<sc-for list="{{steps}}" as="t" hint-placeholder-count="8">
+<button type="button" data-s="{{t.state}}" aria-current="{{t.cur}}" onClick="{{t.go}}"><span class="n">{{t.n}}</span>{{t.ar}}</button>
+</sc-for>
+</nav>
+
+<!-- 1 · المفردات -->
+<sc-if value="{{is1}}" hint-placeholder-val="{{ true }}">
+<section class="spread" aria-labelledby="h1">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 1 من 8</p>
+<h1 id="h1" style="font-size: 28px">كلمات الدرس</h1>
+<p>استمع إلى كل كلمة وكرّرها بصوت عالٍ. الحرف الملوّن في آخر الكلمة هو النهاية، ومنها تعرف الجنس.</p>
+<p class="meta">تعرف <span class="num">{{knownCount}}</span> من 8 كلمات</p>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru" style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+<p class="meta" style="font-family: var(--ui)">Ле́ксика</p>
+<p class="ru" style="font-size: 32px; font-weight: 600">В университе́те</p>
+<button class="btn btn-ghost" type="button" lang="ar" dir="rtl" onClick="{{playAllWords}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg>{{playAllLabel}}</button>
+</div>
+</section>
+<div class="plist">
+<div class="phead"><span>العربية</span><span></span><span>Ру́сский · род</span></div>
+<sc-for list="{{words}}" as="w" hint-placeholder-count="8">
+<div class="prow" data-cur="{{w.playing}}">
+<div class="a" style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="font-size: 18px">{{w.ar}}</span><button class="tg" type="button" aria-pressed="{{w.knownP}}" onClick="{{w.toggle}}">أعرفها</button></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="{{w.playing}}" aria-label="استمع: {{w.plain}}" onClick="{{w.play}}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg></button>
+<span class="ru" style="font-size: 24px">{{w.pre}}<sc-if value="{{w.hasEnd}}" hint-placeholder-val="{{ true }}"><span class="end">{{w.end}}</span></sc-if><sc-if value="{{w.zero}}" hint-placeholder-val="{{ false }}"><span class="zero">∅</span></sc-if></span>
+<span class="chip chip-ru">{{w.g}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<!-- 2 · الجمل -->
+<sc-if value="{{is2}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h2">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 2 من 8</p>
+<h1 id="h2" style="font-size: 28px">الكلمات في جمل</h1>
+<p>اقرأ الجملة الروسية واستمع إليها، وحاول أن تفهمها قبل أن تكشف الترجمة.</p>
+<button class="tg" type="button" onClick="{{revealAll}}" style="align-self: flex-start">أظهر كل الترجمات</button>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru"><p class="meta" style="font-family: var(--ui)">Предложе́ния</p><p class="ru" style="font-size: 28px; font-weight: 600">Где? Где ты у́чишься?</p></div>
+</section>
+<div class="plist">
+<div class="phead"><span>الترجمة</span><span></span><span>Предложе́ние</span></div>
+<sc-for list="{{sents}}" as="x" hint-placeholder-count="5">
+<div class="prow" data-cur="{{x.playing}}">
+<div class="a"><sc-if value="{{x.shown}}" hint-placeholder-val="{{ true }}"><span style="font-size: 17px">{{x.ar}}</span></sc-if><sc-if value="{{x.hidden}}" hint-placeholder-val="{{ false }}"><button class="tg" type="button" onClick="{{x.reveal}}">أظهر الترجمة</button></sc-if></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="{{x.playing}}" aria-label="استمع إلى الجملة" onClick="{{x.play}}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg></button>
+<span class="ru" style="font-size: 21px">{{x.a}}<span class="end">{{x.e}}</span>{{x.b}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<!-- 3 · الأفعال -->
+<sc-if value="{{is3}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h3">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 3 من 8</p>
+<h1 id="h3" style="font-size: 28px">فعلان للجامعة</h1>
+<p>الروسية تغيّر <b>آخر</b> الفعل مع الشخص، والعربية تغيّر <b>أوله</b>: أدرس، تدرس، يدرس.</p>
+<p class="meta">في <span class="ru-ui">учи́ться</span> ينتقل النبر: على النهاية في <span class="ru-ui">я</span> فقط.</p>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px">
+<sc-for list="{{verbs}}" as="vb" hint-placeholder-count="2">
+<div>
+<div style="display: flex; align-items: center; gap: 10px"><button class="icon" type="button" data-on="{{vb.playing}}" aria-label="استمع إلى التصريف" onClick="{{vb.play}}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg></button><p class="ru" style="font-size: 26px; font-weight: 600">{{vb.inf}}</p></div>
+<p class="meta" lang="ar" dir="rtl" style="text-align: left; font-family: var(--ar)">{{vb.ar}}</p>
+<sc-for list="{{vb.rows}}" as="r" hint-placeholder-count="6">
+<p style="display: flex; gap: 12px; align-items: baseline; border-bottom: 1px solid var(--ru-line); padding: 6px 0"><span class="meta" style="width: 60px; font-family: var(--ui)">{{r.p}}</span><span class="ru" style="font-size: 22px">{{r.stem}}<span class="end">{{r.end}}</span></span></p>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+<sc-for list="{{q3}}" as="q" hint-placeholder-count="2">
+<div class="panel" style="display: flex; flex-direction: column; gap: 12px">
+<p class="meta">{{q.ar}}</p>
+<p class="ru" dir="ltr" style="font-size: 24px; text-align: left">{{q.ru}}</p>
+<div class="optgrid"><sc-for list="{{q.opts}}" as="o" hint-placeholder-count="3"><button class="opt" type="button" data-s="{{o.s}}" disabled="{{o.dis}}" onClick="{{o.pick}}"><span class="{{o.cls}}" style="font-size: 19px">{{o.t}}</span><span class="mk">{{o.mk}}</span></button></sc-for></div>
+<sc-if value="{{q.answered}}" hint-placeholder-val="{{ false }}"><p class="{{q.fbCls}}">{{q.fb}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<!-- 4 · القاعدة -->
+<sc-if value="{{is4}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h4">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 4 من 8</p>
+<h1 id="h4" style="font-size: 28px">أين؟ — حالة المكان</h1>
+<p style="font-size: 17px">بعد «في» يُجرّ الاسم في العربية فتتغيّر حركة آخره. في الروسية يحدث الشيء نفسه بعد <span class="ru-ui">в</span> أو <span class="ru-ui">на</span>، لكن بحرف كامل.</p>
+<p class="meta"><span class="ru-ui">в</span> داخل مكان · <span class="ru-ui">на</span> حدث أو مكان مفتوح</p>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru" style="display: flex; flex-direction: column; gap: 6px">
+<p class="ru" style="font-size: 28px; font-weight: 600">Где? — предло́жный паде́ж</p>
+<p class="ru" style="font-size: 30px">университе́т <span class="meta">→</span> в университе́т<span class="end">е</span></p>
+</div>
+</section>
+<div class="plist">
+<div class="phead"><span>العربية</span><span></span><span>Что? → Где?</span></div>
+<sc-for list="{{rule}}" as="r" hint-placeholder-count="5">
+<div class="prow">
+<div class="a" style="font-size: 18px">{{r.ar}}</div>
+<div class="s"><i></i></div>
+<div class="r"><span class="ru" style="font-size: 20px; flex: 1 1 auto">{{r.from}} <span class="meta">→</span> {{r.prep}} {{r.stem}}<span class="end">{{r.end}}</span></span><span class="chip chip-ru">{{r.rule}}</span></div>
+</div>
+</sc-for>
+</div>
+<sc-for list="{{q4}}" as="q" hint-placeholder-count="1">
+<div class="panel" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-size: 19px">تمرين: {{q.ar}}</h2>
+<p class="ru" dir="ltr" style="font-size: 28px; text-align: left">{{q.ru}}</p>
+<div class="optgrid"><sc-for list="{{q.opts}}" as="o" hint-placeholder-count="3"><button class="opt" type="button" data-s="{{o.s}}" disabled="{{o.dis}}" onClick="{{o.pick}}"><span class="{{o.cls}}" style="font-size: 20px">{{o.t}}</span><span class="mk">{{o.mk}}</span></button></sc-for></div>
+<sc-if value="{{q.answered}}" hint-placeholder-val="{{ false }}"><p class="{{q.fbCls}}">{{q.fb}}</p></sc-if>
+<sc-if value="{{q4wrong}}" hint-placeholder-val="{{ false }}"><button class="btn btn-ghost" type="button" onClick="{{q4reset}}" style="align-self: flex-start">حاول مرة أخرى</button></sc-if>
+</div>
+</sc-for>
+</sc-if>
+
+<!-- 5 · الاستماع -->
+<sc-if value="{{is5}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h5">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 5 من 8</p>
+<h1 id="h5" style="font-size: 28px">الاستماع: في العمادة</h1>
+<p>النص مخفي في البداية. استمع إلى الحوار كاملًا، ثم أجب عن الأسئلة. اكشف النص إن احتجت.</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button class="btn btn-pri" type="button" onClick="{{playDialog}}">{{dialogLabel}}</button>
+<button class="tg" type="button" aria-pressed="{{textShown}}" onClick="{{toggleText}}">{{textLabel}}</button>
+</div>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru"><p class="meta" style="font-family: var(--ui)">Диало́г · 7 реплик</p><p class="ru" style="font-size: 30px; font-weight: 600">В декана́те</p></div>
+</section>
+<div class="plist">
+<div class="phead"><span>الترجمة</span><span></span><span>Диало́г</span></div>
+<sc-for list="{{dlg}}" as="l" hint-placeholder-count="7">
+<div class="prow" data-cur="{{l.cur}}">
+<div class="a"><span class="meta">{{l.whoAr}}: </span><sc-if value="{{l.show}}" hint-placeholder-val="{{ true }}">{{l.ar}}</sc-if><sc-if value="{{l.hide}}" hint-placeholder-val="{{ false }}"><span class="veil" style="width: 60%"></span></sc-if></div>
+<div class="s"><i></i></div>
+<div class="r">
+<button class="icon" type="button" data-on="{{l.cur}}" aria-label="استمع إلى هذا السطر" onClick="{{l.play}}" style="width: 40px; height: 40px"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></button>
+<span class="meta" style="font-family: var(--ui); flex: 0 0 auto">{{l.who}}:</span>
+<sc-if value="{{l.show}}" hint-placeholder-val="{{ true }}"><span class="ru" style="font-size: 19px">{{l.ru}}</span></sc-if>
+<sc-if value="{{l.hide}}" hint-placeholder-val="{{ false }}"><span class="veil" style="width: 70%"></span></sc-if>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<sc-for list="{{q5}}" as="q" hint-placeholder-count="3">
+<div class="panel" style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 17px; font-weight: 600">{{q.ar}}</p>
+<div class="optgrid"><sc-for list="{{q.opts}}" as="o" hint-placeholder-count="3"><button class="opt" type="button" data-s="{{o.s}}" disabled="{{o.dis}}" onClick="{{o.pick}}"><span class="{{o.cls}}">{{o.t}}</span><span class="mk">{{o.mk}}</span></button></sc-for></div>
+<sc-if value="{{q.answered}}" hint-placeholder-val="{{ false }}"><p class="{{q.fbCls}}">{{q.fb}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<!-- 6 · التكرار -->
+<sc-if value="{{is6}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h6">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 6 من 8</p>
+<h1 id="h6" style="font-size: 28px">التكرار بصوت عالٍ</h1>
+<p>استمع إلى الجملة، ثم قلها بصوتك مع الإيقاع نفسه. اضغط «قلتها» بعد كل جملة.</p>
+<p class="meta">قلت <span class="num">{{repCount}}</span> من 3</p>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru"><p class="meta" style="font-family: var(--ui)">Повторе́ние</p><p class="ru" style="font-size: 30px; font-weight: 600">Слу́шайте и повторя́йте</p></div>
+</section>
+<div class="plist">
+<sc-for list="{{rep}}" as="x" hint-placeholder-count="3">
+<div class="prow" data-cur="{{x.playing}}">
+<div class="a" style="display: flex; flex-direction: column; gap: 6px; align-items: flex-start"><span style="font-size: 17px">{{x.ar}}</span><span class="meta">{{x.tip}}</span><button class="tg" type="button" aria-pressed="{{x.saidP}}" onClick="{{x.said}}">قلتها</button></div>
+<div class="s"><i></i></div>
+<div class="r" style="padding-top: 18px; padding-bottom: 18px">
+<button class="icon" type="button" data-on="{{x.playing}}" aria-label="استمع" onClick="{{x.play}}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg></button>
+<button class="tg" type="button" lang="ar" dir="rtl" onClick="{{x.slow}}">أبطأ</button>
+<span class="ru" style="font-size: 25px">{{x.ru}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<!-- 7 · التمرين -->
+<sc-if value="{{is7}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h7">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 7 من 8</p>
+<h1 id="h7" style="font-size: 28px">اكتب النهاية</h1>
+<p>اكتب النهاية الناقصة في كل جملة بلوحة المفاتيح الروسية، ثم اضغط «تحقّق».</p>
+<p class="meta">تلميح: معظمها ‎-е أو ‎-и.</p>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru"><p class="meta" style="font-family: var(--ui)">Упражне́ние</p><p class="ru" style="font-size: 30px; font-weight: 600">Где? Вста́вьте оконча́ние</p></div>
+</section>
+<div class="plist">
+<div class="phead"><span>المعنى</span><span></span><span>Предложе́ние</span></div>
+<sc-for list="{{e7}}" as="x" hint-placeholder-count="5">
+<div class="prow">
+<div class="a" style="font-size: 17px">{{x.ar}}</div>
+<div class="s"><i></i></div>
+<div class="r" style="flex-wrap: wrap">
+<span class="ru" style="font-size: 24px">{{x.a}}<input class="endin" type="text" data-s="{{x.s}}" aria-label="{{x.label}}" value="{{x.val}}" onChange="{{x.change}}" maxLength="3" autoComplete="off" spellCheck="false" lang="ru">{{x.b}}</span>
+<sc-if value="{{x.showFix}}" hint-placeholder-val="{{ false }}"><span class="chip chip-work" lang="ar" dir="rtl">{{x.fix}}</span></sc-if>
+<sc-if value="{{x.showOk}}" hint-placeholder-val="{{ false }}"><span class="chip chip-ok" lang="ar" dir="rtl">صحيح</span></sc-if>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+<button class="btn btn-act" type="button" onClick="{{check7}}">تحقّق</button>
+<button class="btn btn-ghost" type="button" onClick="{{clear7}}">امسح وأعد</button>
+<sc-if value="{{chk7}}" hint-placeholder-val="{{ false }}"><p class="{{e7Cls}}" style="flex: 1 1 260px">{{e7Msg}}</p></sc-if>
+</div>
+</sc-if>
+
+<!-- 8 · الاختبار -->
+<sc-if value="{{is8}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h8">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 8px">
+<p class="meta">الخطوة 8 من 8 · السؤال <span class="num">{{qn}}</span> من 6</p>
+<h1 id="h8" style="font-size: 28px">الاختبار</h1>
+<div class="bar"><span style="width: {{qPct}}%"></span></div>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru"><p class="meta" style="font-family: var(--ui)">Тест · 6 вопро́сов</p><p class="ru" style="font-size: 30px; font-weight: 600">В университе́те</p></div>
+</section>
+<div class="panel" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px; margin-inline: auto; width: 100%">
+<p style="font-size: 19px; font-weight: 600">{{q8.ar}}</p>
+<sc-if value="{{q8.hasRu}}" hint-placeholder-val="{{ true }}"><p class="ru" dir="ltr" style="font-size: 32px; text-align: center">{{q8.ru}}</p></sc-if>
+<sc-if value="{{q8.hasAudio}}" hint-placeholder-val="{{ false }}"><button class="btn btn-pri" type="button" onClick="{{q8play}}" style="align-self: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg>استمع إلى الجملة</button></sc-if>
+<div class="optgrid"><sc-for list="{{q8.opts}}" as="o" hint-placeholder-count="3"><button class="opt" type="button" data-s="{{o.s}}" disabled="{{o.dis}}" onClick="{{o.pick}}"><span class="{{o.cls}}" style="font-size: 20px">{{o.t}}</span><span class="mk">{{o.mk}}</span></button></sc-for></div>
+<sc-if value="{{q8.answered}}" hint-placeholder-val="{{ false }}"><p class="{{q8.fbCls}}">{{q8.fb}}</p></sc-if>
+<div style="display: flex; justify-content: space-between; gap: 10px">
+<button class="btn btn-ghost" type="button" disabled="{{q8first}}" onClick="{{q8prev}}">السؤال السابق</button>
+<button class="btn btn-act" type="button" disabled="{{q8locked}}" onClick="{{q8next}}">{{q8nextLabel}}</button>
+</div>
+</div>
+</sc-if>
+
+<!-- 9 · النتيجة -->
+<sc-if value="{{is9}}" hint-placeholder-val="{{ false }}">
+<section class="spread" aria-labelledby="h9">
+<div class="ar-side" style="display: flex; flex-direction: column; gap: 10px">
+<p class="meta">انتهى الدرس</p>
+<h1 id="h9" style="font-size: 30px">{{verdict}}</h1>
+<p>{{verdictText}}</p>
+<div style="display: flex; gap: 22px; flex-wrap: wrap; margin-top: 6px">
+<div><p class="num" style="font-size: 26px; font-weight: 600">{{knownCount}}/8</p><p class="meta">كلمات تعرفها</p></div>
+<div><p class="num" style="font-size: 26px; font-weight: 600">{{repCount}}/3</p><p class="meta">جمل قلتها</p></div>
+<div><p class="num" style="font-size: 26px; font-weight: 600">{{e7Right}}/5</p><p class="meta">نهايات صحيحة</p></div>
+</div>
+</div>
+<div class="spine" aria-hidden="true"></div>
+<div class="ru-side" lang="ru" style="display: flex; flex-direction: column; gap: 6px">
+<p class="meta" style="font-family: var(--ui)">Результа́т те́ста</p>
+<p class="bigscore">{{score}}/6</p>
+<p class="ru" style="font-size: 22px">{{scoreRu}}</p>
+</div>
+</section>
+<div class="plist">
+<div class="phead"><span>السؤال</span><span></span><span>Ваш отве́т</span></div>
+<sc-for list="{{results}}" as="r" hint-placeholder-count="6">
+<div class="prow">
+<div class="a">{{r.ar}} <span class="ru" style="color: var(--ink2)">{{r.ru}}</span></div>
+<div class="s"><i></i></div>
+<div class="r" style="flex-wrap: wrap"><span class="{{r.chip}}" lang="ar" dir="rtl">{{r.okLbl}}</span><span class="{{r.cls}}" style="font-size: 18px">{{r.answer}}</span><sc-if value="{{r.showFix}}" hint-placeholder-val="{{ false }}"><span class="meta" lang="ar" dir="rtl" style="font-family: var(--ar)">الصحيح:</span><span class="{{r.cls}}" style="font-size: 18px; color: var(--ok)">{{r.right}}</span></sc-if></div>
+</div>
+</sc-for>
+</div>
+<div class="panel" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
+<div><p style="font-weight: 600">أُضيفت <span class="num">{{cards}}</span> بطاقات إلى المراجعة</p><p class="meta">الكلمات التي لم تعلّمها «أعرفها»، والأسئلة التي أخطأت فيها.</p></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<button class="btn btn-ghost" type="button" onClick="{{restart}}">أعد الدرس</button>
+<a class="btn btn-pri" href="Par-Review.dc.html">راجع البطاقات الآن</a>
+<a class="btn btn-act" href="Par-Home.dc.html">العودة إلى الرئيسية</a>
+</div>
+</div>
+</sc-if>
+
+<!-- تنقّل الخطوات -->
+<sc-if value="{{showFoot}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 18px">
+<button class="btn btn-ghost" type="button" disabled="{{isFirst}}" onClick="{{prev}}">السابق</button>
+<button class="btn btn-act" type="button" onClick="{{next}}">{{nextLabel}}</button>
+</div>
+</sc-if>
+</div>
+</div>
+</script>
+<script type="text/plain" id="dc-code">
+var STEPS = ['المفردات', 'الجمل', 'الأفعال', 'القاعدة', 'الاستماع', 'التكرار', 'التمرين', 'الاختبار'];
+var WORDS = [
+  { id: 'u', pre: 'университе́т', end: '', g: 'м', ar: 'جامعة' },
+  { id: 'd', pre: 'декана́т', end: '', g: 'м', ar: 'العمادة' },
+  { id: 'sb', pre: 'студе́нческий биле́т', end: '', g: 'м', ar: 'البطاقة الجامعية' },
+  { id: 'l', pre: 'ле́кци', end: 'я', g: 'ж', ar: 'محاضرة' },
+  { id: 'a', pre: 'аудито́ри', end: 'я', g: 'ж', ar: 'قاعة دراسية' },
+  { id: 'b', pre: 'библиоте́к', end: 'а', g: 'ж', ar: 'مكتبة' },
+  { id: 's', pre: 'спра́вк', end: 'а', g: 'ж', ar: 'إفادة (وثيقة رسمية)' },
+  { id: 'o', pre: 'общежи́ти', end: 'е', g: 'ср', ar: 'سكن جامعي' }
+];
+var SENTS = [
+  { a: 'Я учу́сь в университе́т', e: 'е', b: '.', ar: 'أدرس في الجامعة.' },
+  { a: 'Где декана́т? — На второ́м этаж', e: 'е́', b: '.', ar: 'أين العمادة؟ — في الطابق الثاني.' },
+  { a: 'Ле́кция в аудито́ри', e: 'и', b: ' сто пять.', ar: 'المحاضرة في القاعة 105.' },
+  { a: 'Я живу́ в общежи́ти', e: 'и', b: '.', ar: 'أسكن في السكن الجامعي.' },
+  { a: 'Мне нужна́ спра́вка.', e: '', b: '', ar: 'أحتاج إفادة.' }
+];
+var VERBS = [
+  { inf: 'учи́ться', ar: 'يدرس', rows: [['я', 'уч', 'у́сь'], ['ты', 'у́ч', 'ишься'], ['он/она́', 'у́ч', 'ится'], ['мы', 'у́ч', 'имся'], ['вы', 'у́ч', 'итесь'], ['они́', 'у́ч', 'атся']] },
+  { inf: 'жить', ar: 'يسكن، يعيش', rows: [['я', 'жив', 'у́'], ['ты', 'жив', 'ёшь'], ['он/она́', 'жив', 'ёт'], ['мы', 'жив', 'ём'], ['вы', 'жив', 'ёте'], ['они́', 'жив', 'у́т']] }
+];
+var Q3 = [
+  { ar: 'أكمل: هل تدرس في الجامعة؟', ru: 'Ты ______ в университе́те?', opts: ['учу́сь', 'у́чишься', 'у́чится'], ok: 1, why: 'مع ты تكون النهاية ‎-ишься، والنبر على الجذر.' },
+  { ar: 'أكمل: نحن نسكن في السكن الجامعي.', ru: 'Мы ______ в общежи́тии.', opts: ['живём', 'живу́т', 'живёшь'], ok: 0, why: 'مع мы تكون النهاية ‎-ём.' }
+];
+var Q4 = { ar: 'أدرس في الجامعة', ru: 'Я учу́сь ______ .', opts: ['в университе́т', 'в университе́те', 'на университе́те'], ok: 1,
+  whys: ['بدون ‎-е يصير المعنى «إلى الجامعة» (⁦куда́?⁩).', 'بعد в للمكان تأخذ الكلمة ‎-е.', 'النهاية صحيحة، لكن الجامعة مكان مغلق، فنقول в لا на.'] };
+var RULE = [
+  { ar: 'في الجامعة', from: 'университе́т', prep: 'в', stem: 'университе́т', end: 'е', rule: '∅ → е' },
+  { ar: 'في المكتبة', from: 'библиоте́ка', prep: 'в', stem: 'библиоте́к', end: 'е', rule: 'а → е' },
+  { ar: 'في القاعة', from: 'аудито́рия', prep: 'в', stem: 'аудито́ри', end: 'и', rule: 'ия → ии' },
+  { ar: 'في السكن الجامعي', from: 'общежи́тие', prep: 'в', stem: 'общежи́ти', end: 'и', rule: 'ие → ии' },
+  { ar: 'في المحاضرة', from: 'ле́кция', prep: 'на', stem: 'ле́кци', end: 'и', rule: 'на: حدث' }
+];
+var DLG = [
+  { who: 'Студе́нт', whoAr: 'الطالب', ru: 'Здра́вствуйте! Я хочу́ взять спра́вку.', ar: 'مرحبًا! أريد أن آخذ إفادة.' },
+  { who: 'Секрета́рь', whoAr: 'السكرتيرة', ru: 'Хорошо́. Ваш студе́нческий биле́т, пожа́луйста.', ar: 'حسنًا. بطاقتك الجامعية من فضلك.' },
+  { who: 'Студе́нт', whoAr: 'الطالب', ru: 'Вот, пожа́луйста.', ar: 'تفضّلي.' },
+  { who: 'Секрета́рь', whoAr: 'السكرتيرة', ru: 'Вы у́читесь на пе́рвом ку́рсе?', ar: 'هل تدرس في السنة الأولى؟' },
+  { who: 'Студе́нт', whoAr: 'الطالب', ru: 'Нет, на второ́м.', ar: 'لا، في السنة الثانية.' },
+  { who: 'Секрета́рь', whoAr: 'السكرتيرة', ru: 'Спра́вка бу́дет гото́ва за́втра.', ar: 'ستكون الإفادة جاهزة غدًا.' },
+  { who: 'Студе́нт', whoAr: 'الطالب', ru: 'Спаси́бо! До свида́ния.', ar: 'شكرًا! إلى اللقاء.' }
+];
+var Q5 = [
+  { ar: 'ماذا يريد الطالب؟', opts: ['بطاقة جامعية', 'إفادة', 'جدول الحصص'], ar_opts: true, ok: 1, why: 'قال: ⁦Я хочу́ взять спра́вку.⁩' },
+  { ar: 'في أي سنة يدرس الطالب؟', opts: ['الأولى', 'الثانية', 'الثالثة'], ar_opts: true, ok: 1, why: 'قال: ⁦Нет, на второ́м.⁩' },
+  { ar: 'متى تكون الإفادة جاهزة؟', opts: ['اليوم', 'غدًا', 'يوم الاثنين'], ar_opts: true, ok: 1, why: 'قالت: ⁦Спра́вка бу́дет гото́ва за́втра.⁩' }
+];
+var REP = [
+  { ru: 'Здра́вствуйте! Я хочу́ взять спра́вку.', ar: 'مرحبًا! أريد أن آخذ إفادة.', tip: 'النبر: здра́вствуйте، хочу́، спра́вку.' },
+  { ru: 'Я учу́сь на второ́м ку́рсе.', ar: 'أدرس في السنة الثانية.', tip: 'учу́сь: النبر على المقطع الأخير.' },
+  { ru: 'Где декана́т?', ar: 'أين العمادة؟', tip: 'نغمة السؤال ترتفع على декана́т.' }
+];
+var E7 = [
+  { a: 'Я учу́сь в университе́т', ans: 'е', b: '.', ar: 'أدرس في الجامعة.' },
+  { a: 'Мы на ле́кци', ans: 'и', b: '.', ar: 'نحن في المحاضرة.' },
+  { a: 'Я живу́ в общежи́ти', ans: 'и', b: '.', ar: 'أسكن في السكن الجامعي.' },
+  { a: 'Кни́га в библиоте́к', ans: 'е', b: '.', ar: 'الكتاب في المكتبة.' },
+  { a: 'Студе́нты в аудито́ри', ans: 'и', b: '.', ar: 'الطلاب في القاعة.' }
+];
+var Q8 = [
+  { ar: 'ما معنى هذه الكلمة؟', ru: 'библиоте́ка', opts: ['مكتبة', 'محاضرة', 'إفادة'], ar_opts: true, ok: 0, why: 'библиоте́ка تعني مكتبة.' },
+  { ar: 'اختر النهاية الصحيحة.', ru: 'Я живу́ в общежи́ти__.', opts: ['-е', '-и', '-я'], ok: 1, why: 'الكلمات المنتهية بـ‎-ие تصير ‎-ии في حالة المكان.' },
+  { ar: 'اختر حرف الجرّ.', ru: 'Студе́нты ___ ле́кции.', opts: ['в', 'на'], ok: 1, why: 'المحاضرة حدث، فنقول на.' },
+  { ar: 'اختر صيغة الفعل.', ru: 'Они́ ______ в университе́те.', opts: ['у́чатся', 'у́чится', 'учу́сь'], ok: 0, why: 'مع они́ تكون النهاية ‎-атся.' },
+  { ar: 'استمع ثم أجب: متى تكون الإفادة جاهزة؟', audio: 'Спра́вка бу́дет гото́ва за́втра.', opts: ['اليوم', 'غدًا', 'يوم الاثنين'], ar_opts: true, ok: 1, why: 'за́втра تعني غدًا.' },
+  { ar: 'ما جنس هذه الكلمة؟', ru: 'аудито́рия', opts: ['مذكّر', 'مؤنّث', 'محايد'], ar_opts: true, ok: 1, why: 'تنتهي بـ‎-я، فهي مؤنّثة.' }
+];
+
+function plain(t) { return String(t).replace(/́/g, ''); }
+function norm(t) {
+  var map = { e: 'е', a: 'а', o: 'о', y: 'у', i: 'и' };
+  return String(t || '').trim().toLowerCase().replace(/^[-‎]+/, '').replace(/[eaoyi]/g, function (c) { return map[c]; }).replace(/ё/g, 'е');
+}
+function speak(text, rate, done) {
+  try {
+    var s = window.speechSynthesis;
+    if (!s) { if (done) setTimeout(done, 600); return; }
+    s.cancel();
+    var u = new SpeechSynthesisUtterance(plain(text));
+    u.lang = 'ru-RU'; u.rate = rate || 0.9;
+    var vs = s.getVoices ? s.getVoices() : [];
+    for (var i = 0; i < vs.length; i++) { if (/^ru/i.test(vs[i].lang)) { u.voice = vs[i]; break; } }
+    var fired = false;
+    var fin = function () { if (!fired) { fired = true; if (done) done(); } };
+    u.onend = fin; u.onerror = fin;
+    s.speak(u);
+  } catch (e) { if (done) setTimeout(done, 600); }
+}
+function hush() { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} }
+function base() {
+  return { step: 1, seen: { 1: true }, play: null, known: {}, rev2: {}, q3: {}, q4: null, showText: false,
+    q5: {}, said: {}, in7: {}, chk7: false, q8: {}, i8: 0 };
+}
+function mkQ(d, picked, onPick) {
+  var answered = picked !== null && picked !== undefined;
+  var right = answered && picked === d.ok;
+  var why = d.whys ? d.whys[answered ? picked : d.ok] : d.why;
+  return {
+    ar: d.ar, ru: d.ru || '', hasRu: !!d.ru, hasAudio: !!d.audio, answered: answered,
+    fb: answered ? (right ? 'صحيح. ' + why : 'الصحيح: ' + (d.ar_opts ? d.opts[d.ok] : '⁦' + d.opts[d.ok] + '⁩') + '. ' + why) : '',
+    fbCls: right ? 'fb ok' : 'fb no',
+    opts: d.opts.map(function (t, i) {
+      var st = 'idle';
+      if (answered && i === d.ok) st = 'right'; else if (answered && i === picked) st = 'wrong';
+      return { t: t, cls: d.ar_opts ? '' : 'ru', s: st, mk: st === 'right' ? 'صحيح' : (st === 'wrong' ? 'خطأ' : ''), dis: answered,
+        pick: function () { onPick(i); } };
+    })
+  };
+}
+
+class Component extends DCLogic {
+  componentWillUnmount() { hush(); }
+  renderVals() {
+    var self = this;
+    var s = Object.assign(base(), this.state || {});
+    function cur() { return Object.assign(base(), self.state || {}); }
+    function put(k, i, v) { var o = Object.assign({}, cur()[k]); o[i] = v; var p = {}; p[k] = o; self.setState(p); }
+    function go(n) {
+      hush();
+      var seen = Object.assign({}, cur().seen); seen[n] = true;
+      self.setState({ step: n, seen: seen, play: null });
+      try { window.scrollTo(0, 0); } catch (e) {}
+    }
+    function play(key, text, rate) {
+      if (cur().play === key) { hush(); self.setState({ play: null }); return; }
+      self.setState({ play: key });
+      speak(text, rate, function () { if (cur().play === key) self.setState({ play: null }); });
+    }
+    function playSeq(prefix, texts, i) {
+      if (i >= texts.length) { self.setState({ play: null }); return; }
+      var key = prefix + i;
+      self.setState({ play: key });
+      speak(texts[i], 0.9, function () { if (cur().play === key) playSeq(prefix, texts, i + 1); });
+    }
+    function seqRunning(prefix) { return typeof s.play === 'string' && s.play.indexOf(prefix) === 0; }
+
+    var knownCount = WORDS.filter(function (w) { return s.known[w.id]; }).length;
+    var repCount = REP.filter(function (x, i) { return s.said[i]; }).length;
+    var e7Right = E7.filter(function (x, i) { return norm(s.in7[i]) === x.ans; }).length;
+
+    var q8d = Q8[s.i8];
+    var q8 = mkQ(q8d, s.q8[s.i8], function (p) { put('q8', cur().i8, p); });
+    var score = Q8.filter(function (d, i) { return s.q8[i] === d.ok; }).length;
+    var wrongs = Q8.filter(function (d, i) { return s.q8[i] !== undefined && s.q8[i] !== d.ok; }).length
+      + (s.chk7 ? 5 - e7Right : 0)
+      + Q3.filter(function (d, i) { return s.q3[i] !== undefined && s.q3[i] !== d.ok; }).length
+      + Q5.filter(function (d, i) { return s.q5[i] !== undefined && s.q5[i] !== d.ok; }).length;
+    var cards = (8 - knownCount) + wrongs;
+
+    return {
+      steps: STEPS.map(function (n, i) {
+        var k = i + 1;
+        return { n: k, ar: n, state: k === s.step ? 'now' : (s.seen[k] ? 'done' : 'todo'), cur: k === s.step ? 'step' : 'false', go: function () { go(k); } };
+      }),
+      is1: s.step === 1, is2: s.step === 2, is3: s.step === 3, is4: s.step === 4, is5: s.step === 5,
+      is6: s.step === 6, is7: s.step === 7, is8: s.step === 8, is9: s.step === 9,
+      showFoot: s.step <= 7, isFirst: s.step === 1,
+      prev: function () { go(Math.max(1, cur().step - 1)); },
+      next: function () { go(cur().step + 1); },
+      nextLabel: s.step <= 7 ? 'التالي: ' + STEPS[s.step] : '',
+
+      knownCount: knownCount,
+      playAllLabel: seqRunning('w') ? 'أوقف' : 'استمع إلى الكل',
+      playAllWords: function () { if (seqRunning('w')) { hush(); self.setState({ play: null }); } else playSeq('w', WORDS.map(function (w) { return w.pre + w.end; }), 0); },
+      words: WORDS.map(function (w, i) {
+        var key = 'w' + i;
+        return { ar: w.ar, pre: w.pre, end: w.end, hasEnd: !!w.end, zero: !w.end, g: w.g, plain: plain(w.pre + w.end),
+          playing: s.play === key ? 'true' : 'false', knownP: s.known[w.id] ? 'true' : 'false',
+          toggle: function () { put('known', w.id, !cur().known[w.id]); },
+          play: function () { play(key, w.pre + w.end); } };
+      }),
+
+      revealAll: function () { var o = {}; SENTS.forEach(function (x, i) { o[i] = true; }); self.setState({ rev2: o }); },
+      sents: SENTS.map(function (x, i) {
+        var key = 's' + i;
+        return { a: x.a, e: x.e, b: x.b, ar: x.ar, shown: !!s.rev2[i], hidden: !s.rev2[i],
+          playing: s.play === key ? 'true' : 'false',
+          reveal: function () { put('rev2', i, true); },
+          play: function () { play(key, x.a + x.e + x.b); } };
+      }),
+
+      verbs: VERBS.map(function (v, vi) {
+        var key = 'v' + vi + '-';
+        var texts = v.rows.map(function (r) { return r[0] + ' ' + r[1] + r[2]; });
+        return { inf: v.inf, ar: v.ar, rows: v.rows.map(function (r) { return { p: r[0], stem: r[1], end: r[2] }; }),
+          playing: seqRunning(key) ? 'true' : 'false',
+          play: function () { if (seqRunning(key)) { hush(); self.setState({ play: null }); } else playSeq(key, texts, 0); } };
+      }),
+      q3: Q3.map(function (d, i) { return mkQ(d, s.q3[i], function (p) { put('q3', i, p); }); }),
+
+      rule: RULE,
+      q4: [mkQ(Q4, s.q4, function (p) { self.setState({ q4: p }); })],
+      q4wrong: s.q4 !== null && s.q4 !== Q4.ok,
+      q4reset: function () { self.setState({ q4: null }); },
+
+      textShown: s.showText ? 'true' : 'false',
+      textLabel: s.showText ? 'أخفِ النص' : 'أظهر النص',
+      toggleText: function () { self.setState({ showText: !cur().showText }); },
+      dialogLabel: seqRunning('d') ? 'أوقف الحوار' : 'شغّل الحوار كاملًا',
+      playDialog: function () { if (seqRunning('d')) { hush(); self.setState({ play: null }); } else playSeq('d', DLG.map(function (l) { return l.ru; }), 0); },
+      dlg: DLG.map(function (l, i) {
+        var key = 'd' + i;
+        return { who: l.who, whoAr: l.whoAr, ru: l.ru, ar: l.ar, show: s.showText, hide: !s.showText,
+          cur: s.play === key ? 'true' : 'false', play: function () { play(key, l.ru); } };
+      }),
+      q5: Q5.map(function (d, i) { return mkQ(d, s.q5[i], function (p) { put('q5', i, p); }); }),
+
+      repCount: repCount,
+      rep: REP.map(function (x, i) {
+        var key = 'r' + i;
+        return { ru: x.ru, ar: x.ar, tip: x.tip, playing: s.play === key ? 'true' : 'false', saidP: s.said[i] ? 'true' : 'false',
+          play: function () { play(key, x.ru); }, slow: function () { play(key, x.ru, 0.6); },
+          said: function () { put('said', i, !cur().said[i]); } };
+      }),
+
+      e7: E7.map(function (x, i) {
+        var val = s.in7[i] || '';
+        var ok = norm(val) === x.ans;
+        return { a: x.a, b: x.b, ar: x.ar, val: val, label: 'النهاية الناقصة في: ' + x.ar,
+          s: s.chk7 ? (ok ? 'right' : 'wrong') : 'idle',
+          showFix: s.chk7 && !ok, showOk: s.chk7 && ok, fix: 'الصحيح: ‎-' + x.ans,
+          change: function (e) { var o = Object.assign({}, cur().in7); o[i] = e.target.value; self.setState({ in7: o, chk7: false }); } };
+      }),
+      chk7: s.chk7,
+      check7: function () { self.setState({ chk7: true }); },
+      clear7: function () { self.setState({ in7: {}, chk7: false }); },
+      e7Right: e7Right,
+      e7Cls: e7Right === 5 ? 'fb ok' : 'fb no',
+      e7Msg: e7Right === 5 ? 'ممتاز: النهايات الخمس صحيحة.' : e7Right + ' من 5 صحيحة. صحّح المربعات الحمراء ثم اضغط «تحقّق» مرة أخرى.',
+
+      qn: s.i8 + 1, qPct: Math.round((s.i8 + (s.q8[s.i8] !== undefined ? 1 : 0)) / Q8.length * 100),
+      q8: q8,
+      q8play: function () { play('t' + cur().i8, q8d.audio); },
+      q8first: s.i8 === 0,
+      q8locked: s.q8[s.i8] === undefined,
+      q8prev: function () { hush(); self.setState({ i8: Math.max(0, cur().i8 - 1), play: null }); },
+      q8next: function () { var c = cur(); if (c.i8 < Q8.length - 1) { hush(); self.setState({ i8: c.i8 + 1, play: null }); } else go(9); },
+      q8nextLabel: s.i8 < Q8.length - 1 ? 'السؤال التالي' : 'أنهِ الاختبار',
+
+      score: score,
+      scoreRu: score === 6 ? 'Отли́чно!' : (score >= 4 ? 'Хорошо́!' : 'Ну́жно повтори́ть'),
+      verdict: score === 6 ? 'أتقنت درس الجامعة' : (score >= 4 ? 'عمل جيد' : 'تحتاج مراجعة قصيرة'),
+      verdictText: score >= 4 ? 'تستطيع الآن أن تقول أين تدرس وأين تسكن، وأن تطلب إفادة من العمادة.' : 'راجع جدول النهايات في خطوة القاعدة، ثم أعد الاختبار.',
+      results: Q8.map(function (d, i) {
+        var p = s.q8[i], ok = p === d.ok;
+        return { ar: d.ar, ru: d.ru || '', okLbl: p === undefined ? 'لم تُجب' : (ok ? 'صحيح' : 'خطأ'),
+          chip: p === undefined ? 'chip' : (ok ? 'chip chip-ok' : 'chip chip-work'),
+          answer: p === undefined ? '—' : d.opts[p], showFix: p !== undefined && !ok, right: d.opts[d.ok],
+          cls: d.ar_opts ? '' : 'ru' };
+      }),
+      cards: cards,
+      restart: function () { hush(); self.setState(base()); try { window.scrollTo(0, 0); } catch (e) {} }
+    };
+  }
+}
+</script>
+<script type="application/json" id="dc-props">{}</script>
+<script type="application/json" id="dc-links">{"Compare.dc.html":"../index.html","Tet-Home.dc.html":"../1-Tetrad/01-home.html","Tet-Lesson.dc.html":"../1-Tetrad/02-lesson.html","Tet-Vocab.dc.html":"../1-Tetrad/03-vocabulary.html","Tet-Verb.dc.html":"../1-Tetrad/04-verb.html","Tet-Grammar.dc.html":"../1-Tetrad/05-grammar.html","Tet-Teacher.dc.html":"../1-Tetrad/06-teacher.html","Tet-Review.dc.html":"../1-Tetrad/07-review-mobile.html","Lin-Home.dc.html":"../2-Linii/01-home.html","Lin-Lesson.dc.html":"../2-Linii/02-lesson.html","Lin-Vocab.dc.html":"../2-Linii/03-vocabulary.html","Lin-Verb.dc.html":"../2-Linii/04-verb.html","Lin-Grammar.dc.html":"../2-Linii/05-grammar.html","Lin-Teacher.dc.html":"../2-Linii/06-teacher.html","Lin-Review.dc.html":"../2-Linii/07-review-mobile.html","Zal-Home.dc.html":"../3-Chitalnyi-zal/01-home.html","Zal-Lesson.dc.html":"../3-Chitalnyi-zal/02-lesson.html","Zal-Vocab.dc.html":"../3-Chitalnyi-zal/03-vocabulary.html","Zal-Verb.dc.html":"../3-Chitalnyi-zal/04-verb.html","Zal-Grammar.dc.html":"../3-Chitalnyi-zal/05-grammar.html","Zal-Teacher.dc.html":"../3-Chitalnyi-zal/06-teacher.html","Zal-Review.dc.html":"../3-Chitalnyi-zal/07-review-mobile.html","Raz-Home.dc.html":"../4-Razbor/01-home.html","Raz-Lesson.dc.html":"../4-Razbor/02-lesson.html","Raz-Vocab.dc.html":"../4-Razbor/03-vocabulary.html","Raz-Verb.dc.html":"../4-Razbor/04-verb.html","Raz-Grammar.dc.html":"../4-Razbor/05-grammar.html","Raz-Teacher.dc.html":"../4-Razbor/06-teacher.html","Raz-Review.dc.html":"../4-Razbor/07-review-mobile.html","Par-Home.dc.html":"01-home.html","Par-Lesson.dc.html":"02-lesson.html","Par-Vocab.dc.html":"03-vocabulary.html","Par-Verb.dc.html":"04-verb.html","Par-Grammar.dc.html":"05-grammar.html","Par-Teacher.dc.html":"06-teacher.html","Par-Review.dc.html":"07-review-mobile.html"}</script>
+<script>
+/* Минимальный исполнитель шаблонов прототипа «Понятно».
+   Страница уже содержит готовую разметку (её видят импорт в Figma и браузер без JS).
+   Этот скрипт оживляет её: {{…}}, sc-for, sc-if, onClick/onChange и setState. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var root = $('dc-root');
+  if (!root || !window.DOMParser) return;
+  var TPL = $('dc-tpl').textContent;
+  var CODE = $('dc-code').textContent;
+  var PROPS = JSON.parse($('dc-props').textContent);
+  var LINKS = JSON.parse($('dc-links').textContent);
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  var BOOL = { disabled: 1, hidden: 1, checked: 1, selected: 1, readonly: 1, required: 1 };
+
+  var xml = TPL
+    .replace(/<(input|br|img|hr|meta|link|source|wbr)\b([^<>]*?)\s*\/?>/gi, function (m, t, a) { return '<' + t + a + '/>'; })
+    .replace(/&nbsp;/g, '&#160;');
+  var doc = new DOMParser().parseFromString('<root>' + xml + '</root>', 'application/xml');
+  if (doc.getElementsByTagName('parsererror').length) { console.warn('Понятно: шаблон не разобран, оставлен статичный вид'); return; }
+  var TREE = doc.documentElement;
+
+  function DCLogic(props) { this.props = props || {}; }
+  var comp, pending = false;
+  DCLogic.prototype.setState = function (p) {
+    if (typeof p === 'function') p = p(this.state, this.props);
+    this.state = Object.assign({}, this.state || {}, p);
+    schedule();
+  };
+  DCLogic.prototype.forceUpdate = function () { schedule(); };
+  function schedule() { if (pending) return; pending = true; Promise.resolve().then(function () { pending = false; paint(); }); }
+
+  function lookup(expr, scopes) {
+    var e = expr.trim();
+    if (e === 'true') return true;
+    if (e === 'false') return false;
+    if (/^-?\d+(\.\d+)?$/.test(e)) return Number(e);
+    var parts = e.split('.');
+    for (var i = 0; i < scopes.length; i++) {
+      var sc = scopes[i];
+      if (sc && Object.prototype.hasOwnProperty.call(sc, parts[0])) {
+        var v = sc[parts[0]];
+        for (var j = 1; j < parts.length; j++) v = v == null ? undefined : v[parts[j]];
+        return v;
+      }
+    }
+    return undefined;
+  }
+  var HOLE = /\{\{([^}]+)\}\}/g, WHOLE = /^\s*\{\{([^}]+)\}\}\s*$/;
+  function interp(s, scopes) { return s.replace(HOLE, function (_, p) { var v = lookup(p, scopes); return v == null ? '' : String(v); }); }
+
+  function kids(list, scopes, svg, parent) { for (var i = 0; i < list.length; i++) node(list[i], scopes, svg, parent); }
+  function node(n, scopes, svg, parent) {
+    if (n.nodeType === 3) { parent.appendChild(document.createTextNode(interp(n.nodeValue, scopes))); return; }
+    if (n.nodeType !== 1) return;
+    var name = n.localName;
+    if (name === 'sc-for') {
+      var items = lookup((n.getAttribute('list') || '').replace(/[{}]/g, ''), scopes) || [];
+      var as = n.getAttribute('as') || 'item';
+      items.forEach(function (it, i) { var sc = { $index: i }; sc[as] = it; kids(n.childNodes, [sc].concat(scopes), svg, parent); });
+      return;
+    }
+    if (name === 'sc-if') {
+      if (lookup((n.getAttribute('value') || '').replace(/[{}]/g, ''), scopes)) kids(n.childNodes, scopes, svg, parent);
+      return;
+    }
+    var isSvg = svg || name === 'svg';
+    var el = isSvg ? document.createElementNS(SVGNS, name) : document.createElement(name);
+    var valueProp;
+    for (var i = 0; i < n.attributes.length; i++) {
+      var a = n.attributes[i], k = a.name, raw = a.value, whole = raw.match(WHOLE);
+      if (k.indexOf('hint-') === 0) continue;
+      if (/^on[A-Za-z]/.test(k)) {
+        var fn = whole ? lookup(whole[1], scopes) : null;
+        if (typeof fn === 'function') {
+          var ev = k.slice(2).toLowerCase();
+          if (ev === 'change' && (name === 'input' || name === 'textarea')) ev = 'input';
+          el.addEventListener(ev, (function (f) { return function (e) { f(e); }; })(fn));
+        }
+        continue;
+      }
+      var val;
+      if (whole) {
+        var v = lookup(whole[1], scopes);
+        if (BOOL[k.toLowerCase()]) { if (v) el.setAttribute(k, ''); continue; }
+        if (v == null || typeof v === 'function' || typeof v === 'object') continue;
+        val = String(v);
+      } else val = interp(raw, scopes);
+      if (name === 'a' && k === 'href' && /\.dc\.html$/.test(val)) val = LINKS[val] || '#';
+      if (k === 'value' && (name === 'input' || name === 'select' || name === 'textarea')) valueProp = val;
+      el.setAttribute(k, val);
+    }
+    kids(n.childNodes, scopes, isSvg, el);
+    if (valueProp !== undefined) el.value = valueProp;
+    parent.appendChild(el);
+  }
+
+  var FOCUSABLE = 'input,select,textarea,button,a[href]';
+  function paint() {
+    var vals = comp.renderVals();
+    var ae = document.activeElement, idx = -1, sel = null;
+    if (ae && root.contains(ae)) {
+      idx = Array.prototype.indexOf.call(root.querySelectorAll(FOCUSABLE), ae);
+      try { if (typeof ae.selectionStart === 'number') sel = [ae.selectionStart, ae.selectionEnd]; } catch (e) {}
+    }
+    var frag = document.createDocumentFragment();
+    kids(TREE.childNodes, [vals], false, frag);
+    root.replaceChildren(frag);
+    if (idx >= 0) {
+      var el = root.querySelectorAll(FOCUSABLE)[idx];
+      if (el) { el.focus({ preventScroll: true }); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} }
+    }
+  }
+
+  try {
+    var Component = new Function('DCLogic', CODE + '\n;return Component;')(DCLogic);
+    comp = new Component(PROPS);
+    paint();
+    if (typeof comp.componentDidMount === 'function') comp.componentDidMount();
+    window.addEventListener('pagehide', function () { if (typeof comp.componentWillUnmount === 'function') comp.componentWillUnmount(); });
+  } catch (e) { console.error('Понятно: интерактив не запущен', e); }
+})();
+
+</script>
+</body>
+</html>

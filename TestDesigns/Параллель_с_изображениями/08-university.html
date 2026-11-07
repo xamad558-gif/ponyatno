@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>داخل الجامعة — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+<style>
+  .crumbs{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:14px; color:var(--ink3); }
+  .crumbs a{ color:var(--petrol); }
+  .plan{ position:relative; aspect-ratio:16/10; background:#E9EFEF; border:4px solid var(--shell); border-radius:14px; overflow:hidden; }
+  .plan .corr{ position:absolute; left:0; right:0; top:43%; height:14%; background:repeating-linear-gradient(90deg,#DCE6E6 0 18px,#E4ECEC 18px 36px); display:flex; align-items:center; justify-content:center; color:var(--ink3); font-family:var(--ui); font-size:13px; letter-spacing:.2em; }
+  .room{ position:absolute; padding:0; border:3px solid var(--shell); border-radius:6px; background:#F4F7F7; overflow:hidden; cursor:pointer; font:inherit; color:var(--ink); text-align:start; }
+  .room .ph{ position:absolute; inset:0; border-radius:0; aspect-ratio:auto; opacity:.9; transition:opacity .2s, transform .3s; }
+  .room:hover .ph{ transform:scale(1.04); }
+  .room .lb{ position:absolute; inset-inline:8px; bottom:8px; display:flex; flex-direction:column; gap:2px; padding:6px 10px; border-radius:8px; background:rgba(255,255,255,.94); box-shadow:0 2px 10px rgba(0,0,0,.18); }
+  .room .lb b{ font-size:15px; } .room .lb .ru{ font-size:15px; color:var(--petrol); }
+  .room .lb .sit{ font-size:12px; color:var(--ink3); }
+  .room .st{ position:absolute; top:8px; inset-inline-start:8px; }
+  .room[data-st="now"]{ border-color:var(--pom); box-shadow:0 0 0 3px var(--pom) inset; }
+  .room[data-st="lock"]{ cursor:default; background:repeating-linear-gradient(-45deg,#EEF2F2 0 10px,#E5ECEC 10px 20px); }
+  .room[data-st="lock"] .ph{ opacity:.35; filter:grayscale(1); }
+  .room[aria-pressed="true"]{ outline:4px solid #FFD36B; outline-offset:-4px; }
+  .room .door{ position:absolute; width:18%; height:4px; background:#E9EFEF; left:41%; }
+  .room .door.b{ bottom:-3px; } .room .door.t{ top:-3px; }
+  .room .noimg{ position:absolute; inset:0; display:grid; place-items:center; font-size:40px; color:#9FB5B7; }
+  .entr{ position:absolute; bottom:-4px; left:44%; width:12%; height:8px; background:#F6F8F8; border-inline:4px solid var(--shell); }
+  .entr-lb{ position:absolute; bottom:6px; left:50%; transform:translateX(-50%); font-size:11px; font-family:var(--ui); color:var(--ink3); background:#E9EFEF; padding:0 6px; }
+  .room .st.chip{ font-size:12px; }
+  @media (max-width:760px){ .plan{ aspect-ratio:4/5; } .room .lb .sit{ display:none; } .room .lb{ padding:4px 6px; inset-inline:4px; bottom:4px; } .room .lb b,.room .lb .ru{ font-size:12px; } .plan .corr{ font-size:10px; } }
+</style>
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script src="js/situations.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  var ST = { done: 'أنهيته', now: 'الموقف التالي', open: 'متاح', lock: 'مقفل' };
+  var S = { sel: 'aud', play: false };
+  function info(r) { var s = SIT[r.id]; return s ? { room: s.room, roomRu: s.roomRu, title: s.title, titleRu: s.titleRu } : { room: r.room, roomRu: r.roomRu, title: r.title }; }
+  function plan() {
+    return '<div class="plan" role="group" aria-label="مخطط الطابق الأول"><div class="corr" aria-hidden="true">КОРИДО́Р · الممر</div>' +
+      ROOMS.map(function (r) {
+        var i = info(r);
+        return '<button type="button" class="room" data-st="' + r.st + '" data-act="sel" data-arg="' + r.id + '" aria-pressed="' + (S.sel === r.id) + '" style="left:' + r.x + '%;top:' + r.y + '%;width:' + r.w + '%;height:' + r.h + '%" aria-label="' + E(i.room) + '، ' + E(i.title) + '، ' + ST[r.st] + '">' +
+          (r.c ? PN.ph(r.c, '', i.room) : '<span class="noimg" aria-hidden="true">' + (r.id === 'buf' ? '☕' : '🧥') + '</span>') +
+          '<span class="door ' + (r.y < 40 ? 'b' : 't') + '" aria-hidden="true"></span>' +
+          '<span class="st chip ' + (r.st === 'done' ? 'chip-ok' : r.st === 'now' ? 'chip-work' : '') + '">' + ST[r.st] + '</span>' +
+          '<span class="lb"><b>' + E(i.room) + ' <span class="ru">' + E(i.roomRu) + '</span></b><span class="sit">' + E(i.title) + '</span></span></button>';
+      }).join('') + '<span class="entr" aria-hidden="true"></span><span class="entr-lb" aria-hidden="true">ВХОД · المدخل</span></div>';
+  }
+  function card() {
+    var r = ROOMS.filter(function (x) { return x.id === S.sel; })[0], s = SIT[r.id], i = info(r);
+    if (!s) return '<p class="kicker">' + E(i.room) + ' · ' + ST[r.st] + '</p>' + (r.c ? PN.ph(r.c, 'wide') : '') + '<h2 style="font-size:22px">' + E(i.room) + ' <span class="ru" style="color:var(--petrol)">' + E(i.roomRu) + '</span></h2><p style="color:var(--ink2)">' + (r.id === 'lib' ? 'المكتبة مبنى آخر في الحرم، ومواقفها في الوحدة التالية.' : 'موقف هذه الغرفة لم يُكتب بعد.') + '</p>';
+    var verbs = s.verbs.map(function (v) { return '<span class="chip chip-ru">' + E(v.inf) + '</span>'; }).join(' ');
+    var l0 = s.dlg[0], l1 = s.dlg[1];
+    return '<p class="kicker">' + E(s.room) + ' · ' + ST[r.st] + '</p>' + (s.frames.length ? PN.ph([s.frames[0].key, 50, 45, 1], 'wide', s.frames[0].cap) : '<div class="noimg" style="aspect-ratio:16/9;border-radius:12px;display:grid;place-items:center;background:#EEF2F2;color:var(--ink3);font-size:14px;text-align:center;padding:12px">صورة البوفيه لم تُنتج بعد.</div>') +
+      '<div><h2 style="font-size:22px">' + E(s.title) + '</h2><p class="ru" style="font-size:20px;color:var(--petrol)">' + E(s.titleRu) + '</p></div><p style="color:var(--ink2)">' + E(s.intro) + '</p>' +
+      '<div class="preview-lines">' + [l0, l1].map(function (l) { return '<div><span class="ru">' + E(l.ru) + '</span><span class="meta">' + E(l.ar) + '</span></div>'; }).join('') + '</div>' +
+      '<div><p class="meta" style="margin-bottom:4px">أفعال الموقف</p><div class="row" style="gap:6px">' + verbs + '</div></div>' +
+      '<div class="row"><a class="btn btn-act" href="09-situation.html?s=' + r.id + '">' + (r.st === 'done' ? 'أعد الموقف' : 'ابدأ الموقف') + '</a></div>';
+  }
+  function view() {
+    return PN.header('01-home.html') + '<main class="wrap">' +
+      '<nav class="crumbs" aria-label="المسار"><a href="01-home.html">خريطة الحرم</a><span aria-hidden="true">‹</span><span>الجامعة · المبنى الرئيسي</span></nav>' +
+      '<section class="spread"><div class="ar-side" style="display:flex;flex-direction:column;gap:8px"><p class="meta"><span class="ru-ui">A1</span> · الوحدة 4 «أجد مكاني»</p><h1 style="font-size:28px">داخل الجامعة</h1><p>كل غرفة موقف من الحياة الجامعية: حوار قصير، والأفعال التي تحتاجها فيه، وتمرين «ماذا تقول؟». اختر غرفة.</p></div>' +
+      '<div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru"><p class="meta" style="font-family:var(--ui)">Пе́рвый эта́ж</p><p class="ru" style="font-size:30px;font-weight:600">В университе́те</p><p class="ru" style="font-size:18px">Где декана́т? — Напра́во.</p></div></section>' +
+      '<div class="map-wrap">' + plan() + '<aside class="panel lcard" aria-live="polite">' + card() + '</aside></div>' +
+      '<section class="panel" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><div class="grow"><h2 style="font-size:18px">والدرس الكامل؟</h2><p class="meta">درس «في الجامعة» بخطواته الثماني يجمع كلمات هذه الغرف وقاعدتها. المواقف تدريب قصير على كل غرفة.</p></div><a class="btn btn-ghost" href="02-lesson.html">افتح الدرس</a></section></main>';
+  }
+  var A = { sel: function (id) { var r = ROOMS.filter(function (x) { return x.id === id; })[0]; S.sel = id; R(); if (r.st !== 'lock' && innerWidth < 980) document.querySelector('.lcard').scrollIntoView({ behavior: 'smooth', block: 'start' }); } };
+  var q = /[?&]room=(\w+)/.exec(location.search); if (q) S.sel = q[1];
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>

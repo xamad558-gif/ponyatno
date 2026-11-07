@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>في الجامعة — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl">
+  <header class="mast">
+    <div class="duo"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+    <nav aria-label="الصفحات">
+      <a href="01-map.html">الخريطة</a>
+      <a href="02-lesson-scene.html" aria-current="page">الدرس</a>
+      <a href="03-hotspots.html">الصورة التفاعلية</a>
+      <a href="04-dialogue.html">الحوار المصوّر</a>
+      <a href="05-picture-cards.html">بطاقات المراجعة</a>
+      <a href="index.html">كل الأفكار</a>
+    </nav>
+    <div class="end-side"><span class="who" aria-label="الحساب">أ</span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="ph" id="hero"></div>
+      <div class="txt">
+        <p class="kicker">الوحدة الأولى · الدرس 1 من 6</p>
+        <h1 class="big">في الجامعة</h1>
+        <p class="ru-title">В университе́те</p>
+        <p class="lead">أمير في سنته الثانية. اليوم يحتاج إفادة من العمادة، وفي الطريق يلتقي زميلته آنا.</p>
+        <div class="row">
+          <a class="btn btn-act" href="03-hotspots.html">ابدأ بالصورة التفاعلية</a>
+          <button class="icon" type="button" id="sayTitle" aria-label="استمع إلى عنوان الدرس"></button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="font-size:18px;margin-bottom:10px">شخصيات الدرس</h2>
+      <p class="mute small" style="margin-bottom:12px">الشخصيات نفسها تعود في كل الدروس. تتذكّر الجملة لأنك تتذكّر من قالها وأين.</p>
+      <div class="cast" id="cast"></div>
+    </section>
+
+    <section>
+      <h2 style="font-size:18px;margin-bottom:12px">أول ما يقوله أمير وآنا</h2>
+      <div class="plist" id="phr">
+        <div class="phead"><span>بالعربية</span><span></span><span>По-ру́сски</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="font-size:18px;margin-bottom:12px">أماكن الدرس</h2>
+      <div class="places" id="places"></div>
+    </section>
+
+    <section>
+      <h2 style="font-size:18px;margin-bottom:12px">خطوات الدرس بالصور</h2>
+      <div class="path">
+        <a href="03-hotspots.html"><span class="ph" id="p1"></span><span><span class="kicker">1 · المفردات</span><b>الصورة التفاعلية</b><span class="small mute">اكتشف عشر كلمات في القاعة، ثم اختبر نفسك.</span></span></a>
+        <a href="04-dialogue.html"><span class="ph" id="p2"></span><span><span class="kicker">2 · الاستماع</span><b>الحوار المصوّر</b><span class="small mute">أمير في العمادة، سطرًا سطرًا.</span></span></a>
+        <a href="05-picture-cards.html"><span class="ph" id="p3"></span><span><span class="kicker">3 · المراجعة</span><b>بطاقات بالصور</b><span class="small mute">الصورة أولًا، ثم تتذكّر الكلمة.</span></span></a>
+      </div>
+    </section>
+
+    <div class="echo">
+      <span class="ph" id="echo"></span>
+      <p><b>هذه الصورة ستعود.</b> بعد يومين تظهر لك في بطاقة المراجعة مصغّرة بجانب كلمة <span class="ru">университе́т</span>، فتربط الكلمة بلحظة لقاء أمير وآنا.</p>
+    </div>
+  </main>
+</div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  PN.crop($('hero'), 'cover', 50, 50, 1); $('hero').setAttribute('aria-label', PN.IMG.cover.alt);
+  $('sayTitle').innerHTML = PN.SPK; $('sayTitle').onclick = function () { PN.speak('В университе́те'); };
+
+  var CAST = [
+    { n: 'أمير', ru: 'Ами́р', d: 'طالب أجنبي في السنة الثانية', c: ['cover', 27, 26, 5] },
+    { n: 'آنا', ru: 'А́нна', d: 'زميلته الروسية', c: ['cover', 64, 34, 5.5] },
+    { n: 'السكرتيرة', ru: 'Секрета́рь', d: 'في عمادة الكلية', c: ['dek2', 36, 30, 5] }
+  ];
+  CAST.forEach(function (p) {
+    var d = document.createElement('div'); d.className = 'c';
+    d.innerHTML = '<span class="ava ph"></span><span><b>' + p.n + ' <span class="ru mute" style="font-weight:400">' + p.ru + '</span></b><span class="small mute">' + p.d + '</span></span>';
+    $('cast').appendChild(d);
+    var a = d.querySelector('.ava'); PN.crop(a, p.c[0], p.c[1], p.c[2], p.c[3]); a.setAttribute('aria-label', 'صورة ' + p.n);
+  });
+
+  var PHR = [
+    { ar: 'مرحبًا!', ru: 'Здра́вствуйте!' },
+    { ar: 'اسمي أمير.', ru: 'Меня́ зову́т Ами́р.' },
+    { ar: 'ما اسمك؟', ru: 'Как вас зову́т?' },
+    { ar: 'تشرّفت بمعرفتك.', ru: 'О́чень прия́тно!' },
+    { ar: 'أين العمادة؟', ru: 'Где декана́т?' }
+  ];
+  PHR.forEach(function (p) {
+    var r = document.createElement('div'); r.className = 'prow';
+    r.innerHTML = '<div class="a" style="font-size:19px">' + p.ar + '</div><div class="s"><i></i></div><div class="r"><button class="icon" type="button" aria-label="استمع">' + PN.SPK + '</button><span class="ru" style="font-size:22px">' + PN.esc(p.ru) + '</span></div>';
+    r.querySelector('button').onclick = function () {
+      document.querySelectorAll('#phr .prow').forEach(function (x) { x.dataset.cur = 'false'; });
+      r.dataset.cur = 'true'; PN.speak(p.ru).then(function () { r.dataset.cur = 'false'; });
+    };
+    $('phr').appendChild(r);
+  });
+
+  var PL = [
+    { pre: 'университе́т', end: '', ar: 'الجامعة', c: ['cover', 50, 40, 1] },
+    { pre: 'декана́т', end: '', ar: 'العمادة', c: ['dek1', 50, 40, 1] },
+    { pre: 'аудито́ри', end: 'я', ar: 'القاعة', c: ['auditoria', 50, 50, 1] },
+    { pre: 'библиоте́к', end: 'а', ar: 'المكتبة', c: ['library', 50, 50, 1] },
+    { pre: 'общежи́ти', end: 'е', ar: 'السكن الجامعي', c: ['dorm', 50, 50, 1] }
+  ];
+  PL.forEach(function (p) {
+    var d = document.createElement('div'); d.className = 'place';
+    d.innerHTML = '<span class="ph"></span><div class="cap"><div class="row"><span class="ru">' + PN.word(p.pre, p.end) + '</span><button class="icon" type="button" style="width:36px;height:36px" aria-label="استمع">' + PN.SPK + '</button></div><span class="small mute">' + p.ar + '</span></div>';
+    var ph = d.querySelector('.ph'); PN.crop(ph, p.c[0], p.c[1], p.c[2], p.c[3]); ph.setAttribute('aria-label', p.ar);
+    d.querySelector('button').onclick = function () { PN.speak(p.pre + p.end); };
+    $('places').appendChild(d);
+  });
+
+  PN.crop($('p1'), 'auditoria', 50, 50, 1);
+  PN.crop($('p2'), 'dek1', 50, 50, 1);
+  PN.crop($('p3'), 'dek1', 56, 80, 4);
+  PN.crop($('echo'), 'cover', 50, 50, 1);
+})();
+</script>
+</body>
+</html>

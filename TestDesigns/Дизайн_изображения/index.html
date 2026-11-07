@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الصور في الدرس — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl">
+  <header class="mast">
+    <div class="duo"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div>
+    <nav aria-label="الصفحات">
+      <a href="01-map.html">الخريطة</a>
+      <a href="02-lesson-scene.html">الدرس</a>
+      <a href="03-hotspots.html">الصورة التفاعلية</a>
+      <a href="04-dialogue.html">الحوار المصوّر</a>
+      <a href="05-picture-cards.html">بطاقات المراجعة</a>
+      <a href="index.html" aria-current="page">كل الأفكار</a>
+    </nav>
+    <div class="end-side"><span class="who" aria-label="الحساب">أ</span></div>
+  </header>
+
+  <main class="wrap">
+    <div>
+      <p class="kicker">اتجاه «Параллель» · نماذج الصور</p>
+      <h1 class="big">الصورة جزء من الدرس، لا زينة</h1>
+      <p class="lead" style="max-width:820px">خمس طرق لاستخدام الصور في درس «في الجامعة». كل صورة تظهر أكثر من مرة: في الدرس، ثم في التمرين، ثم في المراجعة، فيرتبط بها ما تعلّمه الطالب.</p>
+    </div>
+
+    <div class="ideas" id="ideas"></div>
+
+    <section class="panel" style="display:flex;flex-direction:column;gap:10px">
+      <h2 style="font-size:18px">عن الصور في هذا النموذج</h2>
+      <ul style="margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px">
+        <li>الصور السبع مولّدة بالذكاء الاصطناعي لاختبار الفكرة، وليست صور الجامعة الحقيقية. في المنصة يُفضَّل تصوير أماكن СТАНКИН نفسها.</li>
+        <li>أمير يظهر بالشكل نفسه في أربع صور: الملابس والحقيبة ولون الشعر ثابتة. السكرتيرة تختلف قليلًا بين المشهدين، وهذا ما يجب ضبطه عند إنتاج الصور النهائية.</li>
+        <li>لا نصوص داخل الصور. الكلمات الروسية تُكتب فوق الصورة بـ HTML، فتبقى صحيحة ويمكن ترجمتها.</li>
+        <li>كلمة «<span class="ru">ле́кция</span>» بلا صورة عن قصد: الكلمات المجرّدة تُعرض بجملة من الدرس.</li>
+        <li>البطاقات المقرّبة (الكتاب، الحقيبة، البطاقة الجامعية) مقصوصة من الصور الكبيرة نفسها، لا صور جديدة. الطالب يرى الشيء الذي رآه في القاعة.</li>
+      </ul>
+    </section>
+
+    <section class="panel" style="display:flex;flex-direction:column;gap:10px">
+      <h2 style="font-size:18px">ما الذي يُخزَّن للصورة في قاعدة البيانات</h2>
+      <div class="scroll">
+      <table class="tbl">
+        <thead><tr><th>الحقل</th><th>مثال من هذا النموذج</th><th>لماذا</th></tr></thead>
+        <tbody>
+          <tr><td>الملف</td><td dir="ltr" style="text-align:right">images/auditoria.webp</td><td>WebP، نحو 50 كيلوبايت للصورة</td></tr>
+          <tr><td>وصف بديل (alt) لكل لغة</td><td>قاعة دراسية فارغة: سبورة وطاولات ونافذة</td><td>لقارئ الشاشة، وبلغة الطالب</td></tr>
+          <tr><td>المصدر والرخصة</td><td>مولّدة بالذكاء الاصطناعي، 04.11.2026</td><td>لمعرفة ما يجوز نشره</td></tr>
+          <tr><td>الربط</td><td>الدرس 1، الكلمة <span class="ru">доска́</span>، سطر الحوار 2</td><td>الصورة نفسها تُستعمل في أكثر من مكان</td></tr>
+          <tr><td>نقاط الصورة التفاعلية</td><td dir="ltr" style="text-align:right">доска́ → x 33%, y 37%</td><td>نسب مئوية، فتبقى في مكانها على أي شاشة</td></tr>
+          <tr><td>مكان الوجه</td><td dir="ltr" style="text-align:right">Ами́р → x 40%, y 21%</td><td>للدائرة التي تدلّ على المتكلّم في الحوار</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var I = [
+    { href: '01-map.html', c: ['map', 50, 50, 1], t: '1 · خريطة الدروس', d: 'الصفحة الرئيسية خريطة للحرم الجامعي، وكل درس مكان عليها.', test: 'اضغط على كل مكان، وتأكد أن الدرس الحالي واضح وأن المقفل مفهوم.' },
+    { href: '02-lesson-scene.html', c: ['cover', 50, 40, 1], t: '2 · مشهد الدرس والشخصيات', d: 'صورة افتتاحية، وثلاث شخصيات ثابتة، وأماكن الدرس بصورها.', test: 'هل تتذكّر بعد يوم من هو أمير ومن هي آنا؟' },
+    { href: '03-hotspots.html', c: ['auditoria', 50, 50, 1], t: '3 · الصورة التفاعلية', d: 'عشر كلمات في صورة القاعة: اكتشف ثم اختبر نفسك بالضغط على المكان.', test: 'أكمل الاختبار، وقارن النتيجة بتمرين الترجمة العادي.' },
+    { href: '04-dialogue.html', c: ['dek1', 50, 45, 1], t: '4 · الحوار المصوّر', d: 'مشهدان من العمادة. الدائرة تدلّ على من يتكلّم، وأسئلة الفهم تعيدك إلى السطر.', test: 'استمع مع إخفاء النص الروسي، ثم أجب عن الأسئلة.' },
+    { href: '05-picture-cards.html', c: ['dek1', 56, 80, 4], t: '5 · بطاقات بالصور', d: 'المراجعة تبدأ بالصورة لا بالترجمة. وفيها طريقة عكسية: كلمة ثم اختيار الصورة.', test: 'جرّب الطريقتين، وقل أيهما أسهل للتذكّر.' }
+  ];
+  var box = document.getElementById('ideas');
+  I.forEach(function (x) {
+    var a = document.createElement('a'); a.className = 'idea'; a.href = x.href;
+    a.innerHTML = '<span class="ph"></span><span class="t"><b>' + x.t + '</b><span class="mute">' + x.d + '</span><span class="small" style="color:var(--petrol)">للاختبار: ' + x.test + '</span></span>';
+    box.appendChild(a); PN.crop(a.querySelector('.ph'), x.c[0], x.c[1], x.c[2], x.c[3]);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>القواعد — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  var R6 = [
+    ['في الجامعةِ', 'в', 'университе́т', 'е', '∅ → е', ['cover', 50, 45, 1]],
+    ['في المكتبةِ', 'в', 'библиоте́к', 'е', 'а → е', ['library', 50, 50, 1]],
+    ['على النافذةِ', 'на', 'окн', 'е́', 'о → е', ['auditoria', 75, 33, 3]],
+    ['في الدفترِ', 'в', 'тетра́д', 'и', 'ь → и', ['cover', 36, 82, 4]],
+    ['في القاعةِ', 'в', 'аудито́ри', 'и', 'ия → ии', ['auditoria', 50, 50, 1]],
+    ['في السكنِ الجامعي', 'в', 'общежи́ти', 'и', 'ие → ии', ['dorm', 50, 50, 1]]
+  ];
+  var QUICK = [{ ar: 'في المحاضرة', ok: 1, w: 'ле́кции' }, { ar: 'في المكتبة', ok: 0, w: 'библиоте́ке', c: ['library', 50, 50, 1] }, { ar: 'في العمل', ok: 1, w: 'рабо́те' }];
+  // "Where is it?" on the classroom picture: в / на with real objects.
+  var WHERE = [
+    { ru: 'Часы́ на стене́.', ar: 'الساعة على الحائط.', p: 'на', x: 38.5, y: 21.5 },
+    { ru: 'Ноутбу́к на столе́.', ar: 'الحاسوب على الطاولة.', p: 'на', x: 44.5, y: 50.5 },
+    { ru: 'Кни́га на па́рте.', ar: 'الكتاب على طاولة الطالب.', p: 'на', x: 43, y: 64.5 },
+    { ru: 'Студе́нты в аудито́рии.', ar: 'الطلاب في القاعة.', p: 'в', x: 50, y: 85 }
+  ];
+  var S = { play: null, q: {}, wi: 0 }, tok = 0;
+  function view() {
+    var score = QUICK.filter(function (q, i) { return S.q[i] === q.ok; }).length, w = WHERE[S.wi];
+    return PN.header('05-grammar.html') + '<main class="wrap">' +
+      '<section class="spread" aria-label="القاعدة"><div class="ar-side" style="display:flex;flex-direction:column;gap:8px"><p class="meta">القواعد · الحالات · <span class="ru-ui">A1</span></p><h1 style="font-size:30px">حالة المكان</h1><p style="font-size:17px">تعرفها من العربية: بعد «في» يُجرّ الاسم فتتغيّر حركة آخره. في الروسية يحدث الشيء نفسه، لكن بحرف كامل في آخر الكلمة.</p></div>' +
+      '<div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru" style="display:flex;flex-direction:column;gap:8px"><p class="meta" style="font-family:var(--ui)">Грамма́тика</p><p class="ru" style="font-size:30px;font-weight:600">Предло́жный паде́ж</p><p class="ru" style="font-size:22px">Где? — в, на + <span class="end">-е</span></p></div></section>' +
+      '<section style="display:flex;flex-direction:column;gap:10px"><h2 style="font-size:20px">النهاية في الجهتين</h2><div class="plist"><div class="phead"><span>العربية: «في» + مجرور</span><span></span><span>Ру́сский: в / на + предло́жный</span></div>' +
+      R6.map(function (r, i) { var key = 'r' + i; return '<div class="prow" data-cur="' + (S.play === key) + '"><div class="a" style="display:flex;gap:10px;align-items:center">' + PN.ph(r[5], 'thumb', r[0]) + '<span style="font-size:19px">' + E(r[0]) + '</span></div><div class="s"><i></i></div><div class="r"><button class="icon" type="button" data-on="' + (S.play === key) + '" aria-label="استمع" data-act="say" data-arg="' + i + '" style="width:40px;height:40px">' + PN.SPK + '</button><span class="ru" style="font-size:22px;flex:1 1 auto">' + r[1] + ' ' + E(r[2]) + '<span class="end">' + E(r[3]) + '</span></span><span class="chip chip-ru">' + E(r[4]) + '</span></div></div>'; }).join('') + '</div></section>' +
+
+      '<section style="display:flex;flex-direction:column;gap:10px"><h2 style="font-size:20px">في الصورة: <span class="ru-ui">в</span> أم <span class="ru-ui">на</span>؟</h2><p class="meta">في القاعة نستعمل в، وعلى سطح شيء نستعمل на. اختر جملة لترى مكانها.</p>' +
+      '<div class="scene-wrap"><div class="stage"><img src="' + PN.IMG.auditoria.src + '" alt="' + E(PN.IMG.auditoria.alt) + '"><span class="dot" data-cur="true" style="left:' + w.x + '%;top:' + w.y + '%" aria-hidden="true">' + w.p + '</span><span class="tag" style="left:' + w.x + '%;top:' + w.y + '%"><span class="end">' + w.p + '</span></span></div>' +
+      '<aside class="panel" style="display:flex;flex-direction:column;gap:8px">' + WHERE.map(function (x, i) { return '<button class="opt" type="button" data-act="where" data-arg="' + i + '"' + (i === S.wi ? ' data-s="right"' : '') + '><span><span class="ru" style="font-size:19px;display:block">' + E(x.ru).replace(/^(\S+ )(в|на)( )/, '$1<span class="end">$2</span>$3') + '</span><span class="meta">' + E(x.ar) + '</span></span></button>'; }).join('') + '</aside></div></section>' +
+
+      '<section style="display:flex;flex-direction:column;gap:10px"><h2 style="font-size:20px">حين لا تتطابق الجهتان</h2><div class="plist">' +
+      '<div class="prow warn"><div class="a" style="font-size:19px">في المحاضرة</div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:22px;flex:1 1 auto"><span class="end">на</span> ле́кции</span><span class="meta" lang="ar" dir="rtl" style="font-family:var(--ar)">العربية «في»، والروسية «на»</span></div></div>' +
+      '<div class="prow warn"><div class="a" style="font-size:19px">في الكلية</div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:22px;flex:1 1 auto"><span class="end">на</span> факульте́те</span><span class="meta" lang="ar" dir="rtl" style="font-family:var(--ar)">حدث أو مكان مفتوح ← на</span></div></div>' +
+      '<div class="prow"><div class="a" style="font-size:19px">في الجامعة</div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:22px;flex:1 1 auto"><span class="end">в</span> университе́те</span><span class="meta" lang="ar" dir="rtl" style="font-family:var(--ar)">داخل مكان ← в، كالعربية</span></div></div></div></section>' +
+
+      '<div class="cols"><section class="panel" style="flex:2 1 480px;display:flex;flex-direction:column;gap:12px"><h2 style="font-size:19px">تحقّق سريع: <span class="ru-ui">в</span> أم <span class="ru-ui">на</span>؟</h2>' +
+      QUICK.map(function (q, i) {
+        var p = S.q[i], ans = p !== undefined;
+        return '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px">' + (q.c ? PN.ph(q.c, 'thumb') : '') + '<span style="flex:1 1 160px">' + E(q.ar) + '</span>' +
+          ['в', 'на'].map(function (t, j) { var st = 'idle'; if (ans && j === q.ok) st = 'right'; else if (ans && j === p) st = 'wrong'; return '<button class="opt" type="button" data-s="' + st + '"' + (ans ? ' disabled' : '') + ' data-act="quick" data-arg="' + i + ':' + j + '" style="width:auto;min-height:44px;padding:6px 16px"><span class="ru" style="font-size:19px">' + t + ' ' + E(q.w) + '</span></button>'; }).join('') +
+          (ans ? '<span class="' + (p === q.ok ? 'chip chip-ok' : 'chip chip-work') + '">' + (p === q.ok ? 'صحيح' : 'الصحيح: ' + ['в', 'на'][q.ok]) + '</span>' : '') + '</div>';
+      }).join('') + '<p class="meta"><span class="num">' + score + '</span> من 3 صحيحة</p></section>' +
+      '<section class="panel ru-p" style="flex:1 1 280px;display:flex;flex-direction:column;gap:10px"><h2 style="font-size:19px">لا تخلط مع «إلى»</h2><p class="ru" style="font-size:20px" dir="ltr">Где? в университе́т<span class="end">е</span></p><p class="ru" style="font-size:20px" dir="ltr">Куда́? в университе́т<span class="zero">∅</span></p><p class="meta">«إلى الجامعة» بلا ‎-е. ستدرسها في الوحدة 6.</p><a class="btn btn-act" href="02-lesson.html?step=4" style="align-self:flex-start">تدرّب في الدرس</a></section></div></main>';
+  }
+  var A = {
+    say: function (i) { var r = R6[i], key = 'r' + i, t = ++tok; S.play = key; R(); PN.speak(r[1] + ' ' + r[2] + r[3]).then(function () { if (t === tok) { S.play = null; R(); } }); },
+    quick: function (a) { var p = a.split(':'); S.q[p[0]] = +p[1]; R(); },
+    where: function (i) { S.wi = +i; R(); PN.speak(WHERE[i].ru); }
+  };
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>

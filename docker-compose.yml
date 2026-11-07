@@ -1,0 +1,51 @@
+# Разработка одной командой: docker compose up -d
+#
+# Три контейнера: база, объектное хранилище и API. Этого достаточно —
+# Kubernetes проекту такого размера не нужен, а простое развёртывание
+# входит в ответ на вопрос «кто сможет поддерживать разработку после
+# защиты».
+name: ponyatno
+
+services:
+  postgres:
+    # PostgreSQL 15 и выше обязателен: схема использует
+    # UNIQUE NULLS NOT DISTINCT в таблице verb_form.
+    image: postgres:16
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: lingualife
+    ports: ["${PG_PORT:-5432}:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/create-test-db.sql:/docker-entrypoint-initdb.d/create-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app"]
+      interval: 5s
+      retries: 10
+
+  minio:
+    # Аудио и изображения. В базе хранится только ключ объекта
+    # (audio_key, image_key); ссылку отдаёт сервис, а не таблица.
+    image: minio/minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: app
+      MINIO_ROOT_PASSWORD: appsecret
+    ports: ["9000:9000", "9001:9001"]
+    volumes: [miniodata:/data]
+
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://app:app@postgres:5432/lingualife
+      S3_ENDPOINT: http://minio:9000
+    depends_on:
+      postgres: {condition: service_healthy}
+    ports: ["8000:8000"]
+    volumes: [".:/app"]
+    command: uvicorn server.main:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  pgdata:
+  miniodata:

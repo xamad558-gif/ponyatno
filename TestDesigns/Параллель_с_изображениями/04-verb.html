@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفعل — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+</head>
+<body>
+<div class="app" dir="rtl" lang="ar" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  var V = {
+    uch: { inf: 'учи́ться', pf: 'научи́ться', ar: 'يدرس، يتعلّم', props: 'انعكاسي ‎-ся · التصريف الثاني · النبر متحرّك · A1', c: ['library', 50, 50, 1], scene: 'أمير يدرس في المكتبة: ⁦Ами́р у́чится в библиоте́ке.⁩',
+      aspect: 'الأول للفعل الجاري أو المتكرّر، والثاني حين تتحقّق النتيجة: научи́лся = تعلّمَ وأتقن.', m1: 95, m2: 41,
+      tip: 'أكثر خطأ: учи́шься بدل у́чишься. النبر ينتقل إلى الجذر بعد صيغة я.',
+      pres: [['أنا أدرس', 'я', 'уч', 'у́сь'], ['أنتَ تدرس', 'ты', 'у́ч', 'ишься'], ['هو يدرس · هي تدرس', 'он/она́', 'у́ч', 'ится'], ['نحن ندرس', 'мы', 'у́ч', 'имся'], ['أنتم تدرسون', 'вы', 'у́ч', 'итесь'], ['هم يدرسون', 'они́', 'у́ч', 'атся']],
+      past: [['هو درس', 'он', 'учи́л', 'ся'], ['هي درست', 'она́', 'учи́л', 'ась'], ['(محايد) درس', 'оно́', 'учи́л', 'ось'], ['هم درسوا', 'они́', 'учи́л', 'ись']],
+      ex: [['أدرس في الجامعة للعام الثاني.', 'Я уч', 'у́сь', ' в университе́те второ́й год.', ['cover', 50, 45, 1]], ['تعلّمت أن أتحدّث الروسية.', 'Я научи́л', 'ся', ' говори́ть по-ру́сски.', null]] },
+    zhit: { inf: 'жить', pf: 'прожи́ть', ar: 'يسكن، يعيش', props: 'التصريف الأول · الجذر жив- · ‎ё تحت النبر · A1', c: ['dorm', 50, 50, 1], scene: 'هنا يسكن أمير: ⁦Ами́р живёт в общежи́тии.⁩',
+      aspect: 'الأول «يسكن» الآن، والثاني «عاش مدة كاملة»: прожи́л год = عاش سنة.', m1: 88, m2: 63,
+      tip: 'انتبه: الجذر في المضارع жив- وليس жит-، وحرف ё دائمًا منبور.',
+      pres: [['أنا أسكن', 'я', 'жив', 'у́'], ['أنتَ تسكن', 'ты', 'жив', 'ёшь'], ['هو يسكن · هي تسكن', 'он/она́', 'жив', 'ёт'], ['نحن نسكن', 'мы', 'жив', 'ём'], ['أنتم تسكنون', 'вы', 'жив', 'ёте'], ['هم يسكنون', 'они́', 'жив', 'у́т']],
+      past: [['هو سكن', 'он', 'жил', ''], ['هي سكنت', 'она́', 'жил', 'а́'], ['(محايد) سكن', 'оно́', 'жи́л', 'о'], ['هم سكنوا', 'они́', 'жи́л', 'и']],
+      ex: [['أسكن في السكن الجامعي.', 'Я жив', 'у́', ' в общежи́тии.', ['dorm', 50, 50, 1]], ['أين تسكن؟', 'Где ты жив', 'ёшь', '?', null]] }
+  };
+  var NOTES = { pres: 'العربية تغيّر أول الفعل (أ، ت، ي، ن)، والروسية تغيّر آخره.', past: 'في الماضي تتغيّر النهاية بالجنس والعدد، كما تفرّق العربية بين «درس» و«درست».' };
+  var S = { v: 'uch', t: 'pres', play: null, added: {} }, tok = 0;
+  function say(key, text) { var t = ++tok; S.play = key; R(); return PN.speak(text).then(function () { if (t === tok) { S.play = null; R(); } }); }
+  function view() {
+    var v = V[S.v], rows = v[S.t], running = typeof S.play === 'string' && S.play.indexOf('seq') === 0;
+    return PN.header('04-verb.html') + '<main class="wrap">' +
+      '<div role="tablist" aria-label="الفعل" style="display:flex;gap:6px;flex-wrap:wrap">' + ['uch', 'zhit'].map(function (k) { return '<button class="seg" type="button" role="tab" aria-selected="' + (k === S.v) + '" data-act="v" data-arg="' + k + '"><span class="ru-ui">' + V[k].inf + '</span> ' + V[k].ar + '</button>'; }).join('') + '</div>' +
+      '<section class="spread" aria-label="الفعل"><div class="ar-side" style="display:flex;flex-direction:column;gap:10px"><div class="ctxrow">' + PN.ph(v.c, 'thumb lg', PN.IMG[v.c[0]].alt) + '<div><h1 style="font-size:36px">' + E(v.ar) + '</h1><p class="meta">' + E(v.props) + '</p></div></div><p class="meta">' + E(v.scene) + '</p><p>' + E(v.aspect) + '</p></div>' +
+      '<div class="spine" aria-hidden="true"></div><div class="ru-side" lang="ru" style="display:flex;flex-direction:column;gap:8px"><div style="display:flex;align-items:center;gap:12px"><p class="ru" style="font-size:52px;font-weight:600;line-height:1.1">' + E(v.inf) + '</p><button class="icon" type="button" data-on="' + (S.play === 'inf') + '" aria-label="استمع إلى المصدر" data-act="inf">' + PN.SPK + '</button></div>' +
+      '<p style="display:flex;gap:10px;align-items:baseline"><span class="chip chip-ru">НСВ</span><span class="ru" style="font-size:19px">' + E(v.inf) + '</span><span class="meta">↔</span><span class="chip chip-ru">СВ</span><span class="ru" style="font-size:19px">' + E(v.pf) + '</span></p></div></section>' +
+      '<section style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h2 style="font-size:20px">التصريف مقابل العربية</h2><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="tg" type="button" data-act="all">' + (running ? 'أوقف' : 'استمع إلى التصريف كله') + '</button>' +
+      '<div role="tablist" aria-label="الزمن" style="display:flex;gap:6px">' + [['pres', 'المضارع'], ['past', 'الماضي']].map(function (t) { return '<button class="seg" type="button" role="tab" aria-selected="' + (t[0] === S.t) + '" data-act="t" data-arg="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '<button class="seg" type="button" role="tab" aria-selected="false" disabled>المستقبل · <span class="ru-ui">A2</span></button></div></div></div>' +
+      '<div class="plist" role="tabpanel">' + rows.map(function (r, i) { var key = 'seq' + i; return '<div class="prow" data-cur="' + (S.play === key || S.play === 'r' + i) + '"><div class="a" style="font-size:18px">' + E(r[0]) + '</div><div class="s"><i></i></div><div class="r"><button class="icon" type="button" data-on="' + (S.play === 'r' + i) + '" aria-label="استمع" data-act="row" data-arg="' + i + '" style="width:40px;height:40px">' + PN.SPK + '</button><span class="meta" style="font-family:var(--ui);flex:0 0 64px">' + E(r[1]) + '</span><span class="ru" style="font-size:25px">' + E(r[2]) + '<span class="end">' + E(r[3]) + '</span></span></div></div>'; }).join('') + '</div>' +
+      '<p style="color:var(--ink2)">' + NOTES[S.t] + '</p></section>' +
+      '<div class="cols"><section class="panel" style="flex:2 1 480px"><h2 style="font-size:19px">في جملة</h2><div class="plist" style="margin-top:10px">' + v.ex.map(function (x) { return '<div class="prow"><div class="a" style="display:flex;gap:10px;align-items:center">' + (x[4] ? PN.ph(x[4], 'thumb') : '<span class="nopic">بلا صورة</span>') + '<span>' + E(x[0]) + '</span></div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:19px">' + E(x[1]) + '<span class="end">' + E(x[2]) + '</span>' + E(x[3]) + '</span></div></div>'; }).join('') + '</div></section>' +
+      '<section class="panel" style="flex:1 1 280px;display:flex;flex-direction:column;gap:12px"><h2 style="font-size:19px">إتقانك</h2><div><p style="display:flex;justify-content:space-between"><span>المعنى</span><span class="num" style="color:var(--ok)">' + v.m1 + '%</span></p><div class="bar ok"><span style="width:' + v.m1 + '%"></span></div></div>' +
+      '<div><p style="display:flex;justify-content:space-between"><span>التصريف</span><span class="num" style="color:var(--pom)">' + v.m2 + '%</span></p><div class="bar work"><span style="width:' + v.m2 + '%"></span></div></div><p class="meta">' + E(v.tip) + '</p><p class="meta">النسب بيانات تجريبية.</p>' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-act" href="02-lesson.html?step=3">تدرّب في الدرس</a><button class="btn btn-ghost" type="button"' + (S.added[S.v] ? ' disabled' : '') + ' data-act="add">' + (S.added[S.v] ? 'أُضيف إلى بطاقاتك' : 'أضف إلى بطاقاتي') + '</button></div></section></div></main>';
+  }
+  var A = {
+    v: function (k) { tok++; PN.stop(); S.v = k; S.play = null; R(); },
+    t: function (k) { tok++; PN.stop(); S.t = k; S.play = null; R(); },
+    inf: function () { say('inf', V[S.v].inf); },
+    row: function (i) { var r = V[S.v][S.t][i]; say('r' + i, r[1] + ' ' + r[2] + r[3]); },
+    all: function () {
+      if (typeof S.play === 'string' && S.play.indexOf('seq') === 0) { tok++; PN.stop(); S.play = null; R(); return; }
+      var rows = V[S.v][S.t], t = ++tok;
+      (function next(i) { if (t !== tok) return; if (i >= rows.length) { S.play = null; R(); return; } S.play = 'seq' + i; R(); PN.speak(rows[i][1] + ' ' + rows[i][2] + rows[i][3]).then(function () { next(i + 1); }); })(0);
+    },
+    add: function () { S.added[S.v] = true; R(); }
+  };
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>

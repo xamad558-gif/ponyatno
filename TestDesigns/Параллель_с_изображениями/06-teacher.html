@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кабинет преподавателя — Понятно</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/parallel.css">
+<link rel="stylesheet" href="css/pictures.css">
+<style>.app [lang="ar"]{font-family:var(--ar)} .imgtbl td{vertical-align:middle} .ok-t{color:var(--ok)} .miss-t{color:var(--pom)}</style>
+</head>
+<body>
+<div class="app" dir="ltr" lang="ru" id="app"></div>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var E = PN.esc;
+  var TOPICS = [
+    { t: 'Предложный падеж: место', p: 58, n: '12 студ.', pool: [
+      ['Я учу́сь в университе́т__.', ['-е', '-и', '-а'], 0], ['Мы на ле́кци__.', ['-е', '-и', '-я'], 1], ['Я живу́ в общежи́ти__.', ['-е', '-и', '-ю'], 1], ['Кни́га в библиоте́к__.', ['-а', '-е', '-у'], 1],
+      ['Студе́нты ___ ле́кции.', ['в', 'на'], 1], ['Докуме́нты в декана́т__.', ['-е', '-у', '∅'], 0], ['Ле́кция в аудито́ри__.', ['-е', '-и', '-я'], 1], ['Он ___ рабо́те.', ['в', 'на'], 1]] },
+    { t: 'Глаголы: настоящее время', p: 47, n: '9 студ.', pool: [
+      ['Ты ______ в университе́те?', ['учу́сь', 'у́чишься', 'у́чится'], 1], ['Они́ ______ в общежи́тии.', ['живу́т', 'живёт', 'живу́'], 0], ['Мы ______ на второ́м ку́рсе.', ['у́чимся', 'у́читесь', 'учу́сь'], 0],
+      ['Где ты ______?', ['живёшь', 'живёт', 'живём'], 0], ['Вы ______ ру́сский язы́к?', ['изуча́ете', 'изуча́ем', 'изуча́ю'], 0], ['Она́ ______ в библиоте́ке.', ['рабо́тает', 'рабо́таю', 'рабо́тают'], 0]] },
+    { t: 'Род существительных', p: 16, n: '3 студ.', pool: [['___ тетра́дь', ['мой', 'моя́', 'моё'], 1], ['___ слова́рь', ['мой', 'моя́', 'моё'], 0], ['___ общежи́тие', ['мой', 'моя́', 'моё'], 2], ['___ аудито́рия', ['мой', 'моя́', 'моё'], 1]] }
+  ];
+  var ST = [['Хамад Абдалла', 'тест 5/6', 38, 62, 'сдал', 'chip chip-ok'], ['Ахмед Абуэлькомсан', 'шаг 7 из 8', 44, 48, 'сдал', 'chip chip-ok'], ['Ли Вэй', 'тест 6/6', 51, 22, 'сдал', 'chip chip-ok'], ['Мария Сантос', 'шаг 3 из 8', 29, 71, 'начал', 'chip'], ['Жан Дюпон', 'не начат', 17, 80, 'не начал', 'chip chip-work'], ['Амину Диалло', 'тест 4/6', 35, 55, 'сдал', 'chip chip-ok'], ['Нгуен Тхи Ха', 'шаг 5 из 8', 40, 41, 'начал', 'chip'], ['Омар Хасан', 'тест 5/6', 47, 33, 'сдал', 'chip chip-ok'], ['Сара Мансур', 'шаг 2 из 8', 22, 68, 'начал', 'chip'], ['Ван Ли', 'тест 6/6', 58, 18, 'сдал', 'chip chip-ok'], ['Юсуф Али', 'шаг 6 из 8', 33, 52, 'начал', 'chip'], ['Карим Бенали', 'тест 3/6', 26, 74, 'сдал', 'chip chip-ok'], ['Мэй Чжан', 'тест 5/6', 49, 30, 'сдал', 'chip chip-ok'], ['Тьерри Камара', 'не начат', 12, 85, 'не начал', 'chip chip-work']];
+  // Lesson images as content records: alt text per interface locale (ar/en/fr), source, links.
+  var IMGS = [
+    { k: 'cover', use: 'Вступление, шаг 1, повторение', alt: { ar: 1, en: 1, fr: 0 } },
+    { k: 'auditoria', use: 'Шаг 1 (10 точек), шаг 7, грамматика', alt: { ar: 1, en: 1, fr: 1 } },
+    { k: 'dek1', use: 'Диалог, кадр 1; карточки', alt: { ar: 1, en: 0, fr: 0 } },
+    { k: 'dek2', use: 'Диалог, кадр 2', alt: { ar: 1, en: 0, fr: 0 } },
+    { k: 'library', use: 'Слово, глагол, тест (вопрос 1)', alt: { ar: 1, en: 1, fr: 0 } },
+    { k: 'dorm', use: 'Слово, глагол «жить»', alt: { ar: 1, en: 1, fr: 1 } },
+    { k: 'map', use: 'Главная: карта модулей', alt: { ar: 1, en: 0, fr: 0 } }
+  ];
+  function rng(seed) { var a = 0, s = String(seed); for (var i = 0; i < s.length; i++) a = (a * 31 + s.charCodeAt(i)) >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function pick(pool, n, seed) { var r = rng(seed), a = pool.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; } return a.slice(0, Math.min(n, a.length)); }
+  var PTS = PN.SCENE.map(function (w) { return { w: w.pre + w.end, x: w.x, y: w.y }; });
+  var S = { topic: 0, n: '5', seed: '4172', built: null, assigned: false, invite: false, copied: false, all: false, ed: 1, moved: {} };
+
+  function view() {
+    var T = TOPICS[S.topic], nNum = Math.max(1, Math.min(6, parseInt(S.n, 10) || 1));
+    var test = S.built ? pick(TOPICS[S.built.topic].pool, S.built.n, S.built.seed) : [];
+    var ep = PTS[S.ed];
+    return '<header class="mast"><nav aria-label="Навигация"><a href="#" aria-current="page">Группы</a><a href="02-lesson.html">Материалы</a><a href="#builder">Тесты</a><a href="#images">Изображения</a><a href="#hints">Проверка контента</a></nav>' +
+      '<div class="duo" dir="rtl" aria-label="Понятно — مفهوم"><span class="a">مفهوم</span><span class="sp"></span><span class="r">Понятно</span></div><div class="end-side"><a href="01-home.html" style="font-size:14px;color:var(--on-shell2)">Вид студента</a><span class="who" aria-hidden="true">Е</span></div></header>' +
+      '<main class="wrap" style="max-width:1320px">' +
+      '<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><p class="meta">Елена Викторовна · группа · A1 · 14 студентов · активны 11 · 1 284 ответа за неделю</p><h1 style="font-size:36px">ИДБ-23-19</h1></div><div style="display:flex;gap:10px"><button class="btn btn-ghost" type="button" aria-expanded="' + S.invite + '" data-act="invite">Пригласить</button><a class="btn btn-act" href="#builder">Создать тест</a></div></div>' +
+      (S.invite ? '<section class="panel ru-p" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap"><div style="flex:1 1 280px"><p style="font-weight:600">Код группы</p><p class="meta">Студент вводит код при регистрации и попадает в ИДБ-23-19. Код действует 7 дней.</p></div><p class="num" style="font-size:32px;font-weight:600;letter-spacing:.12em">IDB-7K4Q</p><button class="btn btn-ghost" type="button" data-act="copy">' + (S.copied ? 'Скопировано' : 'Скопировать код') + '</button></section>' : '') +
+      '<div class="cols"><section class="panel" style="flex:1.4 1 520px"><h2 style="font-size:22px">Частые ошибки · 30 дней</h2><p class="meta">Нажмите на тему, чтобы собрать по ней тест.</p><div style="display:flex;flex-direction:column;gap:6px;margin-top:12px">' +
+      TOPICS.map(function (t, i) { return '<button type="button" data-act="topic" data-arg="' + i + '" aria-pressed="' + (i === S.topic) + '" style="display:block;width:100%;text-align:left;border:1px solid transparent;background:transparent;border-radius:10px;padding:8px 10px;font:inherit;color:var(--ink);cursor:pointer;' + (i === S.topic ? 'border-color:var(--petrol);background:var(--petrol-wash)' : '') + '"><span style="display:flex;justify-content:space-between;gap:12px"><span>' + E(t.t) + '</span><span class="num">' + t.p + '% · ' + t.n + '</span></span><span class="bar work" style="display:block;margin-top:6px"><span style="width:' + t.p + '%"></span></span></button>'; }).join('') + '</div></section>' +
+      '<section class="panel" id="builder" style="flex:1 1 380px;display:flex;flex-direction:column;gap:12px"><h2 style="font-size:22px">Собрать тест</h2><p><span class="meta">Тема:</span> ' + E(T.t) + '</p>' +
+      '<div style="display:flex;gap:10px"><label style="flex:1 1 0;display:flex;flex-direction:column;gap:4px;min-width:0"><span class="meta">Вопросов (1–6)</span><span class="field"><input id="nq" type="number" min="1" max="6" value="' + E(S.n) + '" data-act="n" data-ev="input"></span></label><label style="flex:1 1 0;display:flex;flex-direction:column;gap:4px;min-width:0"><span class="meta">Seed</span><span class="field"><input id="seed" type="text" value="' + E(S.seed) + '" data-act="seed" data-ev="input"></span></label></div>' +
+      '<p class="meta">Вопросы берутся из упражнений темы. Тот же seed — тот же набор и порядок. ИИ не нужен.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-pri" type="button" data-act="build">Собрать ' + nNum + ' вопросов</button><button class="btn btn-ghost" type="button" data-act="reroll">Другой seed</button></div>' +
+      (S.built ? '<div style="border-top:1px solid var(--line);padding-top:10px"><p class="meta">Тест · seed ' + E(S.built.seed) + ' · ' + test.length + ' вопр.</p><ol class="qlist">' + test.map(function (q) { return '<li><span class="ru" style="font-size:18px">' + E(q[0]) + '</span><br><span class="meta">' + E(q[1].join(' / ')) + ' · верно: <b>' + E(q[1][q[2]]) + '</b></span></li>'; }).join('') + '</ol><button class="btn btn-act" type="button" data-act="assign"' + (S.assigned ? ' disabled' : '') + ' style="margin-top:10px">' + (S.assigned ? 'Назначено 7 студентам' : 'Назначить студентам с ошибками > 50%') + '</button></div>' : '') + '</section></div>' +
+
+      // --- Images of the lesson ---
+      '<section class="panel" id="images" style="display:flex;flex-direction:column;gap:14px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2 style="font-size:22px">Изображения урока «В университете»</h2><p class="meta">Подпись (alt) нужна на каждом языке интерфейса: ar · en · fr</p></div>' +
+      '<div class="scroll"><table class="tbl imgtbl" style="min-width:760px"><thead><tr><th>Изображение</th><th>Где используется</th><th>ar</th><th>en</th><th>fr</th><th>Источник</th></tr></thead><tbody>' +
+      IMGS.map(function (m) { return '<tr><td><div style="display:flex;gap:10px;align-items:center">' + PN.ph([m.k, 50, 50, 1], 'thumb') + '<span class="num" style="font-size:13px">' + E(PN.IMG[m.k].src.replace('images/', '')) + '</span></div></td><td>' + E(m.use) + '</td>' + ['ar', 'en', 'fr'].map(function (l) { return '<td class="' + (m.alt[l] ? 'ok-t' : 'miss-t') + '">' + (m.alt[l] ? '✓' : 'нет') + '</td>'; }).join('') + '<td class="meta">ИИ, черновик</td></tr>'; }).join('') + '</tbody></table></div>' +
+      '<div><h3 style="font-size:17px;color:var(--ink)">Редактор точек: аудитория</h3><p class="meta">Выберите слово и нажмите на картинку, чтобы поставить точку. Координаты хранятся в процентах, поэтому точка остаётся на месте на любом экране.</p></div>' +
+      '<div class="scene-wrap editor"><div class="stage" id="edstage" data-act="place" title="Нажмите, чтобы поставить точку"><img src="' + PN.IMG.auditoria.src + '" alt="' + E(PN.IMG.auditoria.alt) + '">' +
+      PTS.map(function (p, i) { return '<span class="dot" data-cur="' + (i === S.ed) + '" style="left:' + p.x + '%;top:' + p.y + '%">' + (i + 1) + '</span>'; }).join('') + '</div>' +
+      '<aside class="panel" style="display:flex;flex-direction:column;gap:6px;max-height:520px;overflow:auto">' + PTS.map(function (p, i) { return '<button class="opt" type="button" data-act="ed" data-arg="' + i + '"' + (i === S.ed ? ' data-s="right"' : '') + ' style="min-height:44px;padding:6px 12px"><span class="chip">' + (i + 1) + '</span><span class="ru" style="font-size:17px">' + E(p.w) + '</span><span class="mk num" style="font-family:var(--ui)">' + p.x.toFixed(1) + ' · ' + p.y.toFixed(1) + (S.moved[i] ? ' ✎' : '') + '</span></button>'; }).join('') + '</aside></div>' +
+      '<p class="meta">Выбрано: <span class="ru">' + E(ep.w) + '</span> — x ' + ep.x.toFixed(1) + '%, y ' + ep.y.toFixed(1) + '%. Изменения в прототипе не сохраняются.</p></section>' +
+
+      '<section id="hints" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2 style="font-size:22px">Что видит студент при ошибке</h2><p class="meta">Подсказки урока «В университете» на арабском</p></div>' +
+      '<div class="plist" dir="rtl"><div class="phead"><span lang="ar">التلميح بالعربية</span><span></span><span>Ответ студента → правильно</span></div>' +
+      '<div class="prow"><div class="a" lang="ar">بدون ‎-е يصير المعنى «إلى الجامعة».</div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:19px">в университе́т → в университе́т<span class="end">е</span></span><span class="chip">12</span></div></div>' +
+      '<div class="prow"><div class="a" lang="ar">المحاضرة حدث، فنقول на.</div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:19px">в ле́кции → <span class="end">на</span> ле́кции</span><span class="chip">5</span></div></div>' +
+      '<div class="prow"><div class="a" lang="ar">مع ты تكون النهاية ‎-ишься، والنبر على الجذر.</div><div class="s"><i></i></div><div class="r"><span class="ru" style="font-size:19px">ты учи́шься → ты у́ч<span class="end">ишься</span></span><span class="chip">9</span></div></div></div></section>' +
+
+      '<section class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h2 style="font-size:22px">Студенты</h2><button class="btn btn-ghost" type="button" data-act="all">' + (S.all ? 'Свернуть' : 'Все 14 студентов') + '</button></div><div class="scroll" style="margin-top:8px"><table class="tbl" style="min-width:760px"><thead><tr><th>Студент</th><th>Урок 4</th><th>Прогресс A1</th><th>Предложный</th><th>«В деканате»</th></tr></thead><tbody>' +
+      (S.all ? ST : ST.slice(0, 5)).map(function (r) { return '<tr><td>' + E(r[0]) + '</td><td class="meta">' + E(r[1]) + '</td><td style="width:200px"><div style="display:flex;align-items:center;gap:8px"><div class="bar ok" style="flex:1 1 auto"><span style="width:' + r[2] + '%"></span></div><span class="num">' + r[2] + '%</span></div></td><td class="num" style="color:' + (r[3] > 50 ? 'var(--pom)' : 'var(--ink)') + '">' + r[3] + '%</td><td><span class="' + r[5] + '">' + r[4] + '</span></td></tr>'; }).join('') + '</tbody></table></div></section>' +
+      '<p class="meta">Данные группы — тестовые, для проверки интерфейса.</p></main>';
+  }
+  var A = {
+    invite: function () { S.invite = !S.invite; S.copied = false; R(); },
+    copy: function () { try { navigator.clipboard.writeText('IDB-7K4Q'); } catch (e) {} S.copied = true; R(); },
+    topic: function (i) { S.topic = +i; S.built = null; S.assigned = false; R(); },
+    n: function (_, el) { S.n = el.value; R(); }, seed: function (_, el) { S.seed = el.value; R(); },
+    build: function () { S.built = { topic: S.topic, n: Math.max(1, Math.min(6, parseInt(S.n, 10) || 1)), seed: S.seed }; S.assigned = false; R(); },
+    reroll: function () { S.seed = String(1000 + Math.floor(Math.random() * 9000)); A.build(); },
+    assign: function () { S.assigned = true; R(); },
+    all: function () { S.all = !S.all; R(); },
+    ed: function (i) { S.ed = +i; R(); },
+    place: function (_, el, e) {
+      if (e.target.closest('button')) return;
+      var r = el.getBoundingClientRect();
+      PTS[S.ed].x = Math.round((e.clientX - r.left) / r.width * 1000) / 10;
+      PTS[S.ed].y = Math.round((e.clientY - r.top) / r.height * 1000) / 10;
+      S.moved[S.ed] = true; R();
+    }
+  };
+  var R = PN.mount(document.getElementById('app'), view, A);
+})();
+</script>
+</body>
+</html>
