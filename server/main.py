@@ -13,6 +13,8 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
+from .content.api import v1 as content_v1
+from .content.api import v2 as content_v2
 from .core.db import get_session
 from .core.errors import ApiError, install_error_handlers
 from .core.settings import get_settings
@@ -29,6 +31,8 @@ def create_app() -> FastAPI:
         allow_headers=["*"],
     )
     install_error_handlers(app)
+    app.include_router(content_v1)
+    app.include_router(content_v2)
 
     @app.get("/health", tags=["service"])
     def health() -> dict[str, str]:

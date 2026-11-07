@@ -1,0 +1,30 @@
+# API Contract v2 — `GET /content/lessons/{lesson_id}`
+
+`GET /api/v2/content/lessons/{lesson_id}`
+
+هذه الوثيقة تذكر الفروق عن `api-contract-v1.md` فقط. كل ما لم يُذكر هنا يبقى كما هو في v1: المعاملات، ETag، سياسة اللغة §4، الأخطاء §5. سبب وجود v2 في `docs/adr/0003-lesson-contract-v1-and-v2.md`.
+
+## الفرق بين الإصدارين
+
+| | v1 | v2 |
+|---|---|---|
+| العنصر `scene` (§3.7) | لا يُعاد | يُعاد |
+| التمرين `locate` (§3.6) | لا يُعاد | يُعاد |
+| `position` | القيمة المخزنة، وقد تظهر فجوات | القيمة المخزنة |
+| `missing_explanations` بلا `item_id` | لا تُعاد | تُعاد، مثل `cover_image.alt_explain` |
+
+## توضيحات حُسمت عند التنفيذ
+
+- **الدرس غير المنشور:** يرد هذا الـendpoint بـ404 لكل المستخدمين، بمن فيهم المحرر. المعاينة في `/content/editor/lessons/{id}`.
+- **`lang.explain_used`:** لغة `title_explain`. يكون `null` إذا لم يُعرض عنوان الشرح. الارتداد لكل حقل يبقى في `missing_explanations`.
+- **`field` في `missing_explanations`:** الأسماء المستخدمة: `title_explain`، `objective_explain`، `level.title_explain`، `topic.title_explain`، `cover_image.alt_explain`، `explanations`، `explain`، `examples.explain`، `image.alt_explain`، `explanation_explain`، `prompt_explain`، `hint_explain`، `lines[N].explain`، `lines[N].image.alt_explain`، `spots[N].explain`.
+- **`sentence.grammar_code`:** يُقرأ من `lesson_item.options.grammar_code`، لأن جدول `sentence` لا يحوي هذا الحقل.
+- **`validation`:** يُرسل في وضع `client` فقط. `correct = {"id": X}` يصبح `{"correct_option_id": X}`، و`correct = {"spot": N}` يصبح `{"correct_spot": N}`، وغيرهما يُرسل كما هو.
+- **`asset_id`:** الصور `img_{id}`. الصوت `aud_` مع بصمة للمفتاح، لأن الصوت بلا صف خاص به.
+- **عدد الاستعلامات:** 13 لتجميع درس يضم كل الأنواع، ويضاف إليها استعلام المستخدم، بدل تقدير «نحو 8» في §7. العدد لا يكبر مع حجم الدرس، والاختبار يثبت ذلك.
+
+## مسائل مفتوحة في العقد
+
+- **`grammar.examples`:** يعود قائمة فارغة، لأن المخطط لا يربط القاعدة بجمل.
+- **`feedback` (Д-35):** لا يُرسل، لأن `ExerciseOption` في العقد بلا هذا الحقل. عرض الشرح عند الخطأ في وضع `client` يحتاج إضافة إلى العقد.
+- **`429 rate_limited`:** غير منفَّذ بعد.

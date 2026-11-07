@@ -24,6 +24,9 @@ class Settings(BaseSettings):
     # Comma-separated, because a list in an environment variable needs JSON.
     cors_origins: str = "http://localhost:5173"
     s3_endpoint: str | None = None
+    s3_bucket: str = "ponyatno"
+    s3_access_key: str | None = None
+    s3_secret_key: str | None = None
 
     @property
     def cors_origin_list(self) -> list[str]:
