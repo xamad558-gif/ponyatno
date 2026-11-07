@@ -39,6 +39,8 @@ services:
     build: .
     environment:
       DATABASE_URL: postgresql+psycopg://app:app@postgres:5432/lingualife
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
       S3_ENDPOINT: http://minio:9000
     depends_on:
       postgres: {condition: service_healthy}
