@@ -329,7 +329,7 @@ class LessonAssembler:
             and (numbers is None or form.number in numbers)
         ]
         forms.sort(key=lambda f: (
-            TENSE_ORDER[f.tense], f.person or 0, NUMBER_ORDER[f.number], GENDER_ORDER[f.gender],
+            TENSE_ORDER[f.tense], NUMBER_ORDER[f.number], f.person or 0, GENDER_ORDER[f.gender],
         ))
 
         pair = self.pair_forms.get(profile.aspect_pair_id)
