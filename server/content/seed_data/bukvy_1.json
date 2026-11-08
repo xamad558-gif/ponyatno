@@ -1,0 +1,1143 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "bukvy_1",
+  "level": "pre_a1",
+  "position": 1,
+  "topic": {
+   "slug": "bukvy_i_zvuki",
+   "title": {
+    "ru": "Бу́квы и зву́ки",
+    "ar": "الحروف والأصوات",
+    "en": "Letters and sounds"
+   }
+  },
+  "title": {
+   "ru": "Бу́квы А, О, У, М, Т, К",
+   "ar": "الحروف А، О، У، М، Т، К",
+   "en": "The letters А, О, У, М, Т, К"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть пе́рвые ру́сские слова́: ма́ма, кот, там, тут.",
+   "ar": "أستطيع أن أقرأ أول كلمات روسية: ма́ма، кот، там، тут.",
+   "en": "I can read my first Russian words: ма́ма, кот, там, тут."
+  },
+  "explain_langs": [
+   "ar",
+   "en"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "mama",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "stressed_form": "ма́ма",
+    "pos": "noun",
+    "gender": "f",
+    "plural_form": "мамы",
+    "transliteration": {
+     "lat": "mama",
+     "ar": "ماما"
+    }
+   },
+   "ar": [
+    {
+     "form": "أم"
+    },
+    {
+     "form": "ماما"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "note": {
+    "ar": "العلامة فوق **а́** تبيّن المقطع المنبور، أي الذي يُنطق أقوى.",
+    "en": "The mark over **а́** shows the stressed syllable, the one said louder."
+   }
+  },
+  {
+   "slug": "kot",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "кот",
+    "pos": "noun",
+    "gender": "m",
+    "plural_form": "коты",
+    "transliteration": {
+     "lat": "kot",
+     "ar": "كوت"
+    }
+   },
+   "ar": [
+    {
+     "form": "قط"
+    },
+    {
+     "form": "هِرّ"
+    }
+   ],
+   "en": [
+    {
+     "form": "cat (male)"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv",
+    "transliteration": {
+     "lat": "tam",
+     "ar": "تام"
+    }
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ]
+  },
+  {
+   "slug": "tut",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "тут",
+    "pos": "adv",
+    "transliteration": {
+     "lat": "tut",
+     "ar": "توت"
+    }
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ]
+  },
+  {
+   "slug": "kto",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "кто",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "kto",
+     "ar": "كتو"
+    }
+   },
+   "ar": [
+    {
+     "form": "مَن"
+    }
+   ],
+   "en": [
+    {
+     "form": "who"
+    }
+   ],
+   "note": {
+    "ar": "انتبه للترتيب: **к‑т‑о** في кто، و**к‑о‑т** في кот.",
+    "en": "Watch the order: **к‑т‑о** in кто, **к‑о‑т** in кот."
+   }
+  },
+  {
+   "slug": "tak",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "так",
+    "pos": "adv",
+    "transliteration": {
+     "lat": "tak",
+     "ar": "تاك"
+    }
+   },
+   "ar": [
+    {
+     "form": "هكذا"
+    },
+    {
+     "form": "إذن"
+    }
+   ],
+   "en": [
+    {
+     "form": "so, like this"
+    }
+   ]
+  },
+  {
+   "slug": "tom",
+   "new": true,
+   "passive": true,
+   "ru": {
+    "form": "Том",
+    "pos": "noun",
+    "gender": "m"
+   },
+   "ar": [
+    {
+     "form": "توم (اسم)"
+    }
+   ],
+   "en": [
+    {
+     "form": "Tom (a name)"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s_mama_tut",
+   "ru": {
+    "text": "Мама тут.",
+    "stressed_text": "Ма́ма тут."
+   },
+   "ar": {
+    "text": "ماما هنا."
+   },
+   "en": {
+    "text": "Mum is here."
+   },
+   "lexemes": [
+    {
+     "concept": "mama",
+     "role": "target"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_letters"
+  },
+  {
+   "slug": "s_kot_tam",
+   "ru": {
+    "text": "Кот там.",
+    "stressed_text": "Кот там."
+   },
+   "ar": {
+    "text": "القط هناك."
+   },
+   "en": {
+    "text": "The cat is there."
+   },
+   "lexemes": [
+    {
+     "concept": "kot",
+     "role": "target"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_letters"
+  },
+  {
+   "slug": "s_kto_tam",
+   "ru": {
+    "text": "Кто там?",
+    "stressed_text": "Кто там?"
+   },
+   "ar": {
+    "text": "مَن هناك؟"
+   },
+   "en": {
+    "text": "Who is there?"
+   },
+   "lexemes": [
+    {
+     "concept": "kto",
+     "role": "target"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_letters"
+  },
+  {
+   "slug": "s_kto_tut",
+   "ru": {
+    "text": "Кто тут?",
+    "stressed_text": "Кто тут?"
+   },
+   "ar": {
+    "text": "مَن هنا؟"
+   },
+   "en": {
+    "text": "Who is here?"
+   },
+   "lexemes": [
+    {
+     "concept": "kto",
+     "role": "target"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_letters"
+  },
+  {
+   "slug": "s_tak_kot_tut",
+   "ru": {
+    "text": "Так, кот тут.",
+    "stressed_text": "Так, кот тут."
+   },
+   "ar": {
+    "text": "إذن، القط هنا."
+   },
+   "en": {
+    "text": "So, the cat is here."
+   },
+   "lexemes": [
+    {
+     "concept": "tak",
+     "role": "target"
+    },
+    {
+     "concept": "kot",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_letters"
+  },
+  {
+   "slug": "s_dlg1",
+   "ru": {
+    "text": "Кто там?",
+    "stressed_text": "Кто там?"
+   },
+   "ar": {
+    "text": "مَن هناك؟"
+   },
+   "en": {
+    "text": "Who is there?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "s_dlg2",
+   "ru": {
+    "text": "Мама.",
+    "stressed_text": "Ма́ма."
+   },
+   "ar": {
+    "text": "أنا ماما."
+   },
+   "en": {
+    "text": "It's Mum."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "s_dlg3",
+   "ru": {
+    "text": "Кот там?",
+    "stressed_text": "Кот там?"
+   },
+   "ar": {
+    "text": "هل القط هناك؟"
+   },
+   "en": {
+    "text": "Is the cat there?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "s_dlg4",
+   "ru": {
+    "text": "Кот тут.",
+    "stressed_text": "Кот тут."
+   },
+   "ar": {
+    "text": "القط هنا."
+   },
+   "en": {
+    "text": "The cat is here."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_letters",
+   "new": true,
+   "title": {
+    "ru": "Бу́квы А, О, У, М, Т, К",
+    "ar": "الحروف А، О، У، М، Т، К",
+    "en": "The letters А, О, У, М, Т, К"
+   },
+   "explanation": {
+    "ar": "تُكتب الروسية بالحروف **السيريلية** من **اليسار إلى اليمين**. وكل صوت علّة يُكتب حرفًا كاملًا، فلا حركات فوق الحروف أو تحتها كما في العربية.\n\nحروف هذا الدرس:\n- **А а** — صوت [ا] مفتوح: ма́ма\n- **О о** — صوت [o]، الشفتان مستديرتان والفم مفتوح: кот\n- **У у** — صوت [u] مثل الضمة الطويلة «و»: тут\n- **М м** — مثل **م**: ма́ма\n- **Т т** — مثل **ت**، وليس **ط**: там\n- **К к** — مثل **ك**، وليس **ق**: кто\n\nفي العربية صوت واحد قريب من **О** و**У** معًا، لذلك يخلط المبتدئ بينهما. في **О** يكون الفم أوسع، وفي **У** تنضم الشفتان أكثر.\n\nانتبه: **У у** يشبه الحرف اللاتيني *y*، لكنه يُقرأ [u].",
+    "en": "Russian is written in **Cyrillic**, from **left to right**. Every vowel is a full letter.\n\nThe letters of this lesson:\n- **А а** — open [a]: ма́ма\n- **О о** — [o], rounded lips, open mouth: кот\n- **У у** — [u], as in *food*: тут\n- **М м** — like *m*: ма́ма\n- **Т т** — like *t*: там\n- **К к** — like *k*: кто\n\n**О** and **У** are easy to mix up: for **О** the mouth is more open, for **У** the lips are closer.\n\nCareful: **У у** looks like the Latin *y*, but it is read [u]."
+   },
+   "examples": [
+    "s_mama_tut",
+    "s_kot_tam",
+    "s_kto_tut"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "kto_tam",
+   "title": {
+    "ru": "Кто там?",
+    "ar": "مَن هناك؟",
+    "en": "Who is there?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "s_dlg1"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "s_dlg2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "s_dlg3"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "s_dlg4"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex_g_m",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يُقرأ مثل «م»؟",
+    "en": "Which letter sounds like *m*?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "М"
+     },
+     {
+      "id": "b",
+      "text": "Т"
+     },
+     {
+      "id": "c",
+      "text": "К"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Т تُقرأ مثل «ت».",
+     "en": "Т sounds like *t*.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "К تُقرأ مثل «ك».",
+     "en": "К sounds like *k*.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "ex_g_u",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": "У у",
+   "prompt_explain": {
+    "ar": "كيف يُقرأ هذا الحرف؟",
+    "en": "How is this letter read?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "و"
+     },
+     {
+      "id": "b",
+      "text": "ي"
+     },
+     {
+      "id": "c",
+      "text": "ا"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "يشبه y اللاتيني في الشكل فقط، ويُقرأ «و».",
+     "en": "It only looks like Latin *y*; it is read [u].",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "صوت «ا» هو الحرف А.",
+     "en": "[a] is the letter А.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex_g_o",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في أي كلمة صوت [o]؟",
+    "en": "Which word has the sound [o]?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кот"
+     },
+     {
+      "id": "b",
+      "text": "тут"
+     },
+     {
+      "id": "c",
+      "text": "там"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في тут الحرف У، أي صوت «و» الطويل.",
+     "en": "тут has У, the sound [u].",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "في там الحرف А، أي صوت «ا».",
+     "en": "там has А, the sound [a].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مَن يسأل: «Кто там?»",
+    "en": "Who asks «Кто там?»"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Том"
+     },
+     {
+      "id": "b",
+      "text": "Ма́ма"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يسأل «Кто там?»، وماما تجيب «Ма́ма.»",
+     "en": "Tom asks «Кто там?», Mum answers «Ма́ма.»",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": "Кто там?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ма́ма"
+     },
+     {
+      "id": "b",
+      "text": "Кот"
+     },
+     {
+      "id": "c",
+      "text": "Том"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "وراء الباب صوت يقول: «Ма́ма.»",
+     "en": "The voice behind the door says «Ма́ма.»",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "توم هو الذي يسأل. الجواب: «Ма́ма.»",
+     "en": "Tom is the one asking. The answer is «Ма́ма.»",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين القط؟",
+    "en": "Where is the cat?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "тут"
+     },
+     {
+      "id": "b",
+      "text": "там"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ماما تقول: «Кот тут.»",
+     "en": "Mum says: «Кот тут.»",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex_write_letters",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard."
+   },
+   "hint_explain": {
+    "ar": "كل الحروف الناقصة من هذا الدرس: А، О، У، К.",
+    "en": "All missing letters are from this lesson: А, О, У, К."
+   },
+   "payload": {
+    "text": "{1}то там? — Ма́м{2}. — К{3}т там? — К{4}т т{5}т.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "К",
+      "к"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "о"
+     ],
+     "4": [
+      "о"
+     ],
+     "5": [
+      "у"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "q1_letter_u",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يُقرأ [u]، مثل «و» الطويلة؟",
+    "en": "Which letter is read [u]?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "А"
+     },
+     {
+      "id": "b",
+      "text": "О"
+     },
+     {
+      "id": "c",
+      "text": "У"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "c"
+   },
+   "feedback": {
+    "a": {
+     "ar": "А صوت «ا»: там.",
+     "en": "А is [a]: там.",
+     "error_code": "wrong_letter"
+    },
+    "b": {
+     "ar": "О أوسع من «و»، مثل كلمة кот.",
+     "en": "О is more open, as in кот.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q2_kot",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": "кот",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "قط"
+     },
+     {
+      "id": "b",
+      "text": "أم"
+     },
+     {
+      "id": "c",
+      "text": "هنا"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أم = ма́ма.",
+     "en": "mother = ма́ма.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "هنا = тут.",
+     "en": "here = тут.",
+     "error_code": "wrong_word"
+    }
+   },
+   "concept": "kot"
+  },
+  {
+   "slug": "q3_tam",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": "там",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "هناك"
+     },
+     {
+      "id": "b",
+      "text": "هنا"
+     },
+     {
+      "id": "c",
+      "text": "مَن"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "هنا = тут.",
+     "en": "here = тут.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "مَن = кто.",
+     "en": "who = кто.",
+     "error_code": "wrong_word"
+    }
+   },
+   "concept": "tam"
+  },
+  {
+   "slug": "q4_kto",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي كلمة معناها «مَن»؟",
+    "en": "Which word means *who*?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кто"
+     },
+     {
+      "id": "b",
+      "text": "кот"
+     },
+     {
+      "id": "c",
+      "text": "так"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "кот = قط. في «مَن» الترتيب к‑т‑о: кто.",
+     "en": "кот = cat. *Who* is к‑т‑о: кто.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "так = هكذا.",
+     "en": "так = so, like this.",
+     "error_code": "wrong_word"
+    }
+   },
+   "concept": "kto"
+  },
+  {
+   "slug": "q5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Кот там."
+     },
+     {
+      "id": "b",
+      "text": "Кот тут."
+     }
+    ],
+    "sentence": "s_kot_tam"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الكلمة الأخيرة: там فيها «ا».",
+     "en": "Listen to the last word: там has [a].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q6_letter_o",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في أي كلمة الحرف О؟",
+    "en": "Which word has the letter О?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кот"
+     },
+     {
+      "id": "b",
+      "text": "тут"
+     },
+     {
+      "id": "c",
+      "text": "ма́ма"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في тут الحرف У.",
+     "en": "тут has У.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "في ма́ма الحرف А.",
+     "en": "ма́ма has А.",
+     "error_code": "wrong_letter"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "mama"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kot"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tam"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tut"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kto"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tak"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_mama_tut"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_kot_tam"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_kto_tam"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_kto_tut"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_tak_kot_tut"
+  },
+  {
+   "position": 12,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_letters"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex_g_m"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex_g_u"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex_g_o"
+  },
+  {
+   "position": 16,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "kto_tam"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex_d1"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex_d2"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex_d3"
+  },
+  {
+   "position": 20,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s_kto_tam"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s_mama_tut"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s_kot_tam"
+  },
+  {
+   "position": 23,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex_write_letters"
+  },
+  {
+   "position": 24,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q1_letter_u"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q2_kot"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q3_tam"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q4_kto"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_listen"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_letter_o"
+  }
+ ]
+}

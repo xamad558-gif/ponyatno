@@ -1,0 +1,357 @@
+"""Import one lesson file in the ``rki-lesson/1`` format.
+
+The file is written and checked before it reaches the database; this module
+only turns slugs into rows. A word or rule that already exists is reused, so
+a later lesson can point at a word taught earlier.
+
+Step 8 (the lesson test) is stored as ``answer_mode='server'`` exercises of
+the lesson but gets no lesson item: quiz questions are served by
+``/me/quizzes``, never by the lesson endpoint, because they carry the answer.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from datetime import UTC, datetime
+
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session
+
+from ..models.curriculum import Lesson, Level, Topic
+from ..models.lexical import (
+    Concept,
+    Lexeme,
+    LexemeSentence,
+    Sentence,
+    VerbForm,
+    VerbProfile,
+    sentence_group_seq,
+)
+from ..models.material import Dialogue, DialogueLine, Exercise, GrammarRule
+from ..services.lesson_item import LessonItemService
+
+FORMAT = "rki-lesson/1"
+TEST_STEP = 8
+CHOICE_KINDS = {"mcq", "listen"}
+COPIED_KINDS = {"fill_blank", "match", "order"}
+
+
+def present(**fields):
+    """Leave out what the file does not give.
+
+    A JSONB column set to ``None`` stores the JSON value ``null``, not SQL
+    NULL, and the language-map CHECKs reject it.
+    """
+    return {name: value for name, value in fields.items() if value is not None}
+
+
+class LessonFileError(ValueError):
+    """The file cannot be imported as it is."""
+
+
+@dataclass
+class ImportResult:
+    lesson_id: int
+    created: bool
+
+
+class RkiLessonImporter:
+    def __init__(self, session: Session, doc: dict, author_id: int) -> None:
+        if doc.get("format") != FORMAT:
+            raise LessonFileError(f"expected format {FORMAT!r}")
+        self.session = session
+        self.doc = doc
+        self.author_id = author_id
+        self.meta = doc["lesson"]
+        self.langs = self.meta["explain_langs"]
+        self.words: dict[str, Lexeme] = {}
+        self.sentences: dict[str, Sentence] = {}
+        self.rules: dict[str, GrammarRule] = {}
+        self.dialogues: dict[str, Dialogue] = {}
+        self.exercises: dict[str, Exercise] = {}
+
+    # -- helpers -----------------------------------------------------------
+
+    def _one(self, model, **filters):
+        return self.session.scalars(select(model).filter_by(**filters)).first()
+
+    def _add(self, row):
+        self.session.add(row)
+        self.session.flush()
+        return row
+
+    def _next_position(self, column, **filters) -> int:
+        query = select(func.max(column))
+        for name, value in filters.items():
+            query = query.where(getattr(column.class_, name) == value)
+        return (self.session.scalar(query) or 0) + 1
+
+    def _texts(self, entry: dict) -> dict:
+        return {lang: entry[lang] for lang in ("ru", *self.langs) if lang in entry}
+
+    # -- blocks ------------------------------------------------------------
+
+    def _topic(self) -> Topic:
+        data = self.meta["topic"]
+        return self._one(Topic, level_code=self.level.code, slug=data["slug"]) or self._add(
+            Topic(
+                level_code=self.level.code,
+                slug=data["slug"],
+                title=data["title"],
+                position=data.get("position")
+                or self._next_position(Topic.position, level_code=self.level.code),
+                status="published",
+            )
+        )
+
+    def _concept(self, entry: dict) -> Lexeme:
+        concept = self._one(Concept, slug=entry["slug"])
+        if concept is not None:
+            russian = self._one(Lexeme, concept_id=concept.id, lang="ru")
+            if russian is None:
+                raise LessonFileError(f"concept {entry['slug']!r} has no Russian lexeme")
+            return russian
+        ru = entry["ru"]
+        concept = self._add(
+            Concept(slug=entry["slug"], topic_id=self.topic.id, level_code=self.level.code)
+        )
+        russian = self._add(
+            Lexeme(**present(
+                concept_id=concept.id,
+                lang="ru",
+                form=ru["form"],
+                stressed_form=ru.get("stressed_form"),
+                pos=ru["pos"],
+                gender=ru.get("gender"),
+                plural_form=ru.get("plural_form"),
+                transliteration=ru.get("transliteration"),
+            ))
+        )
+        note = entry.get("note") or {}
+        for lang in self.langs:
+            for position, meaning in enumerate(entry[lang], 1):
+                self._add(
+                    Lexeme(
+                        concept_id=concept.id,
+                        lang=lang,
+                        form=meaning["form"],
+                        pos=ru["pos"],
+                        position=position,
+                        note=note.get(lang) if position == 1 else None,
+                    )
+                )
+        return russian
+
+    def _verb(self, entry: dict) -> None:
+        lexeme = self.words[entry["concept"]]
+        if self._one(VerbProfile, lexeme_id=lexeme.id):
+            return
+        profile = entry["profile"]
+        self._add(
+            VerbProfile(
+                lexeme_id=lexeme.id,
+                aspect=profile["aspect"],
+                reflexive=profile.get("reflexive", False),
+                government=profile.get("government"),
+                conjugation_pattern=profile.get("conjugation_pattern"),
+                is_irregular=profile.get("is_irregular", False),
+            )
+        )
+        for form in entry["forms"]:
+            self._add(
+                VerbForm(
+                    verb_lexeme_id=lexeme.id,
+                    tense=form["tense"],
+                    person=form.get("person"),
+                    number=form["number"],
+                    gender=form.get("gender"),
+                    form=form["form"],
+                    stressed_form=form.get("stressed_form"),
+                )
+            )
+
+    def _verb_form(self, ref: str) -> VerbForm:
+        """``"uchitsya:present:1:sg"`` or ``"uchitsya:past::sg:f"``."""
+        concept, tense, person, number, *gender = ref.split(":")
+        found = self._one(
+            VerbForm,
+            verb_lexeme_id=self.words[concept].id,
+            tense=tense,
+            person=int(person) if person else None,
+            number=number,
+            gender=gender[0] if gender else None,
+        )
+        if found is None:
+            raise LessonFileError(f"verb form {ref!r} is not defined")
+        return found
+
+    def _sentence(self, entry: dict) -> Sentence:
+        ru = entry["ru"]
+        russian = self._one(Sentence, lang="ru", text=ru["text"])
+        if russian is None:
+            group = self.session.execute(sentence_group_seq.next_value()).scalar_one()
+            russian = self._add(
+                Sentence(
+                    group_id=group,
+                    lang="ru",
+                    text=ru["text"],
+                    stressed_text=ru.get("stressed_text"),
+                    level_code=self.level.code,
+                    status="published",
+                )
+            )
+            for lang in self.langs:
+                self._add(
+                    Sentence(group_id=group, lang=lang, text=entry[lang]["text"], status="published")
+                )
+        for link in entry.get("lexemes", []):
+            lexeme = self.words[link["concept"]]
+            if self.session.get(LexemeSentence, (lexeme.id, russian.id)) is None:
+                self._add(
+                    LexemeSentence(lexeme_id=lexeme.id, sentence_id=russian.id, role=link["role"])
+                )
+        return russian
+
+    def _rule(self, entry: dict) -> GrammarRule:
+        return self._one(GrammarRule, code=entry["code"]) or self._add(
+            GrammarRule(
+                code=entry["code"],
+                level_code=self.level.code,
+                title=self._texts(entry["title"]),
+                **present(explanation=entry.get("explanation")),
+                position=self._next_position(GrammarRule.position, level_code=self.level.code),
+                status="published",
+            )
+        )
+
+    def _dialogue(self, entry: dict) -> Dialogue:
+        found = self._one(Dialogue, topic_id=self.topic.id, slug=entry["slug"])
+        if found:
+            return found
+        dialogue = self._add(
+            Dialogue(
+                topic_id=self.topic.id,
+                slug=entry["slug"],
+                title=self._texts(entry["title"]),
+                level_code=self.level.code,
+                status="published",
+            )
+        )
+        for position, line in enumerate(entry["lines"], 1):
+            self._add(
+                DialogueLine(
+                    dialogue_id=dialogue.id,
+                    sentence_id=self.sentences[line["sentence"]].id,
+                    speaker=line["speaker"],
+                    position=position,
+                )
+            )
+        return dialogue
+
+    def _exercise(self, entry: dict) -> Exercise:
+        kind = entry["kind"]
+        source = entry.get("payload") or {}
+        if kind in CHOICE_KINDS:
+            feedback = entry.get("feedback") or {}
+            payload = {
+                "options": [
+                    {**option, **({"feedback": feedback[option["id"]]} if option["id"] in feedback else {})}
+                    for option in source["options"]
+                ]
+            }
+            if "sentence" in source:
+                payload["sentence_id"] = self.sentences[source["sentence"]].id
+            correct = {"id": entry["correct"]["option_id"]}
+        elif kind in COPIED_KINDS:
+            payload, correct = dict(source), dict(entry["correct"])
+            if entry.get("feedback"):
+                payload["feedback"] = entry["feedback"]
+        else:
+            raise LessonFileError(f"exercise kind {kind!r} is not supported by the importer yet")
+
+        concept = entry.get("concept")
+        verb_form = entry.get("verb_form")
+        return self._add(
+            Exercise(**present(
+                kind=kind,
+                answer_mode=entry["answer_mode"],
+                level_code=self.level.code,
+                topic_id=self.topic.id,
+                lesson_id=self.lesson.id,
+                grammar_code=entry.get("grammar_code"),
+                lexeme_id=self.words[concept].id if concept else None,
+                verb_form_id=self._verb_form(verb_form).id if verb_form else None,
+                prompt_target=entry.get("prompt_target"),
+                prompt_explain=entry.get("prompt_explain"),
+                hint_explain=entry.get("hint_explain"),
+                payload=payload,
+                correct=correct,
+                source="authored",
+                status="published",
+            ))
+        )
+
+    def _item_refs(self, item: dict) -> dict[str, int]:
+        ref, kind = item["ref"], item["item_type"]
+        if kind in ("vocabulary", "verb"):
+            return {"lexeme_id": self.words[ref].id}
+        if kind == "sentence":
+            return {"sentence_id": self.sentences[ref].id}
+        if kind == "grammar":
+            return {"grammar_rule_id": self.rules[ref].id}
+        if kind == "dialogue":
+            return {"dialogue_id": self.dialogues[ref].id}
+        if kind == "exercise":
+            return {"exercise_id": self.exercises[ref].id}
+        raise LessonFileError(f"item type {kind!r} is not supported")
+
+    # -- run -----------------------------------------------------------------
+
+    def run(self) -> ImportResult:
+        self.level = self._one(Level, code=self.meta["level"])
+        if self.level is None:
+            raise LessonFileError(f"level {self.meta['level']!r} does not exist")
+        self.topic = self._topic()
+
+        found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
+        if found:
+            return ImportResult(lesson_id=found.id, created=False)
+
+        self.lesson = self._add(
+            Lesson(
+                topic_id=self.topic.id,
+                slug=self.meta["slug"],
+                title=self.meta["title"],
+                **present(objective=self.meta.get("objective")),
+                position=self.meta["position"],
+                author_id=self.author_id,
+                status="published",
+                published_at=datetime.now(UTC),
+            )
+        )
+
+        doc = self.doc
+        self.words = {c["slug"]: self._concept(c) for c in doc.get("concepts", [])}
+        for verb in doc.get("verbs", []):
+            self._verb(verb)
+        self.sentences = {s["slug"]: self._sentence(s) for s in doc.get("sentences", [])}
+        self.rules = {g["code"]: self._rule(g) for g in doc.get("grammar_rules", [])}
+        self.dialogues = {d["slug"]: self._dialogue(d) for d in doc.get("dialogues", [])}
+        self.exercises = {e["slug"]: self._exercise(e) for e in doc.get("exercises", [])}
+
+        service = LessonItemService(self.session)
+        for item in doc["items"]:
+            if item["step"] == TEST_STEP:
+                continue
+            service.add(
+                lesson_id=self.lesson.id,
+                item_type=item["item_type"],
+                position=item["position"],
+                options={**(item.get("options") or {}), "step": item["step"]},
+                **self._item_refs(item),
+            )
+        return ImportResult(lesson_id=self.lesson.id, created=True)
+
+
+def import_lesson(session: Session, doc: dict, author_id: int) -> ImportResult:
+    return RkiLessonImporter(session, doc, author_id).run()

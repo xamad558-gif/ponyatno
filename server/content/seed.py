@@ -1,10 +1,15 @@
-"""The first demonstration lesson, «В университете».
+"""The demonstration lessons: the course starts from zero.
 
     python -m server.content.seed
 
-Running it twice changes nothing: an existing lesson is left alone. Russian is
-written once with stress marks and ``[..]`` around the changing part; the plain
-forms are derived here, so they cannot disagree with the CHECKs (Д-34, Д-42).
+1. ``bukvy_1`` — Pre-A1, the first letters. The course begins here.
+2. «В университете» — A1. It assumes reading, conjugation and the
+   prepositional of place, so it comes after Pre-A1.
+
+Running it twice changes nothing: an existing lesson is left alone. In the
+university lesson Russian is written once with stress marks and ``[..]``
+around the changing part; the plain forms are derived here, so they cannot
+disagree with the CHECKs (Д-34, Д-42).
 
 The account it creates cannot log in: its password hash matches no password.
 """
@@ -32,10 +37,19 @@ from .models.lexical import (
     VerbProfile,
     sentence_group_seq,
 )
+from .importers.rki_lesson import import_lesson
 from .models.material import Dialogue, DialogueLine, Exercise, GrammarRule
 from .services.lesson_item import LessonItemService
 
-DATA = Path(__file__).parent / "seed_data" / "university_lesson.json"
+SEED_DATA = Path(__file__).parent / "seed_data"
+DATA = SEED_DATA / "university_lesson.json"
+FIRST_LESSONS = [SEED_DATA / "bukvy_1.json"]
+# The order of the course. Pre-A1 comes first: a student who cannot read yet
+# starts there, not in the middle of A1.
+LEVELS = [
+    ("pre_a1", 1, {"ru": "Pre-A1", "ar": "ما قبل A1", "en": "Pre-A1"}),
+    ("a1", 2, {"ru": "A1", "ar": "المستوى A1", "en": "Level A1"}),
+]
 STRESS = "́"
 AUTHOR_EMAIL = "content-seed@ponyatno.local"
 PERSONS = [(1, "sg"), (2, "sg"), (3, "sg"), (1, "pl"), (2, "pl"), (3, "pl")]
@@ -43,8 +57,12 @@ PERSONS = [(1, "sg"), (2, "sg"), (3, "sg"), (1, "pl"), (2, "pl"), (3, "pl")]
 
 @dataclass
 class SeedResult:
-    lesson_id: int
+    lessons: dict[str, int]
     created: bool
+
+    @property
+    def first_lesson_id(self) -> int:
+        return next(iter(self.lessons.values()))
 
 
 def plain(text: str) -> str:
@@ -73,17 +91,7 @@ class Seeder:
         return row
 
     def _author(self) -> UserAccount:
-        return self._one(UserAccount, email=AUTHOR_EMAIL) or self._add(
-            UserAccount(
-                email=AUTHOR_EMAIL,
-                password_hash="!",
-                full_name="Content seed",
-                role="editor",
-                native_lang="ru",
-                ui_lang="ru",
-                explain_lang="ru",
-            )
-        )
+        return author(self.session)
 
     def _concept(self, slug: str, word: dict, pos: str) -> Lexeme:
         concept = self._add(
@@ -187,7 +195,7 @@ class Seeder:
 
         found = self._one(Lesson, topic_id=self.topic.id, slug=data["lesson"]["slug"])
         if found:
-            return SeedResult(lesson_id=found.id, created=False)
+            return SeedResult(lessons={found.slug: found.id}, created=False)
 
         self.lesson = self._add(
             Lesson(
@@ -283,12 +291,61 @@ class Seeder:
         for entry in data["exercises"]:
             self._item("exercise", exercise_id=self._exercise(entry).id)
 
-        return SeedResult(lesson_id=self.lesson.id, created=True)
+        return SeedResult(lessons={self.lesson.slug: self.lesson.id}, created=True)
+
+
+def author(session: Session) -> UserAccount:
+    found = session.scalars(select(UserAccount).filter_by(email=AUTHOR_EMAIL)).first()
+    if found:
+        return found
+    row = UserAccount(
+        email=AUTHOR_EMAIL,
+        password_hash="!",
+        full_name="Content seed",
+        role="editor",
+        native_lang="ru",
+        ui_lang="ru",
+        explain_lang="ru",
+    )
+    session.add(row)
+    session.flush()
+    return row
+
+
+def ensure_levels(session: Session) -> None:
+    """Create the levels and put them in course order.
+
+    A database seeded before Pre-A1 existed has A1 at position 1. It moves
+    out of the way first, because position is UNIQUE and checked per row.
+    """
+    rows = {row.code: row for row in session.scalars(select(Level))}
+    misplaced = [rows[code] for code, position, _ in LEVELS
+                 if code in rows and rows[code].position != position]
+    for offset, row in enumerate(misplaced, 1):
+        row.position = 1000 + offset
+    session.flush()
+    for code, position, title in LEVELS:
+        if code in rows:
+            rows[code].position = position
+        else:
+            session.add(Level(code=code, position=position, title=title))
+    session.flush()
 
 
 def seed(session: Session) -> SeedResult:
+    ensure_levels(session)
+    writer = author(session)
+    lessons: dict[str, int] = {}
+    created = False
+    for path in FIRST_LESSONS:
+        doc = json.loads(path.read_text(encoding="utf8"))
+        result = import_lesson(session, doc, writer.id)
+        lessons[doc["lesson"]["slug"]] = result.lesson_id
+        created |= result.created
     data = json.loads(DATA.read_text(encoding="utf8"))
-    return Seeder(session, data).run()
+    university = Seeder(session, data).run()
+    lessons.update(university.lessons)
+    return SeedResult(lessons=lessons, created=created or university.created)
 
 
 def main() -> None:
@@ -298,7 +355,8 @@ def main() -> None:
         result = seed(session)
         session.commit()
     state = "created" if result.created else "already present"
-    print(f"lesson {result.lesson_id}: {state}")
+    for slug, lesson_id in result.lessons.items():
+        print(f"lesson {lesson_id} {slug}: {state}")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 {
-  "level": {"code": "a1", "position": 1, "title": {"ru": "A1", "ar": "المستوى A1", "en": "Level A1"}},
+  "level": {"code": "a1", "position": 2, "title": {"ru": "A1", "ar": "المستوى A1", "en": "Level A1"}},
   "topic": {"slug": "university", "position": 1, "title": {"ru": "Университет", "ar": "الجامعة", "en": "University"}},
   "lesson": {
     "slug": "v-universitete",
