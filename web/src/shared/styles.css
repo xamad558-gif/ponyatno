@@ -85,3 +85,11 @@ button { font: inherit; cursor: pointer; }
 .dialogue th, .dialogue td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; }
 .md ul { margin: 6px 0; padding-inline-start: 22px; }
 .md p { margin: 8px 0; }
+
+/* menu and station states */
+.menu { display: flex; gap: 4px; flex-wrap: wrap; }
+.menu a { padding: 5px 12px; border-radius: 8px; color: var(--muted); text-decoration: none; font-size: 15px; }
+.menu a.active { background: #ebe5d9; color: var(--ink); }
+.station.completed .dot { background: var(--ok); border-color: var(--ok); color: #fff; }
+.station.in_progress .dot { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+@media (max-width: 600px) { .topbar { flex-wrap: wrap; } .menu { order: 3; width: 100%; } }
