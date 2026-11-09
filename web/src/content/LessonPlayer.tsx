@@ -129,7 +129,7 @@ function ItemView({ item, attemptId, onAnswered }: { item: Item; attemptId: numb
           <div className="big"><Ru>{lex.stressed_form || lex.form}</Ru></div>
           {translit && <div className="muted">{translit}</div>}
           <div className="meaning">{item.explanations.map((e) => e.form).join("، ")}</div>
-          {item.explanations[0]?.note && <p className="small muted">{item.explanations[0].note}</p>}
+          {item.explanations[0]?.note && <div className="small muted"><Markdown text={item.explanations[0].note} /></div>}
           {item.examples[0] && <p><Ru>{shown(item.examples[0].target)}</Ru> — {item.examples[0].explain?.text}</p>}
         </div>
       );
