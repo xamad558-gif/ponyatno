@@ -283,3 +283,49 @@ def to_v1(lesson: LessonResponse) -> LessonResponseV1:
     data["items"] = [item.model_dump() for item in items]
     data["lang"]["missing_explanations"] = [entry.model_dump() for entry in missing]
     return LessonResponseV1.model_validate(data)
+
+
+# --- course map (levels, topics, lessons as stations) ------------------------
+
+class LessonStation(BaseModel):
+    """One lesson as a station on the topic map, in course order."""
+
+    id: int
+    slug: str
+    position: int
+    title: str
+    title_explain: str | None = None
+    objective_explain: str | None = None
+
+
+class TopicSummary(BaseModel):
+    id: int
+    slug: str
+    position: int
+    title: str
+    title_explain: str | None = None
+    lessons_count: int
+
+
+class LevelSummary(BaseModel):
+    code: str
+    position: int
+    title: str
+    title_explain: str | None = None
+    topics: list[TopicSummary]
+
+
+class LevelsResponse(BaseModel):
+    explain_lang: str
+    levels: list[LevelSummary]
+
+
+class TopicMap(BaseModel):
+    id: int
+    slug: str
+    level_code: str
+    position: int
+    title: str
+    title_explain: str | None = None
+    explain_lang: str
+    lessons: list[LessonStation]

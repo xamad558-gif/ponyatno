@@ -1,0 +1,1260 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "bukvy_2",
+  "level": "pre_a1",
+  "position": 2,
+  "topic": {
+   "slug": "bukvy_i_zvuki",
+   "title": {
+    "ru": "Бу́квы и зву́ки",
+    "ar": "الحروف والأصوات",
+    "en": "Letters and sounds"
+   }
+  },
+  "title": {
+   "ru": "Бу́квы И, Ы, Э, Н, С, Р, П",
+   "ar": "الحروف И، Ы، Э، Н، С، Р، П",
+   "en": "The letters И, Ы, Э, Н, С, Р, П"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть: Э́то па́па. Э́то сын.",
+   "ar": "أستطيع أن أقرأ جملًا قصيرة مثل: Э́то па́па. Э́то сын.",
+   "en": "I can read short sentences like: Э́то па́па. Э́то сын."
+  },
+  "explain_langs": [
+   "ar",
+   "en"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "papa",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "папа",
+    "pos": "noun",
+    "stressed_form": "па́па",
+    "gender": "m",
+    "plural_form": "папы",
+    "transliteration": {
+     "lat": "papa",
+     "ar": "پاپا"
+    }
+   },
+   "ar": [
+    {
+     "form": "أب"
+    },
+    {
+     "form": "بابا"
+    }
+   ],
+   "en": [
+    {
+     "form": "dad, father"
+    }
+   ],
+   "note": {
+    "ar": "الحرف **П** صوت [p] غير موجود في العربية: أغلق الشفتين وأخرج الهواء بلا صوت من الحلق. وكلمة па́па مذكر مع أنها تنتهي بـ ‑а.",
+    "en": "**П** is [p]. па́па is masculine although it ends in ‑а."
+   }
+  },
+  {
+   "slug": "syn",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сын",
+    "pos": "noun",
+    "gender": "m",
+    "plural_form": "сыновья",
+    "transliteration": {
+     "lat": "syn",
+     "ar": "سِن"
+    }
+   },
+   "ar": [
+    {
+     "form": "ابن"
+    }
+   ],
+   "en": [
+    {
+     "form": "son"
+    }
+   ],
+   "note": {
+    "ar": "في сын صوت **Ы**، وليس له مقابل في العربية. والجمع شاذ: сыновья́.",
+    "en": "сын has the sound **Ы**. The plural is irregular: сыновья́."
+   }
+  },
+  {
+   "slug": "nos",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "нос",
+    "pos": "noun",
+    "gender": "m",
+    "plural_form": "носы",
+    "transliteration": {
+     "lat": "nos",
+     "ar": "نوس"
+    }
+   },
+   "ar": [
+    {
+     "form": "أنف"
+    }
+   ],
+   "en": [
+    {
+     "form": "nose"
+    }
+   ]
+  },
+  {
+   "slug": "ris",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "рис",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "ris",
+     "ar": "ريس"
+    }
+   },
+   "ar": [
+    {
+     "form": "أرز"
+    },
+    {
+     "form": "رز"
+    }
+   ],
+   "en": [
+    {
+     "form": "rice"
+    }
+   ]
+  },
+  {
+   "slug": "eto",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "это",
+    "pos": "pronoun",
+    "stressed_form": "э́то",
+    "transliteration": {
+     "lat": "eto",
+     "ar": "إيتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "هذا"
+    },
+    {
+     "form": "هذه"
+    }
+   ],
+   "en": [
+    {
+     "form": "this, it is"
+    }
+   ],
+   "note": {
+    "ar": "آخر حرف О غير منبور، فيُسمع قريبًا من А. ستتعلم السبب في الدرس 8.",
+    "en": "The final О is unstressed and sounds close to А. Lesson 8 explains why."
+   }
+  },
+  {
+   "slug": "on",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "он",
+    "pos": "pronoun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "on",
+     "ar": "أون"
+    }
+   },
+   "ar": [
+    {
+     "form": "هو"
+    }
+   ],
+   "en": [
+    {
+     "form": "he"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма",
+    "gender": "f"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    },
+    {
+     "form": "ماما"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ]
+  },
+  {
+   "slug": "kot",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "кот",
+    "pos": "noun",
+    "gender": "m"
+   },
+   "ar": [
+    {
+     "form": "قط"
+    },
+    {
+     "form": "هِرّ"
+    }
+   ],
+   "en": [
+    {
+     "form": "cat (male)"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ]
+  },
+  {
+   "slug": "tut",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "тут",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ]
+  },
+  {
+   "slug": "kto",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "кто",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "مَن"
+    }
+   ],
+   "en": [
+    {
+     "form": "who"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s_eto_papa",
+   "ru": {
+    "text": "Это папа.",
+    "stressed_text": "Э́то па́па."
+   },
+   "ar": {
+    "text": "هذا بابا."
+   },
+   "en": {
+    "text": "This is Dad."
+   },
+   "lexemes": [
+    {
+     "concept": "eto",
+     "role": "target"
+    },
+    {
+     "concept": "papa",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phon_y_i"
+  },
+  {
+   "slug": "s_kto_eto_syn",
+   "ru": {
+    "text": "Кто это? Это сын.",
+    "stressed_text": "Кто э́то? Э́то сын."
+   },
+   "ar": {
+    "text": "مَن هذا؟ هذا الابن."
+   },
+   "en": {
+    "text": "Who is this? This is the son."
+   },
+   "lexemes": [
+    {
+     "concept": "syn",
+     "role": "target"
+    },
+    {
+     "concept": "kto",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_y_i"
+  },
+  {
+   "slug": "s_on_tut",
+   "ru": {
+    "text": "Он тут, мама там.",
+    "stressed_text": "Он тут, ма́ма там."
+   },
+   "ar": {
+    "text": "هو هنا، وماما هناك."
+   },
+   "en": {
+    "text": "He is here, Mum is there."
+   },
+   "lexemes": [
+    {
+     "concept": "on",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_y_i"
+  },
+  {
+   "slug": "s_ris_tut",
+   "ru": {
+    "text": "Рис тут, кот там.",
+    "stressed_text": "Рис тут, кот там."
+   },
+   "ar": {
+    "text": "الأرز هنا، والقط هناك."
+   },
+   "en": {
+    "text": "The rice is here, the cat is there."
+   },
+   "lexemes": [
+    {
+     "concept": "ris",
+     "role": "target"
+    },
+    {
+     "concept": "kot",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_y_i"
+  },
+  {
+   "slug": "s_eto_nos",
+   "ru": {
+    "text": "Это нос. Это кот.",
+    "stressed_text": "Э́то нос. Э́то кот."
+   },
+   "ar": {
+    "text": "هذا أنف. هذا قط."
+   },
+   "en": {
+    "text": "This is a nose. This is a cat."
+   },
+   "lexemes": [
+    {
+     "concept": "nos",
+     "role": "target"
+    },
+    {
+     "concept": "kot",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_y_i"
+  },
+  {
+   "slug": "s_mama_papa",
+   "ru": {
+    "text": "Мама тут, папа там.",
+    "stressed_text": "Ма́ма тут, па́па там."
+   },
+   "ar": {
+    "text": "ماما هنا، وبابا هناك."
+   },
+   "en": {
+    "text": "Mum is here, Dad is there."
+   },
+   "lexemes": [
+    {
+     "concept": "papa",
+     "role": "example"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_y_i"
+  },
+  {
+   "slug": "s_dlg1",
+   "ru": {
+    "text": "Кто это?",
+    "stressed_text": "Кто э́то?"
+   },
+   "ar": {
+    "text": "مَن هذا؟"
+   },
+   "en": {
+    "text": "Who is this?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "s_dlg2",
+   "ru": {
+    "text": "Это папа.",
+    "stressed_text": "Э́то па́па."
+   },
+   "ar": {
+    "text": "هذا بابا."
+   },
+   "en": {
+    "text": "This is Dad."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "s_dlg3",
+   "ru": {
+    "text": "Кто там?",
+    "stressed_text": "Кто там?"
+   },
+   "ar": {
+    "text": "ومَن هناك؟"
+   },
+   "en": {
+    "text": "And who is there?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "s_dlg4",
+   "ru": {
+    "text": "Там кот.",
+    "stressed_text": "Там кот."
+   },
+   "ar": {
+    "text": "هناك القط."
+   },
+   "en": {
+    "text": "The cat is there."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_y_i",
+   "new": true,
+   "title": {
+    "ru": "Бу́квы И, Ы, Э, Н, С, Р, П",
+    "ar": "الحروف И، Ы، Э، Н، С، Р، П",
+    "en": "The letters И, Ы, Э, Н, С, Р, П"
+   },
+   "explanation": {
+    "ar": "حروف هذا الدرس:\n- **И и** — صوت [i] مثل الياء الطويلة: рис\n- **Ы ы** — صوت [ɨ] ليس في العربية: сын\n- **Э э** — صوت [e] مفتوح، مثل الهمزة المكسورة في «إِذا»: э́то\n- **Н н** — مثل **ن**: нос\n- **С с** — مثل **س**: сын\n- **Р р** — مثل **ر**: рис\n- **П п** — صوت [p]، ليس في العربية: па́па\n\n**كيف تنطق Ы:** قل «ي» ثم اسحب لسانك إلى الخلف دون أن تحرك شفتيك. الفرق بين **И** و**Ы** يغيّر الكلمة، فلا تخلط بينهما.\n\n**كيف تنطق П:** أغلق الشفتين كما في **ب**، لكن أخرج الهواء بلا صوت من الحلق. إذا قلت «بابا» بدل па́па فهم الروسي كلمة أخرى.\n\nانتبه: **Н** يشبه *H* اللاتيني ويُقرأ [n]، و**С** يشبه *C* ويُقرأ [s]، و**Р** يشبه *P* ويُقرأ [r].",
+    "en": "The letters of this lesson:\n- **И и** — [i], as in *see*: рис\n- **Ы ы** — [ɨ], a sound English does not have: сын\n- **Э э** — open [e], as in *met*: э́то\n- **Н н** — [n]: нос\n- **С с** — [s]: сын\n- **Р р** — rolled [r]: рис\n- **П п** — [p]: па́па\n\n**How to say Ы:** say *ee*, then pull your tongue back without moving your lips. **И** and **Ы** change the word, so keep them apart.\n\nCareful: **Н** looks like Latin *H* but is [n], **С** looks like *C* but is [s], and **Р** looks like *P* but is [r]."
+   },
+   "examples": [
+    "s_kto_eto_syn",
+    "s_ris_tut",
+    "s_eto_papa"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "foto",
+   "title": {
+    "ru": "Кто э́то?",
+    "ar": "مَن هذا؟",
+    "en": "Who is this?"
+   },
+   "lines": [
+    {
+     "speaker": "Сын",
+     "sentence": "s_dlg1"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "s_dlg2"
+    },
+    {
+     "speaker": "Сын",
+     "sentence": "s_dlg3"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "s_dlg4"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex_g_y",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في أي كلمة صوت [ɨ]، أي الحرف Ы؟",
+    "en": "Which word has the sound Ы?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "сын"
+     },
+     {
+      "id": "b",
+      "text": "рис"
+     },
+     {
+      "id": "c",
+      "text": "нос"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في рис الحرف И، أي الياء الطويلة.",
+     "en": "рис has И, the sound [i].",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "في нос الحرف О.",
+     "en": "нос has О.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex_g_n",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "Н н",
+   "prompt_explain": {
+    "ar": "كيف يُقرأ هذا الحرف؟",
+    "en": "How is this letter read?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ن"
+     },
+     {
+      "id": "b",
+      "text": "هـ"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "يشبه H اللاتيني في الشكل فقط، ويُقرأ «ن»: нос.",
+     "en": "It only looks like Latin *H*; it is [n]: нос.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "ex_g_p",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "па́па",
+   "prompt_explain": {
+    "ar": "كيف يبدأ نطق هذه الكلمة؟",
+    "en": "How does this word begin?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[p] بلا صوت من الحلق"
+     },
+     {
+      "id": "b",
+      "text": "ب كما في العربية"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "П ليست ب. أغلق الشفتين وأخرج الهواء بلا صوت: па́па.",
+     "en": "П is not [b]. Close the lips and release air without voice.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "Кто э́то?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то па́па."
+     },
+     {
+      "id": "b",
+      "text": "Э́то сын."
+     },
+     {
+      "id": "c",
+      "text": "Э́то ма́ма."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الابن هو الذي يسأل. ماما تقول: «Э́то па́па.»",
+     "en": "The son is asking. Mum says «Э́то па́па.»",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "ماما تجيب: «Э́то па́па.»",
+     "en": "Mum answers «Э́то па́па.»",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "Кто там?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кот"
+     },
+     {
+      "id": "b",
+      "text": "ма́ма"
+     },
+     {
+      "id": "c",
+      "text": "па́па"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ماما تقول: «Там кот.»",
+     "en": "Mum says «Там кот.»",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "ماما تقول: «Там кот.»",
+     "en": "Mum says «Там кот.»",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مَن يسأل في الحوار؟",
+    "en": "Who asks the questions?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "сын"
+     },
+     {
+      "id": "b",
+      "text": "па́па"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الابن يسأل، وماما تجيب. وبابا في الصورة فقط.",
+     "en": "The son asks and Mum answers. Dad is only in the photo.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex_write_letters",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard."
+   },
+   "hint_explain": {
+    "ar": "انتبه للفرق بين И وЫ.",
+    "en": "Mind the difference between И and Ы."
+   },
+   "payload": {
+    "text": "Кто э́т{1}? — Э́то па́п{2}. С{3}н тут, ма́ма там. Р{4}с тут, кот там. {5}н там.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "о"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "ы"
+     ],
+     "4": [
+      "и"
+     ],
+     "5": [
+      "О",
+      "о"
+     ]
+    }
+   },
+   "feedback": {
+    "3": {
+     "ar": "في сын صوت Ы، وليس И.",
+     "en": "сын has Ы, not И.",
+     "error_code": "wrong_letter"
+    },
+    "4": {
+     "ar": "في рис صوت И، الياء الطويلة.",
+     "en": "рис has И.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q1_letter_y",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف صوته [ɨ]، الذي ليس في العربية؟",
+    "en": "Which letter has the sound [ɨ]?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "И"
+     },
+     {
+      "id": "b",
+      "text": "Ы"
+     },
+     {
+      "id": "c",
+      "text": "Э"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "И مثل الياء الطويلة: рис.",
+     "en": "И is [i]: рис.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "Э صوت [e]: э́то.",
+     "en": "Э is [e]: э́то.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q2_syn",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "сын",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ابن"
+     },
+     {
+      "id": "b",
+      "text": "أنف"
+     },
+     {
+      "id": "c",
+      "text": "أرز"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أنف = нос.",
+     "en": "nose = нос.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "أرز = рис.",
+     "en": "rice = рис.",
+     "error_code": "wrong_word"
+    }
+   },
+   "concept": "syn"
+  },
+  {
+   "slug": "q3_nos",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "нос",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "أنف"
+     },
+     {
+      "id": "b",
+      "text": "ابن"
+     },
+     {
+      "id": "c",
+      "text": "هو"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ابن = сын.",
+     "en": "son = сын.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "هو = он.",
+     "en": "he = он.",
+     "error_code": "wrong_word"
+    }
+   },
+   "concept": "nos"
+  },
+  {
+   "slug": "q4_eto",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي كلمة معناها «هذا»؟",
+    "en": "Which word means *this*?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "э́то"
+     },
+     {
+      "id": "b",
+      "text": "он"
+     },
+     {
+      "id": "c",
+      "text": "кто"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "он = هو.",
+     "en": "он = he.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "кто = مَن، من الدرس 1.",
+     "en": "кто = who, from lesson 1.",
+     "error_code": "wrong_word"
+    }
+   },
+   "concept": "eto"
+  },
+  {
+   "slug": "q5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ма́ма тут, па́па там."
+     },
+     {
+      "id": "b",
+      "text": "Па́па тут, ма́ма там."
+     }
+    ],
+    "sentence": "s_mama_papa"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع مرة أخرى: ма́ма أولًا، وهي тут.",
+     "en": "Listen again: ма́ма comes first, and she is тут.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q6_letter_r",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_y_i",
+   "prompt_target": "Р р",
+   "prompt_explain": {
+    "ar": "كيف يُقرأ هذا الحرف؟",
+    "en": "How is this letter read?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ر"
+     },
+     {
+      "id": "b",
+      "text": "پ"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "يشبه P اللاتيني في الشكل فقط، ويُقرأ «ر»: рис.",
+     "en": "It only looks like Latin *P*; it is [r]: рис.",
+     "error_code": "wrong_letter"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "papa"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "syn"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "nos"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ris"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "eto"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "on"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_eto_papa"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_kto_eto_syn"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_on_tut"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_ris_tut"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_eto_nos"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_mama_papa"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_y_i"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex_g_y"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex_g_n"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex_g_p"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "foto"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s_eto_papa"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s_on_tut"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s_mama_papa"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex_write_letters"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q1_letter_y"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q2_syn"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q3_nos"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q4_eto"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_letter_r"
+  }
+ ]
+}

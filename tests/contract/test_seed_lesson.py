@@ -303,3 +303,45 @@ def test_the_dialogue_is_the_knock_at_the_door(client, db, seeded):
 
 def test_an_old_client_reads_the_first_lesson(client, db, seeded):
     OldLesson.model_validate(first(client, db, seeded, version="v1"))
+
+
+# --- the course map ---------------------------------------------------------------
+
+def get_json(client, db, path: str, explain: str = "ar", headers: dict | None = None):
+    r = client.get(path, headers=headers or student(db, explain))
+    assert r.status_code == 200, r.text
+    return r.json()
+
+
+def test_the_levels_start_with_pre_a1_and_its_letters(client, db, seeded):
+    body = get_json(client, db, "/api/v1/content/levels")
+    assert [lv["code"] for lv in body["levels"]] == ["pre_a1", "a1"]
+    first = body["levels"][0]["topics"][0]
+    assert first["slug"] == "bukvy_i_zvuki"
+    assert first["lessons_count"] == 3
+    assert first["title_explain"] == "الحروف والأصوات"
+
+
+def test_the_topic_map_lists_its_lessons_as_stations_in_order(client, db, seeded):
+    topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
+    body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", explain="en")
+    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2", "bukvy_3"]
+    assert [s["position"] for s in body["lessons"]] == [1, 2, 3]
+    assert body["lessons"][0]["objective_explain"].startswith("I can read")
+
+
+def test_an_unpublished_lesson_is_not_a_station(client, db, seeded):
+    db.execute(text("UPDATE lesson SET status = 'draft', published_at = NULL WHERE slug = 'bukvy_3'"))
+    topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
+    headers = student(db, "ar")
+    body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", headers=headers)
+    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2"]
+    levels = get_json(client, db, "/api/v1/content/levels", headers=headers)
+    assert levels["levels"][0]["topics"][0]["lessons_count"] == 2
+
+
+def test_the_map_needs_a_token_a_known_topic_and_a_known_language(client, db, seeded):
+    assert client.get("/api/v1/content/levels").status_code == 401
+    headers = student(db, "ar")
+    assert client.get("/api/v1/content/topics/999999", headers=headers).status_code == 404
+    assert client.get("/api/v1/content/levels?explain_lang=xx", headers=headers).status_code == 400
