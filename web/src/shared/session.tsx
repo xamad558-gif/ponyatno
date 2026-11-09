@@ -55,7 +55,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = dirOf(lang);
-  }, [lang]);
+    // account too: a guest page may have turned the page right-to-left.
+  }, [lang, account]);
 
   const value = useMemo(
     () => ({ account, ready, lang, t: translator(lang), signIn, signOut }),
