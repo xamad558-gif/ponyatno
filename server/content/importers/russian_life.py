@@ -1,12 +1,16 @@
 """Dry run of the Russian Life vocabulary import. It reads a file and writes nothing.
 
-    python -m server.content.importers.russian_life path/to/home.json --out report.json
+    python -m server.content.importers.russian_life path/to/home.json         --plan course-map.json --out report.json
 
 The source path is an argument, so nothing here depends on the legacy project.
 Only text is read: images, audio and application code are not touched. The same
 input always gives the same report, which is why it holds no timestamp.
 
-Д-33: this material is supplementary. Д-31: A2 and above are outside V1.
+Д-33: this material is supplementary, used when the course reaches it. The
+prototype's own level labels are not trusted (it calls окно and книга A2): a
+word's level comes from the course plan. With ``--plan`` every valid word is
+either ``in_plan`` (a written lesson uses it) or ``held`` (kept for a later
+lesson). Without a plan the split is not made.
 """
 
 from __future__ import annotations
@@ -24,7 +28,6 @@ from ...core.constants import PartOfSpeech
 
 CYRILLIC = re.compile(r"^[А-Яа-яЁё]+(?:[ -][А-Яа-яЁё]+)*$")
 STRESS = "́"
-LEVELS_IN_SCOPE = {"A1"}
 GENDERS = {"masculine": "m", "feminine": "f", "neuter": "n"}
 POS_VALUES = {pos.value for pos in PartOfSpeech}
 
@@ -55,9 +58,6 @@ def check(word: dict) -> tuple[dict | None, str | None, list[str]]:
         return None, "missing_arabic", []
     if pos not in POS_VALUES:
         return None, "unknown_part_of_speech", []
-    if level not in LEVELS_IN_SCOPE:
-        return None, "level_out_of_scope", []
-
     warnings = ["no_french", "no_stress_mark"]
     if "ё" in russian.lower():
         warnings.append("contains_yo")
@@ -75,12 +75,17 @@ def check(word: dict) -> tuple[dict | None, str | None, list[str]]:
         "en": english,
         "pos": pos,
         "gender": gender,
-        "level": level,
+        "source_level": level or None,
     }
     return row, None, warnings
 
 
-def build_report(raw: bytes, source_name: str) -> dict:
+def plan_key(word: str) -> str:
+    """The course map's key: lowercase, ё read as е, stress marks removed."""
+    return word.replace(STRESS, "").lower().replace("ё", "е")
+
+
+def build_report(raw: bytes, source_name: str, plan: set[str] | None = None) -> dict:
     data = json.loads(raw.decode("utf8"))
     accepted: list[dict] = []
     rejected: list[dict] = []
@@ -108,6 +113,13 @@ def build_report(raw: bytes, source_name: str) -> dict:
     def by_id(rows: list[dict]) -> list[dict]:
         return sorted(rows, key=lambda r: str(r["source_id"]))
 
+    in_plan: list[str] | None = None
+    held: list[str] | None = None
+    if plan is not None:
+        keys = {plan_key(p) for p in plan}
+        in_plan = sorted(str(r["source_id"]) for r in accepted if plan_key(r["ru"]) in keys)
+        held = sorted(str(r["source_id"]) for r in accepted if plan_key(r["ru"]) not in keys)
+
     return {
         "provenance": {
             "source": source_name,
@@ -119,22 +131,30 @@ def build_report(raw: bytes, source_name: str) -> dict:
             "accepted": len(accepted),
             "rejected": len(rejected),
             "duplicates": len(duplicates),
+            "in_plan": None if in_plan is None else len(in_plan),
+            "held": None if held is None else len(held),
             "rejected_by_reason": dict(sorted(Counter(r["reason"] for r in rejected).items())),
             "warnings": dict(sorted(warnings.items())),
         },
         "accepted": by_id(accepted),
         "rejected": by_id(rejected),
         "duplicates": by_id(duplicates),
+        "in_plan": in_plan,
+        "held": held,
     }
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("source", type=Path)
+    parser.add_argument("--plan", type=Path, help="course-map.json: words used by written lessons")
     parser.add_argument("--out", type=Path)
     args = parser.parse_args(argv)
 
-    report = build_report(args.source.read_bytes(), args.source.name)
+    plan = None
+    if args.plan:
+        plan = set(json.loads(args.plan.read_text(encoding="utf8")).get("words", {}))
+    report = build_report(args.source.read_bytes(), args.source.name, plan)
     text = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
     if args.out:
         args.out.write_text(text, encoding="utf8")

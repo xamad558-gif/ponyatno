@@ -22,9 +22,9 @@ def word(n: int = 1, **over) -> dict:
     return {**base, **over}
 
 
-def report(*words: dict) -> dict:
+def report(*words: dict, plan: set[str] | None = None) -> dict:
     raw = json.dumps({"contentVersion": "home-v1", "words": list(words)}).encode()
-    return build_report(raw, "home.json")
+    return build_report(raw, "home.json", plan)
 
 
 def test_a_clean_word_is_accepted_and_normalized():
@@ -46,8 +46,6 @@ def test_a_clean_word_is_accepted_and_normalized():
         ({"english": ""}, "missing_english"),
         ({"arabic": " "}, "missing_arabic"),
         ({"type": "thing"}, "unknown_part_of_speech"),
-        ({"level": "A2"}, "level_out_of_scope"),
-        ({"level": "B1"}, "level_out_of_scope"),
     ],
 )
 def test_a_bad_word_is_rejected_with_its_reason(change, reason):
@@ -116,3 +114,37 @@ def test_the_command_writes_only_its_report(tmp_path, capsys):
     assert json.loads(out.read_text(encoding="utf8"))["summary"]["accepted"] == 1
     assert sorted(p.name for p in tmp_path.iterdir()) == ["home.json", "report.json"]
     assert '"accepted": 1' in capsys.readouterr().out
+
+
+def test_the_prototype_level_does_not_reject_a_word():
+    """It labels basic words such as окно A2; the course plan decides instead."""
+    result = report(word(russian="окно", level="A2"))
+    assert result["summary"]["accepted"] == 1
+    assert result["accepted"][0]["source_level"] == "A2"
+
+
+def test_without_a_plan_nothing_is_split():
+    summary = report(word())["summary"]
+    assert (summary["in_plan"], summary["held"]) == (None, None)
+
+
+def test_a_word_used_by_a_written_lesson_is_in_plan_the_rest_is_held():
+    result = report(word(1), word(2, russian="утюг", level="A2"), plan={"дом", "мама"})
+    assert result["in_plan"] == ["w001"]
+    assert result["held"] == ["w002"]
+    assert (result["summary"]["in_plan"], result["summary"]["held"]) == (1, 1)
+
+
+def test_plan_matching_ignores_stress_case_and_yo():
+    result = report(word(russian="ёлка"), plan={"Е́лка"})
+    assert result["in_plan"] == ["w001"]
+
+
+def test_the_command_reads_the_course_map(tmp_path):
+    source = tmp_path / "home.json"
+    source.write_text(json.dumps({"words": [word(), word(2, russian="окно")]}), encoding="utf8")
+    plan = tmp_path / "course-map.json"
+    plan.write_text(json.dumps({"format": "rki-course-map/1", "words": {"дом": {}}}), encoding="utf8")
+    out = tmp_path / "report.json"
+    assert main([str(source), "--plan", str(plan), "--out", str(out)]) == 0
+    assert json.loads(out.read_text(encoding="utf8"))["held"] == ["w002"]
