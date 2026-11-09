@@ -273,6 +273,7 @@ class LessonAssembler:
         return schemas.TargetText(
             id=sentence.id,
             text=sentence.text,
+            stressed_text=sentence.stressed_text,
             marked_text=sentence.marked_text,
             audio=self._audio(sentence.audio_key),
         )
@@ -437,7 +438,8 @@ class LessonAssembler:
             exercise_id=exercise.id,
             exercise_type=exercise.kind,
             answer_mode=exercise.answer_mode,
-            prompt_target=exercise.prompt_target,
+            # A fill-in keeps its text with {1}-style gaps in the payload.
+            prompt_target=exercise.prompt_target or payload.get("text"),
             prompt_explain=self.langs.pick(exercise.prompt_explain, item.id, "prompt_explain"),
             hint_explain=self.langs.pick(exercise.hint_explain, item.id, "hint_explain"),
             # Built field by field: payload options also carry `correct`.

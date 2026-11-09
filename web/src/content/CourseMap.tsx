@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { api } from "../shared/api";
 import { useSession } from "../shared/session";
+import { lessonsLabel } from "./strings";
 
 interface Topic { id: number; slug: string; position: number; title: string; title_explain: string | null; lessons_count: number }
 interface Level { code: string; title: string; title_explain: string | null; topics: Topic[] }
@@ -11,7 +13,7 @@ interface TopicMap { id: number; title: string; title_explain: string | null; le
 const Ru = ({ children }: { children: string }) => <bdi lang="ru" className="ru">{children}</bdi>;
 
 export function CourseMap() {
-  const { t } = useSession();
+  const { t, lang } = useSession();
   const [levels, setLevels] = useState<Level[] | null>(null);
   const [open, setOpen] = useState<TopicMap | null>(null);
   const [error, setError] = useState(false);
@@ -40,7 +42,7 @@ export function CourseMap() {
               <li key={topic.id}>
                 <button className="topic" onClick={async () => setOpen(await api<TopicMap>(`/api/v1/content/topics/${topic.id}`))}>
                   <Ru>{topic.title}</Ru>
-                  <span className="muted">{topic.title_explain} · {topic.lessons_count} {t("lessons")}</span>
+                  <span className="muted">{topic.title_explain} · {lessonsLabel(topic.lessons_count, lang)}</span>
                 </button>
               </li>
             ))}
@@ -59,7 +61,7 @@ export function CourseMap() {
                   <div><Ru>{station.title}</Ru></div>
                   {station.objective_explain && <div className="muted small">{station.objective_explain}</div>}
                 </div>
-                <span className="soon">{t("soon")}</span>
+                <Link className="btn small-btn" to={`/learn/lesson/${station.id}`}>{t("open")}</Link>
               </li>
             ))}
           </ol>

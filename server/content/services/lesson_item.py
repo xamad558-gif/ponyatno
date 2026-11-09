@@ -181,11 +181,16 @@ def grade(session: Session, *, exercise_id: int, answer: dict) -> bool:
     submits is the *answer* — exercise_id, item_instance_id, client_token,
     answer — and the server decides. An ``is_correct`` flag arriving from a
     browser is a display artefact, not a fact, and must never be written to
-    attempt_answer as one.
+    attempt_answer as one. The comparison itself lives in ``grading.check``.
     """
+    from .grading import UnknownExercise, check
+
     exercise = session.execute(
         select(Exercise).where(Exercise.id == exercise_id)
     ).scalar_one_or_none()
     if exercise is None:
         raise InvalidItem("exercise_id does not exist")
-    return exercise.correct == answer
+    try:
+        return check(session, exercise_id, answer).is_correct
+    except UnknownExercise:
+        return exercise.correct == answer

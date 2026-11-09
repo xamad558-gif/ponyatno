@@ -38,6 +38,8 @@ class ImageSpot(Point):
 class TargetText(BaseModel):
     id: int
     text: str
+    # Added after v1 froze; optional, so an old client simply ignores it.
+    stressed_text: str | None = None
     marked_text: str | None = None
     audio: Media | None = None
 

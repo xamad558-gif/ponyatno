@@ -345,3 +345,54 @@ def test_the_map_needs_a_token_a_known_topic_and_a_known_language(client, db, se
     headers = student(db, "ar")
     assert client.get("/api/v1/content/topics/999999", headers=headers).status_code == 404
     assert client.get("/api/v1/content/levels?explain_lang=xx", headers=headers).status_code == 400
+
+
+# --- grading typed and chosen answers -----------------------------------------------
+
+from server.content.services.grading import check, normalize  # noqa: E402
+
+
+def exercise_id(db, lesson: str, kind: str) -> int:
+    return db.execute(text(
+        "SELECT e.id FROM exercise e JOIN lesson l ON l.id = e.lesson_id "
+        "WHERE l.slug = :l AND e.kind = :k AND e.answer_mode = 'client' ORDER BY e.id LIMIT 1"
+    ), {"l": lesson, "k": kind}).scalar_one()
+
+
+def test_normalize_forgives_case_stress_yo_and_latin_lookalikes():
+    assert normalize("  Э́то ") == "это"
+    assert normalize("Ёлка") == normalize("елка")
+    assert normalize("Kakao") == normalize("какао")   # typed on a Latin layout
+
+
+def test_a_wrong_choice_brings_its_own_explanation(db, seeded, session):
+    ex = exercise_id(db, "bukvy_1", "mcq")
+    right = check(session, ex, {"id": "a"})
+    wrong = check(session, ex, {"id": "b"})
+    assert (right.is_correct, wrong.is_correct) == (True, False)
+    assert wrong.error_code == "wrong_letter"
+    assert "ت" in wrong.feedback["ar"]
+    assert wrong.grammar_code == "phon_letters"
+    assert "correct" not in str(wrong.snapshot)
+
+
+def test_typed_letters_accept_the_wrong_keyboard_layout(db, seeded, session):
+    ex = exercise_id(db, "bukvy_1", "fill_blank")
+    answer = {"blanks": {"1": "K", "2": "a", "3": "o", "4": "о", "5": "у"}}  # 1–3 typed in Latin
+    assert check(session, ex, answer).is_correct
+
+
+def test_a_wrong_blank_names_the_error_of_that_blank(db, seeded, session):
+    ex = exercise_id(db, "bukvy_2", "fill_blank")
+    answer = {"blanks": {"1": "о", "2": "а", "3": "и", "4": "и", "5": "О"}}  # и instead of ы
+    verdict = check(session, ex, answer)
+    assert not verdict.is_correct
+    assert verdict.error_code == "wrong_letter"
+    assert "Ы" in verdict.feedback["ar"]
+
+
+def test_a_sentence_carries_its_stress_marks(client, db, seeded):
+    items = first(client, db, seeded)["items"]
+    sentence = next(i for i in items if i["type"] == "sentence")
+    assert sentence["target"]["text"] == "Мама тут."
+    assert sentence["target"]["stressed_text"] == "Ма́ма тут."

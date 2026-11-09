@@ -1,0 +1,131 @@
+"""Checking an answer against ``exercise.correct`` — on the server only (Д-28).
+
+The learner subsystem calls ``check`` when a student answers; it never trusts
+a verdict sent by the browser. ``Verdict`` carries what the learner side needs
+to record the answer without reading content tables itself: the grammar topic,
+the word or verb form practised, the explanation for the chosen option, and a
+snapshot of the question as the student saw it.
+
+Typed answers are compared after normalising what a student cannot be blamed
+for: case, surrounding spaces, the stress mark, ё written as е, and Latin
+letters that look like Cyrillic ones (a keyboard left on the wrong layout).
+"""
+
+from __future__ import annotations
+
+import unicodedata
+from dataclasses import dataclass, field
+from typing import Any
+
+from sqlalchemy.orm import Session
+
+from ...core.constants import PublishStatus
+from ..models.material import Exercise
+
+STRESS = "́"
+LOOKALIKES = str.maketrans({
+    "A": "А", "B": "В", "C": "С", "E": "Е", "H": "Н", "K": "К", "M": "М", "O": "О",
+    "P": "Р", "T": "Т", "X": "Х", "Y": "У",
+    "a": "а", "c": "с", "e": "е", "k": "к", "o": "о", "p": "р", "x": "х", "y": "у",
+})
+DEFAULT_ERROR = "wrong_answer"
+
+
+class UnknownExercise(Exception):
+    """No published exercise with this id."""
+
+
+@dataclass
+class Verdict:
+    exercise_id: int
+    lesson_id: int | None
+    is_correct: bool
+    error_code: str | None
+    feedback: dict[str, str] | None
+    grammar_code: str | None
+    lexeme_id: int | None
+    verb_form_id: int | None
+    answer_mode: str
+    snapshot: dict[str, Any] = field(default_factory=dict)
+    # Revealed after answering, so the student sees what was expected.
+    expected: dict[str, Any] | None = None
+
+
+def normalize(text: Any) -> str:
+    if isinstance(text, list):
+        text = text[0] if text else ""
+    text = unicodedata.normalize("NFD", str(text)).replace(STRESS, "")
+    text = unicodedata.normalize("NFC", text).translate(LOOKALIKES)
+    return " ".join(text.split()).lower().replace("ё", "е")
+
+
+def _feedback(entry: dict | None) -> tuple[str | None, dict[str, str] | None]:
+    if not entry:
+        return None, None
+    texts = {k: v for k, v in entry.items() if k != "error_code" and isinstance(v, str)}
+    return entry.get("error_code"), texts or None
+
+
+def _choice(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | None]:
+    chosen = answer.get("id")
+    right = exercise.correct.get("id")
+    if chosen == right:
+        return True, None, None
+    options = {o.get("id"): o for o in exercise.payload.get("options", [])}
+    code, texts = _feedback(options.get(chosen, {}).get("feedback"))
+    return False, code or DEFAULT_ERROR, texts
+
+
+def _blanks(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | None]:
+    expected: dict[str, list[str]] = exercise.correct.get("blanks", {})
+    given = answer.get("blanks") or {}
+    per_blank_feedback = exercise.payload.get("feedback") or {}
+    for key, variants in expected.items():
+        if normalize(given.get(key, "")) not in {normalize(v) for v in variants}:
+            code, texts = _feedback(per_blank_feedback.get(key))
+            return False, code or "wrong_form", texts
+    return True, None, None
+
+
+def _text(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | None]:
+    ok = normalize(answer.get("text", "")) == normalize(exercise.correct.get("text", ""))
+    return ok, None if ok else "wrong_form", None
+
+
+def _snapshot(exercise: Exercise) -> dict[str, Any]:
+    payload = exercise.payload or {}
+    return {
+        "kind": exercise.kind,
+        "prompt_target": exercise.prompt_target,
+        "prompt_explain": exercise.prompt_explain,
+        "options": [{"id": o.get("id"), "text": o.get("text")} for o in payload.get("options", [])],
+        "text": payload.get("text"),
+    }
+
+
+def check(session: Session, exercise_id: int, answer: dict) -> Verdict:
+    exercise = session.get(Exercise, exercise_id)
+    if exercise is None or exercise.status != PublishStatus.PUBLISHED:
+        raise UnknownExercise(exercise_id)
+    if "blanks" in exercise.correct:
+        ok, code, texts = _blanks(exercise, answer)
+    elif "id" in exercise.correct:
+        ok, code, texts = _choice(exercise, answer)
+    elif "text" in exercise.correct:
+        ok, code, texts = _text(exercise, answer)
+    else:
+        ok, code, texts = exercise.correct == answer, None, None
+        code = None if ok else DEFAULT_ERROR
+    return Verdict(
+        exercise_id=exercise.id,
+        lesson_id=exercise.lesson_id,
+        is_correct=ok,
+        error_code=code,
+        feedback=texts,
+        grammar_code=exercise.grammar_code,
+        lexeme_id=exercise.lexeme_id,
+        verb_form_id=exercise.verb_form_id,
+        answer_mode=exercise.answer_mode,
+        snapshot=_snapshot(exercise),
+        expected=exercise.correct,
+    )

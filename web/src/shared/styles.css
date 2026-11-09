@@ -60,3 +60,28 @@ button { font: inherit; cursor: pointer; }
   .who .name { display: none; }
   h1 { font-size: 21px; }
 }
+
+/* lesson player */
+.small-btn { padding: 6px 14px; font-size: 14px; text-decoration: none; }
+.center { text-align: center; }
+.progress { height: 6px; background: #ebe5d9; border-radius: 4px; overflow: hidden; margin-top: 8px; }
+.progress i { display: block; height: 100%; background: var(--blue); }
+.item .kind { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.big { font-size: 30px; margin: 4px 0; }
+.meaning { font-size: 18px; }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.options { display: grid; gap: 8px; margin: 10px 0; }
+.option { text-align: start; padding: 10px 14px; border: 1px solid var(--line); border-radius: 9px; background: #fff; font-size: 18px; color: var(--ink); }
+.option.chosen { border-color: var(--blue); box-shadow: 0 0 0 2px #c9d6e8; }
+.option.right { border-color: var(--ok); background: #e9f3ec; }
+.prompt { font-size: 22px; margin: 6px 0; }
+.fill { font-size: 22px; line-height: 2.2; }
+.blank { width: 2.4em; font: inherit; text-align: center; border: 0; border-bottom: 2px solid var(--blue); background: #f3f6fb; margin: 0 2px; }
+.verdict { margin-top: 12px; padding: 10px 14px; border-radius: 9px; }
+.verdict.ok { background: #e9f3ec; color: var(--ok); }
+.verdict.bad { background: #fbefe7; color: var(--accent); }
+.verdict p { color: var(--ink); margin: 6px 0 0; }
+.dialogue { border-collapse: collapse; width: 100%; }
+.dialogue th, .dialogue td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; }
+.md ul { margin: 6px 0; padding-inline-start: 22px; }
+.md p { margin: 8px 0; }
