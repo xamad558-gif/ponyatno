@@ -66,20 +66,19 @@ def _feedback(entry: dict | None) -> tuple[str | None, dict[str, str] | None]:
     return entry.get("error_code"), texts or None
 
 
-def _choice(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | None]:
+def _choice(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None, dict | None]:
     chosen = answer.get("id")
-    right = exercise.correct.get("id")
-    if chosen == right:
+    if chosen == correct.get("id"):
         return True, None, None
-    options = {o.get("id"): o for o in exercise.payload.get("options", [])}
+    options = {o.get("id"): o for o in payload.get("options", [])}
     code, texts = _feedback(options.get(chosen, {}).get("feedback"))
     return False, code or DEFAULT_ERROR, texts
 
 
-def _blanks(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | None]:
-    expected: dict[str, list[str]] = exercise.correct.get("blanks", {})
+def _blanks(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None, dict | None]:
+    expected: dict[str, list[str]] = correct.get("blanks", {})
     given = answer.get("blanks") or {}
-    per_blank_feedback = exercise.payload.get("feedback") or {}
+    per_blank_feedback = payload.get("feedback") or {}
     for key, variants in expected.items():
         if normalize(given.get(key, "")) not in {normalize(v) for v in variants}:
             code, texts = _feedback(per_blank_feedback.get(key))
@@ -87,8 +86,8 @@ def _blanks(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | 
     return True, None, None
 
 
-def _text(exercise: Exercise, answer: dict) -> tuple[bool, str | None, dict | None]:
-    ok = normalize(answer.get("text", "")) == normalize(exercise.correct.get("text", ""))
+def _text(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None, dict | None]:
+    ok = normalize(answer.get("text", "")) == normalize(correct.get("text", ""))
     return ok, None if ok else "wrong_form", None
 
 
@@ -104,19 +103,28 @@ def _snapshot(exercise: Exercise) -> dict[str, Any]:
     }
 
 
+def grade(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None, dict[str, str] | None]:
+    """The verdict on one answer: (right, error code, feedback by language).
+
+    Works on plain data, so a quiz can grade against the copy it froze when
+    the paper was made, not against an exercise edited since.
+    """
+    payload = payload or {}
+    if "blanks" in correct:
+        return _blanks(correct, payload, answer)
+    if "id" in correct:
+        return _choice(correct, payload, answer)
+    if "text" in correct:
+        return _text(correct, payload, answer)
+    ok = correct == answer
+    return ok, None if ok else DEFAULT_ERROR, None
+
+
 def check(session: Session, exercise_id: int, answer: dict) -> Verdict:
     exercise = session.get(Exercise, exercise_id)
     if exercise is None or exercise.status != PublishStatus.PUBLISHED:
         raise UnknownExercise(exercise_id)
-    if "blanks" in exercise.correct:
-        ok, code, texts = _blanks(exercise, answer)
-    elif "id" in exercise.correct:
-        ok, code, texts = _choice(exercise, answer)
-    elif "text" in exercise.correct:
-        ok, code, texts = _text(exercise, answer)
-    else:
-        ok, code, texts = exercise.correct == answer, None, None
-        code = None if ok else DEFAULT_ERROR
+    ok, code, texts = grade(exercise.correct, exercise.payload, answer)
     return Verdict(
         exercise_id=exercise.id,
         lesson_id=exercise.lesson_id,
