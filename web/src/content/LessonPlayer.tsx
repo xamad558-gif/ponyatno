@@ -49,7 +49,7 @@ function localCheck(item: Extract<Item, { type: "exercise" }>, answer: Record<st
   return { is_correct: ok, error_code: null, feedback: null, expected: v, saved: false };
 }
 
-function Exercise({ item, attemptId, onAnswered }: { item: Extract<Item, { type: "exercise" }>; attemptId: number | null; onAnswered: (r: Result) => void }) {
+function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, { type: "exercise" }>; attemptId: number | null; ready: boolean; onAnswered: (r: Result) => void }) {
   const { t } = useSession();
   const [choice, setChoice] = useState<string | null>(null);
   const [blanks, setBlanks] = useState<Record<string, string>>({});
@@ -105,7 +105,8 @@ function Exercise({ item, attemptId, onAnswered }: { item: Extract<Item, { type:
         </>
       )}
       {item.hint_explain && !result && <p className="small muted">{item.hint_explain}</p>}
-      {!result && <button className="btn" disabled={isFill ? Object.keys(blanks).length === 0 : !choice} onClick={submit}>{t("check")}</button>}
+      {/* Until the attempt exists an answer could only be checked locally and would be lost. */}
+      {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : !choice)} onClick={submit}>{t("check")}</button>}
       {result && (
         <div className={`verdict ${result.is_correct ? "ok" : "bad"}`} role="status">
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
@@ -118,7 +119,7 @@ function Exercise({ item, attemptId, onAnswered }: { item: Extract<Item, { type:
   );
 }
 
-function ItemView({ item, attemptId, onAnswered }: { item: Item; attemptId: number | null; onAnswered: (r: Result) => void }) {
+function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptId: number | null; ready: boolean; onAnswered: (r: Result) => void }) {
   const { t, lang } = useSession();
   const [reveal, setReveal] = useState(false);
   switch (item.type) {
@@ -170,7 +171,7 @@ function ItemView({ item, attemptId, onAnswered }: { item: Item; attemptId: numb
       return (
         <div className="item">
           <div className="kind">{t("lesson_exercise")}</div>
-          <Exercise key={item.item_id} item={item} attemptId={attemptId} onAnswered={onAnswered} />
+          <Exercise key={item.item_id} item={item} attemptId={attemptId} ready={ready} onAnswered={onAnswered} />
         </div>
       );
     case "verb": {
@@ -199,6 +200,7 @@ export function LessonPlayer() {
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [index, setIndex] = useState(0);
   const [attemptId, setAttemptId] = useState<number | null>(null);
+  const [ready, setReady] = useState(false);
   const [answered, setAnswered] = useState<Record<number, boolean>>({});
   const [done, setDone] = useState<{ score: number; correct: number; total: number } | null>(null);
   const [error, setError] = useState(false);
@@ -209,7 +211,8 @@ export function LessonPlayer() {
         setLesson({ ...l, items: l.items.filter((i) => i.type !== "scene") });
         return post<{ attempt_id: number }>("/api/v1/me/attempts", { kind: "practice", lesson_id: l.lesson_id })
           .then((a) => setAttemptId(a.attempt_id))
-          .catch(() => setAttemptId(null));
+          .catch(() => setAttemptId(null))
+          .finally(() => setReady(true));
       })
       .catch(() => setError(true));
   }, [id]);
@@ -249,7 +252,7 @@ export function LessonPlayer() {
         <div className="progress" aria-hidden="true"><i style={{ width: `${(100 * index) / items.length}%` }} /></div>
       </div>
       <section className="card">
-        <ItemView key={item.item_id} item={item} attemptId={attemptId}
+        <ItemView key={item.item_id} item={item} attemptId={attemptId} ready={ready}
           onAnswered={(r) => setAnswered((a) => ({ ...a, [item.item_id]: r.is_correct }))} />
       </section>
       <div className="nav">
