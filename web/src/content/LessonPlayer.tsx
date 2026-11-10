@@ -9,7 +9,9 @@ import "./strings";
 interface Target { text: string; stressed_text?: string | null; marked_text?: string | null }
 interface Explain { text: string }
 interface Example { target: Target; explain: Explain | null }
-interface Option { id: string; text_target: string | null }
+interface Option { id: string; text_target: string | null; text_explain?: string | null }
+// An option is Russian text, or a choice in the student's language.
+const optionLabel = (o?: Option) => (o ? o.text_target ?? o.text_explain ?? null : null);
 type Item =
   | { type: "vocabulary"; item_id: number; lexeme: { form: string; stressed_form: string | null; gender: string | null; plural_form: string | null; transliteration: Record<string, string> }; explanations: { form: string; note: string | null }[]; examples: Example[] }
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
@@ -74,7 +76,7 @@ function Exercise({ item, attemptId, onAnswered }: { item: Extract<Item, { type:
   }
 
   const expectedOption = result && !result.is_correct && typeof result.expected?.id === "string"
-    ? item.options.find((o) => o.id === result.expected!.id)?.text_target : null;
+    ? optionLabel(item.options.find((o) => o.id === result.expected!.id)) : null;
 
   return (
     <div className="exercise">
@@ -96,7 +98,7 @@ function Exercise({ item, attemptId, onAnswered }: { item: Extract<Item, { type:
               <button key={o.id} type="button" disabled={!!result}
                 className={`option ${choice === o.id ? "chosen" : ""} ${result && result.expected?.id === o.id ? "right" : ""}`}
                 onClick={() => setChoice(o.id)}>
-                <bdi>{o.text_target}</bdi>
+                {o.text_target ? <Ru>{o.text_target}</Ru> : <bdi>{o.text_explain}</bdi>}
               </button>
             ))}
           </div>

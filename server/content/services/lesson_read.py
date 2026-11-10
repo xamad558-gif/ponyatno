@@ -444,7 +444,11 @@ class LessonAssembler:
             hint_explain=self.langs.pick(exercise.hint_explain, item.id, "hint_explain"),
             # Built field by field: payload options also carry `correct`.
             options=[
-                schemas.ExerciseOption(id=option["id"], text_target=option.get("text"))
+                schemas.ExerciseOption(
+                    id=option["id"],
+                    text_target=option.get("text"),
+                    text_explain=self.langs.pick(option.get("text_explain"), item.id, f"option.{option['id']}"),
+                )
                 for option in payload.get("options", [])
             ],
             grammar_code=exercise.grammar_code,

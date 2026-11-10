@@ -225,7 +225,8 @@ def world(db):
         db,
         "INSERT INTO exercise (kind, answer_mode, level_code, lesson_id, payload, correct, source, status) "
         "VALUES ('mcq', 'server', 'a1', :l, '{\"options\": [{\"id\": \"a\", \"text\": \"да\", "
-        "\"correct\": true}]}', '{\"id\": \"a\"}', 'authored', 'published') RETURNING id",
+        "\"correct\": true}, {\"id\": \"b\", \"text_explain\": {\"ar\": \"لا\", \"en\": \"no\"}}]}', "
+        "'{\"id\": \"a\"}', 'authored', 'published') RETURNING id",
         l=lesson,
     )
     picture = one(
@@ -398,9 +399,19 @@ def test_client_mode_sends_validation_without_option_flags(client, world):
     entry = item(fetch(client, world), world.items["exercise"])
     assert entry["validation"] == {"correct_option_id": "a"}
     assert entry["options"] == [
-        {"id": "a", "text_target": "учусь", "image": None},
-        {"id": "b", "text_target": "учишься", "image": None},
+        {"id": "a", "text_target": "учусь", "text_explain": None, "image": None},
+        {"id": "b", "text_target": "учишься", "text_explain": None, "image": None},
     ]
+
+
+def test_an_option_in_the_explanation_language_follows_the_student(client, world):
+    arabic = item(fetch(client, world), world.items["server"])
+    assert arabic["options"][1] == {"id": "b", "text_target": None, "text_explain": "لا", "image": None}
+    french = fetch(client, world, world.french)
+    assert item(french, world.items["server"])["options"][1]["text_explain"] == "no"
+    assert (world.items["server"], "option.b", "en") in missing(french)
+    # A Russian option is never a gap: it is the language being learned.
+    assert not [m for m in missing(french) if m[1] == "option.a"]
 
 
 def test_server_mode_sends_no_answer_at_all(client, world):

@@ -158,6 +158,9 @@ class DialogueItem(ItemBase):
 class ExerciseOption(BaseModel):
     id: str
     text_target: str | None = None
+    # A choice written in the student's language (a meaning, a sound
+    # comparison); absent when the option is Russian text.
+    text_explain: str | None = None
     image: Image | None = None
 
 

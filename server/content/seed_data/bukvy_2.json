@@ -9,22 +9,26 @@
    "title": {
     "ru": "Бу́квы и зву́ки",
     "ar": "الحروف والأصوات",
-    "en": "Letters and sounds"
+    "en": "Letters and sounds",
+    "fr": "Lettres et sons"
    }
   },
   "title": {
    "ru": "Бу́квы И, Ы, Э, Н, С, Р, П",
    "ar": "الحروف И، Ы، Э، Н، С، Р، П",
-   "en": "The letters И, Ы, Э, Н, С, Р, П"
+   "en": "The letters И, Ы, Э, Н, С, Р, П",
+   "fr": "Les lettres И, Ы, Э, Н, С, Р, П"
   },
   "objective": {
    "ru": "Могу́ прочита́ть: Э́то па́па. Э́то сын.",
    "ar": "أستطيع أن أقرأ جملًا قصيرة مثل: Э́то па́па. Э́то сын.",
-   "en": "I can read short sentences like: Э́то па́па. Э́то сын."
+   "en": "I can read short sentences like: Э́то па́па. Э́то сын.",
+   "fr": "Je sais lire des phrases courtes comme : Э́то па́па. Э́то сын."
   },
   "explain_langs": [
    "ar",
-   "en"
+   "en",
+   "fr"
   ]
  },
  "concepts": [
@@ -58,8 +62,14 @@
    ],
    "note": {
     "ar": "الحرف **П** صوت [p] غير موجود في العربية: أغلق الشفتين وأخرج الهواء بلا صوت من الحلق. وكلمة па́па مذكر مع أنها تنتهي بـ ‑а.",
-    "en": "**П** is [p]. па́па is masculine although it ends in ‑а."
-   }
+    "en": "**П** is [p]. па́па is masculine although it ends in ‑а.",
+    "fr": "**П** se lit [p]. па́па est masculin bien qu’il se termine par ‑а."
+   },
+   "fr": [
+    {
+     "form": "papa, père"
+    }
+   ]
   },
   {
    "slug": "syn",
@@ -87,8 +97,14 @@
    ],
    "note": {
     "ar": "في сын صوت **Ы**، وليس له مقابل في العربية. والجمع شاذ: сыновья́.",
-    "en": "сын has the sound **Ы**. The plural is irregular: сыновья́."
-   }
+    "en": "сын has the sound **Ы**. The plural is irregular: сыновья́.",
+    "fr": "сын contient le son **Ы**. Le pluriel est irrégulier : сыновья́."
+   },
+   "fr": [
+    {
+     "form": "fils"
+    }
+   ]
   },
   {
    "slug": "nos",
@@ -112,6 +128,11 @@
    "en": [
     {
      "form": "nose"
+    }
+   ],
+   "fr": [
+    {
+     "form": "nez"
     }
    ]
   },
@@ -139,6 +160,11 @@
    "en": [
     {
      "form": "rice"
+    }
+   ],
+   "fr": [
+    {
+     "form": "riz"
     }
    ]
   },
@@ -170,8 +196,14 @@
    ],
    "note": {
     "ar": "آخر حرف О غير منبور، فيُسمع قريبًا من А. ستتعلم السبب في الدرس 8.",
-    "en": "The final О is unstressed and sounds close to А. Lesson 8 explains why."
-   }
+    "en": "The final О is unstressed and sounds close to А. Lesson 8 explains why.",
+    "fr": "Le О final n’est pas accentué et se prononce presque comme А. La leçon 8 explique pourquoi."
+   },
+   "fr": [
+    {
+     "form": "c’est, ce"
+    }
+   ]
   },
   {
    "slug": "on",
@@ -194,6 +226,11 @@
    "en": [
     {
      "form": "he"
+    }
+   ],
+   "fr": [
+    {
+     "form": "il"
     }
    ]
   },
@@ -219,6 +256,11 @@
     {
      "form": "mum, mother"
     }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
    ]
   },
   {
@@ -242,6 +284,11 @@
     {
      "form": "cat (male)"
     }
+   ],
+   "fr": [
+    {
+     "form": "chat"
+    }
    ]
   },
   {
@@ -260,6 +307,11 @@
    "en": [
     {
      "form": "there"
+    }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
     }
    ]
   },
@@ -280,6 +332,11 @@
     {
      "form": "here"
     }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
    ]
   },
   {
@@ -298,6 +355,11 @@
    "en": [
     {
      "form": "who"
+    }
+   ],
+   "fr": [
+    {
+     "form": "qui"
     }
    ]
   }
@@ -326,7 +388,10 @@
      "role": "target"
     }
    ],
-   "grammar_code": "phon_y_i"
+   "grammar_code": "phon_y_i",
+   "fr": {
+    "text": "C’est Papa."
+   }
   },
   {
    "slug": "s_kto_eto_syn",
@@ -350,7 +415,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_y_i"
+   "grammar_code": "phon_y_i",
+   "fr": {
+    "text": "Qui est-ce ? C’est le fils."
+   }
   },
   {
    "slug": "s_on_tut",
@@ -374,7 +442,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_y_i"
+   "grammar_code": "phon_y_i",
+   "fr": {
+    "text": "Il est ici, Maman est là-bas."
+   }
   },
   {
    "slug": "s_ris_tut",
@@ -398,7 +469,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_y_i"
+   "grammar_code": "phon_y_i",
+   "fr": {
+    "text": "Le riz est ici, le chat est là-bas."
+   }
   },
   {
    "slug": "s_eto_nos",
@@ -422,7 +496,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_y_i"
+   "grammar_code": "phon_y_i",
+   "fr": {
+    "text": "C’est un nez. C’est un chat."
+   }
   },
   {
    "slug": "s_mama_papa",
@@ -446,7 +523,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_y_i"
+   "grammar_code": "phon_y_i",
+   "fr": {
+    "text": "Maman est ici, Papa est là-bas."
+   }
   },
   {
    "slug": "s_dlg1",
@@ -460,7 +540,10 @@
    "en": {
     "text": "Who is this?"
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Qui est-ce ?"
+   }
   },
   {
    "slug": "s_dlg2",
@@ -474,7 +557,10 @@
    "en": {
     "text": "This is Dad."
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "C’est Papa."
+   }
   },
   {
    "slug": "s_dlg3",
@@ -488,7 +574,10 @@
    "en": {
     "text": "And who is there?"
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Et qui est là-bas ?"
+   }
   },
   {
    "slug": "s_dlg4",
@@ -502,7 +591,10 @@
    "en": {
     "text": "The cat is there."
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Le chat est là-bas."
+   }
   }
  ],
  "grammar_rules": [
@@ -512,11 +604,13 @@
    "title": {
     "ru": "Бу́квы И, Ы, Э, Н, С, Р, П",
     "ar": "الحروف И، Ы، Э، Н، С، Р، П",
-    "en": "The letters И, Ы, Э, Н, С, Р, П"
+    "en": "The letters И, Ы, Э, Н, С, Р, П",
+    "fr": "Les lettres И, Ы, Э, Н, С, Р, П"
    },
    "explanation": {
     "ar": "حروف هذا الدرس:\n- **И и** — صوت [i] مثل الياء الطويلة: рис\n- **Ы ы** — صوت [ɨ] ليس في العربية: сын\n- **Э э** — صوت [e] مفتوح، مثل الهمزة المكسورة في «إِذا»: э́то\n- **Н н** — مثل **ن**: нос\n- **С с** — مثل **س**: сын\n- **Р р** — مثل **ر**: рис\n- **П п** — صوت [p]، ليس في العربية: па́па\n\n**كيف تنطق Ы:** قل «ي» ثم اسحب لسانك إلى الخلف دون أن تحرك شفتيك. الفرق بين **И** و**Ы** يغيّر الكلمة، فلا تخلط بينهما.\n\n**كيف تنطق П:** أغلق الشفتين كما في **ب**، لكن أخرج الهواء بلا صوت من الحلق. إذا قلت «بابا» بدل па́па فهم الروسي كلمة أخرى.\n\nانتبه: **Н** يشبه *H* اللاتيني ويُقرأ [n]، و**С** يشبه *C* ويُقرأ [s]، و**Р** يشبه *P* ويُقرأ [r].",
-    "en": "The letters of this lesson:\n- **И и** — [i], as in *see*: рис\n- **Ы ы** — [ɨ], a sound English does not have: сын\n- **Э э** — open [e], as in *met*: э́то\n- **Н н** — [n]: нос\n- **С с** — [s]: сын\n- **Р р** — rolled [r]: рис\n- **П п** — [p]: па́па\n\n**How to say Ы:** say *ee*, then pull your tongue back without moving your lips. **И** and **Ы** change the word, so keep them apart.\n\nCareful: **Н** looks like Latin *H* but is [n], **С** looks like *C* but is [s], and **Р** looks like *P* but is [r]."
+    "en": "The letters of this lesson:\n- **И и** — [i], as in *see*: рис\n- **Ы ы** — [ɨ], a sound English does not have: сын\n- **Э э** — open [e], as in *met*: э́то\n- **Н н** — [n]: нос\n- **С с** — [s]: сын\n- **Р р** — rolled [r]: рис\n- **П п** — [p]: па́па\n\n**How to say Ы:** say *ee*, then pull your tongue back without moving your lips. **И** and **Ы** change the word, so keep them apart.\n\nCareful: **Н** looks like Latin *H* but is [n], **С** looks like *C* but is [s], and **Р** looks like *P* but is [r].",
+    "fr": "Les lettres de cette leçon :\n- **И и** — [i], comme dans *lit* : рис\n- **Ы ы** — [ɨ], un son qui n’existe pas en français : сын\n- **Э э** — [e] ouvert, comme dans *mère* : э́то\n- **Н н** — [n] : нос\n- **С с** — [s] : сын\n- **Р р** — [r] roulé : рис\n- **П п** — [p] : па́па\n\n**Comment dire Ы :** dites *i*, puis reculez la langue sans bouger les lèvres. **И** et **Ы** changent le sens du mot : ne les confondez pas.\n\nAttention : **Н** ressemble au *H* latin mais se lit [n], **С** ressemble à *C* mais se lit [s], et **Р** ressemble à *P* mais se lit [r]."
    },
    "examples": [
     "s_kto_eto_syn",
@@ -531,7 +625,8 @@
    "title": {
     "ru": "Кто э́то?",
     "ar": "مَن هذا؟",
-    "en": "Who is this?"
+    "en": "Who is this?",
+    "fr": "Qui est-ce ?"
    },
    "lines": [
     {
@@ -562,7 +657,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "في أي كلمة صوت [ɨ]، أي الحرف Ы؟",
-    "en": "Which word has the sound Ы?"
+    "en": "Which word has the sound Ы?",
+    "fr": "Quel mot contient le son Ы ?"
    },
    "payload": {
     "options": [
@@ -587,12 +683,14 @@
     "b": {
      "ar": "في рис الحرف И، أي الياء الطويلة.",
      "en": "рис has И, the sound [i].",
-     "error_code": "wrong_sound"
+     "error_code": "wrong_sound",
+     "fr": "рис contient И, le son [i]."
     },
     "c": {
      "ar": "في нос الحرف О.",
      "en": "нос has О.",
-     "error_code": "wrong_sound"
+     "error_code": "wrong_sound",
+     "fr": "нос contient О."
     }
    }
   },
@@ -604,17 +702,26 @@
    "prompt_target": "Н н",
    "prompt_explain": {
     "ar": "كيف يُقرأ هذا الحرف؟",
-    "en": "How is this letter read?"
+    "en": "How is this letter read?",
+    "fr": "Comment se lit cette lettre ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "ن"
+      "text_explain": {
+       "ar": "ن",
+       "en": "[n], as in “no”",
+       "fr": "[n], comme dans « non »"
+      }
      },
      {
       "id": "b",
-      "text": "هـ"
+      "text_explain": {
+       "ar": "هـ",
+       "en": "[h], like Latin H",
+       "fr": "comme le H latin"
+      }
      }
     ]
    },
@@ -625,7 +732,8 @@
     "b": {
      "ar": "يشبه H اللاتيني في الشكل فقط، ويُقرأ «ن»: нос.",
      "en": "It only looks like Latin *H*; it is [n]: нос.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "Elle ressemble seulement au *H* latin ; elle se lit [n] : нос."
     }
    }
   },
@@ -637,17 +745,26 @@
    "prompt_target": "па́па",
    "prompt_explain": {
     "ar": "كيف يبدأ نطق هذه الكلمة؟",
-    "en": "How does this word begin?"
+    "en": "How does this word begin?",
+    "fr": "Comment commence ce mot ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "[p] بلا صوت من الحلق"
+      "text_explain": {
+       "ar": "[p] بلا صوت من الحلق",
+       "en": "[p], voiceless, as in “pen”",
+       "fr": "[p], sans voix, comme dans « pain »"
+      }
      },
      {
       "id": "b",
-      "text": "ب كما في العربية"
+      "text_explain": {
+       "ar": "ب كما في العربية",
+       "en": "[b], as in “bed”",
+       "fr": "[b], comme dans « bon »"
+      }
      }
     ]
    },
@@ -658,7 +775,8 @@
     "b": {
      "ar": "П ليست ب. أغلق الشفتين وأخرج الهواء بلا صوت: па́па.",
      "en": "П is not [b]. Close the lips and release air without voice.",
-     "error_code": "wrong_sound"
+     "error_code": "wrong_sound",
+     "fr": "П n’est pas [b]. Fermez les lèvres et laissez sortir l’air sans la voix."
     }
    }
   },
@@ -670,7 +788,8 @@
    "prompt_target": "Кто э́то?",
    "prompt_explain": {
     "ar": "أجب حسب الحوار.",
-    "en": "Answer from the dialogue."
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
    },
    "payload": {
     "options": [
@@ -695,12 +814,14 @@
     "b": {
      "ar": "الابن هو الذي يسأل. ماما تقول: «Э́то па́па.»",
      "en": "The son is asking. Mum says «Э́то па́па.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "C’est le fils qui demande. Maman dit « Э́то па́па. »"
     },
     "c": {
      "ar": "ماما تجيب: «Э́то па́па.»",
      "en": "Mum answers «Э́то па́па.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Maman répond « Э́то па́па. »"
     }
    }
   },
@@ -712,7 +833,8 @@
    "prompt_target": "Кто там?",
    "prompt_explain": {
     "ar": "أجب حسب الحوار.",
-    "en": "Answer from the dialogue."
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
    },
    "payload": {
     "options": [
@@ -737,12 +859,14 @@
     "b": {
      "ar": "ماما تقول: «Там кот.»",
      "en": "Mum says «Там кот.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Maman dit « Там кот. »"
     },
     "c": {
      "ar": "ماما تقول: «Там кот.»",
      "en": "Mum says «Там кот.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Maman dit « Там кот. »"
     }
    }
   },
@@ -754,7 +878,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "مَن يسأل في الحوار؟",
-    "en": "Who asks the questions?"
+    "en": "Who asks the questions?",
+    "fr": "Qui pose les questions ?"
    },
    "payload": {
     "options": [
@@ -775,7 +900,8 @@
     "b": {
      "ar": "الابن يسأل، وماما تجيب. وبابا في الصورة فقط.",
      "en": "The son asks and Mum answers. Dad is only in the photo.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Le fils demande et Maman répond. Papa est seulement sur la photo."
     }
    }
   },
@@ -787,11 +913,13 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
-    "en": "Type the missing letters on a Russian keyboard."
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
    },
    "hint_explain": {
     "ar": "انتبه للفرق بين И وЫ.",
-    "en": "Mind the difference between И and Ы."
+    "en": "Mind the difference between И and Ы.",
+    "fr": "Attention à la différence entre И et Ы."
    },
    "payload": {
     "text": "Кто э́т{1}? — Э́то па́п{2}. С{3}н тут, ма́ма там. Р{4}с тут, кот там. {5}н там.",
@@ -827,12 +955,14 @@
     "3": {
      "ar": "في сын صوت Ы، وليس И.",
      "en": "сын has Ы, not И.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "сын s’écrit avec Ы, pas И."
     },
     "4": {
      "ar": "في рис صوت И، الياء الطويلة.",
      "en": "рис has И.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "рис s’écrit avec И."
     }
    }
   },
@@ -844,7 +974,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "أي حرف صوته [ɨ]، الذي ليس في العربية؟",
-    "en": "Which letter has the sound [ɨ]?"
+    "en": "Which letter has the sound [ɨ]?",
+    "fr": "Quelle lettre a le son [ɨ] ?"
    },
    "payload": {
     "options": [
@@ -869,12 +1000,14 @@
     "a": {
      "ar": "И مثل الياء الطويلة: рис.",
      "en": "И is [i]: рис.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "И se lit [i] : рис."
     },
     "c": {
      "ar": "Э صوت [e]: э́то.",
      "en": "Э is [e]: э́то.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "Э se lit [e] : э́то."
     }
    }
   },
@@ -886,21 +1019,34 @@
    "prompt_target": "сын",
    "prompt_explain": {
     "ar": "ما معنى الكلمة؟",
-    "en": "What does the word mean?"
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "ابن"
+      "text_explain": {
+       "ar": "ابن",
+       "en": "son",
+       "fr": "fils"
+      }
      },
      {
       "id": "b",
-      "text": "أنف"
+      "text_explain": {
+       "ar": "أنف",
+       "en": "nose",
+       "fr": "nez"
+      }
      },
      {
       "id": "c",
-      "text": "أرز"
+      "text_explain": {
+       "ar": "أرز",
+       "en": "rice",
+       "fr": "riz"
+      }
      }
     ]
    },
@@ -911,12 +1057,14 @@
     "b": {
      "ar": "أنف = нос.",
      "en": "nose = нос.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "nez = нос."
     },
     "c": {
      "ar": "أرز = рис.",
      "en": "rice = рис.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "riz = рис."
     }
    },
    "concept": "syn"
@@ -929,21 +1077,34 @@
    "prompt_target": "нос",
    "prompt_explain": {
     "ar": "ما معنى الكلمة؟",
-    "en": "What does the word mean?"
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "أنف"
+      "text_explain": {
+       "ar": "أنف",
+       "en": "nose",
+       "fr": "nez"
+      }
      },
      {
       "id": "b",
-      "text": "ابن"
+      "text_explain": {
+       "ar": "ابن",
+       "en": "son",
+       "fr": "fils"
+      }
      },
      {
       "id": "c",
-      "text": "هو"
+      "text_explain": {
+       "ar": "هو",
+       "en": "he",
+       "fr": "il"
+      }
      }
     ]
    },
@@ -954,12 +1115,14 @@
     "b": {
      "ar": "ابن = сын.",
      "en": "son = сын.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "fils = сын."
     },
     "c": {
      "ar": "هو = он.",
      "en": "he = он.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "il = он."
     }
    },
    "concept": "nos"
@@ -972,7 +1135,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "أي كلمة معناها «هذا»؟",
-    "en": "Which word means *this*?"
+    "en": "Which word means *this*?",
+    "fr": "Quel mot veut dire *c’est* ?"
    },
    "payload": {
     "options": [
@@ -997,12 +1161,14 @@
     "b": {
      "ar": "он = هو.",
      "en": "он = he.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "он = il."
     },
     "c": {
      "ar": "кто = مَن، من الدرس 1.",
      "en": "кто = who, from lesson 1.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "кто = qui, de la leçon 1."
     }
    },
    "concept": "eto"
@@ -1015,7 +1181,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "استمع واختر ما سمعت.",
-    "en": "Listen and choose what you heard."
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
    },
    "payload": {
     "options": [
@@ -1037,7 +1204,8 @@
     "b": {
      "ar": "استمع مرة أخرى: ма́ма أولًا، وهي тут.",
      "en": "Listen again: ма́ма comes first, and she is тут.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Écoutez encore : ма́ма vient en premier, et elle est тут."
     }
    }
   },
@@ -1049,17 +1217,26 @@
    "prompt_target": "Р р",
    "prompt_explain": {
     "ar": "كيف يُقرأ هذا الحرف؟",
-    "en": "How is this letter read?"
+    "en": "How is this letter read?",
+    "fr": "Comment se lit cette lettre ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "ر"
+      "text_explain": {
+       "ar": "ر",
+       "en": "[r], rolled",
+       "fr": "[r] roulé"
+      }
      },
      {
       "id": "b",
-      "text": "پ"
+      "text_explain": {
+       "ar": "پ",
+       "en": "[p], like Latin P",
+       "fr": "[p], comme le P latin"
+      }
      }
     ]
    },
@@ -1070,7 +1247,8 @@
     "b": {
      "ar": "يشبه P اللاتيني في الشكل فقط، ويُقرأ «ر»: рис.",
      "en": "It only looks like Latin *P*; it is [r]: рис.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "Elle ressemble seulement au *P* latin ; elle se lit [r] : рис."
     }
    }
   }

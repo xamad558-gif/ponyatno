@@ -9,22 +9,26 @@
    "title": {
     "ru": "Бу́квы и зву́ки",
     "ar": "الحروف والأصوات",
-    "en": "Letters and sounds"
+    "en": "Letters and sounds",
+    "fr": "Lettres et sons"
    }
   },
   "title": {
    "ru": "Бу́квы Д, Б, В, Г, З, Л",
    "ar": "الحروف Д، Б، В، Г، З، Л",
-   "en": "The letters Д, Б, В, Г, З, Л"
+   "en": "The letters Д, Б, В, Г, З, Л",
+   "fr": "Les lettres Д, Б, В, Г, З, Л"
   },
   "objective": {
    "ru": "Могу́ прочита́ть, что есть в го́роде: банк, дом, зал.",
    "ar": "أستطيع أن أقرأ أسماء أماكن في المدينة، مثل банк وдом وзал، وأميّز Б من П.",
-   "en": "I can read the names of places in a city, like банк, дом, зал, and tell Б from П."
+   "en": "I can read the names of places in a city, like банк, дом, зал, and tell Б from П.",
+   "fr": "Je sais lire des noms de lieux en ville, comme банк, дом, зал, et distinguer Б de П."
   },
   "explain_langs": [
    "ar",
-   "en"
+   "en",
+   "fr"
   ]
  },
  "concepts": [
@@ -48,6 +52,11 @@
    "en": [
     {
      "form": "yes"
+    }
+   ],
+   "fr": [
+    {
+     "form": "oui"
     }
    ]
   },
@@ -76,6 +85,11 @@
    "en": [
     {
      "form": "bank"
+    }
+   ],
+   "fr": [
+    {
+     "form": "banque"
     }
    ]
   },
@@ -108,8 +122,14 @@
    ],
    "note": {
     "ar": "الجمع شاذ والنبر في آخره: дома́.",
-    "en": "The plural is irregular, stressed at the end: дома́."
-   }
+    "en": "The plural is irregular, stressed at the end: дома́.",
+    "fr": "Le pluriel est irrégulier, accentué à la fin : дома́."
+   },
+   "fr": [
+    {
+     "form": "maison"
+    }
+   ]
   },
   {
    "slug": "voda",
@@ -138,8 +158,14 @@
    ],
    "note": {
     "ar": "الحرف О الأول غير منبور، فيُسمع [а]: [вада́]. السبب في الدرس 8.",
-    "en": "The first О is unstressed and sounds like [а]: [вада́]. Lesson 8 explains why."
-   }
+    "en": "The first О is unstressed and sounds like [а]: [вада́]. Lesson 8 explains why.",
+    "fr": "Le premier О n’est pas accentué et se prononce [а] : [вада́]. La leçon 8 explique pourquoi."
+   },
+   "fr": [
+    {
+     "form": "eau"
+    }
+   ]
   },
   {
    "slug": "gorod",
@@ -168,8 +194,14 @@
    ],
    "note": {
     "ar": "يُنطق [го́рът]: О الثانية غير منبورة، وД في آخر الكلمة تُسمع [т]. السبب في الدرسين 8 و9.",
-    "en": "Said [го́рът]: the second О is unstressed and the final Д sounds [т]. Lessons 8 and 9 explain why."
-   }
+    "en": "Said [го́рът]: the second О is unstressed and the final Д sounds [т]. Lessons 8 and 9 explain why.",
+    "fr": "Se prononce [го́рът] : le second О n’est pas accentué et le Д final sonne [т]. Les leçons 8 et 9 expliquent pourquoi."
+   },
+   "fr": [
+    {
+     "form": "ville"
+    }
+   ]
   },
   {
    "slug": "zal",
@@ -196,6 +228,11 @@
    "en": [
     {
      "form": "hall"
+    }
+   ],
+   "fr": [
+    {
+     "form": "salle"
     }
    ]
   },
@@ -225,6 +262,11 @@
     {
      "form": "table, desk"
     }
+   ],
+   "fr": [
+    {
+     "form": "table, bureau"
+    }
    ]
   },
   {
@@ -248,6 +290,11 @@
    "en": [
     {
      "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
     }
    ]
   },
@@ -273,6 +320,11 @@
     {
      "form": "dad, father"
     }
+   ],
+   "fr": [
+    {
+     "form": "papa, père"
+    }
    ]
   },
   {
@@ -295,6 +347,11 @@
    "en": [
     {
      "form": "cat (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chat"
     }
    ]
   },
@@ -319,6 +376,11 @@
     {
      "form": "rice"
     }
+   ],
+   "fr": [
+    {
+     "form": "riz"
+    }
    ]
   },
   {
@@ -342,6 +404,11 @@
     {
      "form": "this, it is"
     }
+   ],
+   "fr": [
+    {
+     "form": "c’est, ce"
+    }
    ]
   },
   {
@@ -361,6 +428,11 @@
     {
      "form": "there"
     }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
+    }
    ]
   },
   {
@@ -379,6 +451,11 @@
    "en": [
     {
      "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
     }
    ]
   }
@@ -407,7 +484,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_voiced"
+   "grammar_code": "phon_voiced",
+   "fr": {
+    "text": "C’est la maison. Maman est ici."
+   }
   },
   {
    "slug": "s_da_bank",
@@ -431,7 +511,10 @@
      "role": "target"
     }
    ],
-   "grammar_code": "phon_voiced"
+   "grammar_code": "phon_voiced",
+   "fr": {
+    "text": "Oui, c’est une banque."
+   }
   },
   {
    "slug": "s_voda_tut",
@@ -455,7 +538,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_voiced"
+   "grammar_code": "phon_voiced",
+   "fr": {
+    "text": "L’eau est ici, le riz est là-bas."
+   }
   },
   {
    "slug": "s_gorod",
@@ -483,7 +569,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_voiced"
+   "grammar_code": "phon_voiced",
+   "fr": {
+    "text": "C’est une ville. Ici une banque, là-bas une maison."
+   }
   },
   {
    "slug": "s_stol_kot",
@@ -507,7 +596,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_voiced"
+   "grammar_code": "phon_voiced",
+   "fr": {
+    "text": "La table est ici, le chat est là-bas."
+   }
   },
   {
    "slug": "s_eto_zal",
@@ -531,7 +623,10 @@
      "role": "example"
     }
    ],
-   "grammar_code": "phon_voiced"
+   "grammar_code": "phon_voiced",
+   "fr": {
+    "text": "C’est une salle ? Oui, c’est une salle."
+   }
   },
   {
    "slug": "s_dlg1",
@@ -545,7 +640,10 @@
    "en": {
     "text": "Dad, is this a bank?"
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Papa, c’est une banque ?"
+   }
   },
   {
    "slug": "s_dlg2",
@@ -559,7 +657,10 @@
    "en": {
     "text": "Yes, this is a bank."
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Oui, c’est une banque."
+   }
   },
   {
    "slug": "s_dlg3",
@@ -573,7 +674,10 @@
    "en": {
     "text": "Is there a house over there?"
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Il y a une maison là-bas ?"
+   }
   },
   {
    "slug": "s_dlg4",
@@ -587,7 +691,10 @@
    "en": {
     "text": "Yes, there is a house."
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Oui, il y a une maison."
+   }
   },
   {
    "slug": "s_dlg5",
@@ -601,7 +708,10 @@
    "en": {
     "text": "Who is there?"
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Qui est là ?"
+   }
   },
   {
    "slug": "s_dlg6",
@@ -615,7 +725,10 @@
    "en": {
     "text": "Mum is there."
    },
-   "lexemes": []
+   "lexemes": [],
+   "fr": {
+    "text": "Maman est là-bas."
+   }
   }
  ],
  "grammar_rules": [
@@ -625,11 +738,13 @@
    "title": {
     "ru": "Зво́нкие и глухи́е согла́сные",
     "ar": "الحروف المجهورة والمهموسة",
-    "en": "Voiced and voiceless consonants"
+    "en": "Voiced and voiceless consonants",
+    "fr": "Consonnes sonores et sourdes"
    },
    "explanation": {
     "ar": "حروف هذا الدرس:\n- **Д д** — مثل **د**: дом\n- **Б б** — مثل **ب**: банк\n- **В в** — صوت [v]، ليس في العربية: вода́\n- **Г г** — صوت [g] مثل **ج** المصرية: го́род\n- **З з** — مثل **ز**: зал\n- **Л л** — مثل **ل** المفخمة في «الله»: стол\n\n**الأزواج:** كثير من الحروف الروسية تأتي أزواجًا. الحرف المجهور يخرج مع صوت من الحلق، والمهموس هو الحرف نفسه بلا صوت. ضع يدك على حلقك لتشعر بالفرق:\n- **Б** ← **П**: банк، па́па\n- **Д** ← **Т**: дом، там\n- **Г** ← **К**: го́род، кот\n- **З** ← **С**: зал، сын\n\n**كيف تنطق В:** ضع أسنانك العليا على شفتك السفلى كما في **ف**، لكن أخرج معها صوتًا من الحلق. В ليست **و**، وليست **ب**.\n\nانتبه: **В** يشبه *B* اللاتيني ويُقرأ [v]، و**З** يشبه الرقم *3* ويُقرأ «ز».",
-    "en": "The letters of this lesson:\n- **Д д** — [d]: дом\n- **Б б** — [b]: банк\n- **В в** — [v]: вода́\n- **Г г** — [g], as in *go*: го́род\n- **З з** — [z]: зал\n- **Л л** — a dark [l], as in *full*: стол\n\n**Pairs:** many Russian consonants come in pairs. The voiced one is said with the voice, the voiceless one is the same sound without it. Put a hand on your throat to feel it:\n- **Б** ← **П**: банк, па́па\n- **Д** ← **Т**: дом, там\n- **Г** ← **К**: го́род, кот\n- **З** ← **С**: зал, сын\n\nCareful: **В** looks like Latin *B* but is [v], and **З** looks like the digit *3* but is [z]."
+    "en": "The letters of this lesson:\n- **Д д** — [d]: дом\n- **Б б** — [b]: банк\n- **В в** — [v]: вода́\n- **Г г** — [g], as in *go*: го́род\n- **З з** — [z]: зал\n- **Л л** — a dark [l], as in *full*: стол\n\n**Pairs:** many Russian consonants come in pairs. The voiced one is said with the voice, the voiceless one is the same sound without it. Put a hand on your throat to feel it:\n- **Б** ← **П**: банк, па́па\n- **Д** ← **Т**: дом, там\n- **Г** ← **К**: го́род, кот\n- **З** ← **С**: зал, сын\n\nCareful: **В** looks like Latin *B* but is [v], and **З** looks like the digit *3* but is [z].",
+    "fr": "Les lettres de cette leçon :\n- **Д д** — [d] : дом\n- **Б б** — [b] : банк\n- **В в** — [v] : вода́\n- **Г г** — [g], comme dans *gare* : го́род\n- **З з** — [z] : зал\n- **Л л** — un [l] dur, prononcé au fond de la bouche : стол\n\n**Les paires :** beaucoup de consonnes russes vont par paires. La sonore se prononce avec la voix, la sourde est le même son sans la voix. Posez la main sur la gorge pour le sentir :\n- **Б** ← **П** : банк, па́па\n- **Д** ← **Т** : дом, там\n- **Г** ← **К** : го́род, кот\n- **З** ← **С** : зал, сын\n\nAttention : **В** ressemble au *B* latin mais se lit [v], et **З** ressemble au chiffre *3* mais se lit [z]."
    },
    "examples": [
     "s_eto_dom",
@@ -644,7 +759,8 @@
    "title": {
     "ru": "Э́то банк?",
     "ar": "هل هذا بنك؟",
-    "en": "Is this a bank?"
+    "en": "Is this a bank?",
+    "fr": "C’est une banque ?"
    },
    "lines": [
     {
@@ -683,7 +799,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "في أي كلمة صوت [b]؟",
-    "en": "Which word has the sound [b]?"
+    "en": "Which word has the sound [b]?",
+    "fr": "Quel mot contient le son [b] ?"
    },
    "payload": {
     "options": [
@@ -708,12 +825,14 @@
     "b": {
      "ar": "في па́па الحرف П، وهو [p] بلا صوت. زوجه المجهور Б.",
      "en": "па́па has П, voiceless [p]. Its voiced pair is Б.",
-     "error_code": "wrong_sound"
+     "error_code": "wrong_sound",
+     "fr": "па́па contient П, le [p] sourd. Sa paire sonore est Б."
     },
     "c": {
      "ar": "في дом الحرف Д، أي «د».",
      "en": "дом has Д, [d].",
-     "error_code": "wrong_sound"
+     "error_code": "wrong_sound",
+     "fr": "дом contient Д, [d]."
     }
    }
   },
@@ -725,21 +844,34 @@
    "prompt_target": "В в",
    "prompt_explain": {
     "ar": "كيف يُقرأ هذا الحرف؟",
-    "en": "How is this letter read?"
+    "en": "How is this letter read?",
+    "fr": "Comment se lit cette lettre ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "[v]: مثل ف مع صوت من الحلق"
+      "text_explain": {
+       "ar": "[v]: مثل ف مع صوت من الحلق",
+       "en": "[v], as in “very”",
+       "fr": "[v], comme dans « vous »"
+      }
      },
      {
       "id": "b",
-      "text": "و"
+      "text_explain": {
+       "ar": "و",
+       "en": "[w], as in “water”",
+       "fr": "[w], comme dans « oui »"
+      }
      },
      {
       "id": "c",
-      "text": "ب"
+      "text_explain": {
+       "ar": "ب",
+       "en": "[b], like Latin B",
+       "fr": "[b], comme le B latin"
+      }
      }
     ]
    },
@@ -750,12 +882,14 @@
     "b": {
      "ar": "В ليست «و»: الأسنان العليا على الشفة السفلى: вода́.",
      "en": "В is not [w]: upper teeth on the lower lip.",
-     "error_code": "wrong_sound"
+     "error_code": "wrong_sound",
+     "fr": "В n’est pas [w] : les dents du haut sur la lèvre inférieure."
     },
     "c": {
      "ar": "يشبه B اللاتيني في الشكل فقط. «ب» هي Б: банк.",
      "en": "It only looks like Latin *B*. [b] is Б: банк.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "Elle ressemble seulement au *B* latin. [b], c’est Б : банк."
     }
    }
   },
@@ -767,7 +901,8 @@
    "prompt_target": "Д",
    "prompt_explain": {
     "ar": "ما زوجه المهموس، أي الحرف نفسه بلا صوت؟",
-    "en": "Which is its voiceless pair?"
+    "en": "Which is its voiceless pair?",
+    "fr": "Quelle est sa paire sourde ?"
    },
    "payload": {
     "options": [
@@ -792,12 +927,14 @@
     "b": {
      "ar": "Н حرف مستقل وليس له زوج مهموس.",
      "en": "Н has no voiceless pair.",
-     "error_code": "wrong_pair"
+     "error_code": "wrong_pair",
+     "fr": "Н n’a pas de paire sourde."
     },
     "c": {
      "ar": "Л حرف مستقل وليس له زوج مهموس.",
      "en": "Л has no voiceless pair.",
-     "error_code": "wrong_pair"
+     "error_code": "wrong_pair",
+     "fr": "Л n’a pas de paire sourde."
     }
    }
   },
@@ -809,7 +946,8 @@
    "prompt_target": "Па́па, э́то банк?",
    "prompt_explain": {
     "ar": "أجب حسب الحوار.",
-    "en": "Answer from the dialogue."
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
    },
    "payload": {
     "options": [
@@ -834,12 +972,14 @@
     "b": {
      "ar": "بابا يقول: «Да, э́то банк.»",
      "en": "Dad says «Да, э́то банк.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Papa dit « Да, э́то банк. »"
     },
     "c": {
      "ar": "هذا جواب سؤال آخر. عن البنك يقول بابا: «Да, э́то банк.»",
      "en": "That answers another question. About the bank Dad says «Да, э́то банк.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Cela répond à une autre question. Pour la banque, Papa dit « Да, э́то банк. »"
     }
    }
   },
@@ -851,7 +991,8 @@
    "prompt_target": "Кто там?",
    "prompt_explain": {
     "ar": "أجب حسب الحوار.",
-    "en": "Answer from the dialogue."
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
    },
    "payload": {
     "options": [
@@ -876,12 +1017,14 @@
     "b": {
      "ar": "الابن هو الذي يسأل. بابا يقول: «Там ма́ма.»",
      "en": "The son is asking. Dad says «Там ма́ма.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "C’est le fils qui demande. Papa dit « Там ма́ма. »"
     },
     "c": {
      "ar": "بابا يقول: «Там ма́ма.»",
      "en": "Dad says «Там ма́ма.»",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Papa dit « Там ма́ма. »"
     }
    }
   },
@@ -893,7 +1036,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "مع مَن يتكلم الابن؟",
-    "en": "Who is the son talking to?"
+    "en": "Who is the son talking to?",
+    "fr": "À qui parle le fils ?"
    },
    "payload": {
     "options": [
@@ -914,7 +1058,8 @@
     "b": {
      "ar": "الابن يقول: «Па́па, э́то банк?» وماما هناك فقط.",
      "en": "The son says «Па́па, э́то банк?»; Mum is only over there.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Le fils dit « Па́па, э́то банк? » ; Maman est seulement là-bas."
     }
    }
   },
@@ -926,11 +1071,13 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
-    "en": "Type the missing letters on a Russian keyboard."
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
    },
    "hint_explain": {
     "ar": "كل الحروف الناقصة من هذا الدرس: Д، Б، В، Г، Л.",
-    "en": "All missing letters are from this lesson: Д, Б, В, Г, Л."
+    "en": "All missing letters are from this lesson: Д, Б, В, Г, Л.",
+    "fr": "Toutes les lettres manquantes sont de cette leçon : Д, Б, В, Г, Л."
    },
    "payload": {
     "text": "{1}а, э́то {2}анк. {3}ода́ тут. Э́то {4}о́ро{5}. Кот тут, сто{6} там.",
@@ -971,12 +1118,14 @@
     "2": {
      "ar": "банк بـ Б المجهورة، وليس П.",
      "en": "банк has voiced Б, not П.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "банк s’écrit avec Б sonore, pas П."
     },
     "5": {
      "ar": "يُكتب Д مع أنه يُسمع [т] في آخر الكلمة.",
      "en": "Written Д although it sounds [т] at the end.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "On écrit Д, même s’il sonne [т] à la fin."
     }
    }
   },
@@ -988,7 +1137,8 @@
    "prompt_target": "П",
    "prompt_explain": {
     "ar": "ما زوجه المجهور، أي الحرف نفسه مع صوت؟",
-    "en": "Which is its voiced pair?"
+    "en": "Which is its voiced pair?",
+    "fr": "Quelle est sa paire sonore ?"
    },
    "payload": {
     "options": [
@@ -1013,12 +1163,14 @@
     "b": {
      "ar": "В زوجها Ф، وستأتي في الدرس 5.",
      "en": "В pairs with Ф (lesson 5).",
-     "error_code": "wrong_pair"
+     "error_code": "wrong_pair",
+     "fr": "В fait la paire avec Ф (leçon 5)."
     },
     "c": {
      "ar": "Д زوجها Т.",
      "en": "Д pairs with Т.",
-     "error_code": "wrong_pair"
+     "error_code": "wrong_pair",
+     "fr": "Д fait la paire avec Т."
     }
    }
   },
@@ -1030,21 +1182,34 @@
    "prompt_target": "дом",
    "prompt_explain": {
     "ar": "ما معنى الكلمة؟",
-    "en": "What does the word mean?"
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "بيت"
+      "text_explain": {
+       "ar": "بيت",
+       "en": "house",
+       "fr": "maison"
+      }
      },
      {
       "id": "b",
-      "text": "مدينة"
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city",
+       "fr": "ville"
+      }
      },
      {
       "id": "c",
-      "text": "ماء"
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
      }
     ]
    },
@@ -1055,12 +1220,14 @@
     "b": {
      "ar": "مدينة = го́род.",
      "en": "city = го́род.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "ville = го́род."
     },
     "c": {
      "ar": "ماء = вода́.",
      "en": "water = вода́.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "eau = вода́."
     }
    },
    "concept": "dom"
@@ -1073,21 +1240,34 @@
    "prompt_target": "вода́",
    "prompt_explain": {
     "ar": "ما معنى الكلمة؟",
-    "en": "What does the word mean?"
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "ماء"
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
      },
      {
       "id": "b",
-      "text": "طاولة"
+      "text_explain": {
+       "ar": "طاولة",
+       "en": "table",
+       "fr": "table"
+      }
      },
      {
       "id": "c",
-      "text": "بنك"
+      "text_explain": {
+       "ar": "بنك",
+       "en": "bank",
+       "fr": "banque"
+      }
      }
     ]
    },
@@ -1098,12 +1278,14 @@
     "b": {
      "ar": "طاولة = стол.",
      "en": "table = стол.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "table = стол."
     },
     "c": {
      "ar": "بنك = банк.",
      "en": "bank = банк.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "banque = банк."
     }
    },
    "concept": "voda"
@@ -1116,7 +1298,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "أي كلمة معناها «مدينة»؟",
-    "en": "Which word means *city*?"
+    "en": "Which word means *city*?",
+    "fr": "Quel mot veut dire *ville* ?"
    },
    "payload": {
     "options": [
@@ -1141,12 +1324,14 @@
     "b": {
      "ar": "зал = قاعة.",
      "en": "зал = hall.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "зал = salle."
     },
     "c": {
      "ar": "кот = قط، من الدرس 1.",
      "en": "кот = cat, from lesson 1.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "кот = chat, de la leçon 1."
     }
    },
    "concept": "gorod"
@@ -1159,7 +1344,8 @@
    "prompt_target": null,
    "prompt_explain": {
     "ar": "استمع واختر ما سمعت.",
-    "en": "Listen and choose what you heard."
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
    },
    "payload": {
     "options": [
@@ -1181,7 +1367,8 @@
     "b": {
      "ar": "استمع إلى الكلمة الأخيرة: дом، بالحرف Д.",
      "en": "Listen to the last word: дом, with Д.",
-     "error_code": "wrong_word"
+     "error_code": "wrong_word",
+     "fr": "Écoutez le dernier mot : дом, avec Д."
     }
    }
   },
@@ -1193,17 +1380,26 @@
    "prompt_target": "З з",
    "prompt_explain": {
     "ar": "كيف يُقرأ هذا الحرف؟",
-    "en": "How is this letter read?"
+    "en": "How is this letter read?",
+    "fr": "Comment se lit cette lettre ?"
    },
    "payload": {
     "options": [
      {
       "id": "a",
-      "text": "ز"
+      "text_explain": {
+       "ar": "ز",
+       "en": "[z], as in “zoo”",
+       "fr": "[z], comme dans « zéro »"
+      }
      },
      {
       "id": "b",
-      "text": "س"
+      "text_explain": {
+       "ar": "س",
+       "en": "[s], as in “sun”",
+       "fr": "[s], comme dans « sol »"
+      }
      }
     ]
    },
@@ -1214,7 +1410,8 @@
     "b": {
      "ar": "«س» هي С. وЗ زوجها المجهور: зал.",
      "en": "[s] is С. З is its voiced pair: зал.",
-     "error_code": "wrong_letter"
+     "error_code": "wrong_letter",
+     "fr": "[s], c’est С. З est sa paire sonore : зал."
     }
    }
   }

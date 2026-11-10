@@ -17,7 +17,8 @@
 
 - **الدرس غير المنشور:** يرد هذا الـendpoint بـ404 لكل المستخدمين، بمن فيهم المحرر. المعاينة في `/content/editor/lessons/{id}`.
 - **`lang.explain_used`:** لغة `title_explain`. يكون `null` إذا لم يُعرض عنوان الشرح. الارتداد لكل حقل يبقى في `missing_explanations`.
-- **`field` في `missing_explanations`:** الأسماء المستخدمة: `title_explain`، `objective_explain`، `level.title_explain`، `topic.title_explain`، `cover_image.alt_explain`، `explanations`، `explain`، `examples.explain`، `image.alt_explain`، `explanation_explain`، `prompt_explain`، `hint_explain`، `lines[N].explain`، `lines[N].image.alt_explain`، `spots[N].explain`.
+- **`field` في `missing_explanations`:** الأسماء المستخدمة: `title_explain`، `objective_explain`، `level.title_explain`، `topic.title_explain`، `cover_image.alt_explain`، `explanations`، `explain`، `examples.explain`، `image.alt_explain`، `explanation_explain`، `prompt_explain`، `hint_explain`، `lines[N].explain`، `lines[N].image.alt_explain`، `spots[N].explain`، `option.{id}`.
+- **`ExerciseOption.text_explain` (إضافة 10.11.2026):** الخيار إما نص روسي في `text_target`، وإما نص بلغة الطالب في `text_explain`، مثل معنى الكلمة أو مقارنة صوت بحرف من لغته. يُخزَّن في `payload.options[].text_explain` بصيغة `{ar, en, fr}`، ويُختار بسياسة اللغة §4. الحقل اختياري ويُضاف إلى v1 وv2 معًا، فلا يكسر مستهلكًا قديمًا يقرأ `text_target` وحده.
 - **`sentence.grammar_code`:** يُقرأ من `lesson_item.options.grammar_code`، لأن جدول `sentence` لا يحوي هذا الحقل.
 - **`validation`:** يُرسل في وضع `client` فقط. `correct = {"id": X}` يصبح `{"correct_option_id": X}`، و`correct = {"spot": N}` يصبح `{"correct_spot": N}`، وغيرهما يُرسل كما هو.
 - **`asset_id`:** الصور `img_{id}`. الصوت `aud_` مع بصمة للمفتاح، لأن الصوت بلا صف خاص به.

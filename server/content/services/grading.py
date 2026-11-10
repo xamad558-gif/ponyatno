@@ -98,7 +98,8 @@ def _snapshot(exercise: Exercise) -> dict[str, Any]:
         "kind": exercise.kind,
         "prompt_target": exercise.prompt_target,
         "prompt_explain": exercise.prompt_explain,
-        "options": [{"id": o.get("id"), "text": o.get("text")} for o in payload.get("options", [])],
+        "options": [{"id": o.get("id"), "text": o.get("text"), "text_explain": o.get("text_explain")}
+                    for o in payload.get("options", [])],
         "text": payload.get("text"),
     }
 

@@ -535,6 +535,7 @@ class DialogueItem(ItemBase):
 class ExerciseOption(BaseModel):
     id: str
     text_target: str | None = None
+    text_explain: str | None = None  # 10.11.2026, see api-contract-v2.md
     image: Image | None = None
 
 
