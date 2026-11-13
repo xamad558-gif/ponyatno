@@ -144,3 +144,29 @@ def test_the_words_of_a_lesson_are_russian_and_carry_their_meaning(session, seed
     assert all(w["lang"] == "ru" for w in words.values())
     assert all(w["meaning"] for w in words.values())
     assert all(bank.is_russian_word(session, i) for i in ids)
+
+
+def test_a_unit_test_draws_from_every_lesson_of_the_unit(session, seeded):
+    unit = session.execute(text("SELECT topic_id FROM lesson WHERE slug = 'bukvy_1'")).scalar_one()
+    counts = bank.questions_per_unit(session)
+    assert counts[unit] > 0
+    questions = bank.pick(session, topic_id=unit, count=counts[unit], seed=9)
+    lessons = set(session.execute(
+        text("SELECT DISTINCT lesson_id FROM exercise WHERE id = ANY(:ids)"),
+        {"ids": [q.exercise_id for q in questions]},
+    ).scalars())
+    assert len(lessons) == 3                      # bukvy_1, bukvy_2 and bukvy_3
+    assert bank.unit_title(session, unit)
+    assert bank.unit_title(session, 10**9) is None
+
+
+def test_a_paper_does_not_keep_the_right_answer_first(session, seeded):
+    questions = [q for q in bank.pick(session, grammar_code="phon_letters", count=50, seed=21)
+                 if len(q.prompt["options"]) > 1 and "id" in q.correct]
+    first = sum(q.prompt["options"][0]["id"] == q.correct["id"] for q in questions)
+    assert first < len(questions)          # authored order puts it first far more often
+    again = bank.pick(session, grammar_code="phon_letters", count=50, seed=21)
+    by_id = {q.exercise_id: q for q in again}
+    assert all(by_id[q.exercise_id].prompt["options"] == q.prompt["options"] for q in questions)  # same seed, same order
+    for q in questions:
+        assert sorted(o["id"] for o in q.prompt["options"]) == sorted(o["id"] for o in q.grading["options"])

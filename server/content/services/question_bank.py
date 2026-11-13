@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import random
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Any
 
 from sqlalchemy import func, select
@@ -102,9 +102,14 @@ def pick(
     seed: int,
     grammar_code: str | None = None,
     lesson_id: int | None = None,
+    topic_id: int | None = None,
 ) -> list[Question]:
-    """Up to ``count`` questions, the same ones for the same seed and bank."""
+    """Up to ``count`` questions, the same ones for the same seed and bank.
+
+    ``topic_id`` draws from every lesson of a unit: the unit test (ФТ-12)."""
     query = _published_exercises()
+    if topic_id:
+        query = query.where(Lesson.topic_id == topic_id)
     if grammar_code:
         query = query.where(Exercise.grammar_code == grammar_code)
     if lesson_id:
@@ -112,8 +117,20 @@ def pick(
     exercises = session.execute(query.order_by(Exercise.id)).scalars().all()
     if not exercises:
         raise EmptyBank()
-    chosen = random.Random(seed).sample(list(exercises), min(count, len(exercises)))
-    return [snapshot(e) for e in chosen]
+    draw = random.Random(seed)
+    chosen = draw.sample(list(exercises), min(count, len(exercises)))
+    return [_shuffled(snapshot(e), draw) for e in chosen]
+
+
+def _shuffled(question: Question, draw: random.Random) -> Question:
+    """The options in a new order for this paper. In authored exercises the
+    right answer is often listed first; a test must not be passable by always
+    taking the first option. Ids stay, so grading is unchanged."""
+    options = list(question.prompt.get("options") or [])
+    if len(options) < 2:
+        return question
+    draw.shuffle(options)
+    return replace(question, prompt={**question.prompt, "options": options})
 
 
 def grade_frozen(grading: dict, correct: dict, answer: dict) -> tuple[bool, str | None, dict[str, str] | None]:
@@ -239,3 +256,17 @@ def title_of(session: Session, *, grammar_code: str | None = None, lesson_id: in
         ).scalars().first()
         return (lesson.title.get(TARGET) or lesson.title["ru"]) if lesson else None
     return None
+
+
+def questions_per_unit(session: Session) -> dict[int, int]:
+    """How many test questions each published unit has. A unit with none has no unit test."""
+    return dict(session.execute(
+        _published_exercises().with_only_columns(Lesson.topic_id, func.count()).group_by(Lesson.topic_id)
+    ).all())
+
+
+def unit_title(session: Session, topic_id: int) -> str | None:
+    topic = session.execute(
+        select(Topic).where(Topic.id == topic_id, Topic.status == PublishStatus.PUBLISHED)
+    ).scalars().first()
+    return (topic.title.get(TARGET) or topic.title["ru"]) if topic else None

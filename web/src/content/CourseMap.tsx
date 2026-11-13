@@ -8,6 +8,7 @@ interface Topic { id: number; slug: string; position: number; title: string; tit
 interface Level { code: string; title: string; title_explain: string | null; topics: Topic[] }
 interface Station { id: number; slug: string; position: number; title: string; title_explain: string | null; objective_explain: string | null }
 interface TopicMap { id: number; title: string; title_explain: string | null; lessons: Station[] }
+interface UnitTest { exists: boolean; available: boolean; passed: boolean; best_score: number | null }
 
 // Russian course text keeps its own direction inside an Arabic page (МП-4).
 const Ru = ({ children }: { children: string }) => <bdi lang="ru" className="ru">{children}</bdi>;
@@ -19,13 +20,20 @@ export function CourseMap() {
   const [error, setError] = useState(false);
   // Station states come from the learner subsystem; without it every lesson is open.
   const [state, setState] = useState<Record<number, { status: string; open: boolean }>>({});
+  // The unit test closing each unit (ФТ-12), also from the learner subsystem.
+  const [units, setUnits] = useState<Record<number, UnitTest>>({});
 
   useEffect(() => {
-    api<{ levels: { topics: { lessons: { id: number; status: string; open: boolean }[] }[] }[] }>("/api/v1/me/progress")
+    api<{ levels: { topics: { id: number; unit_test?: UnitTest; lessons: { id: number; status: string; open: boolean }[] }[] }[] }>("/api/v1/me/progress")
       .then((p) => {
         const next: Record<number, { status: string; open: boolean }> = {};
-        p.levels.forEach((lv) => lv.topics.forEach((tp) => tp.lessons.forEach((l) => { next[l.id] = l; })));
+        const tests: Record<number, UnitTest> = {};
+        p.levels.forEach((lv) => lv.topics.forEach((tp) => {
+          tp.lessons.forEach((l) => { next[l.id] = l; });
+          if (tp.unit_test) tests[tp.id] = tp.unit_test;
+        }));
         setState(next);
+        setUnits(tests);
       })
       .catch(() => setState({}));
   }, []);
@@ -78,6 +86,18 @@ export function CourseMap() {
                   : <Link className="btn small-btn" to={`/learn/lesson/${station.id}`}>{t("open")}</Link>}
               </li>
             ))}
+            {units[open.id]?.exists && (
+              <li className={`station test ${units[open.id].passed ? "completed" : ""}`} data-slug="unit-test">
+                <span className="dot">{units[open.id].passed ? "✓" : "★"}</span>
+                <div>
+                  <div>{t("unit_station")}</div>
+                  <div className="muted small">{t("unit_station_note")}</div>
+                </div>
+                {units[open.id].available || units[open.id].passed
+                  ? <Link className="btn small-btn" to={`/unit/${open.id}`}>{t("open")}</Link>
+                  : <span className="soon" aria-label={t("locked")}>🔒</span>}
+              </li>
+            )}
           </ol>
         </section>
       )}
