@@ -3,17 +3,18 @@ import { Link, useParams } from "react-router-dom";
 import { ApiError, api, post } from "../shared/api";
 import { useSession } from "../shared/session";
 import { Markdown } from "./Markdown";
+import { Speak, type Audio } from "./Speak";
 import "./strings";
 
 // Lesson contract v2 (only the fields this player shows).
-interface Target { text: string; stressed_text?: string | null; marked_text?: string | null }
+interface Target { text: string; stressed_text?: string | null; marked_text?: string | null; audio?: Audio | null }
 interface Explain { text: string }
 interface Example { target: Target; explain: Explain | null }
 interface Option { id: string; text_target: string | null; text_explain?: string | null }
 // An option is Russian text, or a choice in the student's language.
 const optionLabel = (o?: Option) => (o ? o.text_target ?? o.text_explain ?? null : null);
 type Item =
-  | { type: "vocabulary"; item_id: number; lexeme: { form: string; stressed_form: string | null; gender: string | null; plural_form: string | null; transliteration: Record<string, string> }; explanations: { form: string; note: string | null }[]; examples: Example[] }
+  | { type: "vocabulary"; item_id: number; lexeme: { form: string; stressed_form: string | null; gender: string | null; plural_form: string | null; transliteration: Record<string, string>; audio?: Audio | null }; explanations: { form: string; note: string | null }[]; examples: Example[] }
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
   | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
   | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null }[] }
@@ -144,7 +145,7 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
       return (
         <div className="item word">
           <div className="kind">{t("lesson_word")}</div>
-          <div className="big"><Ru>{lex.stressed_form || lex.form}</Ru></div>
+          <div className="big"><Ru>{lex.stressed_form || lex.form}</Ru> <Speak text={lex.stressed_form || lex.form} audio={lex.audio} /></div>
           {translit && <div className="muted">{translit}</div>}
           <div className="meaning">{item.explanations.map((e) => e.form).join("، ")}</div>
           {item.explanations[0]?.note && <div className="small muted"><Markdown text={item.explanations[0].note} /></div>}
@@ -156,7 +157,7 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
       return (
         <div className="item">
           <div className="kind">{t("lesson_sentence")}</div>
-          <p className="big"><Ru>{shown(item.target)}</Ru></p>
+          <p className="big"><Ru>{shown(item.target)}</Ru> <Speak text={shown(item.target)} audio={item.target.audio} /></p>
           {reveal ? <p className="meaning">{item.explain?.text}</p>
             : <button className="btn secondary" onClick={() => setReveal(true)}>{t("show_translation")}</button>}
         </div>
@@ -177,7 +178,7 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
           <h2><Ru>{item.title_target}</Ru></h2>
           <table className="dialogue"><tbody>
             {item.lines.map((l, i) => (
-              <tr key={i}><th><Ru>{l.speaker}</Ru></th><td><Ru>{shown(l.target)}</Ru></td><td className="muted">{l.explain?.text}</td></tr>
+              <tr key={i}><th><Ru>{l.speaker}</Ru></th><td><Ru>{shown(l.target)}</Ru> <Speak text={shown(l.target)} audio={l.target.audio} /></td><td className="muted">{l.explain?.text}</td></tr>
             ))}
           </tbody></table>
         </div>
