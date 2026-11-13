@@ -1,0 +1,1455 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "chto_eto",
+  "level": "pre_a1",
+  "position": 3,
+  "topic": {
+   "slug": "zdravstvuyte",
+   "title": {
+    "ru": "Здра́вствуйте!",
+    "ar": "أول حديث",
+    "en": "First conversation",
+    "fr": "Première conversation"
+   }
+  },
+  "title": {
+   "ru": "Что э́то?",
+   "ar": "ما هذا؟",
+   "en": "What is this?",
+   "fr": "Qu’est-ce que c’est ?"
+  },
+  "objective": {
+   "ru": "Могу́ спроси́ть о предме́те: Что э́то?",
+   "ar": "أستطيع أن أسأل عن شيء وأجيب: Что э́то? Э́то кни́га.",
+   "en": "I can ask and answer about a thing: Что э́то? Э́то кни́га.",
+   "fr": "Je sais demander et répondre sur un objet : Что э́то ? Э́то кни́га."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "chto",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "что",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "chto",
+     "ar": "شتو"
+    }
+   },
+   "ar": [
+    {
+     "form": "ما، ماذا"
+    }
+   ],
+   "en": [
+    {
+     "form": "what"
+    }
+   ],
+   "fr": [
+    {
+     "form": "que, quoi"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [што] لا [что].",
+    "en": "Said [што], not [что].",
+    "fr": "Se prononce [што], pas [что]."
+   }
+  },
+  {
+   "slug": "kniga",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "книга",
+    "pos": "noun",
+    "stressed_form": "кни́га",
+    "gender": "f",
+    "transliteration": {
+     "lat": "kniga",
+     "ar": "كنيغا"
+    }
+   },
+   "ar": [
+    {
+     "form": "كتاب"
+    }
+   ],
+   "en": [
+    {
+     "form": "book"
+    }
+   ],
+   "fr": [
+    {
+     "form": "livre"
+    }
+   ]
+  },
+  {
+   "slug": "ruchka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ручка",
+    "pos": "noun",
+    "stressed_form": "ру́чка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "ruchka",
+     "ar": "روتشكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "قلم حبر"
+    }
+   ],
+   "en": [
+    {
+     "form": "pen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "stylo"
+    }
+   ]
+  },
+  {
+   "slug": "karandash",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "карандаш",
+    "pos": "noun",
+    "stressed_form": "каранда́ш",
+    "gender": "m",
+    "transliteration": {
+     "lat": "karandash",
+     "ar": "كاراندش"
+    }
+   },
+   "ar": [
+    {
+     "form": "قلم رصاص"
+    }
+   ],
+   "en": [
+    {
+     "form": "pencil"
+    }
+   ],
+   "fr": [
+    {
+     "form": "crayon"
+    }
+   ],
+   "note": {
+    "ar": "آخرها Ш، لا Щ: каранда́ш.",
+    "en": "It ends in Ш, not Щ: каранда́ш.",
+    "fr": "Il finit par Ш, pas Щ : каранда́ш."
+   }
+  },
+  {
+   "slug": "tetrad",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "тетрадь",
+    "pos": "noun",
+    "stressed_form": "тетра́дь",
+    "gender": "f",
+    "transliteration": {
+     "lat": "tetrad'",
+     "ar": "تيتراتْ"
+    }
+   },
+   "ar": [
+    {
+     "form": "دفتر"
+    }
+   ],
+   "en": [
+    {
+     "form": "notebook"
+    }
+   ],
+   "fr": [
+    {
+     "form": "cahier"
+    }
+   ],
+   "note": {
+    "ar": "آخرها Ь، وتُنطق [т’этра́т’].",
+    "en": "It ends in Ь; said [т’этра́т’].",
+    "fr": "Finit par Ь ; se prononce [т’этра́т’]."
+   }
+  },
+  {
+   "slug": "slovar",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "словарь",
+    "pos": "noun",
+    "stressed_form": "слова́рь",
+    "gender": "m",
+    "transliteration": {
+     "lat": "slovar'",
+     "ar": "سلاڤار"
+    }
+   },
+   "ar": [
+    {
+     "form": "قاموس"
+    }
+   ],
+   "en": [
+    {
+     "form": "dictionary"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dictionnaire"
+    }
+   ],
+   "note": {
+    "ar": "من сло́во: كلمة ← قاموس.",
+    "en": "From сло́во, word → dictionary.",
+    "fr": "De сло́во, mot → dictionnaire."
+   }
+  },
+  {
+   "slug": "telefon",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "телефон",
+    "pos": "noun",
+    "stressed_form": "телефо́н",
+    "gender": "m",
+    "transliteration": {
+     "lat": "telefon",
+     "ar": "تيليفون"
+    }
+   },
+   "ar": [
+    {
+     "form": "هاتف"
+    }
+   ],
+   "en": [
+    {
+     "form": "phone"
+    }
+   ],
+   "fr": [
+    {
+     "form": "téléphone"
+    }
+   ]
+  },
+  {
+   "slug": "klyuch",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ключ",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "klyuch",
+     "ar": "كليوتش"
+    }
+   },
+   "ar": [
+    {
+     "form": "مفتاح"
+    }
+   ],
+   "en": [
+    {
+     "form": "key"
+    }
+   ],
+   "fr": [
+    {
+     "form": "clé"
+    }
+   ]
+  },
+  {
+   "slug": "zhurnal",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "журнал",
+    "pos": "noun",
+    "stressed_form": "журна́л"
+   },
+   "ar": [
+    {
+     "form": "مجلة"
+    }
+   ],
+   "en": [
+    {
+     "form": "magazine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "magazine, revue"
+    }
+   ]
+  },
+  {
+   "slug": "stol",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "стол",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "طاولة"
+    }
+   ],
+   "en": [
+    {
+     "form": "table, desk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "table, bureau"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s14_kniga",
+   "ru": {
+    "text": "Что это? Книга? Нет, журнал.",
+    "stressed_text": "Что э́то? Кни́га? Нет, журна́л."
+   },
+   "ar": {
+    "text": "ما هذا؟ كتاب؟ لا، مجلة."
+   },
+   "en": {
+    "text": "What is this? A book? No, a magazine."
+   },
+   "fr": {
+    "text": "Qu’est-ce que c’est ? Un livre ? Non, un magazine."
+   },
+   "lexemes": [
+    {
+     "concept": "chto",
+     "role": "target"
+    },
+    {
+     "concept": "kniga",
+     "role": "target"
+    },
+    {
+     "concept": "zhurnal",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "s14_ruchka",
+   "ru": {
+    "text": "Это ручка? Нет, это карандаш.",
+    "stressed_text": "Э́то ру́чка? Нет, э́то каранда́ш."
+   },
+   "ar": {
+    "text": "هل هذا قلم حبر؟ لا، هذا قلم رصاص."
+   },
+   "en": {
+    "text": "Is this a pen? No, it’s a pencil."
+   },
+   "fr": {
+    "text": "C’est un stylo ? Non, c’est un crayon."
+   },
+   "lexemes": [
+    {
+     "concept": "ruchka",
+     "role": "target"
+    },
+    {
+     "concept": "karandash",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "s14_tetrad",
+   "ru": {
+    "text": "Что там? Там стол, там тетрадь.",
+    "stressed_text": "Что там? Там стол, там тетра́дь."
+   },
+   "ar": {
+    "text": "ماذا هناك؟ هناك طاولة، وهناك دفتر."
+   },
+   "en": {
+    "text": "What is there? A table and a notebook."
+   },
+   "fr": {
+    "text": "Qu’y a-t-il là-bas ? Une table, un cahier."
+   },
+   "lexemes": [
+    {
+     "concept": "chto",
+     "role": "target"
+    },
+    {
+     "concept": "tetrad",
+     "role": "target"
+    },
+    {
+     "concept": "stol",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "s14_slovar",
+   "ru": {
+    "text": "Это мой словарь. Стол тут.",
+    "stressed_text": "Э́то мой слова́рь. Стол тут."
+   },
+   "ar": {
+    "text": "هذا قاموسي. والطاولة هنا."
+   },
+   "en": {
+    "text": "This is my dictionary. The table is here."
+   },
+   "fr": {
+    "text": "C’est mon dictionnaire. La table est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "slovar",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    },
+    {
+     "concept": "stol",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "s14_telefon",
+   "ru": {
+    "text": "Где мой телефон? Вот телефон.",
+    "stressed_text": "Где мой телефо́н? Вот телефо́н."
+   },
+   "ar": {
+    "text": "أين هاتفي؟ ها هو الهاتف."
+   },
+   "en": {
+    "text": "Where is my phone? Here is the phone."
+   },
+   "fr": {
+    "text": "Où est mon téléphone ? Le voilà."
+   },
+   "lexemes": [
+    {
+     "concept": "telefon",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "s14_klyuch",
+   "ru": {
+    "text": "Что это? Ключ. Это мой ключ.",
+    "stressed_text": "Что э́то? Ключ. Э́то мой ключ."
+   },
+   "ar": {
+    "text": "ما هذا؟ مفتاح. هذا مفتاحي."
+   },
+   "en": {
+    "text": "What is this? A key. It’s my key."
+   },
+   "fr": {
+    "text": "Qu’est-ce que c’est ? Une clé. C’est ma clé."
+   },
+   "lexemes": [
+    {
+     "concept": "chto",
+     "role": "target"
+    },
+    {
+     "concept": "klyuch",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "v_chto_eto_1",
+   "ru": {
+    "text": "Ахмед, что это?",
+    "stressed_text": "Ахме́д, что э́то?"
+   },
+   "ar": {
+    "text": "أحمد، ما هذا؟"
+   },
+   "en": {
+    "text": "Ahmed, what is this?"
+   },
+   "fr": {
+    "text": "Ahmed, qu’est-ce que c’est ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_eto_2",
+   "ru": {
+    "text": "Это словарь.",
+    "stressed_text": "Э́то слова́рь."
+   },
+   "ar": {
+    "text": "هذا قاموس."
+   },
+   "en": {
+    "text": "It’s a dictionary."
+   },
+   "fr": {
+    "text": "C’est un dictionnaire."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_eto_3",
+   "ru": {
+    "text": "Хорошо. Что это?",
+    "stressed_text": "Хорошо́. Что э́то?"
+   },
+   "ar": {
+    "text": "جيد. وما هذا؟"
+   },
+   "en": {
+    "text": "Good. And what is this?"
+   },
+   "fr": {
+    "text": "Bien. Et ça, qu’est-ce que c’est ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_eto_4",
+   "ru": {
+    "text": "Это мой телефон.",
+    "stressed_text": "Э́то мой телефо́н."
+   },
+   "ar": {
+    "text": "هذا هاتفي."
+   },
+   "en": {
+    "text": "It’s my phone."
+   },
+   "fr": {
+    "text": "C’est mon téléphone."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_eto_5",
+   "ru": {
+    "text": "Где ручка?",
+    "stressed_text": "Где ру́чка?"
+   },
+   "ar": {
+    "text": "أين القلم؟"
+   },
+   "en": {
+    "text": "Where is the pen?"
+   },
+   "fr": {
+    "text": "Où est le stylo ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_eto_6",
+   "ru": {
+    "text": "Вот ручка.",
+    "stressed_text": "Вот ру́чка."
+   },
+   "ar": {
+    "text": "ها هو القلم."
+   },
+   "en": {
+    "text": "Here is the pen."
+   },
+   "fr": {
+    "text": "Voilà le stylo."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "q_chto_eto",
+   "new": true,
+   "title": {
+    "ru": "Что э́то?",
+    "ar": "السؤال Что э́то؟",
+    "en": "The question Что э́то?",
+    "fr": "La question Что э́то ?"
+   },
+   "explanation": {
+    "ar": "**Что э́то?** = ما هذا؟ نسأل به عن **شيء**: Что э́то? — Э́то кни́га.\n\n**Кто или Что؟**\n- Кто э́то? للشخص والحيوان: студе́нт، кот.\n- Что э́то? للأشياء: кни́га، телефо́н.\n\nفي العربية نقول «ما هذا؟» عن القط أيضًا، أما في الروسية فالقط **кто**.\n\n**э́то لا تتغير** مهما كان الشيء مذكرًا أو مؤنثًا أو محايدًا: Э́то стол، Э́то кни́га، Э́то окно́.\n\nالنطق: что = [што].",
+    "en": "**Что э́то?** = What is this? We ask it about a **thing**: Что э́то? — Э́то кни́га.\n\n**Кто or Что?**\n- Кто э́то? for people and animals: студе́нт, кот.\n- Что э́то? for things: кни́га, телефо́н.\n\nIn English a cat is “what”; in Russian a cat is **кто**.\n\n**э́то never changes**, whatever the gender: Э́то стол, Э́то кни́га, Э́то окно́.\n\nPronunciation: что = [што].",
+    "fr": "**Что э́то ?** = Qu’est-ce que c’est ? On le demande pour un **objet** : Что э́то ? — Э́то кни́га.\n\n**Кто ou Что ?**\n- Кто э́то ? pour les personnes et les animaux : студе́нт, кот.\n- Что э́то ? pour les choses : кни́га, телефо́н.\n\nEn français, on dit « qu’est-ce que c’est ? » pour un chat ; en russe, le chat, c’est **кто**.\n\n**э́то ne change jamais**, quel que soit le genre : Э́то стол, Э́то кни́га, Э́то окно́.\n\nPrononciation : что = [што]."
+   },
+   "examples": [
+    "s14_kniga",
+    "s14_ruchka",
+    "s14_klyuch"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_chto_eto",
+   "title": {
+    "ru": "Что э́то?",
+    "ar": "ما هذا؟",
+    "en": "What is this?",
+    "fr": "Qu’est-ce que c’est ?"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_chto_eto_1"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_chto_eto_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_chto_eto_3"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_chto_eto_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_chto_eto_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_chto_eto_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex14_g_thing",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "نسأل عن كتاب:",
+    "en": "We ask about a book:",
+    "fr": "On demande pour un livre :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Что э́то?"
+     },
+     {
+      "id": "b",
+      "text": "Кто э́то?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Кто للأشخاص والحيوانات. للأشياء: Что э́то?",
+     "en": "Кто is for people and animals. For things: Что э́то?",
+     "fr": "Кто, c’est pour les personnes et les animaux. Pour les objets : Что э́то ?",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex14_g_shto",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق что؟",
+    "en": "How do you say что?",
+    "fr": "Comment se prononce что ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[што]"
+     },
+     {
+      "id": "b",
+      "text": "[что]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Ч هنا تُنطق [ш]: [што].",
+     "en": "Here Ч sounds [ш]: [што].",
+     "fr": "Ici Ч se prononce [ш] : [што].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex14_g_eto",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«هذا كتاب»:",
+    "en": "“This is a book”:",
+    "fr": "« C’est un livre » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то кни́га."
+     },
+     {
+      "id": "b",
+      "text": "Э́та кни́га."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في «هذا ...» نقول э́то دائمًا، ولا تتغير: Э́то кни́га.",
+     "en": "In “this is…” we always say э́то; it does not change: Э́то кни́га.",
+     "fr": "Dans « c’est… », on dit toujours э́то ; il ne change pas : Э́то кни́га.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex14_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": "Ахме́д, что э́то?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то слова́рь."
+     },
+     {
+      "id": "b",
+      "text": "Э́то кни́га."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Э́то слова́рь.»",
+     "en": "Ahmed says «Э́то слова́рь.»",
+     "fr": "Ahmed dit « Э́то слова́рь. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex14_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا أيضًا مع أحمد؟",
+    "en": "What else does Ahmed have?",
+    "fr": "Qu’a encore Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "телефо́н"
+     },
+     {
+      "id": "b",
+      "text": "ключ"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "لا مفتاح في الحوار. أحمد يقول: «Э́то мой телефо́н.»",
+     "en": "There is no key in the dialogue. Ahmed says «Э́то мой телефо́н.»",
+     "fr": "Pas de clé dans le dialogue. Ahmed dit « Э́то мой телефо́н. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex14_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين القلم؟",
+    "en": "Where is the pen?",
+    "fr": "Où est le stylo ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Вот ру́чка."
+     },
+     {
+      "id": "b",
+      "text": "Ру́чка до́ма."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Вот ру́чка.» القلم معه.",
+     "en": "Ahmed says «Вот ру́чка.» He has it.",
+     "fr": "Ahmed dit « Вот ру́чка. » Il l’a.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex14_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: т، а، ш، ь، ч.",
+    "en": "Missing letters: т, а, ш, ь, ч.",
+    "fr": "Lettres manquantes : т, а, ш, ь, ч."
+   },
+   "payload": {
+    "text": "Ч{1}о э́то? Э́то кни́г{2}, там журна́л. Э́то каранда́{3}, тут стол. Э́то тетра́д{4}. Э́то клю{5}, мой дом там.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "т"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "ш"
+     ],
+     "4": [
+      "ь"
+     ],
+     "5": [
+      "ч"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "نسمع [што] لكن نكتب что.",
+     "en": "We hear [што] but write что.",
+     "fr": "On entend [што] mais on écrit что.",
+     "error_code": "wrong_spelling"
+    },
+    "4": {
+     "ar": "тетра́дь آخرها Ь.",
+     "en": "тетра́дь ends in Ь.",
+     "fr": "тетра́дь finit par Ь.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q14_1_pen",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عن قلم نسأل:",
+    "en": "About a pen we ask:",
+    "fr": "Pour un stylo, on demande :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Что э́то?"
+     },
+     {
+      "id": "b",
+      "text": "Кто э́то?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "القلم شيء: Что э́то?",
+     "en": "A pen is a thing: Что э́то?",
+     "fr": "Un stylo est un objet : Что э́то ?",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q14_2_kniga",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": "кни́га",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "kniga",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "كتاب",
+       "en": "book",
+       "fr": "livre"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "دفتر",
+       "en": "notebook",
+       "fr": "cahier"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "قاموس",
+       "en": "dictionary",
+       "fr": "dictionnaire"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "دفتر = тетра́дь.",
+     "en": "notebook = тетра́дь.",
+     "fr": "cahier = тетра́дь.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "قاموس = слова́рь.",
+     "en": "dictionary = слова́рь.",
+     "fr": "dictionnaire = слова́рь.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q14_3_klyuch",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": "ключ",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "klyuch",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "هاتف",
+       "en": "phone",
+       "fr": "téléphone"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مفتاح",
+       "en": "key",
+       "fr": "clé"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "قلم",
+       "en": "pen",
+       "fr": "stylo"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "هاتف = телефо́н.",
+     "en": "phone = телефо́н.",
+     "fr": "téléphone = телефо́н.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "قلم = ру́чка.",
+     "en": "pen = ру́чка.",
+     "fr": "stylo = ру́чка.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q14_4_tetrad",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«ما هذا؟ هذا دفتر.»",
+    "en": "“What is this? It’s a notebook.”",
+    "fr": "« Qu’est-ce que c’est ? C’est un cahier. »"
+   },
+   "concept": "tetrad",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Что э́то? Э́то тетра́дь."
+     },
+     {
+      "id": "b",
+      "text": "Кто э́то? Э́то тетра́дь."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الدفتر شيء، فنسأل Что.",
+     "en": "A notebook is a thing, so we ask Что.",
+     "fr": "Un cahier est un objet : on demande Что.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q14_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то ру́чка? Нет, э́то каранда́ш."
+     },
+     {
+      "id": "b",
+      "text": "Э́то каранда́ш? Нет, э́то ру́чка."
+     }
+    ],
+    "sentence": "s14_ruchka"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى السؤال: «Э́то ру́чка?»",
+     "en": "Listen to the question: «Э́то ру́чка?»",
+     "fr": "Écoutez la question : « Э́то ру́чка ? »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q14_6_slovar",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": "слова́рь",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "slovar",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "كلمة",
+       "en": "word",
+       "fr": "mot"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "قاموس",
+       "en": "dictionary",
+       "fr": "dictionnaire"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "كتاب",
+       "en": "book",
+       "fr": "livre"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "كلمة = сло́во.",
+     "en": "word = сло́во.",
+     "fr": "mot = сло́во.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "كتاب = кни́га.",
+     "en": "book = кни́га.",
+     "fr": "livre = кни́га.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chto"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kniga"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ruchka"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "karandash"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tetrad"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "slovar"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "telefon"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "klyuch"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_kniga"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_ruchka"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_tetrad"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_slovar"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_telefon"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_klyuch"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "q_chto_eto"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex14_g_thing"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex14_g_shto"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex14_g_eto"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_chto_eto"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex14_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex14_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex14_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s14_kniga"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s14_ruchka"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s14_telefon"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex14_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_1_pen"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_2_kniga"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_3_klyuch"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_4_tetrad"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_5_listen"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_6_slovar"
+  }
+ ]
+}

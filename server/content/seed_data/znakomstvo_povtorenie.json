@@ -1,0 +1,1410 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "znakomstvo_povtorenie",
+  "level": "pre_a1",
+  "position": 6,
+  "topic": {
+   "slug": "zdravstvuyte",
+   "title": {
+    "ru": "Здра́вствуйте!",
+    "ar": "أول حديث",
+    "en": "First conversation",
+    "fr": "Première conversation"
+   }
+  },
+  "title": {
+   "ru": "Знако́мство",
+   "ar": "التعارف: مراجعة الوحدة 3",
+   "en": "Meeting people: unit 3 review",
+   "fr": "Faire connaissance : révision de l’unité 3"
+  },
+  "objective": {
+   "ru": "Могу́ познако́миться: сказа́ть, как меня́ зову́т и отку́да я.",
+   "ar": "أستطيع أن أجري حوار تعارف قصيرًا كاملًا.",
+   "en": "I can hold a short, complete getting-to-know-you conversation.",
+   "fr": "Je sais mener une courte conversation de présentation complète."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "ochen",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "очень",
+    "pos": "adv",
+    "stressed_form": "о́чень",
+    "transliteration": {
+     "lat": "ochen'",
+     "ar": "أوتشين"
+    }
+   },
+   "ar": [
+    {
+     "form": "جدًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "very"
+    }
+   ],
+   "fr": [
+    {
+     "form": "très"
+    }
+   ]
+  },
+  {
+   "slug": "priyatno",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "приятно",
+    "pos": "adv",
+    "stressed_form": "прия́тно",
+    "transliteration": {
+     "lat": "priyatno",
+     "ar": "پرياتنا"
+    }
+   },
+   "ar": [
+    {
+     "form": "سارّ، لطيف"
+    }
+   ],
+   "en": [
+    {
+     "form": "pleasant, nice"
+    }
+   ],
+   "fr": [
+    {
+     "form": "agréable"
+    }
+   ],
+   "note": {
+    "ar": "О́чень прия́тно! = تشرّفنا! نقولها بعد أن نعرف الاسم.",
+    "en": "О́чень прия́тно! = Nice to meet you! Said after hearing a name.",
+    "fr": "О́чень прия́тно ! = Enchanté ! À dire après avoir appris le nom."
+   }
+  },
+  {
+   "slug": "tozhe",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "тоже",
+    "pos": "adv",
+    "stressed_form": "то́же",
+    "transliteration": {
+     "lat": "tozhe",
+     "ar": "توجه"
+    }
+   },
+   "ar": [
+    {
+     "form": "أيضًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "too, also"
+    }
+   ],
+   "fr": [
+    {
+     "form": "aussi"
+    }
+   ],
+   "note": {
+    "ar": "Я то́же из Си́рии. = أنا أيضًا من سوريا.",
+    "en": "Я то́же из Си́рии. = I’m from Syria too.",
+    "fr": "Я то́же из Си́рии. = Moi aussi, je viens de Syrie."
+   }
+  },
+  {
+   "slug": "iz_sirii",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "из Сирии",
+    "pos": "phrase",
+    "stressed_form": "из Си́рии"
+   },
+   "ar": [
+    {
+     "form": "من سوريا"
+    }
+   ],
+   "en": [
+    {
+     "form": "from Syria"
+    }
+   ],
+   "fr": [
+    {
+     "form": "de Syrie"
+    }
+   ]
+  },
+  {
+   "slug": "menya_zovut",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "меня зовут",
+    "pos": "phrase",
+    "stressed_form": "меня́ зову́т"
+   },
+   "ar": [
+    {
+     "form": "اسمي…"
+    }
+   ],
+   "en": [
+    {
+     "form": "my name is…"
+    }
+   ],
+   "fr": [
+    {
+     "form": "je m’appelle…"
+    }
+   ]
+  },
+  {
+   "slug": "drug",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "друг",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "صديق"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ami"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "slovar",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "словарь",
+    "pos": "noun",
+    "stressed_form": "слова́рь"
+   },
+   "ar": [
+    {
+     "form": "قاموس"
+    }
+   ],
+   "en": [
+    {
+     "form": "dictionary"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dictionnaire"
+    }
+   ]
+  },
+  {
+   "slug": "spasibo",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "спасибо",
+    "pos": "phrase",
+    "stressed_form": "спаси́бо"
+   },
+   "ar": [
+    {
+     "form": "شكرًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "thank you"
+    }
+   ],
+   "fr": [
+    {
+     "form": "merci"
+    }
+   ]
+  },
+  {
+   "slug": "do_svidaniya",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "до свидания",
+    "pos": "phrase",
+    "stressed_form": "до свида́ния"
+   },
+   "ar": [
+    {
+     "form": "مع السلامة، إلى اللقاء"
+    }
+   ],
+   "en": [
+    {
+     "form": "goodbye"
+    }
+   ],
+   "fr": [
+    {
+     "form": "au revoir"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s17_priyatno",
+   "ru": {
+    "text": "Очень приятно!",
+    "stressed_text": "О́чень прия́тно!"
+   },
+   "ar": {
+    "text": "تشرّفنا!"
+   },
+   "en": {
+    "text": "Nice to meet you!"
+   },
+   "fr": {
+    "text": "Enchanté !"
+   },
+   "lexemes": [
+    {
+     "concept": "ochen",
+     "role": "target"
+    },
+    {
+     "concept": "priyatno",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s17_tozhe",
+   "ru": {
+    "text": "Я тоже из Сирии.",
+    "stressed_text": "Я то́же из Си́рии."
+   },
+   "ar": {
+    "text": "أنا أيضًا من سوريا."
+   },
+   "en": {
+    "text": "I’m from Syria too."
+   },
+   "fr": {
+    "text": "Moi aussi, je viens de Syrie."
+   },
+   "lexemes": [
+    {
+     "concept": "tozhe",
+     "role": "target"
+    },
+    {
+     "concept": "iz_sirii",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "s17_menya",
+   "ru": {
+    "text": "Меня зовут Амина. Очень приятно.",
+    "stressed_text": "Меня́ зову́т Ами́на. О́чень прия́тно."
+   },
+   "ar": {
+    "text": "اسمي أمينة. تشرّفنا."
+   },
+   "en": {
+    "text": "My name is Amina. Nice to meet you."
+   },
+   "fr": {
+    "text": "Je m’appelle Amina. Enchantée."
+   },
+   "lexemes": [
+    {
+     "concept": "menya_zovut",
+     "role": "example"
+    },
+    {
+     "concept": "priyatno",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s17_kto",
+   "ru": {
+    "text": "Кто это? Это мой друг Том.",
+    "stressed_text": "Кто э́то? Э́то мой друг Том."
+   },
+   "ar": {
+    "text": "مَن هذا؟ هذا صديقي توم."
+   },
+   "en": {
+    "text": "Who is this? This is my friend Tom."
+   },
+   "fr": {
+    "text": "Qui est-ce ? C’est mon ami Tom."
+   },
+   "lexemes": [
+    {
+     "concept": "drug",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "s17_chto",
+   "ru": {
+    "text": "Что это? Это мой словарь.",
+    "stressed_text": "Что э́то? Э́то мой слова́рь."
+   },
+   "ar": {
+    "text": "ما هذا؟ هذا قاموسي."
+   },
+   "en": {
+    "text": "What is this? It’s my dictionary."
+   },
+   "fr": {
+    "text": "Qu’est-ce que c’est ? C’est mon dictionnaire."
+   },
+   "lexemes": [
+    {
+     "concept": "slovar",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_chto_eto"
+  },
+  {
+   "slug": "s17_bye",
+   "ru": {
+    "text": "Спасибо! До свидания!",
+    "stressed_text": "Спаси́бо! До свида́ния!"
+   },
+   "ar": {
+    "text": "شكرًا! مع السلامة!"
+   },
+   "en": {
+    "text": "Thank you! Goodbye!"
+   },
+   "fr": {
+    "text": "Merci ! Au revoir !"
+   },
+   "lexemes": [
+    {
+     "concept": "spasibo",
+     "role": "example"
+    },
+    {
+     "concept": "do_svidaniya",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "v_znakomstvo_1",
+   "ru": {
+    "text": "Привет! Меня зовут Амина. Как вас зовут?",
+    "stressed_text": "Приве́т! Меня́ зову́т Ами́на. Как вас зову́т?"
+   },
+   "ar": {
+    "text": "أهلًا! اسمي أمينة. ما اسمك؟"
+   },
+   "en": {
+    "text": "Hi! My name is Amina. What is your name?"
+   },
+   "fr": {
+    "text": "Salut ! Je m’appelle Amina. Comment vous appelez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_znakomstvo_2",
+   "ru": {
+    "text": "Том. Очень приятно.",
+    "stressed_text": "Том. О́чень прия́тно."
+   },
+   "ar": {
+    "text": "توم. تشرّفنا."
+   },
+   "en": {
+    "text": "Tom. Nice to meet you."
+   },
+   "fr": {
+    "text": "Tom. Enchanté."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_znakomstvo_3",
+   "ru": {
+    "text": "Очень приятно! Откуда вы?",
+    "stressed_text": "О́чень прия́тно! Отку́да вы?"
+   },
+   "ar": {
+    "text": "تشرّفنا! من أين أنت؟"
+   },
+   "en": {
+    "text": "Nice to meet you! Where are you from?"
+   },
+   "fr": {
+    "text": "Enchantée ! D’où venez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_znakomstvo_4",
+   "ru": {
+    "text": "Я из Мали. А вы?",
+    "stressed_text": "Я из Мали́. А вы?"
+   },
+   "ar": {
+    "text": "أنا من مالي. وأنتِ؟"
+   },
+   "en": {
+    "text": "I’m from Mali. And you?"
+   },
+   "fr": {
+    "text": "Je viens du Mali. Et vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_znakomstvo_5",
+   "ru": {
+    "text": "Я из Сирии. Это мой друг Ахмед.",
+    "stressed_text": "Я из Си́рии. Э́то мой друг Ахме́д."
+   },
+   "ar": {
+    "text": "أنا من سوريا. هذا صديقي أحمد."
+   },
+   "en": {
+    "text": "I’m from Syria. This is my friend Ahmed."
+   },
+   "fr": {
+    "text": "Je viens de Syrie. Voici mon ami Ahmed."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_znakomstvo_6",
+   "ru": {
+    "text": "Привет, Ахмед!",
+    "stressed_text": "Приве́т, Ахме́д!"
+   },
+   "ar": {
+    "text": "أهلًا يا أحمد!"
+   },
+   "en": {
+    "text": "Hi, Ahmed!"
+   },
+   "fr": {
+    "text": "Salut, Ahmed !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_znakomstvo_7",
+   "ru": {
+    "text": "Привет! Я из Египта.",
+    "stressed_text": "Приве́т! Я из Еги́пта."
+   },
+   "ar": {
+    "text": "أهلًا! أنا من مصر."
+   },
+   "en": {
+    "text": "Hi! I’m from Egypt."
+   },
+   "fr": {
+    "text": "Salut ! Je viens d’Égypte."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_greeting",
+   "new": false,
+   "title": {
+    "ru": "Приве́тствие. Ты и вы",
+    "ar": "التحية: ты وвы",
+    "en": "Greetings: ты and вы",
+    "fr": "Saluer : ты et вы"
+   },
+   "explanation": {
+    "ar": "في الروسية طريقتان للكلام: **رسمية** و**ودّية**.\n\n- **вы**، **Здра́вствуйте!**، **До свида́ния!**: للمعلّم، والطبيب، والغريب، والأكبر سنًا، ولأكثر من شخص.\n- **ты**، **Приве́т!**، **Пока́!**: لصديق واحد، أو زميل، أو طفل، أو أحد أفراد الأسرة.\n\nإذا لم تعرف ماذا تقول فقل **вы**: لن يغضب أحد من الاحترام.\n\n**الاسم:** Меня́ зову́т Ахме́д. = اسمي أحمد. نحفظ العبارة كما هي، دون أن نغيّر Меня́. والسؤال الرسمي: Как вас зову́т?\n\nانتبه في النطق: Здра́вствуйте تُنطق [здра́ствуйт’э]، فالحرف В الأول لا يُنطق.",
+    "en": "Russian has two ways of speaking: **formal** and **friendly**.\n\n- **вы**, **Здра́вствуйте!**, **До свида́ния!**: to a teacher, a doctor, a stranger, an older person, or a group.\n- **ты**, **Приве́т!**, **Пока́!**: to one friend, a classmate, a child, or a family member.\n\nIf you are not sure, use **вы**: nobody minds politeness.\n\n**Your name:** Меня́ зову́т Ахме́д. = My name is Ahmed. Learn the phrase as it is. The formal question is Как вас зову́т?\n\nPronunciation: Здра́вствуйте is said [здра́ствуйт’э]: the first В is silent.",
+    "fr": "Le russe distingue, comme le français, le **vouvoiement** et le **tutoiement**.\n\n- **вы**, **Здра́вствуйте !**, **До свида́ния !** : pour un professeur, un médecin, un inconnu, une personne âgée ou un groupe.\n- **ты**, **Приве́т !**, **Пока́ !** : pour un ami, un camarade, un enfant ou un proche.\n\nDans le doute, dites **вы**, comme en français.\n\n**Votre nom :** Меня́ зову́т Ахме́д. = Je m’appelle Ahmed. On retient la phrase telle quelle. La question polie : Как вас зову́т ?\n\nPrononciation : Здра́вствуйте se dit [здра́ствуйт’э] : le premier В est muet."
+   }
+  },
+  {
+   "code": "q_kto_eto",
+   "new": false,
+   "title": {
+    "ru": "Кто э́то?",
+    "ar": "السؤال Кто э́то؟",
+    "en": "The question Кто э́то?",
+    "fr": "La question Кто э́то ?"
+   },
+   "explanation": {
+    "ar": "**Кто э́то?** = مَن هذا؟ نسأل به عن **شخص**، وعن **حيوان** أيضًا:\n\n- Кто э́то? — Э́то студе́нт.\n- Кто э́то? — Э́то кот.\n\n**لا فعل «يكون» في المضارع.** في العربية نقول «هذا طالب» بلا فعل، والروسية مثلها: Э́то студе́нт. لا نضيف أي كلمة.\n\n**э́то لا تتغير:** Э́то студе́нт، Э́то студе́нтка.\n\n**المؤنث:** كثير من الكلمات تأخذ ‎-ка: студе́нт ← студе́нтка، сосе́д ← сосе́дка. أما врач وпреподава́тель فللرجل والمرأة.\n\nالنطق: Кто э́то? سؤال بأداة (ИК-2)، والنبر القوي على **кто**.",
+    "en": "**Кто э́то?** = Who is this? We ask it about a **person**, and also about an **animal**:\n\n- Кто э́то? — Э́то студе́нт.\n- Кто э́то? — Э́то кот.\n\n**There is no “to be” in the present.** Э́то студе́нт = This is a student. Add nothing.\n\n**э́то does not change:** Э́то студе́нт, Э́то студе́нтка.\n\n**Feminine:** many words add -ка: студе́нт → студе́нтка, сосе́д → сосе́дка. But врач and преподава́тель are used for men and women.\n\nIntonation: Кто э́то? is a question with a question word (ИК-2): strong stress on **кто**.",
+    "fr": "**Кто э́то ?** = Qui est-ce ? On le demande pour une **personne**, et aussi pour un **animal** :\n\n- Кто э́то ? — Э́то студе́нт.\n- Кто э́то ? — Э́то кот.\n\n**Pas de verbe « être » au présent.** Э́то студе́нт = C’est un étudiant. On n’ajoute rien.\n\n**э́то ne change pas :** Э́то студе́нт, Э́то студе́нтка.\n\n**Le féminin :** beaucoup de mots ajoutent -ка : студе́нт → студе́нтка, сосе́д → сосе́дка. Mais врач et преподава́тель servent pour un homme comme pour une femme.\n\nIntonation : Кто э́то ? est une question avec mot interrogatif (ИК-2) : accent fort sur **кто**."
+   }
+  },
+  {
+   "code": "q_chto_eto",
+   "new": false,
+   "title": {
+    "ru": "Что э́то?",
+    "ar": "السؤال Что э́то؟",
+    "en": "The question Что э́то?",
+    "fr": "La question Что э́то ?"
+   },
+   "explanation": {
+    "ar": "**Что э́то?** = ما هذا؟ نسأل به عن **شيء**: Что э́то? — Э́то кни́га.\n\n**Кто или Что؟**\n- Кто э́то? للشخص والحيوان: студе́нт، кот.\n- Что э́то? للأشياء: кни́га، телефо́н.\n\nفي العربية نقول «ما هذا؟» عن القط أيضًا، أما في الروسية فالقط **кто**.\n\n**э́то لا تتغير** مهما كان الشيء مذكرًا أو مؤنثًا أو محايدًا: Э́то стол، Э́то кни́га، Э́то окно́.\n\nالنطق: что = [што].",
+    "en": "**Что э́то?** = What is this? We ask it about a **thing**: Что э́то? — Э́то кни́га.\n\n**Кто or Что?**\n- Кто э́то? for people and animals: студе́нт, кот.\n- Что э́то? for things: кни́га, телефо́н.\n\nIn English a cat is “what”; in Russian a cat is **кто**.\n\n**э́то never changes**, whatever the gender: Э́то стол, Э́то кни́га, Э́то окно́.\n\nPronunciation: что = [што].",
+    "fr": "**Что э́то ?** = Qu’est-ce que c’est ? On le demande pour un **objet** : Что э́то ? — Э́то кни́га.\n\n**Кто ou Что ?**\n- Кто э́то ? pour les personnes et les animaux : студе́нт, кот.\n- Что э́то ? pour les choses : кни́га, телефо́н.\n\nEn français, on dit « qu’est-ce que c’est ? » pour un chat ; en russe, le chat, c’est **кто**.\n\n**э́то ne change jamais**, quel que soit le genre : Э́то стол, Э́то кни́га, Э́то окно́.\n\nPrononciation : что = [што]."
+   }
+  },
+  {
+   "code": "phr_origin",
+   "new": false,
+   "title": {
+    "ru": "Я из…",
+    "ar": "«Я из…»: من أين أنا",
+    "en": "«Я из…»: where I am from",
+    "fr": "« Я из… » : d’où je viens"
+   },
+   "explanation": {
+    "ar": "**السؤال:** Отку́да вы? = من أين أنت؟ (رسمي). والسؤال بأداة (ИК-2): النبر القوي على отку́да.\n\n**الجواب:** Я из + البلد.\n- Я из Еги́пта.\n- Я из Си́рии.\n- Я из Ира́ка.\n- Я из Мали́.\n\n**اسم البلد يتغير** بعد из: Еги́пет ← из Еги́пта. لن نشرح القاعدة الآن، فنحفظ العبارة كاملة كما نحفظ «اسمي…».\n\n**А вы?** = وأنت؟ نعيد بها السؤال نفسه إلى من سألنا. والحرف а يعني «وَ» مع مقارنة: Я из Си́рии, а он из Ира́ка.\n\nلا فعل هنا أيضًا: Я из Еги́пта = أنا من مصر.",
+    "en": "**The question:** Отку́да вы? = Where are you from? (formal). It is a question with a question word (ИК-2): strong stress on отку́да.\n\n**The answer:** Я из + country.\n- Я из Еги́пта.\n- Я из Си́рии.\n- Я из Ира́ка.\n- Я из Мали́.\n\n**The country name changes** after из: Еги́пет → из Еги́пта. We will not explain why yet; learn the whole phrase, as with «Меня́ зову́т…».\n\n**А вы?** = And you? It sends the same question back. а means “and” with a contrast: Я из Си́рии, а он из Ира́ка.\n\nNo verb here either: Я из Еги́пта = I am from Egypt.",
+    "fr": "**La question :** Отку́да вы ? = D’où venez-vous ? C’est une question avec mot interrogatif (ИК-2) : accent fort sur отку́да.\n\n**La réponse :** Я из + pays.\n- Я из Еги́пта.\n- Я из Си́рии.\n- Я из Ира́ка.\n- Я из Мали́.\n\n**Le nom du pays change** après из : Еги́пет → из Еги́пта. On n’explique pas encore pourquoi : on retient la phrase entière, comme « Меня́ зову́т… ».\n\n**А вы ?** = Et vous ? Pour renvoyer la question. а veut dire « et » avec une opposition : Я из Си́рии, а он из Ира́ка.\n\nPas de verbe ici non plus : Я из Еги́пта = Je viens d’Égypte."
+   }
+  },
+  {
+   "code": "phr_polite",
+   "new": false,
+   "title": {
+    "ru": "Ве́жливые слова́. Не",
+    "ar": "كلمات الأدب والنفي بـне",
+    "en": "Polite words and не",
+    "fr": "Les mots polis et не"
+   },
+   "explanation": {
+    "ar": "**عبارات الصف المهمة:**\n- Спаси́бо! = شكرًا. والرد: Пожа́луйста. = عفوًا.\n- Извини́те = عفوًا، آسف، لو سمحت.\n- Я не понима́ю. = لا أفهم.\n- Повтори́те, пожа́луйста. = أعِد من فضلك.\n- Ме́дленно, пожа́луйста. = ببطء من فضلك.\n- Ещё раз. = مرة أخرى.\n\n**пожа́луйста لها معنيان:** «من فضلك» مع الطلب، و«عفوًا» ردًا على الشكر.\n\n**не و нет:**\n- **нет** جواب بمعنى «لا»: Э́то банк? — **Нет**.\n- **не** تنفي الكلمة التي بعدها مباشرة: Э́то **не** банк. Я **не** понима́ю.\n\nفنقول: Нет, э́то не банк. = لا، هذا ليس بنكًا.",
+    "en": "**Key classroom phrases:**\n- Спаси́бо! = Thank you. Reply: Пожа́луйста. = You’re welcome.\n- Извини́те = Excuse me, sorry.\n- Я не понима́ю. = I don’t understand.\n- Повтори́те, пожа́луйста. = Please repeat.\n- Ме́дленно, пожа́луйста. = Slowly, please.\n- Ещё раз. = Once more.\n\n**пожа́луйста has two meanings:** “please” with a request, and “you’re welcome” after thanks.\n\n**не and нет:**\n- **нет** is the answer “no”: Э́то банк? — **Нет**.\n- **не** negates the word right after it: Э́то **не** банк. Я **не** понима́ю.\n\nSo: Нет, э́то не банк. = No, this is not a bank.",
+    "fr": "**Les phrases utiles en classe :**\n- Спаси́бо ! = Merci. Réponse : Пожа́луйста. = De rien.\n- Извини́те = Excusez-moi, pardon.\n- Я не понима́ю. = Je ne comprends pas.\n- Повтори́те, пожа́луйста. = Répétez, s’il vous plaît.\n- Ме́дленно, пожа́луйста. = Lentement, s’il vous plaît.\n- Ещё раз. = Encore une fois.\n\n**пожа́луйста a deux sens :** « s’il vous plaît » pour demander, et « de rien » après un merci.\n\n**не et нет :**\n- **нет** est la réponse « non » : Э́то банк ? — **Нет**.\n- **не** nie le mot qui le suit : Э́то **не** банк. Я **не** понима́ю.\n\nDonc : Нет, э́то не банк. = Non, ce n’est pas une banque."
+   }
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_znakomstvo",
+   "title": {
+    "ru": "Знако́мство",
+    "ar": "التعارف",
+    "en": "Getting to know each other",
+    "fr": "Faire connaissance"
+   },
+   "lines": [
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_znakomstvo_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_znakomstvo_2"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_znakomstvo_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_znakomstvo_4"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_znakomstvo_5"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_znakomstvo_6"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_znakomstvo_7"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex17_g_priyatno",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "بعد «Меня́ зову́т Том.» تقول:",
+    "en": "After «Меня́ зову́т Том.» you say:",
+    "fr": "Après « Меня́ зову́т Том. » vous dites :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "О́чень прия́тно!"
+     },
+     {
+      "id": "b",
+      "text": "Пока́!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Пока́ للوداع. بعد التعارف: О́чень прия́тно!",
+     "en": "Пока́ is for leaving. After an introduction: О́чень прия́тно!",
+     "fr": "Пока́, c’est pour partir. Après une présentation : О́чень прия́тно !",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex17_g_tozhe",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«أنا أيضًا من مصر»:",
+    "en": "“I’m from Egypt too”:",
+    "fr": "« Moi aussi, je viens d’Égypte » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я то́же из Еги́пта."
+     },
+     {
+      "id": "b",
+      "text": "Я из то́же Еги́пта."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "то́же بعد я مباشرة: Я то́же из Еги́пта.",
+     "en": "то́же comes right after я: Я то́же из Еги́пта.",
+     "fr": "то́же se place juste après я : Я то́же из Еги́пта.",
+     "error_code": "word_order"
+    }
+   }
+  },
+  {
+   "slug": "ex17_g_chto",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عن هاتف نسأل:",
+    "en": "About a phone we ask:",
+    "fr": "Pour un téléphone, on demande :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Что э́то?"
+     },
+     {
+      "id": "b",
+      "text": "Кто э́то?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الهاتف شيء: Что э́то?",
+     "en": "A phone is a thing: Что э́то?",
+     "fr": "Un téléphone est un objet : Что э́то ?",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex17_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "من أين توم؟",
+    "en": "Where is Tom from?",
+    "fr": "D’où vient Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "من مالي",
+       "en": "from Mali",
+       "fr": "du Mali"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "من سوريا",
+       "en": "from Syria",
+       "fr": "de Syrie"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "من مصر",
+       "en": "from Egypt",
+       "fr": "d’Égypte"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة من سوريا. توم: «Я из Мали́.»",
+     "en": "Amina is from Syria. Tom: «Я из Мали́.»",
+     "fr": "Amina vient de Syrie. Tom : « Я из Мали́. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "أحمد من مصر. توم: «Я из Мали́.»",
+     "en": "Ahmed is from Egypt. Tom: «Я из Мали́.»",
+     "fr": "Ahmed vient d’Égypte. Tom : « Я из Мали́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex17_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مَن صديق أمينة؟",
+    "en": "Who is Amina’s friend?",
+    "fr": "Qui est l’ami d’Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ахме́д"
+     },
+     {
+      "id": "b",
+      "text": "Том"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تعرّفت إلى توم الآن. صديقها: «Э́то мой друг Ахме́д.»",
+     "en": "Amina has just met Tom. Her friend: «Э́то мой друг Ахме́д.»",
+     "fr": "Amina vient de rencontrer Tom. Son ami : « Э́то мой друг Ахме́д. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex17_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": "Как вас зову́т?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Том."
+     },
+     {
+      "id": "b",
+      "text": "Я из Мали́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "السؤال عن الاسم، لا عن البلد. توم يقول: «Том.»",
+     "en": "The question is about the name, not the country. Tom says «Том.»",
+     "fr": "On demande le nom, pas le pays. Tom dit « Том. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex17_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، я، а، о، и.",
+    "en": "Missing letters: я, я, а, о, и.",
+    "fr": "Lettres manquantes : я, я, а, о, и."
+   },
+   "payload": {
+    "text": "Приве́т! Мен{1} зову́т Ами́на. О́чень при{2}тно! Отку́д{3} вы? Я т{4}же из Си́рии. Спас{5}бо!",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "я"
+     ],
+     "3": [
+      "а"
+     ],
+     "4": [
+      "о"
+     ],
+     "5": [
+      "и"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "q17_1_kto",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عن جارك نسأل:",
+    "en": "About your neighbour we ask:",
+    "fr": "Pour votre voisin, on demande :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Кто э́то?"
+     },
+     {
+      "id": "b",
+      "text": "Что э́то?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الجار شخص: Кто э́то?",
+     "en": "A neighbour is a person: Кто э́то?",
+     "fr": "Un voisin est une personne : Кто э́то ?",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q17_2_polite",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "لم تفهم. تقول:",
+    "en": "You didn’t understand. You say:",
+    "fr": "Vous n’avez pas compris. Vous dites :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Повтори́те, пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "О́чень прия́тно."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "О́чень прия́тно = تشرّفنا. للإعادة: Повтори́те, пожа́луйста.",
+     "en": "О́чень прия́тно = nice to meet you. To ask again: Повтори́те, пожа́луйста.",
+     "fr": "О́чень прия́тно = enchanté. Pour faire répéter : Повтори́те, пожа́луйста.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q17_3_tozhe",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": "то́же",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "tozhe",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "أيضًا",
+       "en": "too, also",
+       "fr": "aussi"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "جدًا",
+       "en": "very",
+       "fr": "très"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "الآن",
+       "en": "now",
+       "fr": "maintenant"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "جدًا = о́чень.",
+     "en": "very = о́чень.",
+     "fr": "très = о́чень.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "الآن = сейча́с.",
+     "en": "now = сейча́с.",
+     "fr": "maintenant = сейча́с.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q17_4_hello",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "تقول للمعلّمة صباحًا:",
+    "en": "You say to the teacher in the morning:",
+    "fr": "Vous dites au professeur le matin :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Здра́вствуйте!"
+     },
+     {
+      "id": "b",
+      "text": "Пока́!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Пока́ وداع بين الأصدقاء. للمعلّمة: Здра́вствуйте!",
+     "en": "Пока́ is a goodbye between friends. To the teacher: Здра́вствуйте!",
+     "fr": "Пока́ est un au revoir entre amis. Au professeur : Здра́вствуйте !",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "q17_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Меня́ зову́т Ами́на. О́чень прия́тно."
+     },
+     {
+      "id": "b",
+      "text": "Меня́ зову́т Ами́на. Спаси́бо."
+     }
+    ],
+    "sentence": "s17_menya"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى آخر الجملة: о́чень прия́тно.",
+     "en": "Listen to the end: о́чень прия́тно.",
+     "fr": "Écoutez la fin : о́чень прия́тно.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q17_6_chto",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_chto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«ما هذا؟ هذا قاموس.»",
+    "en": "“What is this? It’s a dictionary.”",
+    "fr": "« Qu’est-ce que c’est ? C’est un dictionnaire. »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Что э́то? Э́то слова́рь."
+     },
+     {
+      "id": "b",
+      "text": "Кто э́то? Э́то слова́рь."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "القاموس شيء، فنسأل Что.",
+     "en": "A dictionary is a thing, so we ask Что.",
+     "fr": "Un dictionnaire est un objet : on demande Что.",
+     "error_code": "rule"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ochen"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "priyatno"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tozhe"
+  },
+  {
+   "position": 4,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_priyatno"
+  },
+  {
+   "position": 5,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_tozhe"
+  },
+  {
+   "position": 6,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_menya"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_kto"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_chto"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_bye"
+  },
+  {
+   "position": 10,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_greeting"
+  },
+  {
+   "position": 11,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "q_kto_eto"
+  },
+  {
+   "position": 12,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "q_chto_eto"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_origin"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_polite"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex17_g_priyatno"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex17_g_tozhe"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex17_g_chto"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_znakomstvo"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex17_d1"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex17_d2"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex17_d3"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s17_menya"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s17_tozhe"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s17_priyatno"
+  },
+  {
+   "position": 25,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex17_write"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_1_kto"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_2_polite"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_3_tozhe"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_4_hello"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_5_listen"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_6_chto"
+  }
+ ]
+}

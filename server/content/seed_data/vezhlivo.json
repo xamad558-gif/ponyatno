@@ -1,0 +1,1527 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "vezhlivo",
+  "level": "pre_a1",
+  "position": 5,
+  "topic": {
+   "slug": "zdravstvuyte",
+   "title": {
+    "ru": "Здра́вствуйте!",
+    "ar": "أول حديث",
+    "en": "First conversation",
+    "fr": "Première conversation"
+   }
+  },
+  "title": {
+   "ru": "Я не понима́ю",
+   "ar": "لا أفهم",
+   "en": "I don’t understand",
+   "fr": "Je ne comprends pas"
+  },
+  "objective": {
+   "ru": "Могу́ поблагодари́ть, извини́ться и попроси́ть повтори́ть.",
+   "ar": "أستطيع أن أشكر، وأعتذر، وأطلب الإعادة ببطء.",
+   "en": "I can say thank you, say sorry and ask someone to repeat slowly.",
+   "fr": "Je sais remercier, m’excuser et demander de répéter lentement."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "spasibo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "спасибо",
+    "pos": "phrase",
+    "stressed_form": "спаси́бо",
+    "transliteration": {
+     "lat": "spasibo",
+     "ar": "سپاسيبا"
+    }
+   },
+   "ar": [
+    {
+     "form": "شكرًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "thank you"
+    }
+   ],
+   "fr": [
+    {
+     "form": "merci"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [спас’и́ба].",
+    "en": "Said [спас’и́ба].",
+    "fr": "Se prononce [спас’и́ба]."
+   }
+  },
+  {
+   "slug": "pozhaluysta",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "пожалуйста",
+    "pos": "phrase",
+    "stressed_form": "пожа́луйста",
+    "transliteration": {
+     "lat": "pozhaluysta",
+     "ar": "پاجالستا"
+    }
+   },
+   "ar": [
+    {
+     "form": "من فضلك؛ عفوًا (ردًا على الشكر)"
+    }
+   ],
+   "en": [
+    {
+     "form": "please; you’re welcome"
+    }
+   ],
+   "fr": [
+    {
+     "form": "s’il vous plaît ; de rien"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [пажа́лста]: حرفان لا يُنطقان تقريبًا.",
+    "en": "Said [пажа́лста]: two letters almost disappear.",
+    "fr": "Se prononce [пажа́лста] : deux lettres disparaissent presque."
+   }
+  },
+  {
+   "slug": "izvinite",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "извините",
+    "pos": "phrase",
+    "stressed_form": "извини́те",
+    "transliteration": {
+     "lat": "izvinite",
+     "ar": "إزڤينيتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "عفوًا، آسف، لو سمحت"
+    }
+   ],
+   "en": [
+    {
+     "form": "excuse me, sorry"
+    }
+   ],
+   "fr": [
+    {
+     "form": "excusez-moi, pardon"
+    }
+   ]
+  },
+  {
+   "slug": "ne",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "не",
+    "pos": "phrase",
+    "transliteration": {
+     "lat": "ne",
+     "ar": "ني"
+    }
+   },
+   "ar": [
+    {
+     "form": "لا، ليس (للنفي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "not"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ne… pas"
+    }
+   ],
+   "note": {
+    "ar": "تأتي قبل الكلمة التي تنفيها: Э́то не банк.",
+    "en": "It comes before the word it negates: Э́то не банк.",
+    "fr": "Se place devant le mot nié : Э́то не банк."
+   }
+  },
+  {
+   "slug": "ya_ne_ponimayu",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "я не понимаю",
+    "pos": "phrase",
+    "stressed_form": "я не понима́ю",
+    "transliteration": {
+     "lat": "ya ne ponimayu",
+     "ar": "يا ني پانيمايو"
+    }
+   },
+   "ar": [
+    {
+     "form": "لا أفهم"
+    }
+   ],
+   "en": [
+    {
+     "form": "I don’t understand"
+    }
+   ],
+   "fr": [
+    {
+     "form": "je ne comprends pas"
+    }
+   ],
+   "note": {
+    "ar": "نحفظها عبارة. الفعل понима́ть يأتي في الوحدة 6.",
+    "en": "Learn it as a phrase. The verb понима́ть comes in unit 6.",
+    "fr": "À retenir telle quelle. Le verbe понима́ть vient à l’unité 6."
+   }
+  },
+  {
+   "slug": "povtorite",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "повторите",
+    "pos": "phrase",
+    "stressed_form": "повтори́те",
+    "transliteration": {
+     "lat": "povtorite",
+     "ar": "پافتاريتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "أعِد، كرّر (من فضلك)"
+    }
+   ],
+   "en": [
+    {
+     "form": "repeat (please)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "répétez"
+    }
+   ]
+  },
+  {
+   "slug": "medlenno",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "медленно",
+    "pos": "adv",
+    "stressed_form": "ме́дленно",
+    "transliteration": {
+     "lat": "medlenno",
+     "ar": "ميدلينا"
+    }
+   },
+   "ar": [
+    {
+     "form": "ببطء"
+    }
+   ],
+   "en": [
+    {
+     "form": "slowly"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lentement"
+    }
+   ]
+  },
+  {
+   "slug": "eshchyo_raz",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ещё раз",
+    "pos": "phrase",
+    "transliteration": {
+     "lat": "yeshchyo raz",
+     "ar": "يِشّو راس"
+    }
+   },
+   "ar": [
+    {
+     "form": "مرة أخرى"
+    }
+   ],
+   "en": [
+    {
+     "form": "once more, again"
+    }
+   ],
+   "fr": [
+    {
+     "form": "encore une fois"
+    }
+   ],
+   "note": {
+    "ar": "З في آخر раз تُنطق [с].",
+    "en": "The final З of раз sounds [с].",
+    "fr": "Le З final de раз sonne [с]."
+   }
+  },
+  {
+   "slug": "chay",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "чай",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "شاي"
+    }
+   ],
+   "en": [
+    {
+     "form": "tea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "thé"
+    }
+   ]
+  },
+  {
+   "slug": "bank",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "банк",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بنك"
+    }
+   ],
+   "en": [
+    {
+     "form": "bank"
+    }
+   ],
+   "fr": [
+    {
+     "form": "banque"
+    }
+   ]
+  },
+  {
+   "slug": "tsentr",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "центр",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "مركز، وسط المدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "centre, city centre"
+    }
+   ],
+   "fr": [
+    {
+     "form": "centre, centre-ville"
+    }
+   ]
+  },
+  {
+   "slug": "vrach",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "врач",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "طبيب، طبيبة"
+    }
+   ],
+   "en": [
+    {
+     "form": "doctor"
+    }
+   ],
+   "fr": [
+    {
+     "form": "médecin"
+    }
+   ]
+  },
+  {
+   "slug": "student",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "студент",
+    "pos": "noun",
+    "stressed_form": "студе́нт"
+   },
+   "ar": [
+    {
+     "form": "طالب"
+    }
+   ],
+   "en": [
+    {
+     "form": "student (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "étudiant"
+    }
+   ]
+  },
+  {
+   "slug": "on",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "он",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "هو"
+    }
+   ],
+   "en": [
+    {
+     "form": "he"
+    }
+   ],
+   "fr": [
+    {
+     "form": "il"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s16_spasibo",
+   "ru": {
+    "text": "Чай? Спасибо! — Пожалуйста.",
+    "stressed_text": "Чай? Спаси́бо! — Пожа́луйста."
+   },
+   "ar": {
+    "text": "شاي؟ شكرًا! — عفوًا."
+   },
+   "en": {
+    "text": "Tea? Thank you! — You’re welcome."
+   },
+   "fr": {
+    "text": "Du thé ? Merci ! — De rien."
+   },
+   "lexemes": [
+    {
+     "concept": "spasibo",
+     "role": "target"
+    },
+    {
+     "concept": "pozhaluysta",
+     "role": "target"
+    },
+    {
+     "concept": "chay",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "s16_ne_ponimayu",
+   "ru": {
+    "text": "Извините, я не понимаю.",
+    "stressed_text": "Извини́те, я не понима́ю."
+   },
+   "ar": {
+    "text": "عفوًا، لا أفهم."
+   },
+   "en": {
+    "text": "Sorry, I don’t understand."
+   },
+   "fr": {
+    "text": "Excusez-moi, je ne comprends pas."
+   },
+   "lexemes": [
+    {
+     "concept": "izvinite",
+     "role": "target"
+    },
+    {
+     "concept": "ya_ne_ponimayu",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "s16_povtorite",
+   "ru": {
+    "text": "Повторите, пожалуйста.",
+    "stressed_text": "Повтори́те, пожа́луйста."
+   },
+   "ar": {
+    "text": "أعِد من فضلك."
+   },
+   "en": {
+    "text": "Please repeat."
+   },
+   "fr": {
+    "text": "Répétez, s’il vous plaît."
+   },
+   "lexemes": [
+    {
+     "concept": "povtorite",
+     "role": "target"
+    },
+    {
+     "concept": "pozhaluysta",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "s16_medlenno",
+   "ru": {
+    "text": "Медленно, пожалуйста. Ещё раз.",
+    "stressed_text": "Ме́дленно, пожа́луйста. Ещё раз."
+   },
+   "ar": {
+    "text": "ببطء من فضلك. مرة أخرى."
+   },
+   "en": {
+    "text": "Slowly, please. Once more."
+   },
+   "fr": {
+    "text": "Lentement, s’il vous plaît. Encore une fois."
+   },
+   "lexemes": [
+    {
+     "concept": "medlenno",
+     "role": "target"
+    },
+    {
+     "concept": "eshchyo_raz",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "s16_ne_bank",
+   "ru": {
+    "text": "Это не банк. Это центр.",
+    "stressed_text": "Э́то не банк. Э́то центр."
+   },
+   "ar": {
+    "text": "هذا ليس بنكًا. هذا المركز."
+   },
+   "en": {
+    "text": "This is not a bank. This is the centre."
+   },
+   "fr": {
+    "text": "Ce n’est pas une banque. C’est le centre."
+   },
+   "lexemes": [
+    {
+     "concept": "ne",
+     "role": "target"
+    },
+    {
+     "concept": "bank",
+     "role": "example"
+    },
+    {
+     "concept": "tsentr",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "s16_ne_vrach",
+   "ru": {
+    "text": "Он не врач. Он студент.",
+    "stressed_text": "Он не врач. Он студе́нт."
+   },
+   "ar": {
+    "text": "هو ليس طبيبًا. هو طالب."
+   },
+   "en": {
+    "text": "He is not a doctor. He is a student."
+   },
+   "fr": {
+    "text": "Il n’est pas médecin. Il est étudiant."
+   },
+   "lexemes": [
+    {
+     "concept": "ne",
+     "role": "target"
+    },
+    {
+     "concept": "vrach",
+     "role": "example"
+    },
+    {
+     "concept": "student",
+     "role": "example"
+    },
+    {
+     "concept": "on",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_polite"
+  },
+  {
+   "slug": "v_ne_ponimayu_1",
+   "ru": {
+    "text": "Амина, откуда вы?",
+    "stressed_text": "Ами́на, отку́да вы?"
+   },
+   "ar": {
+    "text": "أمينة، من أين أنتِ؟"
+   },
+   "en": {
+    "text": "Amina, where are you from?"
+   },
+   "fr": {
+    "text": "Amina, d’où venez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ne_ponimayu_2",
+   "ru": {
+    "text": "Извините, я не понимаю.",
+    "stressed_text": "Извини́те, я не понима́ю."
+   },
+   "ar": {
+    "text": "عفوًا، لا أفهم."
+   },
+   "en": {
+    "text": "Sorry, I don’t understand."
+   },
+   "fr": {
+    "text": "Excusez-moi, je ne comprends pas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ne_ponimayu_3",
+   "ru": {
+    "text": "Откуда вы?",
+    "stressed_text": "Отку́да вы?"
+   },
+   "ar": {
+    "text": "من أين أنتِ؟"
+   },
+   "en": {
+    "text": "Where are you from?"
+   },
+   "fr": {
+    "text": "D’où venez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ne_ponimayu_4",
+   "ru": {
+    "text": "Медленно, пожалуйста. Ещё раз.",
+    "stressed_text": "Ме́дленно, пожа́луйста. Ещё раз."
+   },
+   "ar": {
+    "text": "ببطء من فضلك. مرة أخرى."
+   },
+   "en": {
+    "text": "Slowly, please. Once more."
+   },
+   "fr": {
+    "text": "Lentement, s’il vous plaît. Encore une fois."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ne_ponimayu_5",
+   "ru": {
+    "text": "Откуда… вы?",
+    "stressed_text": "Отку́да… вы?"
+   },
+   "ar": {
+    "text": "من أين... أنتِ؟"
+   },
+   "en": {
+    "text": "Where… are you from?"
+   },
+   "fr": {
+    "text": "D’où… venez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ne_ponimayu_6",
+   "ru": {
+    "text": "Я из Сирии. Спасибо!",
+    "stressed_text": "Я из Си́рии. Спаси́бо!"
+   },
+   "ar": {
+    "text": "أنا من سوريا. شكرًا!"
+   },
+   "en": {
+    "text": "I’m from Syria. Thank you!"
+   },
+   "fr": {
+    "text": "Je viens de Syrie. Merci !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_polite",
+   "new": true,
+   "title": {
+    "ru": "Ве́жливые слова́. Не",
+    "ar": "كلمات الأدب والنفي بـне",
+    "en": "Polite words and не",
+    "fr": "Les mots polis et не"
+   },
+   "explanation": {
+    "ar": "**عبارات الصف المهمة:**\n- Спаси́бо! = شكرًا. والرد: Пожа́луйста. = عفوًا.\n- Извини́те = عفوًا، آسف، لو سمحت.\n- Я не понима́ю. = لا أفهم.\n- Повтори́те, пожа́луйста. = أعِد من فضلك.\n- Ме́дленно, пожа́луйста. = ببطء من فضلك.\n- Ещё раз. = مرة أخرى.\n\n**пожа́луйста لها معنيان:** «من فضلك» مع الطلب، و«عفوًا» ردًا على الشكر.\n\n**не و нет:**\n- **нет** جواب بمعنى «لا»: Э́то банк? — **Нет**.\n- **не** تنفي الكلمة التي بعدها مباشرة: Э́то **не** банк. Я **не** понима́ю.\n\nفنقول: Нет, э́то не банк. = لا، هذا ليس بنكًا.",
+    "en": "**Key classroom phrases:**\n- Спаси́бо! = Thank you. Reply: Пожа́луйста. = You’re welcome.\n- Извини́те = Excuse me, sorry.\n- Я не понима́ю. = I don’t understand.\n- Повтори́те, пожа́луйста. = Please repeat.\n- Ме́дленно, пожа́луйста. = Slowly, please.\n- Ещё раз. = Once more.\n\n**пожа́луйста has two meanings:** “please” with a request, and “you’re welcome” after thanks.\n\n**не and нет:**\n- **нет** is the answer “no”: Э́то банк? — **Нет**.\n- **не** negates the word right after it: Э́то **не** банк. Я **не** понима́ю.\n\nSo: Нет, э́то не банк. = No, this is not a bank.",
+    "fr": "**Les phrases utiles en classe :**\n- Спаси́бо ! = Merci. Réponse : Пожа́луйста. = De rien.\n- Извини́те = Excusez-moi, pardon.\n- Я не понима́ю. = Je ne comprends pas.\n- Повтори́те, пожа́луйста. = Répétez, s’il vous plaît.\n- Ме́дленно, пожа́луйста. = Lentement, s’il vous plaît.\n- Ещё раз. = Encore une fois.\n\n**пожа́луйста a deux sens :** « s’il vous plaît » pour demander, et « de rien » après un merci.\n\n**не et нет :**\n- **нет** est la réponse « non » : Э́то банк ? — **Нет**.\n- **не** nie le mot qui le suit : Э́то **не** банк. Я **не** понима́ю.\n\nDonc : Нет, э́то не банк. = Non, ce n’est pas une banque."
+   },
+   "examples": [
+    "s16_ne_ponimayu",
+    "s16_povtorite",
+    "s16_ne_bank"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_ne_ponimayu",
+   "title": {
+    "ru": "Я не понима́ю",
+    "ar": "لا أفهم",
+    "en": "I don’t understand",
+    "fr": "Je ne comprends pas"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_ne_ponimayu_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_ne_ponimayu_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_ne_ponimayu_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_ne_ponimayu_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_ne_ponimayu_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_ne_ponimayu_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex16_g_ne",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«هذا ليس بنكًا»:",
+    "en": "“This is not a bank”:",
+    "fr": "« Ce n’est pas une banque » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то не банк."
+     },
+     {
+      "id": "b",
+      "text": "Э́то нет банк."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "нет جواب وحده. للنفي داخل الجملة: не.",
+     "en": "нет is a standalone answer. Inside a sentence use не.",
+     "fr": "нет est une réponse seule. Dans la phrase, on utilise не.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex16_g_net",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«Э́то банк?» — جواب بالنفي:",
+    "en": "«Э́то банк?» — a negative answer:",
+    "fr": "« Э́то банк ? » — réponse négative :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Нет, э́то не банк."
+     },
+     {
+      "id": "b",
+      "text": "Не, э́то банк."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«لا» في الجواب = нет: Нет, э́то не банк.",
+     "en": "“No” as an answer = нет: Нет, э́то не банк.",
+     "fr": "« Non » en réponse = нет : Нет, э́то не банк.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex16_g_reply",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "قال لك صديقك «Спаси́бо!». تردّ:",
+    "en": "Your friend says «Спаси́бо!». You reply:",
+    "fr": "Votre ami dit « Спаси́бо ! ». Vous répondez :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "Извини́те."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Извини́те للاعتذار. الرد على الشكر: Пожа́луйста.",
+     "en": "Извини́те is for apologising. After thanks: Пожа́луйста.",
+     "fr": "Извини́те, c’est pour s’excuser. Après un merci : Пожа́луйста.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex16_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا قالت أمينة أولًا؟",
+    "en": "What does Amina say first?",
+    "fr": "Que dit Amina d’abord ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Извини́те, я не понима́ю."
+     },
+     {
+      "id": "b",
+      "text": "Спаси́бо!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الشكر في آخر الحوار. أولًا: «Извини́те, я не понима́ю.»",
+     "en": "Thanks come at the end. First: «Извини́те, я не понима́ю.»",
+     "fr": "Le merci vient à la fin. D’abord : « Извини́те, я не понима́ю. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex16_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا طلبت أمينة؟",
+    "en": "What does Amina ask for?",
+    "fr": "Que demande Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ме́дленно, пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "До свида́ния."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "لم تودّع. طلبت: «Ме́дленно, пожа́луйста.»",
+     "en": "She does not say goodbye. She asks: «Ме́дленно, пожа́луйста.»",
+     "fr": "Elle ne dit pas au revoir. Elle demande : « Ме́дленно, пожа́луйста. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex16_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "من أين أمينة؟",
+    "en": "Where is Amina from?",
+    "fr": "D’où vient Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я из Си́рии."
+     },
+     {
+      "id": "b",
+      "text": "Я из Мали́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Я из Си́рии.»",
+     "en": "Amina says «Я из Си́рии.»",
+     "fr": "Amina dit « Я из Си́рии. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex16_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: о، у، и، е، ё.",
+    "en": "Missing letters: о, у, и, е, ё.",
+    "fr": "Lettres manquantes : о, у, и, е, ё."
+   },
+   "payload": {
+    "text": "Хлеб? Спаси́б{1}! Пожа́л{2}йста. Извин{3}те, я н{4} понима́ю. Э́то банк? Ещ{5} раз, пожа́луйста.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "о"
+     ],
+     "2": [
+      "у"
+     ],
+     "3": [
+      "и"
+     ],
+     "4": [
+      "е"
+     ],
+     "5": [
+      "ё",
+      "е"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "نسمع [а] لكن نكتب о: спаси́бо.",
+     "en": "We hear [а] but write о: спаси́бо.",
+     "fr": "On entend [а] mais on écrit о : спаси́бо.",
+     "error_code": "wrong_spelling"
+    },
+    "2": {
+     "ar": "لا نكاد نسمع У، لكنها تُكتب: пожа́луйста.",
+     "en": "You barely hear У, but it is written: пожа́луйста.",
+     "fr": "On entend à peine У, mais on l’écrit : пожа́луйста.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q16_1_spasibo",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": "спаси́бо",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "spasibo",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "شكرًا",
+       "en": "thank you",
+       "fr": "merci"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "من فضلك",
+       "en": "please",
+       "fr": "s’il vous plaît"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "آسف",
+       "en": "sorry",
+       "fr": "pardon"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "من فضلك = пожа́луйста.",
+     "en": "please = пожа́луйста.",
+     "fr": "s’il vous plaît = пожа́луйста.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "آسف = извини́те.",
+     "en": "sorry = извини́те.",
+     "fr": "pardon = извини́те.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q16_2_ne",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "لم تفهم المعلّمة. تقول:",
+    "en": "You didn’t understand the teacher. You say:",
+    "fr": "Vous n’avez pas compris le professeur. Vous dites :"
+   },
+   "concept": "ya_ne_ponimayu",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я не понима́ю."
+     },
+     {
+      "id": "b",
+      "text": "Я нет понима́ю."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "داخل الجملة نستعمل не: Я не понима́ю.",
+     "en": "Inside a sentence use не: Я не понима́ю.",
+     "fr": "Dans la phrase, on utilise не : Я не понима́ю.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q16_3_medlenno",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": "ме́дленно",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "medlenno",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "ببطء",
+       "en": "slowly",
+       "fr": "lentement"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مرة أخرى",
+       "en": "once more",
+       "fr": "encore une fois"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "جيد",
+       "en": "good",
+       "fr": "bien"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مرة أخرى = ещё раз.",
+     "en": "once more = ещё раз.",
+     "fr": "encore une fois = ещё раз.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "جيد = хорошо́.",
+     "en": "good = хорошо́.",
+     "fr": "bien = хорошо́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q16_4_repeat",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«أعِد من فضلك»:",
+    "en": "“Please repeat”:",
+    "fr": "« Répétez, s’il vous plaît » :"
+   },
+   "concept": "povtorite",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Повтори́те, пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "Пожа́луйста, спаси́бо."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "هذه «من فضلك، شكرًا». للإعادة: Повтори́те.",
+     "en": "That is “please, thank you”. To ask again: Повтори́те.",
+     "fr": "Ça veut dire « s’il vous plaît, merci ». Pour répéter : Повтори́те.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q16_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Извини́те, я не понима́ю."
+     },
+     {
+      "id": "b",
+      "text": "Извини́те, я понима́ю."
+     }
+    ],
+    "sentence": "s16_ne_ponimayu"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: قبل понима́ю توجد не.",
+     "en": "Listen: there is не before понима́ю.",
+     "fr": "Écoutez : il y a не avant понима́ю.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q16_6_izvinite",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_polite",
+   "prompt_target": "извини́те",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "izvinite",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "عفوًا، آسف",
+       "en": "excuse me, sorry",
+       "fr": "excusez-moi"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "شكرًا",
+       "en": "thank you",
+       "fr": "merci"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "مرحبًا",
+       "en": "hello",
+       "fr": "bonjour"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "شكرًا = спаси́бо.",
+     "en": "thank you = спаси́бо.",
+     "fr": "merci = спаси́бо.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "مرحبًا = здра́вствуйте.",
+     "en": "hello = здра́вствуйте.",
+     "fr": "bonjour = здра́вствуйте.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "spasibo"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pozhaluysta"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "izvinite"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ne"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ya_ne_ponimayu"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "povtorite"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "medlenno"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "eshchyo_raz"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_spasibo"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_ne_ponimayu"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_povtorite"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_medlenno"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_ne_bank"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_ne_vrach"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_polite"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex16_g_ne"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex16_g_net"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex16_g_reply"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_ne_ponimayu"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex16_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex16_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex16_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s16_ne_ponimayu"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s16_povtorite"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s16_medlenno"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex16_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_1_spasibo"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_2_ne"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_3_medlenno"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_4_repeat"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_5_listen"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_6_izvinite"
+  }
+ ]
+}

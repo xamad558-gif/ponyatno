@@ -1,0 +1,1538 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "zvuki_povtorenie",
+  "level": "pre_a1",
+  "position": 5,
+  "topic": {
+   "slug": "kak_zvuchit_slovo",
+   "title": {
+    "ru": "Как звучи́т сло́во",
+    "ar": "كيف تُنطق الكلمة",
+    "en": "How a word sounds",
+    "fr": "Comment sonne un mot"
+   }
+  },
+  "title": {
+   "ru": "Повторе́ние: как звучи́т сло́во",
+   "ar": "مراجعة الوحدة 2",
+   "en": "Unit 2 review",
+   "fr": "Révision de l’unité 2"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть коро́ткую фра́зу пра́вильно.",
+   "ar": "أستطيع أن أقرأ جملة قصيرة بنطق ونبر وتنغيم صحيح.",
+   "en": "I can read a short sentence with the right sounds, stress and tune.",
+   "fr": "Je sais lire une phrase courte avec les bons sons, l’accent et la mélodie."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "okno",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "окно",
+    "pos": "noun",
+    "stressed_form": "окно́"
+   },
+   "ar": [
+    {
+     "form": "نافذة، شبّاك"
+    }
+   ],
+   "en": [
+    {
+     "form": "window"
+    }
+   ],
+   "fr": [
+    {
+     "form": "fenêtre"
+    }
+   ]
+  },
+  {
+   "slug": "moloko",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "молоко",
+    "pos": "noun",
+    "stressed_form": "молоко́"
+   },
+   "ar": [
+    {
+     "form": "حليب"
+    }
+   ],
+   "en": [
+    {
+     "form": "milk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lait"
+    }
+   ]
+  },
+  {
+   "slug": "sobaka",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "собака",
+    "pos": "noun",
+    "stressed_form": "соба́ка"
+   },
+   "ar": [
+    {
+     "form": "كلب"
+    }
+   ],
+   "en": [
+    {
+     "form": "dog"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chien"
+    }
+   ]
+  },
+  {
+   "slug": "drug",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "друг",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "صديق"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ami"
+    }
+   ]
+  },
+  {
+   "slug": "khleb",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "хлеб",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "خبز"
+    }
+   ],
+   "en": [
+    {
+     "form": "bread"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pain"
+    }
+   ]
+  },
+  {
+   "slug": "gde",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "где",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "أين"
+    }
+   ],
+   "en": [
+    {
+     "form": "where"
+    }
+   ],
+   "fr": [
+    {
+     "form": "où"
+    }
+   ]
+  },
+  {
+   "slug": "doma",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дома",
+    "pos": "adv",
+    "stressed_form": "до́ма"
+   },
+   "ar": [
+    {
+     "form": "في البيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "at home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "à la maison"
+    }
+   ]
+  },
+  {
+   "slug": "seychas",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "сейчас",
+    "pos": "adv",
+    "stressed_form": "сейча́с"
+   },
+   "ar": [
+    {
+     "form": "الآن"
+    }
+   ],
+   "en": [
+    {
+     "form": "now"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maintenant"
+    }
+   ]
+  },
+  {
+   "slug": "vot",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "вот",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "ها هو، ها هي"
+    }
+   ],
+   "en": [
+    {
+     "form": "here is, here it is"
+    }
+   ],
+   "fr": [
+    {
+     "form": "voici, voilà"
+    }
+   ]
+  },
+  {
+   "slug": "on",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "он",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "هو"
+    }
+   ],
+   "en": [
+    {
+     "form": "he"
+    }
+   ],
+   "fr": [
+    {
+     "form": "il"
+    }
+   ]
+  },
+  {
+   "slug": "zdes",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "здесь",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
+   ]
+  },
+  {
+   "slug": "khorosho",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "хорошо",
+    "pos": "adv",
+    "stressed_form": "хорошо́"
+   },
+   "ar": [
+    {
+     "form": "جيد، حسنًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "good, fine, OK"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bien, d’accord"
+    }
+   ]
+  },
+  {
+   "slug": "moskva",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "Москва",
+    "pos": "noun",
+    "stressed_form": "Москва́"
+   },
+   "ar": [
+    {
+     "form": "موسكو"
+    }
+   ],
+   "en": [
+    {
+     "form": "Moscow"
+    }
+   ],
+   "fr": [
+    {
+     "form": "Moscou"
+    }
+   ]
+  },
+  {
+   "slug": "sad",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "сад",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "حديقة"
+    }
+   ],
+   "en": [
+    {
+     "form": "garden"
+    }
+   ],
+   "fr": [
+    {
+     "form": "jardin"
+    }
+   ]
+  },
+  {
+   "slug": "more",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "море",
+    "pos": "noun",
+    "stressed_form": "мо́ре"
+   },
+   "ar": [
+    {
+     "form": "بحر"
+    }
+   ],
+   "en": [
+    {
+     "form": "sea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mer"
+    }
+   ]
+  },
+  {
+   "slug": "komnata",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "комната",
+    "pos": "noun",
+    "stressed_form": "ко́мната"
+   },
+   "ar": [
+    {
+     "form": "غرفة"
+    }
+   ],
+   "en": [
+    {
+     "form": "room"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pièce, chambre"
+    }
+   ]
+  },
+  {
+   "slug": "doroga",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дорога",
+    "pos": "noun",
+    "stressed_form": "доро́га"
+   },
+   "ar": [
+    {
+     "form": "طريق"
+    }
+   ],
+   "en": [
+    {
+     "form": "road, way"
+    }
+   ],
+   "fr": [
+    {
+     "form": "route, chemin"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s11_drug",
+   "ru": {
+    "text": "Где мой друг? Вот он.",
+    "stressed_text": "Где мой друг? Вот он."
+   },
+   "ar": {
+    "text": "أين صديقي؟ ها هو."
+   },
+   "en": {
+    "text": "Where is my friend? Here he is."
+   },
+   "fr": {
+    "text": "Où est mon ami ? Le voilà."
+   },
+   "lexemes": [
+    {
+     "concept": "gde",
+     "role": "example"
+    },
+    {
+     "concept": "drug",
+     "role": "example"
+    },
+    {
+     "concept": "vot",
+     "role": "example"
+    },
+    {
+     "concept": "on",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s11_moloko",
+   "ru": {
+    "text": "Молоко здесь, хлеб там.",
+    "stressed_text": "Молоко́ здесь, хлеб там."
+   },
+   "ar": {
+    "text": "الحليب هنا، والخبز هناك."
+   },
+   "en": {
+    "text": "The milk is here, the bread is there."
+   },
+   "fr": {
+    "text": "Le lait est ici, le pain là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "moloko",
+     "role": "example"
+    },
+    {
+     "concept": "zdes",
+     "role": "example"
+    },
+    {
+     "concept": "khleb",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s11_sobaka",
+   "ru": {
+    "text": "Собака дома? Да, дома.",
+    "stressed_text": "Соба́ка до́ма? Да, до́ма."
+   },
+   "ar": {
+    "text": "هل الكلب في البيت؟ نعم، في البيت."
+   },
+   "en": {
+    "text": "Is the dog at home? Yes, at home."
+   },
+   "fr": {
+    "text": "Le chien est à la maison ? Oui, à la maison."
+   },
+   "lexemes": [
+    {
+     "concept": "sobaka",
+     "role": "example"
+    },
+    {
+     "concept": "doma",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "s11_moskva",
+   "ru": {
+    "text": "Хорошо! Это Москва.",
+    "stressed_text": "Хорошо́! Э́то Москва́."
+   },
+   "ar": {
+    "text": "جميل! هذه موسكو."
+   },
+   "en": {
+    "text": "Great! This is Moscow."
+   },
+   "fr": {
+    "text": "Super ! C’est Moscou."
+   },
+   "lexemes": [
+    {
+     "concept": "khorosho",
+     "role": "example"
+    },
+    {
+     "concept": "moskva",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s11_sad",
+   "ru": {
+    "text": "Это мой сад. Там море.",
+    "stressed_text": "Э́то мой сад. Там мо́ре."
+   },
+   "ar": {
+    "text": "هذه حديقتي. وهناك البحر."
+   },
+   "en": {
+    "text": "This is my garden. The sea is over there."
+   },
+   "fr": {
+    "text": "C’est mon jardin. La mer est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "sad",
+     "role": "example"
+    },
+    {
+     "concept": "more",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s11_komnata",
+   "ru": {
+    "text": "Где комната? Вот окно.",
+    "stressed_text": "Где ко́мната? Вот окно́."
+   },
+   "ar": {
+    "text": "أين الغرفة؟ ها هي النافذة."
+   },
+   "en": {
+    "text": "Where is the room? Here is the window."
+   },
+   "fr": {
+    "text": "Où est la chambre ? Voilà la fenêtre."
+   },
+   "lexemes": [
+    {
+     "concept": "komnata",
+     "role": "example"
+    },
+    {
+     "concept": "okno",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "v_gde_sobaka_1",
+   "ru": {
+    "text": "Где собака?",
+    "stressed_text": "Где соба́ка?"
+   },
+   "ar": {
+    "text": "أين الكلب؟"
+   },
+   "en": {
+    "text": "Where is the dog?"
+   },
+   "fr": {
+    "text": "Où est le chien ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_sobaka_2",
+   "ru": {
+    "text": "Собака здесь. Вот собака!",
+    "stressed_text": "Соба́ка здесь. Вот соба́ка!"
+   },
+   "ar": {
+    "text": "الكلب هنا. ها هو الكلب!"
+   },
+   "en": {
+    "text": "The dog is here. Here is the dog!"
+   },
+   "fr": {
+    "text": "Le chien est ici. Voilà le chien !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_sobaka_3",
+   "ru": {
+    "text": "Хорошо. Где молоко?",
+    "stressed_text": "Хорошо́. Где молоко́?"
+   },
+   "ar": {
+    "text": "حسنًا. أين الحليب؟"
+   },
+   "en": {
+    "text": "Good. Where is the milk?"
+   },
+   "fr": {
+    "text": "Bien. Où est le lait ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_sobaka_4",
+   "ru": {
+    "text": "Молоко дома.",
+    "stressed_text": "Молоко́ до́ма."
+   },
+   "ar": {
+    "text": "الحليب في البيت."
+   },
+   "en": {
+    "text": "The milk is at home."
+   },
+   "fr": {
+    "text": "Le lait est à la maison."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_stress",
+   "new": false,
+   "title": {
+    "ru": "Уда́рение",
+    "ar": "النبر",
+    "en": "Word stress",
+    "fr": "L’accent tonique"
+   },
+   "explanation": {
+    "ar": "في كل كلمة روسية من مقطعين أو أكثر **مقطع واحد منبور**: ننطقه أطول وأقوى وأوضح.\n\n- окно́ = ок-**НО́**\n- ко́мната = **КО́М**-на-та\n- рука́ = ру-**КА́**\n\n**موضع النبر غير ثابت:** قد يكون في الأول أو الوسط أو الآخر، ولا قاعدة تحدده. لذلك نحفظ كل كلمة مع نبرها.\n\n**النبر يغيّر المعنى أحيانًا:** за́мок قلعة، وзамо́к قفل.\n\n**علامة النبر** ( ́ ) نكتبها في دروسنا فقط. في الكتب والجرائد والشارع لا تُكتب، فتعوّد أن تسمع الكلمة وتحفظ نبرها.\n\nانتبه: في العربية نضغط كثيرًا على المقطع الطويل. في الروسية نضغط على المقطع المنبور فقط، ونمرّ على الباقي بسرعة.",
+    "en": "Every Russian word of two or more syllables has **one stressed syllable**: longer, stronger, clearer.\n\n- окно́ = ок-**НО́**\n- ко́мната = **КО́М**-на-та\n- рука́ = ру-**КА́**\n\n**Stress moves:** it can fall on the first, middle or last syllable, and no rule tells you where. Learn each word with its stress.\n\n**Stress can change the meaning:** за́мок is a castle, замо́к is a lock.\n\n**The stress mark** ( ́ ) appears only in our lessons. Books, newspapers and signs do not print it, so listen and remember.\n\nCareful: say the stressed syllable strongly and pass quickly over the others.",
+    "fr": "Chaque mot russe de deux syllabes ou plus a **une syllabe accentuée** : plus longue, plus forte, plus nette.\n\n- окно́ = ок-**НО́**\n- ко́мната = **КО́М**-на-та\n- рука́ = ру-**КА́**\n\n**L’accent est mobile :** il peut tomber au début, au milieu ou à la fin, sans règle. On apprend chaque mot avec son accent.\n\n**L’accent peut changer le sens :** за́мок est un château, замо́к une serrure.\n\n**Le signe d’accent** ( ́ ) n’apparaît que dans nos leçons. Les livres, les journaux et les panneaux ne l’impriment pas : écoutez et retenez.\n\nAttention : en français l’accent tombe toujours à la fin. En russe, il faut le chercher dans chaque mot."
+   }
+  },
+  {
+   "code": "phon_reduction",
+   "new": false,
+   "title": {
+    "ru": "Безуда́рный О",
+    "ar": "О غير المنبورة تُنطق [а]",
+    "en": "Unstressed О sounds like [а]",
+    "fr": "Le О inaccentué se prononce [а]"
+   },
+   "explanation": {
+    "ar": "الحرف **О** يُنطق [о] **فقط إذا كان منبورًا**. إذا لم يكن منبورًا نُنطقه قريبًا من **[а]**:\n\n- молоко́ = [малако́]\n- хорошо́ = [харашо́]\n- соба́ка = [саба́ка]\n- вода́ = [вада́]\n\n**لكننا نكتب О دائمًا.** النطق وحده يتغير. لذلك اسأل نفسك عند الكتابة: هل هي О أم А؟ وتعلّمها مع الكلمة.\n\n**مع النبر:** дом = [дом]، لأن О منبورة.\n\nللاطلاع: **Е** و**Я** غير المنبورتين تقتربان من [и]: сейча́с = [сич’а́с].\n\nهذه القاعدة سبب مهم لحفظ النبر: إذا عرفت النبر عرفت كيف تنطق كل О في الكلمة.",
+    "en": "The letter **О** is read [о] **only when stressed**. Unstressed, it sounds close to **[а]**:\n\n- молоко́ = [малако́]\n- хорошо́ = [харашо́]\n- соба́ка = [саба́ка]\n- вода́ = [вада́]\n\n**But we always write О.** Only the sound changes, so when writing, learn each word’s spelling.\n\n**Stressed:** дом = [дом], because the О is stressed.\n\nFor reference: unstressed **Е** and **Я** come close to [и]: сейча́с = [сич’а́с].\n\nThis is one more reason to learn the stress: once you know it, you know how to say every О in the word.",
+    "fr": "La lettre **О** se lit [о] **seulement quand elle est accentuée**. Sans accent, elle se rapproche de **[а]** :\n\n- молоко́ = [малако́]\n- хорошо́ = [харашо́]\n- соба́ка = [саба́ка]\n- вода́ = [вада́]\n\n**Mais on écrit toujours О.** Seul le son change : apprenez l’orthographe de chaque mot.\n\n**Accentuée :** дом = [дом], car le О est accentué.\n\nPour information : **Е** et **Я** inaccentués se rapprochent de [и] : сейча́с = [сич’а́с].\n\nC’est une raison de plus d’apprendre l’accent : avec lui, vous savez prononcer chaque О du mot."
+   }
+  },
+  {
+   "code": "phon_devoicing",
+   "new": false,
+   "title": {
+    "ru": "Оглуше́ние на конце́ сло́ва",
+    "ar": "آخر الكلمة: المجهور يصير مهموسًا",
+    "en": "End of a word: voiced becomes voiceless",
+    "fr": "Fin de mot : la sonore devient sourde"
+   },
+   "explanation": {
+    "ar": "في الدرس 3 تعلّمنا الأزواج: Б–П، Д–Т، Г–К، З–С، Ж–Ш، В–Ф.\n\n**في آخر الكلمة** يُنطق الحرف المجهور مثل زوجه المهموس:\n\n- Б → [п]: хлеб = [хл’эп]، зуб = [зуп]\n- Д → [т]: сад = [сат]\n- Г → [к]: друг = [друк]\n- З → [с]: глаз = [глас]\n- Ж → [ш]: нож = [нош]، муж = [муш]\n\n**لكننا نكتب الحرف كما هو.** نكتب друг ونقول [друк].\n\nكيف تعرف ماذا تكتب؟ الحرف يرجع مجهورًا في أشكال الكلمة الأخرى (дру**г**а، са**д**ы). هذه الأشكال ستأتي لاحقًا، فاحفظ الكتابة الآن مع الكلمة.",
+    "en": "In lesson 3 we learnt the pairs Б–П, Д–Т, Г–К, З–С, Ж–Ш, В–Ф.\n\n**At the end of a word** a voiced letter sounds like its voiceless pair:\n\n- Б → [п]: хлеб = [хл’эп], зуб = [зуп]\n- Д → [т]: сад = [сат]\n- Г → [к]: друг = [друк]\n- З → [с]: глаз = [глас]\n- Ж → [ш]: нож = [нош], муж = [муш]\n\n**But the spelling does not change.** We write друг and say [друк].\n\nHow do you know what to write? The letter becomes voiced again in other forms (дру**г**а, са**д**ы). Those forms come later; for now learn the spelling with the word.",
+    "fr": "À la leçon 3, nous avons vu les paires Б–П, Д–Т, Г–К, З–С, Ж–Ш, В–Ф.\n\n**En fin de mot**, une consonne sonore se prononce comme sa sourde :\n\n- Б → [п] : хлеб = [хл’эп], зуб = [зуп]\n- Д → [т] : сад = [сат]\n- Г → [к] : друг = [друк]\n- З → [с] : глаз = [глас]\n- Ж → [ш] : нож = [нош], муж = [муш]\n\n**Mais l’orthographe ne change pas.** On écrit друг et on dit [друк].\n\nComment savoir quoi écrire ? La lettre redevient sonore dans d’autres formes (дру**г**а, са**д**ы). Ces formes viendront plus tard ; pour l’instant, apprenez l’orthographe avec le mot."
+   }
+  },
+  {
+   "code": "phon_intonation",
+   "new": false,
+   "title": {
+    "ru": "Интона́ция: вопро́с и сообще́ние",
+    "ar": "التنغيم: السؤال والخبر",
+    "en": "Intonation: question and statement",
+    "fr": "Intonation : question et affirmation"
+   },
+   "explanation": {
+    "ar": "في الروسية **الصوت وحده** يفرّق أحيانًا بين السؤال والخبر.\n\n**1. الخبر (ИК-1):** الصوت ينزل في آخر الجملة: Э́то банк. ↘\n\n**2. سؤال بأداة (ИК-2):** نبدأ بكلمة سؤال مثل где وкак، والنبر القوي عليها: **Где** банк? ↘\n\n**3. سؤال بلا أداة (ИК-3):** الصوت **يصعد بقوة** على الكلمة المسؤول عنها، ثم ينزل: Э́то **банк**? ↗\n\n**السؤال بنعم أو لا لا يحتاج أداة.** في العربية نقول «هل»، وفي الروسية نغيّر الصوت فقط:\n- Па́па до́ма. = بابا في البيت.\n- Па́па **до́ма**? = هل بابا في البيت؟\n\nالكلمات واحدة، والصوت يغيّر المعنى. استمع جيدًا وكرر.",
+    "en": "In Russian, **the voice alone** sometimes separates a question from a statement.\n\n**1. Statement (ИК-1):** the voice falls at the end: Э́то банк. ↘\n\n**2. Question with a question word (ИК-2):** it starts with где, как…, which carries the strong stress: **Где** банк? ↘\n\n**3. Question without a question word (ИК-3):** the voice **rises sharply** on the word you ask about, then falls: Э́то **банк**? ↗\n\n**A yes/no question needs no extra word.** English changes the word order (*Is Dad…?*); Russian only changes the voice:\n- Па́па до́ма. = Dad is at home.\n- Па́па **до́ма**? = Is Dad at home?\n\nSame words, different tune, different meaning. Listen and repeat.",
+    "fr": "En russe, **la voix seule** distingue parfois une question d’une affirmation.\n\n**1. Affirmation (ИК-1) :** la voix descend à la fin : Э́то банк. ↘\n\n**2. Question avec un mot interrogatif (ИК-2) :** elle commence par где, как…, qui porte l’accent fort : **Где** банк ? ↘\n\n**3. Question sans mot interrogatif (ИК-3) :** la voix **monte nettement** sur le mot interrogé, puis redescend : Э́то **банк** ? ↗\n\n**Une question fermée n’a pas besoin de mot en plus**, comme « Papa est à la maison ? » en français parlé :\n- Па́па до́ма. = Papa est à la maison.\n- Па́па **до́ма** ? = Papa est à la maison ?\n\nMêmes mots, autre mélodie, autre sens. Écoutez et répétez."
+   }
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_gde_sobaka",
+   "title": {
+    "ru": "Где соба́ка?",
+    "ar": "أين الكلب؟",
+    "en": "Where is the dog?",
+    "fr": "Où est le chien ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_sobaka_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_sobaka_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_sobaka_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_sobaka_4"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex11_g_sobaka",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «كلب»؟",
+    "en": "Where is the stress in the word for “dog”?",
+    "fr": "Où est l’accent dans le mot « chien » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "со́бака"
+     },
+     {
+      "id": "b",
+      "text": "соба́ка"
+     },
+     {
+      "id": "c",
+      "text": "собака́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "النبر في الوسط: со-БА́-ка.",
+     "en": "The stress is in the middle: со-БА́-ка.",
+     "fr": "L’accent est au milieu : со-БА́-ка.",
+     "error_code": "wrong_stress"
+    },
+    "c": {
+     "ar": "النبر في الوسط: со-БА́-ка.",
+     "en": "The stress is in the middle: со-БА́-ка.",
+     "fr": "L’accent est au milieu : со-БА́-ка.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "ex11_g_moloko",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق хорошо́؟",
+    "en": "How do you say хорошо́?",
+    "fr": "Comment se prononce хорошо́ ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[харашо́]"
+     },
+     {
+      "id": "b",
+      "text": "[хорошо́]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "О غير المنبورة تُنطق [а]، والأخيرة وحدها منبورة.",
+     "en": "Unstressed О sounds [а]; only the last is stressed.",
+     "fr": "Le О inaccentué sonne [а] ; seul le dernier est accentué.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex11_g_sad",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق сад؟",
+    "en": "How do you say сад?",
+    "fr": "Comment se prononce сад ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[сат]"
+     },
+     {
+      "id": "b",
+      "text": "[сад]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Д في آخر الكلمة تُنطق [т].",
+     "en": "A final Д sounds [т].",
+     "fr": "Un Д final se prononce [т].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex11_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين الكلب؟",
+    "en": "Where is the dog?",
+    "fr": "Où est le chien ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "здесь"
+     },
+     {
+      "id": "b",
+      "text": "до́ма"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Соба́ка здесь.» والحليب هو الذي في البيت.",
+     "en": "Amina says «Соба́ка здесь.» It is the milk that is at home.",
+     "fr": "Amina dit « Соба́ка здесь. » C’est le lait qui est à la maison.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex11_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين الحليب؟",
+    "en": "Where is the milk?",
+    "fr": "Où est le lait ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "до́ма"
+     },
+     {
+      "id": "b",
+      "text": "здесь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Молоко́ до́ма.»",
+     "en": "Amina says «Молоко́ до́ма.»",
+     "fr": "Amina dit « Молоко́ до́ма. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex11_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في «Где соба́ка?» النبر الأقوى على:",
+    "en": "In «Где соба́ка?» the strongest stress is on:",
+    "fr": "Dans « Где соба́ка ? » l’accent le plus fort est sur :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "где"
+     },
+     {
+      "id": "b",
+      "text": "соба́ка"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "سؤال بأداة (ИК-2): النبر القوي على Где.",
+     "en": "A question with a question word (ИК-2): strong stress on Где.",
+     "fr": "Question avec mot interrogatif (ИК-2) : accent fort sur Где.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex11_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "فكّر: هل هو آخر الكلمة؟ هل المقطع منبور؟",
+    "en": "Think: is it the end of the word? Is the syllable stressed?",
+    "fr": "Réfléchissez : fin de mot ? syllabe accentuée ?"
+   },
+   "payload": {
+    "text": "Где мой дру{1}? Вот он. М{2}локо́ здесь. Соба́ка д{3}ма. Хле{4} там. Хор{5}шо́!",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "г"
+     ],
+     "2": [
+      "о"
+     ],
+     "3": [
+      "о"
+     ],
+     "4": [
+      "б"
+     ],
+     "5": [
+      "о"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "4": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "2": {
+     "ar": "تسمع [а] لكن نكتب о.",
+     "en": "You hear [а] but we write о.",
+     "fr": "On entend [а] mais on écrit о.",
+     "error_code": "wrong_spelling"
+    },
+    "5": {
+     "ar": "تسمع [а] لكن نكتب о.",
+     "en": "You hear [а] but we write о.",
+     "fr": "On entend [а] mais on écrit о.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q11_1_golova",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «رأس»؟",
+    "en": "Where is the stress in the word for “head”?",
+    "fr": "Où est l’accent dans le mot « tête » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "го́лова"
+     },
+     {
+      "id": "b",
+      "text": "голова́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "النبر على الآخر: го-ло-ВА́.",
+     "en": "The stress is at the end: го-ло-ВА́.",
+     "fr": "L’accent est à la fin : го-ло-ВА́.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "q11_2_spell",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "[малако́] يُكتب:",
+    "en": "[малако́] is spelt:",
+    "fr": "[малако́] s’écrit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "молоко́"
+     },
+     {
+      "id": "b",
+      "text": "малако́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "نسمع [а] لكن نكتب О: молоко́.",
+     "en": "We hear [а] but write О: молоко́.",
+     "fr": "On entend [а] mais on écrit О : молоко́.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q11_3_glaz",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "[глас] يُكتب:",
+    "en": "[глас] is spelt:",
+    "fr": "[глас] s’écrit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "глаз"
+     },
+     {
+      "id": "b",
+      "text": "глас"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q11_4_question",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«Э́то сад?» — هذا:",
+    "en": "«Э́то сад?» is:",
+    "fr": "« Э́то сад ? » c’est :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "سؤال بلا أداة",
+       "en": "a question without a question word",
+       "fr": "une question sans mot interrogatif"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "خبر",
+       "en": "a statement",
+       "fr": "une affirmation"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في آخرها علامة سؤال، والصوت يصعد على сад.",
+     "en": "It ends with a question mark; the voice rises on сад.",
+     "fr": "Elle finit par un point d’interrogation ; la voix monte sur сад.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q11_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Соба́ка до́ма? Да, до́ма."
+     },
+     {
+      "id": "b",
+      "text": "Соба́ка здесь? Нет, до́ма."
+     }
+    ],
+    "sentence": "s11_sobaka"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الجواب: «Да, до́ма.»",
+     "en": "Listen to the answer: «Да, до́ма.»",
+     "fr": "Écoutez la réponse : « Да, до́ма. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q11_6_doroga",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": "доро́га",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "doroga",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "طريق",
+       "en": "road",
+       "fr": "route"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "حديقة",
+       "en": "garden",
+       "fr": "jardin"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "غرفة",
+       "en": "room",
+       "fr": "chambre"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "حديقة = сад.",
+     "en": "garden = сад.",
+     "fr": "jardin = сад.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "غرفة = ко́мната.",
+     "en": "room = ко́мната.",
+     "fr": "chambre = ко́мната.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "okno"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "moloko"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sobaka"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "drug"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "khleb"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "gde"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "doma"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "seychas"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_drug"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_moloko"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_sobaka"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_moskva"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_sad"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_komnata"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_stress"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_reduction"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_devoicing"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_intonation"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex11_g_sobaka"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex11_g_moloko"
+  },
+  {
+   "position": 21,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex11_g_sad"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_gde_sobaka"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex11_d1"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex11_d2"
+  },
+  {
+   "position": 25,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex11_d3"
+  },
+  {
+   "position": 26,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s11_drug"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s11_moloko"
+  },
+  {
+   "position": 28,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s11_sobaka"
+  },
+  {
+   "position": 29,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex11_write"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_1_golova"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_2_spell"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_3_glaz"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_4_question"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_5_listen"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_6_doroga"
+  }
+ ]
+}
