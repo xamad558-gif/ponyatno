@@ -43,7 +43,7 @@ from .services.lesson_item import LessonItemService
 
 SEED_DATA = Path(__file__).parent / "seed_data"
 DATA = SEED_DATA / "university_lesson.json"
-FIRST_LESSONS = [SEED_DATA / f"bukvy_{n}.json" for n in (1, 2, 3)]
+FIRST_LESSONS = [SEED_DATA / f"bukvy_{n}.json" for n in (1, 2, 3, 4)]
 # The order of the course. Pre-A1 comes first: a student who cannot read yet
 # starts there, not in the middle of A1.
 LEVELS = [

@@ -318,15 +318,15 @@ def test_the_levels_start_with_pre_a1_and_its_letters(client, db, seeded):
     assert [lv["code"] for lv in body["levels"]] == ["pre_a1", "a1"]
     first = body["levels"][0]["topics"][0]
     assert first["slug"] == "bukvy_i_zvuki"
-    assert first["lessons_count"] == 3
+    assert first["lessons_count"] == 4
     assert first["title_explain"] == "الحروف والأصوات"
 
 
 def test_the_topic_map_lists_its_lessons_as_stations_in_order(client, db, seeded):
     topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
     body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", explain="en")
-    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2", "bukvy_3"]
-    assert [s["position"] for s in body["lessons"]] == [1, 2, 3]
+    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4"]
+    assert [s["position"] for s in body["lessons"]] == [1, 2, 3, 4]
     assert body["lessons"][0]["objective_explain"].startswith("I can read")
 
 
@@ -335,9 +335,9 @@ def test_an_unpublished_lesson_is_not_a_station(client, db, seeded):
     topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
     headers = student(db, "ar")
     body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", headers=headers)
-    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2"]
+    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2", "bukvy_4"]
     levels = get_json(client, db, "/api/v1/content/levels", headers=headers)
-    assert levels["levels"][0]["topics"][0]["lessons_count"] == 2
+    assert levels["levels"][0]["topics"][0]["lessons_count"] == 3
 
 
 def test_the_map_needs_a_token_a_known_topic_and_a_known_language(client, db, seeded):

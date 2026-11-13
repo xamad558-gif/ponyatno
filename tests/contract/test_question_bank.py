@@ -155,7 +155,7 @@ def test_a_unit_test_draws_from_every_lesson_of_the_unit(session, seeded):
         text("SELECT DISTINCT lesson_id FROM exercise WHERE id = ANY(:ids)"),
         {"ids": [q.exercise_id for q in questions]},
     ).scalars())
-    assert len(lessons) == 3                      # bukvy_1, bukvy_2 and bukvy_3
+    assert len(lessons) == 4                      # bukvy_1 … bukvy_4
     assert bank.unit_title(session, unit)
     assert bank.unit_title(session, 10**9) is None
 
