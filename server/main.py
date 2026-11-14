@@ -18,6 +18,7 @@ from .content.api import v2 as content_v2
 from .core.db import get_session
 from .core.errors import ApiError, install_error_handlers
 from .core.settings import get_settings
+from .learner.api import auth as learner_auth
 
 
 def create_app() -> FastAPI:
@@ -33,6 +34,7 @@ def create_app() -> FastAPI:
     install_error_handlers(app)
     app.include_router(content_v1)
     app.include_router(content_v2)
+    app.include_router(learner_auth)
 
     @app.get("/health", tags=["service"])
     def health() -> dict[str, str]:

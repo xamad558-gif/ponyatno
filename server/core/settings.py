@@ -21,6 +21,10 @@ class Settings(BaseSettings):
     database_url: str
     jwt_secret: str = Field(min_length=MIN_SECRET_LENGTH)
     jwt_algorithm: str = "HS256"
+    jwt_ttl_minutes: int = Field(default=60, ge=5, le=24 * 60)
+    # Demo only: lets anyone register as a teacher. Off by default; the secure
+    # path (a teacher code issued by an administrator) replaces it later.
+    allow_teacher_self_signup: bool = False
     # Comma-separated, because a list in an environment variable needs JSON.
     cors_origins: str = "http://localhost:5173"
     s3_endpoint: str | None = None
