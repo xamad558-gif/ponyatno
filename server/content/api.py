@@ -18,6 +18,7 @@ from ..core.errors import ApiError
 from ..core.models import UserAccount
 from ..core.storage import MediaUrls, get_media_urls
 from . import schemas
+from .services import course_map
 from .services.lesson_read import LessonAssembler, Languages, published_lesson
 
 MAX_BIGINT = 2**63 - 1
@@ -119,3 +120,34 @@ def lesson_v1(
         explain_lang, target_lang, fallback_lang, if_none_match,
     )
     return result if isinstance(result, Response) else schemas.to_v1(result)
+
+
+# --- course map -----------------------------------------------------------------
+
+TopicId = Annotated[int, Path(ge=1, le=MAX_BIGINT)]
+
+
+@v1.get("/levels", response_model=schemas.LevelsResponse)
+def levels(
+    explain_lang: Annotated[str | None, Query()] = None,
+    user: UserAccount = Depends(get_current_user),
+    session: Session = Depends(get_session),
+):
+    """Levels with their published topics, in course order."""
+    explain = _language(explain_lang or user.explain_lang)
+    return course_map.levels(session, user.target_lang, explain, user.fallback_lang)
+
+
+@v1.get("/topics/{topic_id}", response_model=schemas.TopicMap)
+def topic(
+    topic_id: TopicId,
+    explain_lang: Annotated[str | None, Query()] = None,
+    user: UserAccount = Depends(get_current_user),
+    session: Session = Depends(get_session),
+):
+    """The topic map: its published lessons as stations, in order."""
+    explain = _language(explain_lang or user.explain_lang)
+    found = course_map.topic_map(session, topic_id, user.target_lang, explain, user.fallback_lang)
+    if found is None:
+        raise ApiError(404, "topic_not_found", "Topic not found.")
+    return found

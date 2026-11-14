@@ -1,0 +1,36 @@
+import type { ReactNode } from "react";
+import { Link, NavLink, useNavigate } from "react-router-dom";
+import { homeOf, useSession, type Role } from "./session";
+
+// Each subsystem adds its own menu entries (src/learner/nav.tsx), shown only
+// to the roles they are for.
+type NavItem = { to: string; label: string; roles: Role[] };
+const navModules = import.meta.glob<{ navItems: NavItem[] }>("../learner/nav.tsx", { eager: true });
+const extraNav: NavItem[] = Object.values(navModules).flatMap((m) => m.navItems);
+const ownNav: NavItem[] = [{ to: "/learn", label: "my_course", roles: ["student"] }];
+
+export function Layout({ children }: { children: ReactNode }) {
+  const { account, t, signOut } = useSession();
+  const navigate = useNavigate();
+  const items = account ? [...ownNav, ...extraNav].filter((i) => i.roles.includes(account.role)) : [];
+  return (
+    <div className="app">
+      <header className="topbar">
+        <Link to={account ? homeOf(account.role) : "/"} className="logo">Понятно</Link>
+        {items.length > 1 && (
+          <nav className="menu">
+            {items.map((i) => <NavLink key={i.to} to={i.to} end>{t(i.label)}</NavLink>)}
+          </nav>
+        )}
+        {account && (
+          <div className="who">
+            <span className="name">{account.full_name}</span>
+            <span className={`badge role-${account.role}`}>{t(`role_${account.role}`)}</span>
+            <button className="link" onClick={() => { signOut(); navigate("/login"); }}>{t("logout")}</button>
+          </div>
+        )}
+      </header>
+      <main className="content">{children}</main>
+    </div>
+  );
+}

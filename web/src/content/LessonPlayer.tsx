@@ -1,0 +1,267 @@
+import { useEffect, useMemo, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { ApiError, api, post } from "../shared/api";
+import { useSession } from "../shared/session";
+import { Markdown } from "./Markdown";
+import "./strings";
+
+// Lesson contract v2 (only the fields this player shows).
+interface Target { text: string; stressed_text?: string | null; marked_text?: string | null }
+interface Explain { text: string }
+interface Example { target: Target; explain: Explain | null }
+interface Option { id: string; text_target: string | null; text_explain?: string | null }
+// An option is Russian text, or a choice in the student's language.
+const optionLabel = (o?: Option) => (o ? o.text_target ?? o.text_explain ?? null : null);
+type Item =
+  | { type: "vocabulary"; item_id: number; lexeme: { form: string; stressed_form: string | null; gender: string | null; plural_form: string | null; transliteration: Record<string, string> }; explanations: { form: string; note: string | null }[]; examples: Example[] }
+  | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
+  | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
+  | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null }[] }
+  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null }
+  | { type: "verb"; item_id: number; lexeme: { form: string; stressed_form: string | null }; explanations: { form: string }[]; forms: { form: string; stressed_form: string | null; person: number | null; number: string; tense: string }[] }
+  | { type: "scene"; item_id: number };
+interface Lesson { lesson_id: number; title_target: string; title_explain: string | null; objective_explain: string | null; topic: { id: number }; items: Item[] }
+
+// What the learner subsystem answers for one exercise (POST /me/attempts/{id}/answers).
+interface Result { is_correct: boolean; error_code: string | null; feedback: string | null; expected: Record<string, unknown> | null; saved: boolean }
+
+const Ru = ({ children }: { children: string }) => <bdi lang="ru" className="ru">{children}</bdi>;
+const shown = (t: Target) => t.stressed_text || t.marked_text?.replace(/[[\]]/g, "") || t.text;
+
+function newToken(): string {
+  return typeof crypto !== "undefined" && "randomUUID" in crypto
+    ? crypto.randomUUID()
+    : `${Date.now()}-${Math.random().toString(16).slice(2)}`;
+}
+
+// Without the learner API the lesson still works from the client validation,
+// and says that nothing was saved.
+function localCheck(item: Extract<Item, { type: "exercise" }>, answer: Record<string, unknown>): Result {
+  const v = item.validation ?? {};
+  const norm = (s: unknown) => String(Array.isArray(s) ? s[0] : s ?? "").trim().toLowerCase().replace(/ё/g, "е").replace(/́/g, "");
+  let ok = false;
+  if ("correct_option_id" in v) ok = answer.id === v.correct_option_id;
+  else if ("blanks" in v) {
+    const blanks = v.blanks as Record<string, string[]>;
+    const given = (answer.blanks ?? {}) as Record<string, string>;
+    ok = Object.entries(blanks).every(([k, variants]) => variants.map(norm).includes(norm(given[k])));
+  }
+  return { is_correct: ok, error_code: null, feedback: null, expected: v, saved: false };
+}
+
+function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, { type: "exercise" }>; attemptId: number | null; ready: boolean; onAnswered: (r: Result) => void }) {
+  const { t } = useSession();
+  const [choice, setChoice] = useState<string | null>(null);
+  const [blanks, setBlanks] = useState<Record<string, string>>({});
+  const [result, setResult] = useState<Result | null>(null);
+  const [token] = useState(newToken);
+  const parts = useMemo(() => (item.prompt_target ?? "").split(/(\{\d+\})/), [item.prompt_target]);
+  const isFill = item.exercise_type === "fill_blank";
+
+  async function submit() {
+    const answer = isFill ? { blanks } : { id: choice };
+    let r: Result;
+    if (attemptId === null) r = localCheck(item, answer);
+    else {
+      try {
+        r = await post<Result>(`/api/v1/me/attempts/${attemptId}/answers`, { client_token: token, exercise_id: item.exercise_id, answer });
+        r.saved = true;
+      } catch (e) {
+        if (e instanceof ApiError && e.status !== 404) throw e;
+        r = localCheck(item, answer);
+      }
+    }
+    setResult(r);
+    onAnswered(r);
+  }
+
+  const expectedOption = result && !result.is_correct && typeof result.expected?.id === "string"
+    ? optionLabel(item.options.find((o) => o.id === result.expected!.id)) : null;
+
+  return (
+    <div className="exercise">
+      {item.prompt_explain && <p className="muted">{item.prompt_explain}</p>}
+      {isFill ? (
+        <p className="ru fill" dir="ltr">
+          {parts.map((part, i) => {
+            const m = part.match(/^\{(\d+)\}$/);
+            if (!m) return <span key={i}>{part}</span>;
+            return <input key={i} className="blank" aria-label={`${t("type_here")} ${m[1]}`} disabled={!!result}
+              value={blanks[m[1]] ?? ""} onChange={(e) => setBlanks({ ...blanks, [m[1]]: e.target.value })} />;
+          })}
+        </p>
+      ) : (
+        <>
+          {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
+          <div className="options">
+            {item.options.map((o) => (
+              <button key={o.id} type="button" disabled={!!result}
+                className={`option ${choice === o.id ? "chosen" : ""} ${result && result.expected?.id === o.id ? "right" : ""}`}
+                onClick={() => setChoice(o.id)}>
+                {o.text_target ? <Ru>{o.text_target}</Ru> : <bdi>{o.text_explain}</bdi>}
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+      {item.hint_explain && !result && <p className="small muted">{item.hint_explain}</p>}
+      {/* Until the attempt exists an answer could only be checked locally and would be lost. */}
+      {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : !choice)} onClick={submit}>{t("check")}</button>}
+      {result && (
+        <div className={`verdict ${result.is_correct ? "ok" : "bad"}`} role="status">
+          <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
+          {result.feedback && <p>{result.feedback}</p>}
+          {expectedOption && <p>{t("expected")}: <bdi className="ru">{expectedOption}</bdi></p>}
+          {!result.saved && <p className="small muted">{t("offline_check")}</p>}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptId: number | null; ready: boolean; onAnswered: (r: Result) => void }) {
+  const { t, lang } = useSession();
+  const [reveal, setReveal] = useState(false);
+  switch (item.type) {
+    case "vocabulary": {
+      const lex = item.lexeme;
+      const translit = lex.transliteration[lang === "ar" ? "ar" : "lat"];
+      return (
+        <div className="item word">
+          <div className="kind">{t("lesson_word")}</div>
+          <div className="big"><Ru>{lex.stressed_form || lex.form}</Ru></div>
+          {translit && <div className="muted">{translit}</div>}
+          <div className="meaning">{item.explanations.map((e) => e.form).join("، ")}</div>
+          {item.explanations[0]?.note && <div className="small muted"><Markdown text={item.explanations[0].note} /></div>}
+          {item.examples[0] && <p><Ru>{shown(item.examples[0].target)}</Ru> — {item.examples[0].explain?.text}</p>}
+        </div>
+      );
+    }
+    case "sentence":
+      return (
+        <div className="item">
+          <div className="kind">{t("lesson_sentence")}</div>
+          <p className="big"><Ru>{shown(item.target)}</Ru></p>
+          {reveal ? <p className="meaning">{item.explain?.text}</p>
+            : <button className="btn secondary" onClick={() => setReveal(true)}>{t("show_translation")}</button>}
+        </div>
+      );
+    case "grammar":
+      return (
+        <div className="item">
+          <div className="kind">{t("lesson_rule")}</div>
+          <h2><Ru>{item.title_target}</Ru></h2>
+          {item.title_explain && <p className="muted">{item.title_explain}</p>}
+          {item.explanation_explain && <Markdown text={item.explanation_explain} />}
+        </div>
+      );
+    case "dialogue":
+      return (
+        <div className="item">
+          <div className="kind">{t("lesson_dialogue")}</div>
+          <h2><Ru>{item.title_target}</Ru></h2>
+          <table className="dialogue"><tbody>
+            {item.lines.map((l, i) => (
+              <tr key={i}><th><Ru>{l.speaker}</Ru></th><td><Ru>{shown(l.target)}</Ru></td><td className="muted">{l.explain?.text}</td></tr>
+            ))}
+          </tbody></table>
+        </div>
+      );
+    case "exercise":
+      return (
+        <div className="item">
+          <div className="kind">{t("lesson_exercise")}</div>
+          <Exercise key={item.item_id} item={item} attemptId={attemptId} ready={ready} onAnswered={onAnswered} />
+        </div>
+      );
+    case "verb": {
+      const pronoun: Record<string, string> = { "1sg": "я", "2sg": "ты", "3sg": "он / она", "1pl": "мы", "2pl": "вы", "3pl": "они" };
+      return (
+        <div className="item">
+          <div className="kind">{t("lesson_word")}</div>
+          <div className="big"><Ru>{item.lexeme.stressed_form || item.lexeme.form}</Ru></div>
+          <div className="meaning">{item.explanations.map((e) => e.form).join("، ")}</div>
+          <table className="dialogue"><tbody>
+            {item.forms.map((f, i) => (
+              <tr key={i}><th><Ru>{pronoun[`${f.person}${f.number}`] ?? f.number}</Ru></th><td><Ru>{f.stressed_form || f.form}</Ru></td></tr>
+            ))}
+          </tbody></table>
+        </div>
+      );
+    }
+    default:
+      return null;
+  }
+}
+
+export function LessonPlayer() {
+  const { id } = useParams();
+  const { t } = useSession();
+  const [lesson, setLesson] = useState<Lesson | null>(null);
+  const [index, setIndex] = useState(0);
+  const [attemptId, setAttemptId] = useState<number | null>(null);
+  const [ready, setReady] = useState(false);
+  const [answered, setAnswered] = useState<Record<number, boolean>>({});
+  const [done, setDone] = useState<{ score: number; correct: number; total: number } | null>(null);
+  const [error, setError] = useState(false);
+
+  useEffect(() => {
+    api<Lesson>(`/api/v2/content/lessons/${id}`)
+      .then((l) => {
+        setLesson({ ...l, items: l.items.filter((i) => i.type !== "scene") });
+        return post<{ attempt_id: number }>("/api/v1/me/attempts", { kind: "practice", lesson_id: l.lesson_id })
+          .then((a) => setAttemptId(a.attempt_id))
+          .catch(() => setAttemptId(null))
+          .finally(() => setReady(true));
+      })
+      .catch(() => setError(true));
+  }, [id]);
+
+  if (error) return <p className="pad">{t("error")}</p>;
+  if (!lesson) return <p className="muted pad">{t("loading")}</p>;
+
+  const items = lesson.items;
+  const item = items[index];
+  const exercises = items.filter((i) => i.type === "exercise");
+  const blocked = item?.type === "exercise" && !(item.item_id in answered);
+
+  async function finish() {
+    const correct = Object.values(answered).filter(Boolean).length;
+    let score = exercises.length ? Math.round((100 * correct) / exercises.length) : 100;
+    if (attemptId !== null) {
+      try { score = (await post<{ score: number }>(`/api/v1/me/attempts/${attemptId}/finish`, {})).score; } catch { /* keep local */ }
+    }
+    setDone({ score, correct, total: exercises.length });
+  }
+
+  if (done) {
+    return (
+      <div className="card center stack">
+        <h1>{t("done_title")}</h1>
+        <p className="big">{done.correct} / {done.total} <span className="muted small">{t("done_score")}</span></p>
+        <Link className="btn" to="/learn">{t("to_map")}</Link>
+      </div>
+    );
+  }
+
+  return (
+    <div className="stack player">
+      <div>
+        <h1><Ru>{lesson.title_target}</Ru></h1>
+        {lesson.objective_explain && <p className="muted">{lesson.objective_explain}</p>}
+        <div className="progress" aria-hidden="true"><i style={{ width: `${(100 * index) / items.length}%` }} /></div>
+      </div>
+      <section className="card">
+        <ItemView key={item.item_id} item={item} attemptId={attemptId} ready={ready}
+          onAnswered={(r) => setAnswered((a) => ({ ...a, [item.item_id]: r.is_correct }))} />
+      </section>
+      <div className="nav">
+        <button className="btn secondary" disabled={index === 0} onClick={() => setIndex(index - 1)}>{t("back")}</button>
+        <span className="muted small">{index + 1} / {items.length}</span>
+        {index < items.length - 1
+          ? <button className="btn" disabled={blocked} onClick={() => setIndex(index + 1)}>{t("next")}</button>
+          : <button className="btn" disabled={blocked} onClick={finish}>{t("finish")}</button>}
+      </div>
+    </div>
+  );
+}

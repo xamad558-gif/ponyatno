@@ -43,12 +43,12 @@ from .services.lesson_item import LessonItemService
 
 SEED_DATA = Path(__file__).parent / "seed_data"
 DATA = SEED_DATA / "university_lesson.json"
-FIRST_LESSONS = [SEED_DATA / "bukvy_1.json"]
+FIRST_LESSONS = [SEED_DATA / f"bukvy_{n}.json" for n in (1, 2, 3)]
 # The order of the course. Pre-A1 comes first: a student who cannot read yet
 # starts there, not in the middle of A1.
 LEVELS = [
-    ("pre_a1", 1, {"ru": "Pre-A1", "ar": "ما قبل A1", "en": "Pre-A1"}),
-    ("a1", 2, {"ru": "A1", "ar": "المستوى A1", "en": "Level A1"}),
+    ("pre_a1", 1, {"ru": "Pre-A1", "ar": "ما قبل A1", "en": "Pre-A1", "fr": "Pré-A1"}),
+    ("a1", 2, {"ru": "A1", "ar": "المستوى A1", "en": "Level A1", "fr": "Niveau A1"}),
 ]
 STRESS = "́"
 AUTHOR_EMAIL = "content-seed@ponyatno.local"
@@ -327,6 +327,8 @@ def ensure_levels(session: Session) -> None:
     for code, position, title in LEVELS:
         if code in rows:
             rows[code].position = position
+            # New languages are added; a title already edited stays as it is.
+            rows[code].title = {**title, **(rows[code].title or {})}
         else:
             session.add(Level(code=code, position=position, title=title))
     session.flush()
