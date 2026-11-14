@@ -1,0 +1,1633 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "bukvy_6",
+  "level": "pre_a1",
+  "position": 6,
+  "topic": {
+   "slug": "bukvy_i_zvuki",
+   "title": {
+    "ru": "Бу́квы и зву́ки",
+    "ar": "الحروف والأصوات",
+    "en": "Letters and sounds",
+    "fr": "Lettres et sons"
+   }
+  },
+  "title": {
+   "ru": "Бу́квы Ь, Ъ, Х, Ф",
+   "ar": "الحروف Ь، Ъ، Х، Ф",
+   "en": "The letters Ь, Ъ, Х, Ф",
+   "fr": "Les lettres Ь, Ъ, Х, Ф"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть в общежи́тии: хлеб, ко́фе, шкаф, дверь.",
+   "ar": "أستطيع أن أقرأ كل حروف الأبجدية، وأقرأ كلمات السكن: хлеб، ко́фе، шкаф، дверь.",
+   "en": "I can read every letter of the alphabet and hostel words: хлеб, ко́фе, шкаф, дверь.",
+   "fr": "Je sais lire toutes les lettres de l’alphabet et des mots du foyer : хлеб, ко́фе, шкаф, дверь."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "khleb",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "хлеб",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "khleb",
+     "ar": "خليب"
+    }
+   },
+   "ar": [
+    {
+     "form": "خبز"
+    }
+   ],
+   "en": [
+    {
+     "form": "bread"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pain"
+    }
+   ],
+   "note": {
+    "ar": "Х مثل «خ». وБ في آخر الكلمة تُسمع [п]: [хл’эп].",
+    "en": "Х is like a throaty *h*, as in *loch*. The final Б sounds [п]: [хл’эп].",
+    "fr": "Х se prononce comme la *jota* espagnole. Le Б final sonne [п] : [хл’эп]."
+   }
+  },
+  {
+   "slug": "kofe",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "кофе",
+    "pos": "noun",
+    "stressed_form": "ко́фе",
+    "gender": "m",
+    "transliteration": {
+     "lat": "kofe",
+     "ar": "كوفي"
+    }
+   },
+   "ar": [
+    {
+     "form": "قهوة"
+    }
+   ],
+   "en": [
+    {
+     "form": "coffee"
+    }
+   ],
+   "fr": [
+    {
+     "form": "café"
+    }
+   ],
+   "note": {
+    "ar": "Ф مثل «ف».",
+    "en": "Ф is *f*.",
+    "fr": "Ф se prononce *f*."
+   }
+  },
+  {
+   "slug": "shkaf",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "шкаф",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "shkaf",
+     "ar": "شكاف"
+    }
+   },
+   "ar": [
+    {
+     "form": "خزانة، دولاب"
+    }
+   ],
+   "en": [
+    {
+     "form": "wardrobe, cupboard"
+    }
+   ],
+   "fr": [
+    {
+     "form": "armoire, placard"
+    }
+   ],
+   "note": {
+    "ar": "Ш من الدرس 5، وФ مثل «ف».",
+    "en": "Ш is from lesson 5; Ф is *f*.",
+    "fr": "Ш vient de la leçon 5 ; Ф est un *f*."
+   }
+  },
+  {
+   "slug": "den",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "день",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "den'",
+     "ar": "دين"
+    }
+   },
+   "ar": [
+    {
+     "form": "يوم، نهار"
+    }
+   ],
+   "en": [
+    {
+     "form": "day"
+    }
+   ],
+   "fr": [
+    {
+     "form": "jour"
+    }
+   ],
+   "note": {
+    "ar": "Ь لا يُنطق، لكنه يجعل Н قبله لينة: [д’эн’].",
+    "en": "Ь has no sound but makes the Н before it soft: [д’эн’].",
+    "fr": "Ь ne se prononce pas mais mouille le Н : [д’эн’]."
+   }
+  },
+  {
+   "slug": "dver",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "дверь",
+    "pos": "noun",
+    "gender": "f",
+    "transliteration": {
+     "lat": "dver'",
+     "ar": "دڤير"
+    }
+   },
+   "ar": [
+    {
+     "form": "باب"
+    }
+   ],
+   "en": [
+    {
+     "form": "door"
+    }
+   ],
+   "fr": [
+    {
+     "form": "porte"
+    }
+   ],
+   "note": {
+    "ar": "Ь يجعل Р قبله لينة: [дв’эр’].",
+    "en": "Ь makes the Р before it soft: [дв’эр’].",
+    "fr": "Ь mouille le Р : [дв’эр’]."
+   }
+  },
+  {
+   "slug": "podyezd",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "подъезд",
+    "pos": "noun",
+    "stressed_form": "подъе́зд",
+    "gender": "m",
+    "transliteration": {
+     "lat": "pod'yezd",
+     "ar": "پادْيِيست"
+    }
+   },
+   "ar": [
+    {
+     "form": "مدخل العمارة"
+    }
+   ],
+   "en": [
+    {
+     "form": "entrance (of a block of flats)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "entrée d’immeuble"
+    }
+   ],
+   "note": {
+    "ar": "Ъ يفصل Д عن Е فنسمع [й]: [пад’йэ́ст].",
+    "en": "Ъ separates Д from Е, so you hear [й]: [пад’йэ́ст].",
+    "fr": "Ъ sépare Д de Е, on entend donc [й] : [пад’йэ́ст]."
+   }
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "eto",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "это",
+    "pos": "pronoun",
+    "stressed_form": "э́то"
+   },
+   "ar": [
+    {
+     "form": "هذا"
+    }
+   ],
+   "en": [
+    {
+     "form": "this, it is"
+    }
+   ],
+   "fr": [
+    {
+     "form": "c’est, ce"
+    }
+   ]
+  },
+  {
+   "slug": "stol",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "стол",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "طاولة"
+    }
+   ],
+   "en": [
+    {
+     "form": "table, desk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "table, bureau"
+    }
+   ]
+  },
+  {
+   "slug": "tut",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "тут",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
+   ]
+  },
+  {
+   "slug": "myod",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мёд",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "عسل"
+    }
+   ],
+   "en": [
+    {
+     "form": "honey"
+    }
+   ],
+   "fr": [
+    {
+     "form": "miel"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
+    }
+   ]
+  },
+  {
+   "slug": "dom",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дом",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "house, home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maison"
+    }
+   ]
+  },
+  {
+   "slug": "chay",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "чай",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "شاي"
+    }
+   ],
+   "en": [
+    {
+     "form": "tea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "thé"
+    }
+   ]
+  },
+  {
+   "slug": "net",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "нет",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "لا"
+    }
+   ],
+   "en": [
+    {
+     "form": "no"
+    }
+   ],
+   "fr": [
+    {
+     "form": "non"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s5_moy_shkaf",
+   "ru": {
+    "text": "Это мой шкаф. Стол тут.",
+    "stressed_text": "Э́то мой шкаф. Стол тут."
+   },
+   "ar": {
+    "text": "هذه خزانتي. والطاولة هنا."
+   },
+   "en": {
+    "text": "This is my wardrobe. The table is here."
+   },
+   "fr": {
+    "text": "C’est mon armoire. La table est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "shkaf",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    },
+    {
+     "concept": "eto",
+     "role": "example"
+    },
+    {
+     "concept": "stol",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "s5_khleb_tut",
+   "ru": {
+    "text": "Хлеб тут, мёд там.",
+    "stressed_text": "Хлеб тут, мёд там."
+   },
+   "ar": {
+    "text": "الخبز هنا، والعسل هناك."
+   },
+   "en": {
+    "text": "The bread is here, the honey is there."
+   },
+   "fr": {
+    "text": "Le pain est ici, le miel là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "khleb",
+     "role": "target"
+    },
+    {
+     "concept": "myod",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "s5_dom_podyezd",
+   "ru": {
+    "text": "Это мой дом. Тут подъезд.",
+    "stressed_text": "Э́то мой дом. Тут подъе́зд."
+   },
+   "ar": {
+    "text": "هذا بيتي. هنا مدخل العمارة."
+   },
+   "en": {
+    "text": "This is my building. Here is the entrance."
+   },
+   "fr": {
+    "text": "C’est mon immeuble. Voici l’entrée."
+   },
+   "lexemes": [
+    {
+     "concept": "podyezd",
+     "role": "target"
+    },
+    {
+     "concept": "dom",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "sb6_kofe_chay",
+   "ru": {
+    "text": "Это кофе? Нет, это чай.",
+    "stressed_text": "Э́то ко́фе? Нет, э́то чай."
+   },
+   "ar": {
+    "text": "هل هذه قهوة؟ لا، هذا شاي."
+   },
+   "en": {
+    "text": "Is this coffee? No, it’s tea."
+   },
+   "fr": {
+    "text": "C’est du café ? Non, c’est du thé."
+   },
+   "lexemes": [
+    {
+     "concept": "kofe",
+     "role": "target"
+    },
+    {
+     "concept": "chay",
+     "role": "example"
+    },
+    {
+     "concept": "net",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "sb6_dver_shkaf",
+   "ru": {
+    "text": "Дверь тут, шкаф там.",
+    "stressed_text": "Дверь тут, шкаф там."
+   },
+   "ar": {
+    "text": "الباب هنا، والخزانة هناك."
+   },
+   "en": {
+    "text": "The door is here, the wardrobe is there."
+   },
+   "fr": {
+    "text": "La porte est ici, l’armoire est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "dver",
+     "role": "target"
+    },
+    {
+     "concept": "shkaf",
+     "role": "target"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "sb6_moy_den",
+   "ru": {
+    "text": "Мама, это мой день!",
+    "stressed_text": "Ма́ма, э́то мой день!"
+   },
+   "ar": {
+    "text": "ماما، هذا يومي!"
+   },
+   "en": {
+    "text": "Mum, this is my day!"
+   },
+   "fr": {
+    "text": "Maman, c’est mon jour !"
+   },
+   "lexemes": [
+    {
+     "concept": "den",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "v_obshchezhitii_utro_1",
+   "ru": {
+    "text": "Амина, кофе тут?",
+    "stressed_text": "Ами́на, ко́фе тут?"
+   },
+   "ar": {
+    "text": "أمينة، هل القهوة هنا؟"
+   },
+   "en": {
+    "text": "Amina, is the coffee here?"
+   },
+   "fr": {
+    "text": "Amina, le café est ici ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_utro_2",
+   "ru": {
+    "text": "Нет, тут чай. Кофе там.",
+    "stressed_text": "Нет, тут чай. Ко́фе там."
+   },
+   "ar": {
+    "text": "لا، هنا شاي. القهوة هناك."
+   },
+   "en": {
+    "text": "No, here is tea. The coffee is over there."
+   },
+   "fr": {
+    "text": "Non, ici c’est du thé. Le café est là-bas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_utro_3",
+   "ru": {
+    "text": "Хлеб там?",
+    "stressed_text": "Хлеб там?"
+   },
+   "ar": {
+    "text": "هل الخبز هناك؟"
+   },
+   "en": {
+    "text": "Is the bread over there?"
+   },
+   "fr": {
+    "text": "Le pain est là-bas ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_utro_4",
+   "ru": {
+    "text": "Да, хлеб там. Мёд тут.",
+    "stressed_text": "Да, хлеб там. Мёд тут."
+   },
+   "ar": {
+    "text": "نعم، الخبز هناك. والعسل هنا."
+   },
+   "en": {
+    "text": "Yes, the bread is there. The honey is here."
+   },
+   "fr": {
+    "text": "Oui, le pain est là-bas. Le miel est ici."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_utro_5",
+   "ru": {
+    "text": "Кофе, хлеб, мёд! Это мой день!",
+    "stressed_text": "Ко́фе, хлеб, мёд! Э́то мой день!"
+   },
+   "ar": {
+    "text": "قهوة وخبز وعسل! هذا يومي!"
+   },
+   "en": {
+    "text": "Coffee, bread, honey! This is my day!"
+   },
+   "fr": {
+    "text": "Du café, du pain, du miel ! C’est mon jour !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_soft",
+   "new": true,
+   "title": {
+    "ru": "Бу́квы Ь и Ъ, Х и Ф",
+    "ar": "العلامتان Ь وЪ، والحرفان Х وФ",
+    "en": "The signs Ь and Ъ, the letters Х and Ф",
+    "fr": "Les signes Ь et Ъ, les lettres Х et Ф"
+   },
+   "explanation": {
+    "ar": "بهذا الدرس تكتمل الأبجدية: 33 حرفًا.\n\n**حرفان بلا صوت:**\n- **Ь** (العلامة اللينة) لا يُنطق، بل يجعل الحرف قبله **لينًا**: день = [д’эн’]، дверь = [дв’эр’]. اللين يعني أن نرفع اللسان نحو سقف الفم، كأننا سنقول ي.\n- **Ъ** (العلامة الصلبة) لا يُنطق، بل **يفصل** الحرف قبله عن Е Ё Я Ю بعده، فنسمع [й]: подъе́зд = [пад’йэ́ст].\n\n**حرفان سهلان:**\n- **Х х** مثل **خ**: хлеб.\n- **Ф ф** مثل **ف**: ко́фе، шкаф.\n\nانتبه: **Х** ليست X اللاتينية، و**Ь** ليست b.\n\n**عبارة اليوم:** **До свида́ния!** = مع السلامة، للمعلّم ولمن لا تعرفه. تستطيع قراءتها الآن، وتتعلمها في الوحدة 3.",
+    "en": "With this lesson the alphabet is complete: 33 letters.\n\n**Two letters with no sound:**\n- **Ь** (soft sign) is not pronounced; it makes the consonant before it **soft**: день = [д’эн’], дверь = [дв’эр’]. Soft means the tongue is raised towards the roof of the mouth, as if starting a [j].\n- **Ъ** (hard sign) is not pronounced; it **separates** the consonant from Е Ё Я Ю, so you hear [й]: подъе́зд = [пад’йэ́ст].\n\n**Two easy letters:**\n- **Х х** is a throaty *h*, as in *loch*: хлеб.\n- **Ф ф** is *f*: ко́фе, шкаф.\n\nCareful: **Х** is not Latin X, and **Ь** is not b.\n\n**Phrase of the day:** **До свида́ния!** = Goodbye (to a teacher or a stranger). You can already read it; you will learn it in unit 3.",
+    "fr": "Avec cette leçon, l’alphabet est complet : 33 lettres.\n\n**Deux lettres sans son :**\n- **Ь** (signe mou) ne se prononce pas ; il **mouille** la consonne d’avant : день = [д’эн’], дверь = [дв’эр’]. Mouillé veut dire la langue levée vers le palais, comme pour commencer un [j].\n- **Ъ** (signe dur) ne se prononce pas ; il **sépare** la consonne de Е Ё Я Ю, on entend donc [й] : подъе́зд = [пад’йэ́ст].\n\n**Deux lettres faciles :**\n- **Х х** comme la *jota* espagnole : хлеб.\n- **Ф ф** comme *f* : ко́фе, шкаф.\n\nAttention : **Х** n’est pas le X latin, et **Ь** n’est pas b.\n\n**Phrase du jour :** **До свида́ния !** = Au revoir (à un professeur ou à un inconnu). Vous savez déjà la lire ; vous l’apprendrez à l’unité 3."
+   },
+   "examples": [
+    "s5_dom_podyezd",
+    "sb6_dver_shkaf",
+    "s5_khleb_tut"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_obshchezhitii_utro",
+   "title": {
+    "ru": "Ко́фе тут?",
+    "ar": "هل القهوة هنا؟",
+    "en": "Is the coffee here?",
+    "fr": "Le café est ici ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_obshchezhitii_utro_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_obshchezhitii_utro_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_obshchezhitii_utro_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_obshchezhitii_utro_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_obshchezhitii_utro_5"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex5_g_soft_sign",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف لا يُنطق، ويجعل الحرف قبله لينًا؟",
+    "en": "Which letter has no sound and makes the consonant before it soft?",
+    "fr": "Quelle lettre ne se prononce pas et mouille la consonne d’avant ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ь"
+     },
+     {
+      "id": "b",
+      "text": "Ъ"
+     },
+     {
+      "id": "c",
+      "text": "Й"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Ъ لا يليّن، بل يفصل: подъе́зд.",
+     "en": "Ъ does not soften, it separates: подъе́зд.",
+     "fr": "Ъ ne mouille pas, il sépare : подъе́зд.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "Й حرف له صوت [й]: май.",
+     "en": "Й has a sound, [й]: май.",
+     "fr": "Й a un son, [й] : май.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "ex5_g_kh",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يُنطق مثل «خ»؟",
+    "en": "Which letter sounds like the *ch* in *loch*?",
+    "fr": "Quelle lettre se prononce comme la *jota* espagnole ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ж"
+     },
+     {
+      "id": "b",
+      "text": "Х"
+     },
+     {
+      "id": "c",
+      "text": "Ц"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Ж مثل «ج» الشامية: журна́л.",
+     "en": "Ж is like *s* in *pleasure*: журна́л.",
+     "fr": "Ж est le *j* de *journal* : журна́л.",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "Ц مثل «تس»: центр.",
+     "en": "Ц is *ts*: центр.",
+     "fr": "Ц se prononce *ts* : центр.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "exb6_g_f",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يُنطق مثل «ف»؟",
+    "en": "Which letter sounds like *f*?",
+    "fr": "Quelle lettre se prononce *f* ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "В"
+     },
+     {
+      "id": "b",
+      "text": "Х"
+     },
+     {
+      "id": "c",
+      "text": "Ф"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "c"
+   },
+   "feedback": {
+    "a": {
+     "ar": "В تُنطق [в] مثل ڤ: вода́.",
+     "en": "В is [v]: вода́.",
+     "fr": "В se lit [v] : вода́.",
+     "error_code": "wrong_sound"
+    },
+    "b": {
+     "ar": "Х مثل «خ»: хлеб.",
+     "en": "Х is the throaty *h*: хлеб.",
+     "fr": "Х est la *jota* : хлеб.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "exb6_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين القهوة؟",
+    "en": "Where is the coffee?",
+    "fr": "Où est le café ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ко́фе тут."
+     },
+     {
+      "id": "b",
+      "text": "Ко́фе там."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "أمينة تقول: «Нет, тут чай. Ко́фе там.»",
+     "en": "Amina says «Нет, тут чай. Ко́фе там.»",
+     "fr": "Amina dit « Нет, тут чай. Ко́фе там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "exb6_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": "Хлеб там?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да, хлеб там."
+     },
+     {
+      "id": "b",
+      "text": "Нет, хлеб тут."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Да, хлеб там.»",
+     "en": "Amina says «Да, хлеб там.»",
+     "fr": "Amina dit « Да, хлеб там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "exb6_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يوجد هنا مع الشاي؟",
+    "en": "What is here, next to the tea?",
+    "fr": "Qu’est-ce qu’il y a ici, avec le thé ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "мёд"
+     },
+     {
+      "id": "b",
+      "text": "хлеб"
+     },
+     {
+      "id": "c",
+      "text": "ко́фе"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الخبز هناك. أمينة تقول: «Мёд тут.»",
+     "en": "The bread is over there. Amina says «Мёд тут.»",
+     "fr": "Le pain est là-bas. Amina dit « Мёд тут. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "القهوة هناك. أمينة تقول: «Мёд тут.»",
+     "en": "The coffee is over there. Amina says «Мёд тут.»",
+     "fr": "Le café est là-bas. Amina dit « Мёд тут. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "exb6_write_letters",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "كل الحروف الناقصة من هذا الدرس: Ь، Ъ، Х، Ф.",
+    "en": "All missing letters are from this lesson: Ь, Ъ, Х, Ф.",
+    "fr": "Toutes les lettres manquantes sont de cette leçon : Ь, Ъ, Х, Ф."
+   },
+   "payload": {
+    "text": "Э́то мой шка{1}. {2}леб тут, ко́{3}е там. Э́то мой дом, тут под{4}е́зд. Двер{5} там. Ма́ма, э́то мой ден{6}!",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ф"
+     ],
+     "2": [
+      "Х",
+      "х"
+     ],
+     "3": [
+      "ф"
+     ],
+     "4": [
+      "ъ"
+     ],
+     "5": [
+      "ь"
+     ],
+     "6": [
+      "ь"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "подъе́зд بالعلامة الصلبة Ъ: تفصل Д عن Е.",
+     "en": "подъе́зд has the hard sign Ъ: it separates Д from Е.",
+     "fr": "подъе́зд s’écrit avec le signe dur Ъ : il sépare Д de Е.",
+     "error_code": "wrong_letter"
+    },
+    "6": {
+     "ar": "день بالعلامة اللينة Ь: تليّن Н.",
+     "en": "день has the soft sign Ь: it softens Н.",
+     "fr": "день s’écrit avec le signe mou Ь : il mouille Н.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "qb6_1_hard_sign",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف لا يُنطق، ويفصل الحرف قبله عن Е بعده؟",
+    "en": "Which letter has no sound and separates the consonant from the Е after it?",
+    "fr": "Quelle lettre ne se prononce pas et sépare la consonne du Е qui suit ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ь"
+     },
+     {
+      "id": "b",
+      "text": "Ъ"
+     },
+     {
+      "id": "c",
+      "text": "Й"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Ь يليّن ولا يفصل: день. الذي يفصل هو Ъ: подъе́зд.",
+     "en": "Ь softens, it does not separate: день. Ъ separates: подъе́зд.",
+     "fr": "Ь mouille, il ne sépare pas : день. C’est Ъ qui sépare : подъе́зд.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "Й حرف له صوت [й]: май.",
+     "en": "Й has a sound, [й]: май.",
+     "fr": "Й a un son, [й] : май.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q5_3_khleb",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": "хлеб",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "khleb",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "أرز",
+       "en": "rice",
+       "fr": "riz"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "عسل",
+       "en": "honey",
+       "fr": "miel"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "خبز",
+       "en": "bread",
+       "fr": "pain"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "c"
+   },
+   "feedback": {
+    "a": {
+     "ar": "أرز = рис.",
+     "en": "rice = рис.",
+     "fr": "riz = рис.",
+     "error_code": "wrong_word"
+    },
+    "b": {
+     "ar": "عسل = мёд.",
+     "en": "honey = мёд.",
+     "fr": "miel = мёд.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q5_6_den",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": "день",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "den",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "مركز",
+       "en": "centre",
+       "fr": "centre"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "يوم",
+       "en": "day",
+       "fr": "jour"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "مجلة",
+       "en": "magazine",
+       "fr": "magazine"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "مركز = центр.",
+     "en": "centre = центр.",
+     "fr": "centre = центр.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "مجلة = журна́л.",
+     "en": "magazine = журна́л.",
+     "fr": "magazine = журна́л.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "qb6_4_shkaf",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تقول «هذه خزانتي»؟",
+    "en": "How do you say “This is my wardrobe”?",
+    "fr": "Comment dit-on « C’est mon armoire » ?"
+   },
+   "concept": "shkaf",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то мой шкаф."
+     },
+     {
+      "id": "b",
+      "text": "Э́то мой стол."
+     },
+     {
+      "id": "c",
+      "text": "Э́то мой журна́л."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "стол = طاولة. الخزانة = шкаф.",
+     "en": "стол = table. Wardrobe = шкаф.",
+     "fr": "стол = table. Armoire = шкаф.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "журна́л = مجلة. الخزانة = шкаф.",
+     "en": "журна́л = magazine. Wardrobe = шкаф.",
+     "fr": "журна́л = magazine. Armoire = шкаф.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "qb6_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то ко́фе? Нет, э́то чай."
+     },
+     {
+      "id": "b",
+      "text": "Э́то ко́фе? Да, э́то ко́фе."
+     }
+    ],
+    "sentence": "sb6_kofe_chay"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الجواب: «Нет, э́то чай.»",
+     "en": "Listen to the answer: «Нет, э́то чай.»",
+     "fr": "Écoutez la réponse : « Нет, э́то чай. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "qb6_6_dver",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": "дверь",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "dver",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "باب",
+       "en": "door",
+       "fr": "porte"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "خزانة",
+       "en": "wardrobe",
+       "fr": "armoire"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "مدخل العمارة",
+       "en": "entrance of the building",
+       "fr": "entrée d’immeuble"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "خزانة = шкаф.",
+     "en": "wardrobe = шкаф.",
+     "fr": "armoire = шкаф.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "مدخل العمارة = подъе́зд.",
+     "en": "entrance = подъе́зд.",
+     "fr": "entrée d’immeuble = подъе́зд.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "khleb"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kofe"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "shkaf"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "den"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "dver"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "podyezd"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_moy_shkaf"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_khleb_tut"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_dom_podyezd"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "sb6_kofe_chay"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "sb6_dver_shkaf"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "sb6_moy_den"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_soft"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex5_g_soft_sign"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex5_g_kh"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "exb6_g_f"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_obshchezhitii_utro"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "exb6_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "exb6_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "exb6_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s5_moy_shkaf"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "sb6_kofe_chay"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s5_dom_podyezd"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "exb6_write_letters"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "qb6_1_hard_sign"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_3_khleb"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_6_den"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "qb6_4_shkaf"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "qb6_5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "qb6_6_dver"
+  }
+ ]
+}

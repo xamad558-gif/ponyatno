@@ -46,7 +46,7 @@ DATA = SEED_DATA / "university_lesson.json"
 # Pre-A1, units 1–3 in course order. A unit is a topic; its lessons keep
 # their position inside it.
 PRE_A1 = [
-    "bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_povtorenie",
+    "bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie",
     "udarenie", "reduktsiya", "oglushenie", "intonatsiya", "zvuki_povtorenie",
     "privet", "kto_eto", "chto_eto", "otkuda", "vezhlivo", "znakomstvo_povtorenie",
 ]

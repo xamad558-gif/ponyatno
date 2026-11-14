@@ -3,7 +3,7 @@
  "lesson": {
   "slug": "bukvy_povtorenie",
   "level": "pre_a1",
-  "position": 6,
+  "position": 7,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -431,7 +431,7 @@
      "role": "target"
     }
    ],
-   "grammar_code": "phon_soft"
+   "grammar_code": "phon_hushing"
   },
   {
    "slug": "s6_sign_khleb",
@@ -477,7 +477,7 @@
      "role": "target"
     }
    ],
-   "grammar_code": "phon_soft"
+   "grammar_code": "phon_hushing"
   },
   {
    "slug": "s6_mama_papa",
@@ -621,9 +621,9 @@
     "fr": "Les lettres А, О, У, М, Т, К"
    },
    "explanation": {
-    "ar": "تُكتب الروسية بالحروف **السيريلية** من **اليسار إلى اليمين**. وكل صوت علّة يُكتب حرفًا كاملًا، فلا حركات فوق الحروف أو تحتها كما في العربية.\n\nحروف هذا الدرس:\n- **А а** — صوت [ا] مفتوح: ма́ма\n- **О о** — صوت [o]، الشفتان مستديرتان والفم مفتوح: кот\n- **У у** — صوت [u] مثل الضمة الطويلة «و»: тут\n- **М м** — مثل **م**: ма́ма\n- **Т т** — مثل **ت**، وليس **ط**: там\n- **К к** — مثل **ك**، وليس **ق**: кто\n\nفي العربية صوت واحد قريب من **О** و**У** معًا، لذلك يخلط المبتدئ بينهما. في **О** يكون الفم أوسع، وفي **У** تنضم الشفتان أكثر.\n\nانتبه: **У у** يشبه الحرف اللاتيني *y*، لكنه يُقرأ [u].",
-    "en": "Russian is written in **Cyrillic**, from **left to right**. Every vowel is a full letter.\n\nThe letters of this lesson:\n- **А а** — open [a]: ма́ма\n- **О о** — [o], rounded lips, open mouth: кот\n- **У у** — [u], as in *food*: тут\n- **М м** — like *m*: ма́ма\n- **Т т** — like *t*: там\n- **К к** — like *k*: кто\n\n**О** and **У** are easy to mix up: for **О** the mouth is more open, for **У** the lips are closer.\n\nCareful: **У у** looks like the Latin *y*, but it is read [u].",
-    "fr": "Le russe s’écrit en **cyrillique**, de **gauche à droite**. Chaque voyelle est une lettre à part entière.\n\nLes lettres de cette leçon :\n- **А а** — [a] ouvert : ма́ма\n- **О о** — [o], lèvres arrondies, bouche ouverte : кот\n- **У у** — [u], comme *ou* dans *fou* : тут\n- **М м** — comme *m* : ма́ма\n- **Т т** — comme *t* : там\n- **К к** — comme *k* : кто\n\nOn confond facilement **О** et **У** : pour **О** la bouche est plus ouverte, pour **У** les lèvres sont plus serrées.\n\nAttention : **У у** ressemble au *y* latin, mais se lit [u]."
+    "ar": "تُكتب الروسية بالحروف **السيريلية** من **اليسار إلى اليمين**. وكل صوت علّة يُكتب حرفًا كاملًا، فلا حركات فوق الحروف أو تحتها كما في العربية.\n\nحروف هذا الدرس:\n- **А а** — صوت [ا] مفتوح: ма́ма\n- **О о** — صوت [o]، الشفتان مستديرتان والفم مفتوح: кот\n- **У у** — صوت [u] مثل الضمة الطويلة «و»: тут\n- **М м** — مثل **م**: ма́ма\n- **Т т** — مثل **ت**، وليس **ط**: там\n- **К к** — مثل **ك**، وليس **ق**: кто\n\nفي العربية صوت واحد قريب من **О** و**У** معًا، لذلك يخلط المبتدئ بينهما. في **О** يكون الفم أوسع، وفي **У** تنضم الشفتان أكثر.\n\nانتبه: **У у** يشبه الحرف اللاتيني *y*، لكنه يُقرأ [u].\n\n**العلامة فوق الحرف** (ма́ма) تدل على **النبر**: المقطع الذي ننطقه أقوى وأطول. لا تُكتب في الكتب واللافتات، ونضعها هنا لتساعدك. شرح النبر في الدرس 8.",
+    "en": "Russian is written in **Cyrillic**, from **left to right**. Every vowel is a full letter.\n\nThe letters of this lesson:\n- **А а** — open [a]: ма́ма\n- **О о** — [o], rounded lips, open mouth: кот\n- **У у** — [u], as in *food*: тут\n- **М м** — like *m*: ма́ма\n- **Т т** — like *t*: там\n- **К к** — like *k*: кто\n\n**О** and **У** are easy to mix up: for **О** the mouth is more open, for **У** the lips are closer.\n\nCareful: **У у** looks like the Latin *y*, but it is read [u].\n\n**The mark above a vowel** (ма́ма) shows the **stress**: the syllable said louder and longer. Books and signs do not print it; we add it to help you. Lesson 8 explains stress.",
+    "fr": "Le russe s’écrit en **cyrillique**, de **gauche à droite**. Chaque voyelle est une lettre à part entière.\n\nLes lettres de cette leçon :\n- **А а** — [a] ouvert : ма́ма\n- **О о** — [o], lèvres arrondies, bouche ouverte : кот\n- **У у** — [u], comme *ou* dans *fou* : тут\n- **М м** — comme *m* : ма́ма\n- **Т т** — comme *t* : там\n- **К к** — comme *k* : кто\n\nOn confond facilement **О** et **У** : pour **О** la bouche est plus ouverte, pour **У** les lèvres sont plus serrées.\n\nAttention : **У у** ressemble au *y* latin, mais se lit [u].\n\n**Le signe au-dessus d’une voyelle** (ма́ма) indique l’**accent tonique** : la syllabe prononcée plus fort et plus longtemps. Les livres et les enseignes ne le notent pas ; nous l’ajoutons pour vous aider. La leçon 8 explique l’accent."
    }
   },
   {
@@ -672,18 +672,33 @@
    }
   },
   {
+   "code": "phon_hushing",
+   "new": false,
+   "title": {
+    "ru": "Бу́квы Ж, Ш, Ц и Ч, Щ",
+    "ar": "صلبة دائمًا ولينة دائمًا: Ж، Ш، Ц وЧ، Щ",
+    "en": "Always hard, always soft: Ж, Ш, Ц and Ч, Щ",
+    "fr": "Toujours durs, toujours mouillés : Ж, Ш, Ц et Ч, Щ"
+   },
+   "explanation": {
+    "ar": "خمسة حروف جديدة، وكلها أصوات لا تتغير:\n\n**صلبة دائمًا:**\n- **Ж ж** — مثل «ج» الشامية، أو j في journal: журна́л.\n- **Ш ш** — مثل **ش**، لكن اللسان أبعد إلى الخلف: шко́ла.\n- **Ц ц** — «تس» معًا في صوت واحد: центр.\n\n**لينة دائمًا:**\n- **Ч ч** — «تش»: чай.\n- **Щ щ** — «ش» طويلة ناعمة: борщ.\n\nالحرف **الصلب** يُنطق واللسان منخفض، والحرف **اللين** يُنطق واللسان مرفوع نحو سقف الفم، كأننا سنقول ي.\n\nلأن Ж وШ صلبتان دائمًا، نكتب بعدهما **И** ونسمع [ы]: маши́на = [машы́на].\n\nانتبه: **Ш** ليست W، و**Ц** ليست U، و**Ч** ليست الرقم 4.",
+    "en": "Five new letters, and their sounds never change:\n\n**Always hard:**\n- **Ж ж** — like *s* in *pleasure*: журна́л.\n- **Ш ш** — a hard *sh*, the tongue further back: шко́ла.\n- **Ц ц** — *ts* as one sound, as in *cats*: центр.\n\n**Always soft:**\n- **Ч ч** — *ch* as in *chair*: чай.\n- **Щ щ** — a long, soft *sh*: борщ.\n\nA **hard** consonant is said with the tongue low; a **soft** one with the tongue raised towards the roof of the mouth, as if starting a [j].\n\nBecause Ж and Ш are always hard, we write **И** after them but hear [ы]: маши́на = [машы́на].\n\nCareful: **Ш** is not W, **Ц** is not U, and **Ч** is not the digit 4.",
+    "fr": "Cinq nouvelles lettres, dont le son ne change jamais :\n\n**Toujours durs :**\n- **Ж ж** — comme le *j* de *journal* : журна́л.\n- **Ш ш** — un *ch* dur, la langue plus en arrière : шко́ла.\n- **Ц ц** — *ts* en un seul son : центр.\n\n**Toujours mouillés :**\n- **Ч ч** — *tch* : чай.\n- **Щ щ** — un *ch* long et doux : борщ.\n\nUne consonne **dure** se prononce la langue basse ; une consonne **mouillée**, la langue levée vers le palais, comme pour commencer un [j].\n\nComme Ж et Ш sont toujours durs, on écrit **И** après eux mais on entend [ы] : маши́на = [машы́на].\n\nAttention : **Ш** n’est pas W, **Ц** n’est pas U, et **Ч** n’est pas le chiffre 4."
+   }
+  },
+  {
    "code": "phon_soft",
    "new": false,
    "title": {
-    "ru": "Твёрдые и мя́гкие согла́сные",
-    "ar": "الصلب واللين: Ь، Ъ، Ж، Ш، Щ، Ч، Ц، Х، Ф",
-    "en": "Hard and soft: Ь, Ъ, Ж, Ш, Щ, Ч, Ц, Х, Ф",
-    "fr": "Dur et mouillé : Ь, Ъ, Ж, Ш, Щ, Ч, Ц, Х, Ф"
+    "ru": "Бу́квы Ь и Ъ, Х и Ф",
+    "ar": "العلامتان Ь وЪ، والحرفان Х وФ",
+    "en": "The signs Ь and Ъ, the letters Х and Ф",
+    "fr": "Les signes Ь et Ъ, les lettres Х et Ф"
    },
    "explanation": {
-    "ar": "بهذا الدرس تكتمل الأبجدية: 33 حرفًا.\n\n**حرفان بلا صوت:**\n- **Ь** (العلامة اللينة) لا يُنطق، بل يجعل الحرف قبله **لينًا**: день = [д’эн’]. اللين يعني أن نرفع اللسان نحو سقف الفم، كأننا سنقول ي.\n- **Ъ** (العلامة الصلبة) لا يُنطق، بل **يفصل** الحرف قبله عن Е Ё Я Ю بعده، فنسمع [й]: подъе́зд = [пад’йэ́ст].\n\n**حروف صلبة دائمًا:** Ж (ج الشامية)، Ш (ش)، Ц (تس).\n**حروف لينة دائمًا:** Ч (تش)، Щ (ش طويلة ناعمة).\n\n**حرفان سهلان:** Х مثل **خ**، وФ مثل **ف**.\n\nانتبه: **Х** ليست X اللاتينية، و**Ш** ليست W، و**Ц** ليست U.",
-    "en": "With this lesson the alphabet is complete: 33 letters.\n\n**Two letters with no sound:**\n- **Ь** (soft sign) is not pronounced; it makes the consonant before it **soft**: день = [д’эн’]. Soft means the tongue is raised towards the roof of the mouth, as if starting a [j].\n- **Ъ** (hard sign) is not pronounced; it **separates** the consonant from Е Ё Я Ю, so you hear [й]: подъе́зд = [пад’йэ́ст].\n\n**Always hard:** Ж (*s* in *pleasure*), Ш (*sh*), Ц (*ts*).\n**Always soft:** Ч (*ch*), Щ (a long soft *sh*).\n\n**Two easy letters:** Х is a throaty *h* (*loch*), Ф is *f*.\n\nCareful: **Х** is not Latin X, **Ш** is not W, and **Ц** is not U.",
-    "fr": "Avec cette leçon, l’alphabet est complet : 33 lettres.\n\n**Deux lettres sans son :**\n- **Ь** (signe mou) ne se prononce pas ; il **mouille** la consonne d’avant : день = [д’эн’]. Mouillé veut dire la langue levée vers le palais, comme pour commencer un [j].\n- **Ъ** (signe dur) ne se prononce pas ; il **sépare** la consonne de Е Ё Я Ю, on entend donc [й] : подъе́зд = [пад’йэ́ст].\n\n**Toujours durs :** Ж (*j* de *journal*), Ш (*ch*), Ц (*ts*).\n**Toujours mouillés :** Ч (*tch*), Щ (un *ch* long et doux).\n\n**Deux lettres faciles :** Х comme la *jota* espagnole, Ф comme *f*.\n\nAttention : **Х** n’est pas le X latin, **Ш** n’est pas W, et **Ц** n’est pas U."
+    "ar": "بهذا الدرس تكتمل الأبجدية: 33 حرفًا.\n\n**حرفان بلا صوت:**\n- **Ь** (العلامة اللينة) لا يُنطق، بل يجعل الحرف قبله **لينًا**: день = [д’эн’]، дверь = [дв’эр’]. اللين يعني أن نرفع اللسان نحو سقف الفم، كأننا سنقول ي.\n- **Ъ** (العلامة الصلبة) لا يُنطق، بل **يفصل** الحرف قبله عن Е Ё Я Ю بعده، فنسمع [й]: подъе́зд = [пад’йэ́ст].\n\n**حرفان سهلان:**\n- **Х х** مثل **خ**: хлеб.\n- **Ф ф** مثل **ف**: ко́фе، шкаф.\n\nانتبه: **Х** ليست X اللاتينية، و**Ь** ليست b.",
+    "en": "With this lesson the alphabet is complete: 33 letters.\n\n**Two letters with no sound:**\n- **Ь** (soft sign) is not pronounced; it makes the consonant before it **soft**: день = [д’эн’], дверь = [дв’эр’]. Soft means the tongue is raised towards the roof of the mouth, as if starting a [j].\n- **Ъ** (hard sign) is not pronounced; it **separates** the consonant from Е Ё Я Ю, so you hear [й]: подъе́зд = [пад’йэ́ст].\n\n**Two easy letters:**\n- **Х х** is a throaty *h*, as in *loch*: хлеб.\n- **Ф ф** is *f*: ко́фе, шкаф.\n\nCareful: **Х** is not Latin X, and **Ь** is not b.",
+    "fr": "Avec cette leçon, l’alphabet est complet : 33 lettres.\n\n**Deux lettres sans son :**\n- **Ь** (signe mou) ne se prononce pas ; il **mouille** la consonne d’avant : день = [д’эн’], дверь = [дв’эр’]. Mouillé veut dire la langue levée vers le palais, comme pour commencer un [j].\n- **Ъ** (signe dur) ne se prononce pas ; il **sépare** la consonne de Е Ё Я Ю, on entend donc [й] : подъе́зд = [пад’йэ́ст].\n\n**Deux lettres faciles :**\n- **Х х** comme la *jota* espagnole : хлеб.\n- **Ф ф** comme *f* : ко́фе, шкаф.\n\nAttention : **Х** n’est pas le X latin, et **Ь** n’est pas b."
    }
   }
  ],
@@ -1457,106 +1472,112 @@
    "position": 20,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_soft"
+   "ref": "phon_hushing"
   },
   {
    "position": 21,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex6_g_n"
+   "item_type": "grammar",
+   "ref": "phon_soft"
   },
   {
    "position": 22,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex6_g_r"
+   "ref": "ex6_g_n"
   },
   {
    "position": 23,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex6_g_v"
+   "ref": "ex6_g_r"
   },
   {
    "position": 24,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex6_g_v"
+  },
+  {
+   "position": 25,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_vyveski"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex6_d1"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex6_d2"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex6_d3"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 6,
    "item_type": "sentence",
    "ref": "s6_mama_papa"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 6,
    "item_type": "sentence",
    "ref": "s6_moy_gorod"
   },
   {
-   "position": 30,
+   "position": 31,
    "step": 6,
    "item_type": "sentence",
    "ref": "s6_sign_tsentr"
   },
   {
-   "position": 31,
+   "position": 32,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex6_write_alphabet"
   },
   {
-   "position": 32,
+   "position": 33,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_1_small_d"
   },
   {
-   "position": 33,
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_2_soft_sign"
   },
   {
-   "position": 34,
+   "position": 35,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_3_sign_khleb"
   },
   {
-   "position": 35,
+   "position": 36,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_4_ya"
   },
   {
-   "position": 36,
+   "position": 37,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_5_listen"
   },
   {
-   "position": 37,
+   "position": 38,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_6_after_a"

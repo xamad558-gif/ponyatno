@@ -318,15 +318,16 @@ def test_the_levels_start_with_pre_a1_and_its_letters(client, db, seeded):
     assert [lv["code"] for lv in body["levels"]] == ["pre_a1", "a1"]
     first = body["levels"][0]["topics"][0]
     assert first["slug"] == "bukvy_i_zvuki"
-    assert first["lessons_count"] == 6
+    assert first["lessons_count"] == 7
     assert first["title_explain"] == "الحروف والأصوات"
 
 
 def test_the_topic_map_lists_its_lessons_as_stations_in_order(client, db, seeded):
     topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
     body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", explain="en")
-    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_povtorenie"]
-    assert [s["position"] for s in body["lessons"]] == [1, 2, 3, 4, 5, 6]
+    assert [s["slug"] for s in body["lessons"]] == [
+        "bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"]
+    assert [s["position"] for s in body["lessons"]] == [1, 2, 3, 4, 5, 6, 7]
     assert body["lessons"][0]["objective_explain"].startswith("I can read")
 
 
@@ -334,7 +335,7 @@ def test_pre_a1_has_three_units_in_course_order(client, db, seeded):
     body = get_json(client, db, "/api/v1/content/levels")
     topics = body["levels"][0]["topics"]
     assert [t["slug"] for t in topics] == ["bukvy_i_zvuki", "kak_zvuchit_slovo", "zdravstvuyte"]
-    assert [t["lessons_count"] for t in topics] == [6, 5, 6]
+    assert [t["lessons_count"] for t in topics] == [7, 5, 6]
     unit3 = db.execute(text("SELECT id FROM topic WHERE slug = 'zdravstvuyte'")).scalar_one()
     stations = get_json(client, db, f"/api/v1/content/topics/{unit3}", explain="fr")["lessons"]
     assert [s["slug"] for s in stations] == [
@@ -347,9 +348,10 @@ def test_an_unpublished_lesson_is_not_a_station(client, db, seeded):
     topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
     headers = student(db, "ar")
     body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", headers=headers)
-    assert [s["slug"] for s in body["lessons"]] == ["bukvy_1", "bukvy_2", "bukvy_4", "bukvy_5", "bukvy_povtorenie"]
+    assert [s["slug"] for s in body["lessons"]] == [
+        "bukvy_1", "bukvy_2", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"]
     levels = get_json(client, db, "/api/v1/content/levels", headers=headers)
-    assert levels["levels"][0]["topics"][0]["lessons_count"] == 5
+    assert levels["levels"][0]["topics"][0]["lessons_count"] == 6
 
 
 def test_the_map_needs_a_token_a_known_topic_and_a_known_language(client, db, seeded):
