@@ -52,3 +52,10 @@
 .hw-form .wide { grid-column: 1 / -1; }
 details.hw-detail summary { cursor: pointer; }
 .hw-form select, .hw-form input { width: 100%; min-width: 0; box-sizing: border-box; }
+
+/* Account settings */
+.account-who { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }
+.account-who dt { color: var(--muted); }
+.account-who dd { margin: 0; }
+.account-ok { color: var(--ok); }
+.account-bad { color: var(--danger); }

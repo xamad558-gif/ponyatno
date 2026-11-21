@@ -137,6 +137,7 @@ def test_the_whole_demo(person, screen):
     register(student, name="Amal Hassan", email=f"amal-{run}@demo.test", native="bam")
     student.wait_for_url("**/learn")
     assert student.evaluate("document.documentElement.dir") == "rtl"
+    student.locator("a.level-card[data-level=pre_a1]").click()   # home: the alphabet, then the levels; the units are on the level page
     student.locator("button.topic").first.click()
     student.wait_for_selector("a.small-btn")
     assert student.locator("a.small-btn").count() == 1, "only the first lesson is open"
@@ -196,6 +197,7 @@ def test_a_french_student_reads_french_choices(person, screen):
     register(page, name="Moussa Keita", email=f"moussa-{run}@demo.test", page_lang="fr", explain="fr", native="bam")
     page.wait_for_url("**/learn")
     assert page.evaluate("document.documentElement.dir") == "ltr"
+    page.locator("a.level-card[data-level=pre_a1]").click()   # home: the alphabet, then the levels; the units are on the level page
     page.locator("button.topic").first.click()
     page.locator("a.small-btn").first.click()
     page.wait_for_selector(".player")
@@ -316,14 +318,14 @@ def test_the_unit_test_closes_the_unit(person, screen):
     register(student, name="Amal Hassan", email=f"amal-unit-{run}@demo.test")
     student.wait_for_url("**/learn")
     for slug in ("bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"):
-        student.goto(f"{BASE}/learn")
+        student.goto(f"{BASE}/learn/level/pre_a1")
         student.locator("button.topic").first.click()
         student.locator(f"li[data-slug={slug}] a.small-btn").click()
         student.wait_for_selector(".player")
         finish_lesson(student)
 
     # The test station opens once every lesson of the unit is done.
-    student.goto(f"{BASE}/learn")
+    student.goto(f"{BASE}/learn/level/pre_a1")
     student.locator("button.topic").first.click()
     station = student.locator("li[data-slug=unit-test]")
     station.locator("a.small-btn").click()

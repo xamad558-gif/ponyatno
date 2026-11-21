@@ -19,7 +19,7 @@ from ...core.constants import UserRole
 from ...core.errors import ApiError
 from ...core.models import UserAccount
 from ...core.settings import Settings
-from ..schemas import RegisterRequest
+from ..schemas import AccountUpdate, RegisterRequest
 
 hasher = PasswordHasher()
 # Checked when the e-mail is unknown, so a miss costs as much time as a hit.
@@ -95,3 +95,20 @@ def issue_token(account: UserAccount, settings: Settings) -> tuple[str, int]:
         "exp": now + timedelta(seconds=ttl),
     }
     return jwt.encode(claims, settings.jwt_secret, settings.jwt_algorithm), ttl
+
+
+def update_languages(session: Session, account: UserAccount, data: AccountUpdate) -> UserAccount:
+    """A student changes the languages of their own account.
+
+    Teachers and editors keep the Russian interface (МП-1), so only students may.
+    An empty request is refused: it is almost always a client mistake.
+    """
+    if account.role != UserRole.STUDENT:
+        raise ApiError(403, "forbidden", "Only students choose their interface language.")
+    changes = data.model_dump(exclude_none=True)
+    if not changes:
+        raise ApiError(422, "nothing_to_update", "Send at least one of ui_lang, explain_lang, native_lang.")
+    for field, value in changes.items():
+        setattr(account, field, value)
+    session.flush()
+    return account

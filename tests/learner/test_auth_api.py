@@ -198,3 +198,54 @@ def test_the_role_comes_from_the_account_not_from_the_token(client, db):
     token = client.post("/api/v1/auth/register", json=student()).json()["access_token"]
     db.execute(text("UPDATE user_account SET role = 'editor' WHERE email = 'amal@example.org'"))
     assert client.get("/api/v1/auth/me", headers=bearer(token)).json()["role"] == "editor"
+
+
+# --- the student's own languages ---------------------------------------------------
+
+def test_a_student_saves_new_languages_in_their_account(client):
+    token = client.post("/api/v1/auth/register", json=student()).json()["access_token"]
+    r = client.patch("/api/v1/auth/me", json={"ui_lang": "fr", "explain_lang": "fr"}, headers=bearer(token))
+    assert r.status_code == 200, r.text
+    assert (r.json()["ui_lang"], r.json()["explain_lang"]) == ("fr", "fr")
+    me = client.get("/api/v1/auth/me", headers=bearer(token)).json()
+    assert (me["ui_lang"], me["explain_lang"], me["native_lang"]) == ("fr", "fr", "ar")
+
+
+def test_one_language_can_change_alone(client):
+    token = client.post("/api/v1/auth/register", json=student()).json()["access_token"]
+    r = client.patch("/api/v1/auth/me", json={"ui_lang": "en"}, headers=bearer(token))
+    assert (r.json()["ui_lang"], r.json()["explain_lang"]) == ("en", "ar")
+
+
+def test_an_empty_change_is_refused(client):
+    token = client.post("/api/v1/auth/register", json=student()).json()["access_token"]
+    r = client.patch("/api/v1/auth/me", json={}, headers=bearer(token))
+    assert r.status_code == 422
+    assert code(r) == "nothing_to_update"
+
+
+@pytest.mark.parametrize("change", [
+    {"explain_lang": "ru"},          # Russian is the language being learned
+    {"ui_lang": "de"},               # no interface in German
+    {"native_lang": "Arabic"},
+    {"role": "admin"},               # rights are never self-service
+    {"email": "other@example.org"},
+    {"target_lang": "en"},
+])
+def test_a_student_cannot_change_anything_else(client, change):
+    token = client.post("/api/v1/auth/register", json=student()).json()["access_token"]
+    r = client.patch("/api/v1/auth/me", json=change, headers=bearer(token))
+    assert r.status_code == 422
+    me = client.get("/api/v1/auth/me", headers=bearer(token)).json()
+    assert (me["role"], me["email"], me["explain_lang"], me["target_lang"]) == ("student", "amal@example.org", "ar", "ru")
+
+
+def test_a_teacher_keeps_the_russian_interface(demo_client):
+    token = demo_client.post("/api/v1/auth/register", json=student(email="t@example.org", role="teacher")).json()["access_token"]
+    r = demo_client.patch("/api/v1/auth/me", json={"ui_lang": "en"}, headers=bearer(token))
+    assert r.status_code == 403
+    assert demo_client.get("/api/v1/auth/me", headers=bearer(token)).json()["ui_lang"] == "ru"
+
+
+def test_changing_languages_needs_a_token(client):
+    assert client.patch("/api/v1/auth/me", json={"ui_lang": "en"}).status_code == 401

@@ -19,7 +19,7 @@ from ..core.models import UserAccount
 from ..core.settings import Settings, get_settings
 from ..content.services import question_bank as bank
 from .schemas import (
-    Account, AnswerRequest, AnswerResult, AssignmentCreate, AttemptFinished, AttemptStarted, GroupCreate,
+    Account, AccountUpdate, AnswerRequest, AnswerResult, AssignmentCreate, AttemptFinished, AttemptStarted, GroupCreate,
     InviteCreate, JoinRequest, LoginRequest, QuizAnswerRequest, RegisterRequest, ReviewRequest,
     StartAttempt, TokenResponse,
 )
@@ -65,6 +65,18 @@ def login(
 @auth.get("/me", response_model=Account)
 def me(user: UserAccount = Depends(get_current_user)) -> Account:
     return Account.model_validate(user)
+
+
+@auth.patch("/me", response_model=Account)
+def update_me(
+    data: AccountUpdate,
+    user: UserAccount = Depends(get_current_user),
+    session: Session = Depends(get_session),
+) -> Account:
+    account = accounts.update_languages(session, user, data)
+    result = Account.model_validate(account)
+    session.commit()
+    return result
 
 
 # --- practice attempts (students only) -------------------------------------------

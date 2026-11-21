@@ -50,6 +50,19 @@ class Account(BaseModel):
     timezone: str
 
 
+class AccountUpdate(BaseModel):
+    """What a student may change in their own account: the languages they see.
+
+    Role, e-mail and the target language stay out of reach: extra fields are refused.
+    """
+
+    model_config = ConfigDict(extra="forbid")
+
+    ui_lang: ExplainLang | None = None
+    explain_lang: ExplainLang | None = None
+    native_lang: str | None = Field(default=None, pattern=r"^[a-z]{2,3}$")
+
+
 class TokenResponse(BaseModel):
     access_token: str
     token_type: Literal["bearer"] = "bearer"

@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ApiError, post } from "../shared/api";
 import { dirOf, translator, type Lang } from "../shared/i18n";
@@ -36,7 +36,7 @@ function LangSwitch({ lang, setLang, label }: { lang: Lang; setLang: (l: Lang) =
   );
 }
 
-function errorText(error: unknown, t: (k: string) => string): string {
+export function errorText(error: unknown, t: (k: string) => string): string {
   if (error instanceof ApiError) {
     if (error.status === 422) return t("err_validation");
     const known = t(`err_${error.code}`);
@@ -94,7 +94,7 @@ export function LoginPage() {
 
 // Native language: any language the student speaks, also one the platform does
 // not explain in yet — it tells the team which language to add next (ФТ-11).
-function NativeLangPicker({ value, onChange, lang, t }: { value: string; onChange: (code: string) => void; lang: Lang; t: (k: string) => string }) {
+export function NativeLangPicker({ value, onChange, lang, t }: { value: string; onChange: (code: string) => void; lang: Lang; t: (k: string) => string }) {
   const [query, setQuery] = useState("");
   const q = query.trim().toLocaleLowerCase();
   const label = (code: string) => {
@@ -107,10 +107,20 @@ function NativeLangPicker({ value, onChange, lang, t }: { value: string; onChang
     .sort((a, b) => nameIn(a, lang).localeCompare(nameIn(b, lang), lang));
   const shown = [...survey, ...rest];
   useEffect(() => { if (shown.length && !shown.includes(value)) onChange(shown[0]); }, [q]);
+  const list = useRef<HTMLSelectElement>(null);
+  // Enter in the search box must not send the whole form: it picks the first
+  // match and moves to the list, like the down arrow does.
+  function onSearchKey(e: KeyboardEvent<HTMLInputElement>) {
+    if (e.key !== "Enter" && e.key !== "ArrowDown") return;
+    e.preventDefault();
+    if (shown.length && !shown.includes(value)) onChange(shown[0]);
+    list.current?.focus();
+  }
   return (
     <div className="native-picker">
-      <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t("native_search")} aria-label={t("native_search")} />
-      <select value={value} onChange={(e) => onChange(e.target.value)} size={6} aria-label={t("native_lang")}>
+      <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} onKeyDown={onSearchKey}
+        placeholder={t("native_search")} aria-label={t("native_search")} enterKeyHint="search" />
+      <select ref={list} value={value} onChange={(e) => onChange(e.target.value)} size={6} aria-label={t("native_lang")}>
         {survey.length > 0 && <optgroup label={t("native_survey")}>{survey.map((c) => <option key={c} value={c}>{label(c)}</option>)}</optgroup>}
         {rest.length > 0 && <optgroup label={t("native_all")}>{rest.map((c) => <option key={c} value={c}>{label(c)}</option>)}</optgroup>}
       </select>

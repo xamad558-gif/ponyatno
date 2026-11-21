@@ -261,3 +261,11 @@ addStrings({
     back_course: "Retour au parcours", unit_test_title: "Test de l’unité",
   },
 });
+
+// Account settings (the student's own languages).
+addStrings({
+  ru: { my_account: "Мой аккаунт", account_title: "Мой аккаунт", account_languages: "Языки", account_languages_note: "Сохраняется в аккаунте и действует на всех устройствах.", account_save: "Сохранить", account_saved: "Сохранено." },
+  ar: { my_account: "حسابي", account_title: "حسابي", account_languages: "اللغات", account_languages_note: "يُحفظ في حسابك ويعمل على كل أجهزتك. أما قائمة اللغة أعلى الصفحة فتغيّر هذا الجهاز فقط.", account_save: "احفظ", account_saved: "حُفظت التغييرات." },
+  en: { my_account: "My account", account_title: "My account", account_languages: "Languages", account_languages_note: "Saved in your account, on every device. The language menu at the top changes this device only.", account_save: "Save", account_saved: "Saved." },
+  fr: { my_account: "Mon compte", account_title: "Mon compte", account_languages: "Langues", account_languages_note: "Enregistré dans votre compte, sur tous vos appareils. Le menu de langue en haut ne change que cet appareil.", account_save: "Enregistrer", account_saved: "Enregistré." },
+});
