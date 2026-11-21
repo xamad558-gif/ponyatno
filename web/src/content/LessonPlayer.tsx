@@ -28,6 +28,20 @@ interface Result { is_correct: boolean; error_code: string | null; feedback: str
 const Ru = ({ children }: { children: string }) => <bdi lang="ru" className="ru">{children}</bdi>;
 const shown = (t: Target) => t.stressed_text || t.marked_text?.replace(/[[\]]/g, "") || t.text;
 
+// Authored exercises often list the right answer first. The options are shown
+// in an order fixed per exercise (the same on every visit), so it is not
+// always the first one. Ids are unchanged, so checking is not affected.
+function mixed<T>(items: T[], seed: number): T[] {
+  const out = [...items];
+  let s = (seed * 2654435761) >>> 0;
+  for (let i = out.length - 1; i > 0; i--) {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    const j = s % (i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
 function newToken(): string {
   return typeof crypto !== "undefined" && "randomUUID" in crypto
     ? crypto.randomUUID()
@@ -57,6 +71,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const [token] = useState(newToken);
   const parts = useMemo(() => (item.prompt_target ?? "").split(/(\{\d+\})/), [item.prompt_target]);
   const isFill = item.exercise_type === "fill_blank";
+  const options = useMemo(() => mixed(item.options, item.exercise_id), [item]);
 
   async function submit() {
     const answer = isFill ? { blanks } : { id: choice };
@@ -94,7 +109,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
         <>
           {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
           <div className="options">
-            {item.options.map((o) => (
+            {options.map((o) => (
               <button key={o.id} type="button" disabled={!!result}
                 className={`option ${choice === o.id ? "chosen" : ""} ${result && result.expected?.id === o.id ? "right" : ""}`}
                 onClick={() => setChoice(o.id)}>
