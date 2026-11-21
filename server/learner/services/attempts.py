@@ -12,9 +12,10 @@ import uuid
 from datetime import UTC, datetime
 from typing import Any
 
-from sqlalchemy import select
+from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
+from ...content.services import question_bank as bank
 from ...content.services.grading import UnknownExercise, Verdict, check
 from ...content.services.lesson_read import published_lesson
 from ...core.constants import AnswerMode, AttemptKind, AttemptStatus, ProgressStatus
@@ -25,6 +26,14 @@ from ..models.personal import Attempt, AttemptAnswer, LessonProgress
 
 def _now() -> datetime:
     return datetime.now(UTC)
+
+
+def one_at_a_time(session: Session, key: str) -> None:
+    """Serialise "find the open attempt or make one" for one student and one
+    lesson or test: two requests at once (a double tap, a page that loads
+    twice) would otherwise both find none and open two attempts. The lock
+    ends with the transaction."""
+    session.execute(text("SELECT pg_advisory_xact_lock(hashtextextended(:k, 0))"), {"k": key})
 
 
 def _own_attempt(session: Session, user: UserAccount, attempt_id: int) -> Attempt:
@@ -47,10 +56,13 @@ def start(session: Session, user: UserAccount, lesson_id: int) -> Attempt:
     if found is None:
         raise ApiError(404, "lesson_not_found", "Lesson not found.")
     lesson = found[0]
+    from . import assignments
     from .progress import is_open  # local import: progress imports this package's models
 
-    if not is_open(session, user, lesson.id):
+    # A lesson the teacher set as homework is open even ahead of the course order.
+    if not is_open(session, user, lesson.id) and not assignments.lesson_is_set(session, user, lesson.id):
         raise ApiError(403, "lesson_locked", "Finish the previous lesson first.")
+    one_at_a_time(session, f"attempt:{user.id}:lesson:{lesson.id}")
     # Reopening the lesson (a reload, a second tab) resumes the open attempt
     # of the same revision instead of leaving empty ones behind.
     open_attempt = session.scalars(
@@ -71,6 +83,7 @@ def start(session: Session, user: UserAccount, lesson_id: int) -> Attempt:
     if progress.status == ProgressStatus.NOT_STARTED:
         progress.status = ProgressStatus.IN_PROGRESS
         progress.started_at = _now()
+    assignments.lesson_event(session, user, lesson.id)
     session.flush()
     return attempt
 
@@ -162,5 +175,12 @@ def finish(session: Session, user: UserAccount, attempt_id: int) -> dict[str, An
             progress.status = ProgressStatus.COMPLETED
             progress.completed_at = attempt.completed_at
             progress.score = max(score, progress.score or 0)
+            from . import assignments
+            from .review_card import ReviewCardService
+
+            # The lesson's words start coming back for review, and homework
+            # asking for this lesson is done.
+            ReviewCardService(session).add_words(user.id, bank.lesson_words(session, attempt.lesson_id))
+            assignments.lesson_event(session, user, attempt.lesson_id, score, finished=True)
         session.flush()
     return {"attempt_id": attempt.id, "score": attempt.score, "correct": correct, "total": total}

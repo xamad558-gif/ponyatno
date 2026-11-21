@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { ApiError, api, post } from "../shared/api";
 import { useSession } from "../shared/session";
 import { nameIn } from "./languages";
+import { TeacherAssignments } from "./TeacherAssignments";
 import { answersLabel } from "./strings";
 
 interface Group { id: number; name: string; members: number }
@@ -110,6 +111,8 @@ export function TeacherHome() {
                   {byLanguage(report.students).map(([code, n]) => `${nameIn(code, "ru")} — ${n}`).join(", ")}</p>
               )}
             </div>
+
+            <TeacherAssignments groupId={report.id} />
 
             <div className="card">
               <h2>{t("frequent_errors")}</h2>

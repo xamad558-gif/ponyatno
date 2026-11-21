@@ -7,7 +7,7 @@ analysis for the group -> review cards -> a quiz with snapshots -> translation
 by the student's language -> deletions.
 
 Each test runs inside a transaction that is rolled back. ``xfail`` marks an
-open gap, not a success: F1, F3, G1 and G2 stay listed until they are closed.
+open gap, not a success: F1, F3 and G2 stay listed until they are closed (G1 is closed).
 """
 
 from __future__ import annotations
@@ -575,10 +575,10 @@ def test_f3_quiz_question_kind_is_checked(db, world):
             )
 
 
-@pytest.mark.xfail(strict=True, raises=ImportError,
-                   reason="G1: the service that refuses a non-Russian lexeme does not exist yet")
 def test_g1_a_review_card_needs_a_russian_word():
-    from server.learner.services.review_card import ReviewCardService  # noqa: F401
+    # Closed: the service refuses a translation lexeme; the behaviour is
+    # tested in tests/learner/test_homework_and_review.py.
+    from server.learner.services.review_card import NotRussian, ReviewCardService  # noqa: F401
 
 
 @pytest.mark.xfail(strict=True, raises=IntegrityError,

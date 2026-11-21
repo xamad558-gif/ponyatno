@@ -175,3 +175,63 @@ export function answersLabel(n: number, lang: Lang | "ru"): string {
   if (lang === "fr") return `${n} ${n > 1 ? "réponses" : "réponse"}`;
   return `${n} ${n === 1 ? "answer" : "answers"}`;
 }
+
+// Homework and review.
+addStrings({
+  ar: {
+    homework: "واجباتي", review: "المراجعة", no_homework: "لا واجبات الآن.",
+    hw_lesson: "درس", hw_quiz: "اختبار", hw_list: "كلمات للمراجعة",
+    st_assigned: "لم يبدأ", st_started: "بدأته", st_completed: "تمّ", due: "التسليم", overdue: "متأخر",
+    open_lesson: "افتح الدرس", take_quiz: "ابدأ الاختبار", review_words: "راجع الكلمات", from_group: "من",
+    question_n: "السؤال {n} من {total}", next: "التالي", hand_in: "سلّم الاختبار",
+    confirm_hand_in: "تسليم الاختبار؟ الأسئلة التي لم تُجب عنها تُحسب خطأ.",
+    quiz_note: "لا تظهر النتيجة إلا بعد التسليم.", your_score: "نتيجتك", back_homework: "إلى واجباتي",
+    quiz_done_already: "سلّمت هذا الاختبار من قبل.",
+    review_today: "للمراجعة الآن", review_none: "لا كلمات للمراجعة الآن.", review_next: "الموعد التالي",
+    show_meaning: "أظهر المعنى", g_again: "لم أتذكر", g_hard: "صعب", g_good: "تذكّرت", g_easy: "سهل جدًا",
+    review_note: "الكلمة التي تتذكّرها تعود بعد أيام، والتي تنساها تعود بعد دقائق.",
+    review_done: "انتهت مراجعة اليوم.", words_total: "كل كلماتك",
+  },
+  en: {
+    homework: "Homework", review: "Review", no_homework: "No homework right now.",
+    hw_lesson: "Lesson", hw_quiz: "Test", hw_list: "Words to review",
+    st_assigned: "Not started", st_started: "Started", st_completed: "Done", due: "Due", overdue: "Overdue",
+    open_lesson: "Open the lesson", take_quiz: "Start the test", review_words: "Review the words", from_group: "from",
+    question_n: "Question {n} of {total}", next: "Next", hand_in: "Hand in",
+    confirm_hand_in: "Hand in the test? Unanswered questions count as wrong.",
+    quiz_note: "You see the result only after handing in.", your_score: "Your score", back_homework: "Back to homework",
+    quiz_done_already: "You have already handed this test in.",
+    review_today: "To review now", review_none: "Nothing to review right now.", review_next: "Next review",
+    show_meaning: "Show the meaning", g_again: "Forgot", g_hard: "Hard", g_good: "Remembered", g_easy: "Easy",
+    review_note: "A word you remember comes back in days, a forgotten one in minutes.",
+    review_done: "Today's review is done.", words_total: "All your words",
+  },
+  fr: {
+    homework: "Mes devoirs", review: "Révision", no_homework: "Aucun devoir pour l’instant.",
+    hw_lesson: "Leçon", hw_quiz: "Test", hw_list: "Mots à réviser",
+    st_assigned: "Pas commencé", st_started: "Commencé", st_completed: "Fait", due: "À rendre", overdue: "En retard",
+    open_lesson: "Ouvrir la leçon", take_quiz: "Commencer le test", review_words: "Réviser les mots", from_group: "de",
+    question_n: "Question {n} sur {total}", next: "Suivant", hand_in: "Rendre le test",
+    confirm_hand_in: "Rendre le test ? Les questions sans réponse comptent comme fausses.",
+    quiz_note: "Le résultat s’affiche seulement après avoir rendu le test.", your_score: "Votre note", back_homework: "Retour aux devoirs",
+    quiz_done_already: "Vous avez déjà rendu ce test.",
+    review_today: "À réviser maintenant", review_none: "Rien à réviser pour l’instant.", review_next: "Prochaine révision",
+    show_meaning: "Voir le sens", g_again: "Oublié", g_hard: "Difficile", g_good: "Retenu", g_easy: "Facile",
+    review_note: "Un mot retenu revient dans quelques jours, un mot oublié dans quelques minutes.",
+    review_done: "La révision du jour est terminée.", words_total: "Tous vos mots",
+  },
+  ru: {
+    assignments: "Задания", new_assignment: "Новое задание", hw_type: "Что задать",
+    hw_lesson: "Урок", hw_quiz: "Тест", hw_list: "Слова для повторения",
+    hw_from: "Источник", hw_grammar: "Тема грамматики", hw_lesson_pick: "Урок", questions_n: "Вопросов",
+    due_days: "Срок, дней", hw_title: "Название (необязательно)", assign: "Задать",
+    no_assignments: "Заданий пока нет.", done_of: "выполнили", due: "Срок", status: "Статус", score: "Балл",
+    st_assigned: "не начал", st_started: "начал", st_completed: "выполнил",
+    hw_questions: "вопр.", hw_words: "слов", from_grammar: "по теме грамматики", from_lesson: "по уроку",
+    err_bank_empty: "По этой теме пока нет вопросов.", err_no_students: "В группе нет студентов.",
+    hw_created: "Задание отправлено студентам группы.",
+    attempts_n: "Попыток", best_score: "Лучший балл", words_reviewed: "Повторено слов",
+    delete_hw: "Удалить задание", delete_hw_note: "оно исчезнет у студентов, их ответы и результаты сохранятся",
+    confirm_delete_hw: "Удалить задание «{name}»? Студенты перестанут его видеть, их ответы сохранятся.",
+  },
+});

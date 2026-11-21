@@ -5,7 +5,7 @@ from __future__ import annotations
 import uuid
 from typing import Any, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 ExplainLang = Literal["ar", "en", "fr"]
 # A light check on purpose: the address is confirmed by use, not by a regex.
@@ -114,3 +114,43 @@ class InviteCreate(BaseModel):
 class JoinRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     code: str = Field(min_length=4, max_length=32)
+
+
+# --- homework and review --------------------------------------------------------------
+
+class AssignmentCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    type: Literal["lesson", "quiz", "list"]
+    title: str | None = Field(default=None, max_length=120)
+    description: str | None = Field(default=None, max_length=500)
+    # lesson and list: the lesson; quiz: a grammar topic or a lesson.
+    lesson_id: int | None = Field(default=None, ge=1)
+    grammar_code: str | None = Field(default=None, pattern=r"^[a-z][a-z0-9_]{1,63}$")
+    count: int = Field(default=10, ge=1, le=50)
+    seed: int | None = Field(default=None, ge=0, le=2**31)
+    due_days: int | None = Field(default=7, ge=1, le=60)
+    # Empty: everyone active in the group.
+    student_ids: list[int] = Field(default_factory=list, max_length=200)
+
+    @model_validator(mode="after")
+    def _source(self) -> "AssignmentCreate":
+        if self.type in ("lesson", "list") and not self.lesson_id:
+            raise ValueError("lesson_id is required")
+        if self.type == "quiz" and not (self.grammar_code or self.lesson_id):
+            raise ValueError("a quiz needs grammar_code or lesson_id")
+        return self
+
+
+class QuizAnswerRequest(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    client_token: uuid.UUID
+    question_id: int = Field(ge=1)
+    answer: dict[str, Any]
+
+
+class ReviewRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    grade: Literal["again", "hard", "good", "easy"]

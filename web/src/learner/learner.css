@@ -32,3 +32,23 @@
 /* A wide table scrolls inside its card instead of widening the page. */
 .table-wrap { overflow-x: auto; max-width: 100%; }
 .teacher > * { min-width: 0; }
+/* Homework and review. */
+.hw { display: grid; gap: 6px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.hw:last-child { border-bottom: 0; }
+.hw .row { align-items: baseline; }
+.tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 10px; background: #ebe5d9; color: var(--muted); }
+.tag.completed { background: #e9f3ec; color: var(--ok); }
+.tag.started { background: #e3ebf5; color: var(--blue); }
+.tag.late { background: #fbefe7; color: var(--accent); }
+.flash { text-align: center; padding: 28px 16px; }
+.flash .word { font-size: 34px; }
+.flash .meaning { font-size: 22px; margin: 12px 0 0; }
+.grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 16px; }
+.grades .btn { padding: 10px 6px; }
+@media (max-width: 420px) { .grades { grid-template-columns: 1fr 1fr; } }
+.result-list { list-style: none; padding: 0; margin: 0; }
+.result-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.hw-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; align-items: end; }
+.hw-form .wide { grid-column: 1 / -1; }
+details.hw-detail summary { cursor: pointer; }
+.hw-form select, .hw-form input { width: 100%; min-width: 0; box-sizing: border-box; }

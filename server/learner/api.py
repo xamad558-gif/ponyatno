@@ -1,4 +1,4 @@
-"""Learner API: accounts, practice attempts, progress and groups.
+"""Learner API: accounts, practice attempts, progress, groups, homework and review.
 
 The role inside the token is a hint for the client only. Every request reads
 the account again (``get_current_user``), so a role change or a switched-off
@@ -16,11 +16,14 @@ from ..core.auth import get_current_user, require_roles
 from ..core.db import get_session
 from ..core.models import UserAccount
 from ..core.settings import Settings, get_settings
+from ..content.services import question_bank as bank
 from .schemas import (
-    Account, AnswerRequest, AnswerResult, AttemptFinished, AttemptStarted, GroupCreate,
-    InviteCreate, JoinRequest, LoginRequest, RegisterRequest, StartAttempt, TokenResponse,
+    Account, AnswerRequest, AnswerResult, AssignmentCreate, AttemptFinished, AttemptStarted, GroupCreate,
+    InviteCreate, JoinRequest, LoginRequest, QuizAnswerRequest, RegisterRequest, ReviewRequest,
+    StartAttempt, TokenResponse,
 )
-from .services import accounts, attempts, groups, progress
+from .services import accounts, assignments, attempts, groups, progress, quizzes
+from .services.review_card import ReviewCardService
 
 auth = APIRouter(prefix="/api/v1/auth", tags=["auth"])
 me_router = APIRouter(prefix="/api/v1/me", tags=["me"])
@@ -175,3 +178,84 @@ def archive_group(group_id: int, user: UserAccount = Depends(teacher_only), sess
     groups.archive(session, user, group_id)
     session.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+# --- homework: teachers set it, students do it --------------------------------------
+
+@groups_router.post("/{group_id}/assignments", status_code=status.HTTP_201_CREATED)
+def create_assignment(group_id: int, data: AssignmentCreate, user: UserAccount = Depends(teacher_only),
+                      session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = assignments.create(session, user, group_id, data)
+    session.commit()
+    return result
+
+
+@groups_router.get("/{group_id}/assignments")
+def group_assignments(group_id: int, user: UserAccount = Depends(teacher_only),
+                      session: Session = Depends(get_session)) -> list[dict[str, Any]]:
+    return assignments.list_for_teacher(session, user, group_id)
+
+
+@groups_router.delete("/{group_id}/assignments/{assignment_id}", status_code=status.HTTP_204_NO_CONTENT,
+                      response_class=Response)
+def delete_assignment(group_id: int, assignment_id: int, user: UserAccount = Depends(teacher_only),
+                      session: Session = Depends(get_session)) -> Response:
+    assignments.delete(session, user, group_id, assignment_id)
+    session.commit()
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@me_router.get("/assignments")
+def my_assignments(user: UserAccount = Depends(student_only), session: Session = Depends(get_session)) -> list[dict[str, Any]]:
+    return assignments.list_for_student(session, user)
+
+
+@me_router.post("/assignments/{assignment_id}/quiz")
+def start_quiz(assignment_id: int, user: UserAccount = Depends(student_only),
+               session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = quizzes.start(session, user, assignment_id)
+    session.commit()
+    return result
+
+
+@me_router.post("/quiz-attempts/{attempt_id}/answers")
+def quiz_answer(attempt_id: int, data: QuizAnswerRequest, user: UserAccount = Depends(student_only),
+                session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = quizzes.answer(session, user, attempt_id, data.client_token, data.question_id, data.answer)
+    session.commit()
+    return result
+
+
+@me_router.post("/quiz-attempts/{attempt_id}/finish")
+def quiz_finish(attempt_id: int, user: UserAccount = Depends(student_only),
+                session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = quizzes.finish(session, user, attempt_id)
+    session.commit()
+    return result
+
+
+# --- spaced review of words -----------------------------------------------------------
+
+def _card(card, word: dict[str, Any] | None) -> dict[str, Any]:
+    return {"id": card.id, "type": card.card_type, "due_at": card.due_at, "repetitions": card.repetitions,
+            "interval_days": card.interval_days, "word": word}
+
+
+@me_router.get("/review")
+def my_review(user: UserAccount = Depends(student_only), session: Session = Depends(get_session)) -> dict[str, Any]:
+    service = ReviewCardService(session)
+    due = service.due(user)
+    words = bank.words(session, [c.lexeme_id for c in due if c.lexeme_id], user.explain_lang, user.fallback_lang)
+    due_now, total, next_due = service.counts(user)
+    return {"due_count": due_now, "total": total, "next_due_at": next_due,
+            "cards": [_card(c, words.get(c.lexeme_id)) for c in due]}
+
+
+@me_router.post("/review/{card_id}")
+def review_card(card_id: int, data: ReviewRequest, user: UserAccount = Depends(student_only),
+                session: Session = Depends(get_session)) -> dict[str, Any]:
+    card = ReviewCardService(session).review(user, card_id, data.grade)
+    assignments.words_reviewed(session, user)
+    result = _card(card, None)
+    session.commit()
+    return result

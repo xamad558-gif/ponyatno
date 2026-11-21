@@ -209,3 +209,102 @@ def test_a_french_student_reads_french_choices(person, screen):
     # Every answer reached the server: none was only checked in the browser.
     assert "Vérifié localement" not in text
     shot(page, screen, "6-french-lesson-done")
+
+
+def test_homework_a_test_and_word_review(person, screen):
+    run = uuid.uuid4().hex[:6]
+    teacher, student = person(), person()
+    register(teacher, name="Ольга Петрова", email=f"olga-hw-{run}@demo.test", role="teacher", page_lang="ru")
+    teacher.wait_for_url("**/teacher")
+    teacher.locator("input[placeholder='ИДБ-23-19']").fill(f"ДЗ-{run}")
+    teacher.get_by_role("button", name="Создать").click()
+    teacher.get_by_role("button", name="Пригласить студентов").click()
+    code = teacher.locator(".code-box strong").inner_text()
+
+    register(student, name="Amal Hassan", email=f"amal-hw-{run}@demo.test")
+    student.wait_for_url("**/learn")
+    student.goto(f"{BASE}/progress")
+    student.locator(".form.inline input").fill(code)
+    student.locator(".form.inline button").click()
+    student.wait_for_selector("[role=status].ok-text")
+
+    # 1. The teacher sets a test from the question bank and a lesson's words.
+    teacher.reload()
+    form = teacher.get_by_role("form", name="Новое задание")
+    form.wait_for()
+    form.locator("label", has_text="Вопросов").locator("input").fill("4")
+    form.get_by_role("button", name="Задать").click()
+    teacher.wait_for_selector("text=Задание отправлено студентам группы.")
+    form.locator("label", has_text="Что задать").locator("select").select_option("list")
+    form.get_by_role("button", name="Задать").click()
+    teacher.wait_for_function("document.querySelectorAll('details.hw-detail').length === 2")
+    shot(teacher, screen, "7-teacher-homework")
+    no_sideways_scroll(teacher)
+
+    # 2. The student sees both, takes the test; no verdict until it is handed in.
+    student.goto(f"{BASE}/homework")
+    student.wait_for_selector(".hw")
+    assert student.locator(".hw").count() == 2
+    shot(student, screen, "8-student-homework")
+    no_sideways_scroll(student)
+    student.get_by_role("link", name="ابدأ الاختبار").click()
+    student.wait_for_selector(".exercise")
+    for _ in range(4):
+        exercise = student.locator(".exercise")
+        if exercise.locator(".option").count():
+            exercise.locator(".option").first.click()
+        else:
+            for blank in exercise.locator("input.blank").all():
+                blank.fill("а")
+        assert student.locator(".verdict").count() == 0
+        if student.get_by_role("button", name="سلّم الاختبار").count():
+            student.once("dialog", lambda dialog: dialog.accept())
+            student.get_by_role("button", name="سلّم الاختبار").click()
+            break
+        counter = student.locator(".player .row .muted").first
+        before = counter.inner_text()
+        student.get_by_role("button", name="التالي").click()
+        student.wait_for_function("(b) => document.querySelector('.player .row .muted').innerText !== b", arg=before)
+    student.wait_for_selector(".result-list")
+    assert re.search(r"\d+% · \d / 4", student.locator(".big").inner_text())
+    shot(student, screen, "9-quiz-result")
+    no_sideways_scroll(student)
+
+    # 3. Word review: the word, the meaning on request, a grade; until none is due.
+    student.goto(f"{BASE}/review")
+    for _ in range(30):
+        student.wait_for_selector(".flash .word, .stack > .card:not(.flash)")
+        if not student.locator(".flash").count():
+            break
+        student.get_by_role("button", name="أظهر المعنى").click()
+        meaning = student.locator(".flash .meaning").inner_text()
+        assert ARABIC.search(meaning), meaning
+        if screen == "phone":
+            no_sideways_scroll(student)
+        student.get_by_role("button", name="تذكّرت").click()
+        student.get_by_role("button", name="تذكّرت").wait_for(state="detached")
+    assert student.locator("text=انتهت مراجعة اليوم.").count() == 1
+    shot(student, screen, "10-review-done")
+
+    # 4. Both are done for the student and for the teacher.
+    student.goto(f"{BASE}/homework")
+    student.wait_for_selector(".hw")
+    assert student.locator(".tag.completed").count() == 2
+    teacher.reload()
+    teacher.wait_for_function("document.querySelectorAll('details.hw-detail').length === 2")
+    assert teacher.locator("details.hw-detail summary", has_text="1 / 1").count() == 2
+
+    # 5. The teacher sees tries and the best score, then withdraws the word list.
+    quiz = teacher.locator("details.hw-detail", has_text="Тест")
+    quiz.locator("summary").click()
+    assert quiz.locator("tbody td").nth(2).inner_text() == "1"          # one sitting
+    words = teacher.locator("details.hw-detail", has_text="Слова")
+    words.locator("summary").click()
+    teacher.once("dialog", lambda dialog: dialog.accept())
+    words.get_by_role("button", name="Удалить задание").click()
+    teacher.wait_for_function("document.querySelectorAll('details.hw-detail').length === 1")
+    shot(teacher, screen, "11-teacher-after-delete")
+    no_sideways_scroll(teacher)
+    student.goto(f"{BASE}/homework")
+    student.wait_for_selector(".hw")
+    assert student.locator(".hw").count() == 1
