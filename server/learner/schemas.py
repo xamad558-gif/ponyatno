@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Literal
+import uuid
+from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -54,3 +55,44 @@ class TokenResponse(BaseModel):
     token_type: Literal["bearer"] = "bearer"
     expires_in: int
     account: Account
+
+
+# --- practice attempts ----------------------------------------------------------
+
+class StartAttempt(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    kind: Literal["practice"] = "practice"
+    lesson_id: int = Field(ge=1)
+
+
+class AttemptStarted(BaseModel):
+    attempt_id: int
+    lesson_id: int
+    lesson_revision: int
+
+
+class AnswerRequest(BaseModel):
+    # extra="ignore": a browser that also sends is_correct is not an error,
+    # but the value is dropped here and never reaches the database (Д-28).
+    model_config = ConfigDict(extra="ignore")
+
+    client_token: uuid.UUID
+    exercise_id: int = Field(ge=1)
+    answer: dict[str, Any]
+    item_instance_id: uuid.UUID | None = None
+
+
+class AnswerResult(BaseModel):
+    answer_id: int
+    is_correct: bool
+    error_code: str | None = None
+    feedback: str | None = None
+    expected: dict[str, Any] | None = None
+
+
+class AttemptFinished(BaseModel):
+    attempt_id: int
+    score: int
+    correct: int
+    total: int
