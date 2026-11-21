@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { Alphabet } from "./content/Alphabet";
 import { CourseMap } from "./content/CourseMap";
+import { LevelPage } from "./content/LevelPage";
 import { LessonPlayer } from "./content/LessonPlayer";
 import { Layout } from "./shared/Layout";
 import { RequireRole, SessionProvider, homeOf, useSession } from "./shared/session";
@@ -28,6 +30,9 @@ export function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/learn" element={<RequireRole roles={["student"]}><CourseMap /></RequireRole>} />
+            <Route path="/learn/level/:code" element={<RequireRole roles={["student"]}><LevelPage /></RequireRole>} />
+            <Route path="/learn/alphabet" element={<RequireRole roles={["student"]}><Alphabet /></RequireRole>} />
+            <Route path="/learn/alphabet/:view" element={<RequireRole roles={["student"]}><Alphabet /></RequireRole>} />
             <Route path="/learn/lesson/:id" element={<RequireRole roles={["student"]}><LessonPlayer /></RequireRole>} />
             {learnerRoutes.map((r) => <Route key={r.path} path={r.path} element={r.element} />)}
             <Route path="*" element={<Navigate to="/" replace />} />

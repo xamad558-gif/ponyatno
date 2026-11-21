@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Navigate } from "react-router-dom";
-import { api, tokenStore } from "./api";
+import { api, langStore, tokenStore } from "./api";
 import { dirOf, translator, type Lang } from "./i18n";
 
 export type Role = "student" | "teacher" | "editor" | "admin";
@@ -11,6 +11,7 @@ export interface Account {
   full_name: string;
   role: Role;
   explain_lang: string;
+  native_lang: string;
   ui_lang: string;
 }
 
@@ -21,7 +22,18 @@ interface Session {
   t: (key: string) => string;
   signIn: (token: string, account: Account) => void;
   signOut: () => void;
+  // Quick language switch for students; null goes back to the account's language.
+  setLang: (lang: StudentLang | null) => void;
+  // After the account settings were saved on the server.
+  updateAccount: (account: Account) => void;
 }
+
+// Students learn through Arabic, English or French; Russian is the language
+// being learned, and the teacher interface is Russian only (МП-1).
+export const STUDENT_LANGS = ["ar", "en", "fr"] as const;
+export type StudentLang = (typeof STUDENT_LANGS)[number];
+export const isStudentLang = (value: string | null | undefined): value is StudentLang =>
+  value === "ar" || value === "en" || value === "fr";
 
 const SessionContext = createContext<Session | null>(null);
 
@@ -42,16 +54,34 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       .finally(() => setReady(true));
   }, []);
 
+  // Quick switch from the header: students only, this browser only, and kept
+  // per account, so on a shared computer one student's choice never reaches
+  // the next one (or a teacher). Bound during render, before any child fetches.
+  const student = account?.role === "student";
+  langStore.bind(student ? account.id : null);
+  const [, bump] = useState(0);
+  const picked = langStore.get();
+
   const signIn = useCallback((token: string, next: Account) => {
     tokenStore.set(token);
     setAccount(next);
   }, []);
   const signOut = useCallback(() => {
     tokenStore.set(null);
+    langStore.set(null);
     setAccount(null);
   }, []);
+  // A saved account language replaces the quick choice.
+  const updateAccount = useCallback((next: Account) => {
+    langStore.set(null);
+    setAccount(next);
+  }, []);
+  const setLang = useCallback((next: StudentLang | null) => {
+    langStore.set(next);
+    bump((n) => n + 1);
+  }, []);
 
-  const lang = asLang(account?.ui_lang);
+  const lang = student && isStudentLang(picked) ? picked : asLang(account?.ui_lang);
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = dirOf(lang);
@@ -59,8 +89,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   }, [lang, account]);
 
   const value = useMemo(
-    () => ({ account, ready, lang, t: translator(lang), signIn, signOut }),
-    [account, ready, lang, signIn, signOut],
+    () => ({ account, ready, lang, t: translator(lang), signIn, signOut, setLang, updateAccount }),
+    [account, ready, lang, signIn, signOut, setLang, updateAccount],
   );
   return <SessionContext.Provider value={value}>{children}</SessionContext.Provider>;
 }
