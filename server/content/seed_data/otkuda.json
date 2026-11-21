@@ -1,0 +1,1613 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "otkuda",
+  "level": "pre_a1",
+  "position": 4,
+  "topic": {
+   "slug": "zdravstvuyte",
+   "title": {
+    "ru": "Здра́вствуйте!",
+    "ar": "أول حديث",
+    "en": "First conversation",
+    "fr": "Première conversation"
+   }
+  },
+  "title": {
+   "ru": "Отку́да вы?",
+   "ar": "من أين أنت؟",
+   "en": "Where are you from?",
+   "fr": "D’où venez-vous ?"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть, отку́да я: Я из Еги́пта.",
+   "ar": "أستطيع أن أقول بلدي وأسأل غيري: Отку́да вы? Я из Еги́пта.",
+   "en": "I can say where I am from and ask others: Отку́да вы? Я из Еги́пта.",
+   "fr": "Je sais dire d’où je viens et le demander : Отку́да вы ? Я из Еги́пта."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "otkuda",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "откуда",
+    "pos": "adv",
+    "stressed_form": "отку́да",
+    "transliteration": {
+     "lat": "otkuda",
+     "ar": "أتكودا"
+    }
+   },
+   "ar": [
+    {
+     "form": "من أين"
+    }
+   ],
+   "en": [
+    {
+     "form": "where from"
+    }
+   ],
+   "fr": [
+    {
+     "form": "d’où"
+    }
+   ],
+   "note": {
+    "ar": "كلمة سؤال (ИК-2). تُنطق [атку́да].",
+    "en": "A question word (ИК-2). Said [атку́да].",
+    "fr": "Mot interrogatif (ИК-2). Se prononce [атку́да]."
+   }
+  },
+  {
+   "slug": "iz",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "из",
+    "pos": "prep",
+    "transliteration": {
+     "lat": "iz",
+     "ar": "إز"
+    }
+   },
+   "ar": [
+    {
+     "form": "من"
+    }
+   ],
+   "en": [
+    {
+     "form": "from"
+    }
+   ],
+   "fr": [
+    {
+     "form": "de"
+    }
+   ]
+  },
+  {
+   "slug": "a",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "а",
+    "pos": "phrase",
+    "transliteration": {
+     "lat": "a",
+     "ar": "آ"
+    }
+   },
+   "ar": [
+    {
+     "form": "وَ، أمّا (للمقارنة)"
+    }
+   ],
+   "en": [
+    {
+     "form": "and, while"
+    }
+   ],
+   "fr": [
+    {
+     "form": "et, alors que"
+    }
+   ],
+   "note": {
+    "ar": "نسأل بها السؤال نفسه: А вы? = وأنت؟",
+    "en": "To return a question: А вы? = And you?",
+    "fr": "Pour renvoyer la question : А вы ? = Et vous ?"
+   }
+  },
+  {
+   "slug": "strana",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "страна",
+    "pos": "noun",
+    "stressed_form": "страна́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "strana",
+     "ar": "سترانا"
+    }
+   },
+   "ar": [
+    {
+     "form": "بلد، دولة"
+    }
+   ],
+   "en": [
+    {
+     "form": "country"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pays"
+    }
+   ]
+  },
+  {
+   "slug": "iz_egipta",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "из Египта",
+    "pos": "phrase",
+    "stressed_form": "из Еги́пта",
+    "transliteration": {
+     "lat": "iz Egipta",
+     "ar": "إز يِغيپتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "من مصر"
+    }
+   ],
+   "en": [
+    {
+     "form": "from Egypt"
+    }
+   ],
+   "fr": [
+    {
+     "form": "d’Égypte"
+    }
+   ]
+  },
+  {
+   "slug": "iz_sirii",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "из Сирии",
+    "pos": "phrase",
+    "stressed_form": "из Си́рии",
+    "transliteration": {
+     "lat": "iz Sirii",
+     "ar": "إز سيريي"
+    }
+   },
+   "ar": [
+    {
+     "form": "من سوريا"
+    }
+   ],
+   "en": [
+    {
+     "form": "from Syria"
+    }
+   ],
+   "fr": [
+    {
+     "form": "de Syrie"
+    }
+   ]
+  },
+  {
+   "slug": "iz_iraka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "из Ирака",
+    "pos": "phrase",
+    "stressed_form": "из Ира́ка",
+    "transliteration": {
+     "lat": "iz Iraka",
+     "ar": "إز إيراكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "من العراق"
+    }
+   ],
+   "en": [
+    {
+     "form": "from Iraq"
+    }
+   ],
+   "fr": [
+    {
+     "form": "d’Irak"
+    }
+   ]
+  },
+  {
+   "slug": "iz_mali",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "из Мали",
+    "pos": "phrase",
+    "stressed_form": "из Мали́",
+    "transliteration": {
+     "lat": "iz Mali",
+     "ar": "إز ماليه"
+    }
+   },
+   "ar": [
+    {
+     "form": "من مالي"
+    }
+   ],
+   "en": [
+    {
+     "form": "from Mali"
+    }
+   ],
+   "fr": [
+    {
+     "form": "du Mali"
+    }
+   ],
+   "note": {
+    "ar": "Мали́ لا تتغير: Мали́ — из Мали́.",
+    "en": "Мали́ never changes: Мали́ — из Мали́.",
+    "fr": "Мали́ ne change pas : Мали́ — из Мали́."
+   }
+  },
+  {
+   "slug": "vy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "вы",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "أنتم؛ حضرتك (احترام)"
+    }
+   ],
+   "en": [
+    {
+     "form": "you (polite, or plural)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "vous"
+    }
+   ]
+  },
+  {
+   "slug": "ya",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "я",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "أنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "I"
+    }
+   ],
+   "fr": [
+    {
+     "form": "je, moi"
+    }
+   ]
+  },
+  {
+   "slug": "on",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "он",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "هو"
+    }
+   ],
+   "en": [
+    {
+     "form": "he"
+    }
+   ],
+   "fr": [
+    {
+     "form": "il"
+    }
+   ]
+  },
+  {
+   "slug": "student",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "студент",
+    "pos": "noun",
+    "stressed_form": "студе́нт"
+   },
+   "ar": [
+    {
+     "form": "طالب"
+    }
+   ],
+   "en": [
+    {
+     "form": "student (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "étudiant"
+    }
+   ]
+  },
+  {
+   "slug": "drug",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "друг",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "صديق"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ami"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "prepodavatel",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "преподаватель",
+    "pos": "noun",
+    "stressed_form": "преподава́тель"
+   },
+   "ar": [
+    {
+     "form": "أستاذ، مدرّس (في الجامعة)"
+    }
+   ],
+   "en": [
+    {
+     "form": "teacher, lecturer"
+    }
+   ],
+   "fr": [
+    {
+     "form": "enseignant, professeur"
+    }
+   ]
+  },
+  {
+   "slug": "moskva",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "Москва",
+    "pos": "noun",
+    "stressed_form": "Москва́"
+   },
+   "ar": [
+    {
+     "form": "موسكو"
+    }
+   ],
+   "en": [
+    {
+     "form": "Moscow"
+    }
+   ],
+   "fr": [
+    {
+     "form": "Moscou"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s15_otkuda",
+   "ru": {
+    "text": "Откуда вы? Я из Египта.",
+    "stressed_text": "Отку́да вы? Я из Еги́пта."
+   },
+   "ar": {
+    "text": "من أين أنت؟ أنا من مصر."
+   },
+   "en": {
+    "text": "Where are you from? I’m from Egypt."
+   },
+   "fr": {
+    "text": "D’où venez-vous ? Je viens d’Égypte."
+   },
+   "lexemes": [
+    {
+     "concept": "otkuda",
+     "role": "target"
+    },
+    {
+     "concept": "iz_egipta",
+     "role": "target"
+    },
+    {
+     "concept": "vy",
+     "role": "example"
+    },
+    {
+     "concept": "ya",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "s15_a_vy",
+   "ru": {
+    "text": "А вы? Я из Сирии.",
+    "stressed_text": "А вы? Я из Си́рии."
+   },
+   "ar": {
+    "text": "وأنت؟ أنا من سوريا."
+   },
+   "en": {
+    "text": "And you? I’m from Syria."
+   },
+   "fr": {
+    "text": "Et vous ? Je viens de Syrie."
+   },
+   "lexemes": [
+    {
+     "concept": "a",
+     "role": "target"
+    },
+    {
+     "concept": "iz_sirii",
+     "role": "target"
+    },
+    {
+     "concept": "vy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "s15_irak",
+   "ru": {
+    "text": "Он из Ирака. Он студент.",
+    "stressed_text": "Он из Ира́ка. Он студе́нт."
+   },
+   "ar": {
+    "text": "هو من العراق. هو طالب."
+   },
+   "en": {
+    "text": "He is from Iraq. He is a student."
+   },
+   "fr": {
+    "text": "Il vient d’Irak. Il est étudiant."
+   },
+   "lexemes": [
+    {
+     "concept": "iz_iraka",
+     "role": "target"
+    },
+    {
+     "concept": "on",
+     "role": "example"
+    },
+    {
+     "concept": "student",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "s15_mali",
+   "ru": {
+    "text": "Мой друг из Мали.",
+    "stressed_text": "Мой друг из Мали́."
+   },
+   "ar": {
+    "text": "صديقي من مالي."
+   },
+   "en": {
+    "text": "My friend is from Mali."
+   },
+   "fr": {
+    "text": "Mon ami vient du Mali."
+   },
+   "lexemes": [
+    {
+     "concept": "iz_mali",
+     "role": "target"
+    },
+    {
+     "concept": "drug",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "s15_strana",
+   "ru": {
+    "text": "Мали — страна.",
+    "stressed_text": "Мали́ — страна́."
+   },
+   "ar": {
+    "text": "مالي بلد."
+   },
+   "en": {
+    "text": "Mali is a country."
+   },
+   "fr": {
+    "text": "Le Mali est un pays."
+   },
+   "lexemes": [
+    {
+     "concept": "strana",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "s15_otkuda_on",
+   "ru": {
+    "text": "Откуда преподаватель? Он из Москвы.",
+    "stressed_text": "Отку́да преподава́тель? Он из Москвы́."
+   },
+   "ar": {
+    "text": "من أين الأستاذ؟ هو من موسكو."
+   },
+   "en": {
+    "text": "Where is the teacher from? He is from Moscow."
+   },
+   "fr": {
+    "text": "D’où vient le professeur ? Il vient de Moscou."
+   },
+   "lexemes": [
+    {
+     "concept": "otkuda",
+     "role": "target"
+    },
+    {
+     "concept": "iz",
+     "role": "target"
+    },
+    {
+     "concept": "prepodavatel",
+     "role": "example"
+    },
+    {
+     "concept": "moskva",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_origin"
+  },
+  {
+   "slug": "v_otkuda_1",
+   "ru": {
+    "text": "Амина, откуда вы?",
+    "stressed_text": "Ами́на, отку́да вы?"
+   },
+   "ar": {
+    "text": "أمينة، من أين أنتِ؟"
+   },
+   "en": {
+    "text": "Amina, where are you from?"
+   },
+   "fr": {
+    "text": "Amina, d’où venez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_otkuda_2",
+   "ru": {
+    "text": "Я из Сирии. А вы?",
+    "stressed_text": "Я из Си́рии. А вы?"
+   },
+   "ar": {
+    "text": "أنا من سوريا. وأنت؟"
+   },
+   "en": {
+    "text": "I’m from Syria. And you?"
+   },
+   "fr": {
+    "text": "Je viens de Syrie. Et vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_otkuda_3",
+   "ru": {
+    "text": "Я из Мали.",
+    "stressed_text": "Я из Мали́."
+   },
+   "ar": {
+    "text": "أنا من مالي."
+   },
+   "en": {
+    "text": "I’m from Mali."
+   },
+   "fr": {
+    "text": "Je viens du Mali."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_otkuda_4",
+   "ru": {
+    "text": "А Ахмед?",
+    "stressed_text": "А Ахме́д?"
+   },
+   "ar": {
+    "text": "وأحمد؟"
+   },
+   "en": {
+    "text": "And Ahmed?"
+   },
+   "fr": {
+    "text": "Et Ahmed ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_otkuda_5",
+   "ru": {
+    "text": "Ахмед из Египта.",
+    "stressed_text": "Ахме́д из Еги́пта."
+   },
+   "ar": {
+    "text": "أحمد من مصر."
+   },
+   "en": {
+    "text": "Ahmed is from Egypt."
+   },
+   "fr": {
+    "text": "Ahmed vient d’Égypte."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_otkuda_6",
+   "ru": {
+    "text": "Хорошо!",
+    "stressed_text": "Хорошо́!"
+   },
+   "ar": {
+    "text": "جميل!"
+   },
+   "en": {
+    "text": "Great!"
+   },
+   "fr": {
+    "text": "Super !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_origin",
+   "new": true,
+   "title": {
+    "ru": "Я из…",
+    "ar": "«Я из…»: من أين أنا",
+    "en": "«Я из…»: where I am from",
+    "fr": "« Я из… » : d’où je viens"
+   },
+   "explanation": {
+    "ar": "**السؤال:** Отку́да вы? = من أين أنت؟ (رسمي). والسؤال بأداة (ИК-2): النبر القوي على отку́да.\n\n**الجواب:** Я из + البلد.\n- Я из Еги́пта.\n- Я из Си́рии.\n- Я из Ира́ка.\n- Я из Мали́.\n\n**اسم البلد يتغير** بعد из: Еги́пет ← из Еги́пта. لن نشرح القاعدة الآن، فنحفظ العبارة كاملة كما نحفظ «اسمي…».\n\n**А вы?** = وأنت؟ نعيد بها السؤال نفسه إلى من سألنا. والحرف а يعني «وَ» مع مقارنة: Я из Си́рии, а он из Ира́ка.\n\nلا فعل هنا أيضًا: Я из Еги́пта = أنا من مصر.",
+    "en": "**The question:** Отку́да вы? = Where are you from? (formal). It is a question with a question word (ИК-2): strong stress on отку́да.\n\n**The answer:** Я из + country.\n- Я из Еги́пта.\n- Я из Си́рии.\n- Я из Ира́ка.\n- Я из Мали́.\n\n**The country name changes** after из: Еги́пет → из Еги́пта. We will not explain why yet; learn the whole phrase, as with «Меня́ зову́т…».\n\n**А вы?** = And you? It sends the same question back. а means “and” with a contrast: Я из Си́рии, а он из Ира́ка.\n\nNo verb here either: Я из Еги́пта = I am from Egypt.",
+    "fr": "**La question :** Отку́да вы ? = D’où venez-vous ? C’est une question avec mot interrogatif (ИК-2) : accent fort sur отку́да.\n\n**La réponse :** Я из + pays.\n- Я из Еги́пта.\n- Я из Си́рии.\n- Я из Ира́ка.\n- Я из Мали́.\n\n**Le nom du pays change** après из : Еги́пет → из Еги́пта. On n’explique pas encore pourquoi : on retient la phrase entière, comme « Меня́ зову́т… ».\n\n**А вы ?** = Et vous ? Pour renvoyer la question. а veut dire « et » avec une opposition : Я из Си́рии, а он из Ира́ка.\n\nPas de verbe ici non plus : Я из Еги́пта = Je viens d’Égypte."
+   },
+   "examples": [
+    "s15_otkuda",
+    "s15_a_vy",
+    "s15_mali"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_otkuda",
+   "title": {
+    "ru": "Отку́да вы?",
+    "ar": "من أين أنت؟",
+    "en": "Where are you from?",
+    "fr": "D’où venez-vous ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_otkuda_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_otkuda_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_otkuda_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_otkuda_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_otkuda_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_otkuda_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex15_g_egypt",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«أنا من مصر»:",
+    "en": "“I am from Egypt”:",
+    "fr": "« Je viens d’Égypte » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я из Еги́пта."
+     },
+     {
+      "id": "b",
+      "text": "Я Еги́пет."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "نحتاج из، واسم البلد يتغير: Я из Еги́пта.",
+     "en": "We need из, and the name changes: Я из Еги́пта.",
+     "fr": "Il faut из, et le nom change : Я из Еги́пта.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex15_g_a",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تعني «А вы?»",
+    "en": "What does «А вы?» mean?",
+    "fr": "Que veut dire « А вы ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "وأنت؟",
+       "en": "And you?",
+       "fr": "Et vous ?"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "أين أنت؟",
+       "en": "Where are you?",
+       "fr": "Où êtes-vous ?"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«أين أنت؟» = Где вы? أما А вы? فتعيد السؤال: وأنت؟",
+     "en": "“Where are you?” = Где вы? А вы? sends the question back: And you?",
+     "fr": "« Où êtes-vous ? » = Где вы ? А вы ? renvoie la question : Et vous ?",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex15_g_otkuda",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«من أين أنت؟»",
+    "en": "“Where are you from?”",
+    "fr": "« D’où venez-vous ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Отку́да вы?"
+     },
+     {
+      "id": "b",
+      "text": "Где вы?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Где = أين (المكان الآن). من أين = Отку́да.",
+     "en": "Где = where (now). Where from = Отку́да.",
+     "fr": "Где = où (maintenant). D’où = Отку́да.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex15_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "من أين أمينة؟",
+    "en": "Where is Amina from?",
+    "fr": "D’où vient Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "من سوريا",
+       "en": "from Syria",
+       "fr": "de Syrie"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "من مصر",
+       "en": "from Egypt",
+       "fr": "d’Égypte"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "من مالي",
+       "en": "from Mali",
+       "fr": "du Mali"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد من مصر. أمينة: «Я из Си́рии.»",
+     "en": "Ahmed is from Egypt. Amina: «Я из Си́рии.»",
+     "fr": "Ahmed vient d’Égypte. Amina : « Я из Си́рии. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "توم من مالي. أمينة: «Я из Си́рии.»",
+     "en": "Tom is from Mali. Amina: «Я из Си́рии.»",
+     "fr": "Tom vient du Mali. Amina : « Я из Си́рии. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex15_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "من أين توم؟",
+    "en": "Where is Tom from?",
+    "fr": "D’où vient Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "من مالي",
+       "en": "from Mali",
+       "fr": "du Mali"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "من العراق",
+       "en": "from Iraq",
+       "fr": "d’Irak"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Я из Мали́.»",
+     "en": "Tom says «Я из Мали́.»",
+     "fr": "Tom dit « Я из Мали́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex15_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "من أين أحمد؟",
+    "en": "Where is Ahmed from?",
+    "fr": "D’où vient Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "من مصر",
+       "en": "from Egypt",
+       "fr": "d’Égypte"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "من سوريا",
+       "en": "from Syria",
+       "fr": "de Syrie"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Ахме́д из Еги́пта.»",
+     "en": "Tom says «Ахме́д из Еги́пта.»",
+     "fr": "Tom dit « Ахме́д из Еги́пта. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex15_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: а، и، А، и، а.",
+    "en": "Missing letters: а, и, А, и, а.",
+    "fr": "Lettres manquantes : а, и, А, и, а."
+   },
+   "payload": {
+    "text": "Отку́д{1} вы? Я {2}з Еги́пта. {3} вы? Я из Си́ри{4}. Он из Ира́к{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "а"
+     ],
+     "2": [
+      "и"
+     ],
+     "3": [
+      "А",
+      "а"
+     ],
+     "4": [
+      "и"
+     ],
+     "5": [
+      "а"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "из Си́рии بحرفي и في الآخر.",
+     "en": "из Си́рии ends in two и.",
+     "fr": "из Си́рии finit par deux и.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q15_1_otkuda",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": "отку́да",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "otkuda",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "من أين",
+       "en": "where from",
+       "fr": "d’où"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "أين",
+       "en": "where",
+       "fr": "où"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "كيف",
+       "en": "how",
+       "fr": "comment"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أين = где.",
+     "en": "where = где.",
+     "fr": "où = где.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "كيف = как.",
+     "en": "how = как.",
+     "fr": "comment = как.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q15_2_iraq",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«هو من العراق»:",
+    "en": "“He is from Iraq”:",
+    "fr": "« Il vient d’Irak » :"
+   },
+   "concept": "iz_iraka",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Он из Ира́ка."
+     },
+     {
+      "id": "b",
+      "text": "Он Ира́к."
+     },
+     {
+      "id": "c",
+      "text": "Он из Ира́к."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "نحتاج из: Он из Ира́ка.",
+     "en": "We need из: Он из Ира́ка.",
+     "fr": "Il faut из : Он из Ира́ка.",
+     "error_code": "wrong_form"
+    },
+    "c": {
+     "ar": "بعد из يتغير الاسم: из Ира́ка.",
+     "en": "After из the name changes: из Ира́ка.",
+     "fr": "Après из, le nom change : из Ира́ка.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q15_3_strana",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": "страна́",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "strana",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "بلد",
+       "en": "country",
+       "fr": "pays"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "بيت",
+       "en": "house",
+       "fr": "maison"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مدينة = го́род.",
+     "en": "city = го́род.",
+     "fr": "ville = го́род.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "بيت = дом.",
+     "en": "house = дом.",
+     "fr": "maison = дом.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q15_4_a_vy",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "تُعيد السؤال: «وأنت؟»",
+    "en": "You send the question back: “And you?”",
+    "fr": "Vous renvoyez la question : « Et vous ? »"
+   },
+   "concept": "a",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "А вы?"
+     },
+     {
+      "id": "b",
+      "text": "Как вы?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Как = كيف. «وأنت؟» = А вы?",
+     "en": "Как = how. “And you?” = А вы?",
+     "fr": "Как = comment. « Et vous ? » = А вы ?",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q15_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Мой друг из Мали́."
+     },
+     {
+      "id": "b",
+      "text": "Мой друг из Си́рии."
+     }
+    ],
+    "sentence": "s15_mali"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى آخر كلمة: Мали́.",
+     "en": "Listen to the last word: Мали́.",
+     "fr": "Écoutez le dernier mot : Мали́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q15_6_answer",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_origin",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي جواب يناسب «Отку́да вы?»",
+    "en": "Which answer fits «Отку́да вы?»",
+    "fr": "Quelle réponse convient à « Отку́да вы ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я из Си́рии."
+     },
+     {
+      "id": "b",
+      "text": "Я здесь."
+     },
+     {
+      "id": "c",
+      "text": "Меня́ зову́т Том."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«Я здесь» جواب «Где вы?».",
+     "en": "«Я здесь» answers «Где вы?».",
+     "fr": "« Я здесь » répond à « Где вы ? ».",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "هذا جواب «Как вас зову́т?».",
+     "en": "That answers «Как вас зову́т?».",
+     "fr": "Ça répond à « Как вас зову́т ? ».",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "otkuda"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "iz"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "a"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "strana"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "iz_egipta"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "iz_sirii"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "iz_iraka"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "iz_mali"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_otkuda"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_a_vy"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_irak"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_mali"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_strana"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_otkuda_on"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_origin"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex15_g_egypt"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex15_g_a"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex15_g_otkuda"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_otkuda"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex15_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex15_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex15_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s15_otkuda"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s15_a_vy"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s15_mali"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex15_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_1_otkuda"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_2_iraq"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_3_strana"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_4_a_vy"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_5_listen"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_6_answer"
+  }
+ ]
+}

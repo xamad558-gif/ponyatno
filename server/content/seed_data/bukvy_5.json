@@ -1,0 +1,1669 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "bukvy_5",
+  "level": "pre_a1",
+  "position": 5,
+  "topic": {
+   "slug": "bukvy_i_zvuki",
+   "title": {
+    "ru": "Бу́квы и зву́ки",
+    "ar": "الحروف والأصوات",
+    "en": "Letters and sounds",
+    "fr": "Lettres et sons"
+   }
+  },
+  "title": {
+   "ru": "Бу́квы Ж, Ш, Щ, Ч, Ц",
+   "ar": "الحروف Ж، Ш، Щ، Ч، Ц",
+   "en": "The letters Ж, Ш, Щ, Ч, Ц",
+   "fr": "Les lettres Ж, Ш, Щ, Ч, Ц"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть: чай, борщ, шко́ла, центр.",
+   "ar": "أستطيع أن أقرأ الحروف Ж Ш Щ Ч Ц في كلمات مثل чай وборщ وшко́ла.",
+   "en": "I can read the letters Ж Ш Щ Ч Ц in words like чай, борщ and шко́ла.",
+   "fr": "Je sais lire les lettres Ж Ш Щ Ч Ц dans des mots comme чай, борщ et шко́ла."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "chay",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "чай",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "chay",
+     "ar": "تشاي"
+    }
+   },
+   "ar": [
+    {
+     "form": "شاي"
+    }
+   ],
+   "en": [
+    {
+     "form": "tea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "thé"
+    }
+   ],
+   "note": {
+    "ar": "Ч تُنطق مثل «تش»، وهي لينة دائمًا.",
+    "en": "Ч sounds like *ch* in *chair* and is always soft.",
+    "fr": "Ч se prononce *tch* et reste toujours mouillé."
+   }
+  },
+  {
+   "slug": "borshch",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "борщ",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "borshch",
+     "ar": "بورشّ"
+    }
+   },
+   "ar": [
+    {
+     "form": "بورش (حساء الشمندر)"
+    }
+   ],
+   "en": [
+    {
+     "form": "borsch (beetroot soup)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bortsch (soupe de betterave)"
+    }
+   ],
+   "note": {
+    "ar": "Щ «ش» طويلة لينة، أطول وأنعم من Ш.",
+    "en": "Щ is a long, soft *sh*, softer than Ш.",
+    "fr": "Щ est un *ch* long et mouillé, plus doux que Ш."
+   }
+  },
+  {
+   "slug": "zhurnal",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "журнал",
+    "pos": "noun",
+    "stressed_form": "журна́л",
+    "gender": "m",
+    "transliteration": {
+     "lat": "zhurnal",
+     "ar": "جورنال"
+    }
+   },
+   "ar": [
+    {
+     "form": "مجلة"
+    }
+   ],
+   "en": [
+    {
+     "form": "magazine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "magazine, revue"
+    }
+   ],
+   "note": {
+    "ar": "Ж مثل «ج» الشامية، أي j في الفرنسية journal، وهي صلبة دائمًا.",
+    "en": "Ж is like *s* in *pleasure*, always hard.",
+    "fr": "Ж se prononce comme le *j* de *journal*, toujours dur."
+   }
+  },
+  {
+   "slug": "tsentr",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "центр",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "tsentr",
+     "ar": "تسينتر"
+    }
+   },
+   "ar": [
+    {
+     "form": "مركز، وسط المدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "centre, city centre"
+    }
+   ],
+   "fr": [
+    {
+     "form": "centre, centre-ville"
+    }
+   ],
+   "note": {
+    "ar": "Ц مثل «تس» معًا، وهي صلبة دائمًا.",
+    "en": "Ц is *ts* as in *cats*, always hard.",
+    "fr": "Ц se prononce *ts*, toujours dur."
+   }
+  },
+  {
+   "slug": "shkola",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "школа",
+    "pos": "noun",
+    "stressed_form": "шко́ла",
+    "gender": "f",
+    "transliteration": {
+     "lat": "shkola",
+     "ar": "شكولا"
+    }
+   },
+   "ar": [
+    {
+     "form": "مدرسة"
+    }
+   ],
+   "en": [
+    {
+     "form": "school"
+    }
+   ],
+   "fr": [
+    {
+     "form": "école"
+    }
+   ],
+   "note": {
+    "ar": "Ш مثل «ش» لكنها صلبة دائمًا.",
+    "en": "Ш is a hard *sh*.",
+    "fr": "Ш est un *ch* dur."
+   }
+  },
+  {
+   "slug": "mashina",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "машина",
+    "pos": "noun",
+    "stressed_form": "маши́на",
+    "gender": "f",
+    "transliteration": {
+     "lat": "mashina",
+     "ar": "ماشينا"
+    }
+   },
+   "ar": [
+    {
+     "form": "سيارة"
+    }
+   ],
+   "en": [
+    {
+     "form": "car"
+    }
+   ],
+   "fr": [
+    {
+     "form": "voiture"
+    }
+   ],
+   "note": {
+    "ar": "بعد Ш نكتب И ونسمع [ы]: [машы́на]، لأن Ш صلبة دائمًا.",
+    "en": "After Ш we write И but hear [ы]: [машы́на], because Ш is always hard.",
+    "fr": "Après Ш on écrit И mais on entend [ы] : [машы́на], car Ш est toujours dur."
+   }
+  },
+  {
+   "slug": "gorod",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "город",
+    "pos": "noun",
+    "stressed_form": "го́род"
+   },
+   "ar": [
+    {
+     "form": "مدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "city, town"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ville"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "tut",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "тут",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
+    }
+   ]
+  },
+  {
+   "slug": "net",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "нет",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "لا"
+    }
+   ],
+   "en": [
+    {
+     "form": "no"
+    }
+   ],
+   "fr": [
+    {
+     "form": "non"
+    }
+   ]
+  },
+  {
+   "slug": "da",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "да",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "نعم"
+    }
+   ],
+   "en": [
+    {
+     "form": "yes"
+    }
+   ],
+   "fr": [
+    {
+     "form": "oui"
+    }
+   ]
+  },
+  {
+   "slug": "papa",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "папа",
+    "pos": "noun",
+    "stressed_form": "па́па"
+   },
+   "ar": [
+    {
+     "form": "أب"
+    }
+   ],
+   "en": [
+    {
+     "form": "dad, father"
+    }
+   ],
+   "fr": [
+    {
+     "form": "papa, père"
+    }
+   ]
+  },
+  {
+   "slug": "bank",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "банк",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بنك"
+    }
+   ],
+   "en": [
+    {
+     "form": "bank"
+    }
+   ],
+   "fr": [
+    {
+     "form": "banque"
+    }
+   ]
+  },
+  {
+   "slug": "myod",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мёд",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "عسل"
+    }
+   ],
+   "en": [
+    {
+     "form": "honey"
+    }
+   ],
+   "fr": [
+    {
+     "form": "miel"
+    }
+   ]
+  },
+  {
+   "slug": "stol",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "стол",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "طاولة"
+    }
+   ],
+   "en": [
+    {
+     "form": "table, desk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "table, bureau"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s5_shkola_tsentr",
+   "ru": {
+    "text": "Это мой город. Тут школа, там центр.",
+    "stressed_text": "Э́то мой го́род. Тут шко́ла, там центр."
+   },
+   "ar": {
+    "text": "هذه مدينتي. هنا المدرسة، وهناك المركز."
+   },
+   "en": {
+    "text": "This is my city. Here is the school, the centre is over there."
+   },
+   "fr": {
+    "text": "C’est ma ville. Ici, l’école ; là-bas, le centre."
+   },
+   "lexemes": [
+    {
+     "concept": "shkola",
+     "role": "target"
+    },
+    {
+     "concept": "tsentr",
+     "role": "target"
+    },
+    {
+     "concept": "gorod",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s5_chay_borshch",
+   "ru": {
+    "text": "Это чай? Нет, это борщ.",
+    "stressed_text": "Э́то чай? Нет, э́то борщ."
+   },
+   "ar": {
+    "text": "هل هذا شاي؟ لا، هذا بورش."
+   },
+   "en": {
+    "text": "Is this tea? No, it’s borsch."
+   },
+   "fr": {
+    "text": "C’est du thé ? Non, c’est du bortsch."
+   },
+   "lexemes": [
+    {
+     "concept": "chay",
+     "role": "target"
+    },
+    {
+     "concept": "borshch",
+     "role": "target"
+    },
+    {
+     "concept": "net",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s5_zhurnal",
+   "ru": {
+    "text": "Это журнал? Да, мой журнал.",
+    "stressed_text": "Э́то журна́л? Да, мой журна́л."
+   },
+   "ar": {
+    "text": "هل هذه مجلة؟ نعم، مجلتي."
+   },
+   "en": {
+    "text": "Is this a magazine? Yes, my magazine."
+   },
+   "fr": {
+    "text": "C’est un magazine ? Oui, mon magazine."
+   },
+   "lexemes": [
+    {
+     "concept": "zhurnal",
+     "role": "target"
+    },
+    {
+     "concept": "da",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s5_mashina_papa",
+   "ru": {
+    "text": "Машина тут, папа там.",
+    "stressed_text": "Маши́на тут, па́па там."
+   },
+   "ar": {
+    "text": "السيارة هنا، وبابا هناك."
+   },
+   "en": {
+    "text": "The car is here, Dad is over there."
+   },
+   "fr": {
+    "text": "La voiture est ici, papa est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "mashina",
+     "role": "target"
+    },
+    {
+     "concept": "papa",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s5_tsentr_bank",
+   "ru": {
+    "text": "Центр там. Банк там.",
+    "stressed_text": "Центр там. Банк там."
+   },
+   "ar": {
+    "text": "المركز هناك. والبنك هناك."
+   },
+   "en": {
+    "text": "The centre is over there. The bank is there."
+   },
+   "fr": {
+    "text": "Le centre est là-bas. La banque est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "tsentr",
+     "role": "target"
+    },
+    {
+     "concept": "bank",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s5_chay_myod",
+   "ru": {
+    "text": "Чай тут, мёд там. Стол тут.",
+    "stressed_text": "Чай тут, мёд там. Стол тут."
+   },
+   "ar": {
+    "text": "الشاي هنا، والعسل هناك. والطاولة هنا."
+   },
+   "en": {
+    "text": "The tea is here, the honey is there. The table is here."
+   },
+   "fr": {
+    "text": "Le thé est ici, le miel là-bas. La table est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "chay",
+     "role": "target"
+    },
+    {
+     "concept": "myod",
+     "role": "example"
+    },
+    {
+     "concept": "stol",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "v_obshchezhitii_1",
+   "ru": {
+    "text": "Кто там?",
+    "stressed_text": "Кто там?"
+   },
+   "ar": {
+    "text": "مَن هناك؟"
+   },
+   "en": {
+    "text": "Who is there?"
+   },
+   "fr": {
+    "text": "Qui est là ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_2",
+   "ru": {
+    "text": "Это я, Том.",
+    "stressed_text": "Э́то я, Том."
+   },
+   "ar": {
+    "text": "أنا، توم."
+   },
+   "en": {
+    "text": "It’s me, Tom."
+   },
+   "fr": {
+    "text": "C’est moi, Tom."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_3",
+   "ru": {
+    "text": "Том, это чай. Мёд там, вода тут.",
+    "stressed_text": "Том, э́то чай. Мёд там, вода́ тут."
+   },
+   "ar": {
+    "text": "توم، هذا شاي. العسل هناك، والماء هنا."
+   },
+   "en": {
+    "text": "Tom, this is tea. The honey is there, the water is here."
+   },
+   "fr": {
+    "text": "Tom, voici du thé. Le miel est là-bas, l’eau est ici."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_4",
+   "ru": {
+    "text": "Борщ тут?",
+    "stressed_text": "Борщ тут?"
+   },
+   "ar": {
+    "text": "هل البورش هنا؟"
+   },
+   "en": {
+    "text": "Is the borsch here?"
+   },
+   "fr": {
+    "text": "Le bortsch est ici ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_5",
+   "ru": {
+    "text": "Да, борщ тут. Рис там.",
+    "stressed_text": "Да, борщ тут. Рис там."
+   },
+   "ar": {
+    "text": "نعم، البورش هنا. والأرز هناك."
+   },
+   "en": {
+    "text": "Yes, the borsch is here. The rice is there."
+   },
+   "fr": {
+    "text": "Oui, le bortsch est ici. Le riz est là-bas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_obshchezhitii_6",
+   "ru": {
+    "text": "Борщ? Да! Это мой борщ!",
+    "stressed_text": "Борщ? Да! Э́то мой борщ!"
+   },
+   "ar": {
+    "text": "بورش؟ نعم! هذا بورشي!"
+   },
+   "en": {
+    "text": "Borsch? Yes! This is my borsch!"
+   },
+   "fr": {
+    "text": "Du bortsch ? Oui ! C’est mon bortsch !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_hushing",
+   "new": true,
+   "title": {
+    "ru": "Бу́квы Ж, Ш, Ц и Ч, Щ",
+    "ar": "صلبة دائمًا ولينة دائمًا: Ж، Ш، Ц وЧ، Щ",
+    "en": "Always hard, always soft: Ж, Ш, Ц and Ч, Щ",
+    "fr": "Toujours durs, toujours mouillés : Ж, Ш, Ц et Ч, Щ"
+   },
+   "explanation": {
+    "ar": "خمسة حروف جديدة، وكلها أصوات لا تتغير:\n\n**صلبة دائمًا:**\n- **Ж ж** — مثل «ج» الشامية، أو j في journal: журна́л.\n- **Ш ш** — مثل **ش**، لكن اللسان أبعد إلى الخلف: шко́ла.\n- **Ц ц** — «تس» معًا في صوت واحد: центр.\n\n**لينة دائمًا:**\n- **Ч ч** — «تش»: чай.\n- **Щ щ** — «ش» طويلة ناعمة: борщ.\n\nالحرف **الصلب** يُنطق واللسان منخفض، والحرف **اللين** يُنطق واللسان مرفوع نحو سقف الفم، كأننا سنقول ي.\n\nلأن Ж وШ صلبتان دائمًا، نكتب بعدهما **И** ونسمع [ы]: маши́на = [машы́на].\n\nانتبه: **Ш** ليست W، و**Ц** ليست U، و**Ч** ليست الرقم 4.\n\n**عبارة اليوم:** **Здра́вствуйте!** = مرحبًا، للمعلّم ولمن لا تعرفه. الحرف В الأول لا يُنطق: [здра́ствуйте]. تستطيع قراءتها الآن، وتتعلمها في الوحدة 3.",
+    "en": "Five new letters, and their sounds never change:\n\n**Always hard:**\n- **Ж ж** — like *s* in *pleasure*: журна́л.\n- **Ш ш** — a hard *sh*, the tongue further back: шко́ла.\n- **Ц ц** — *ts* as one sound, as in *cats*: центр.\n\n**Always soft:**\n- **Ч ч** — *ch* as in *chair*: чай.\n- **Щ щ** — a long, soft *sh*: борщ.\n\nA **hard** consonant is said with the tongue low; a **soft** one with the tongue raised towards the roof of the mouth, as if starting a [j].\n\nBecause Ж and Ш are always hard, we write **И** after them but hear [ы]: маши́на = [машы́на].\n\nCareful: **Ш** is not W, **Ц** is not U, and **Ч** is not the digit 4.\n\n**Phrase of the day:** **Здра́вствуйте!** = Hello (to a teacher or a stranger). The first В is silent: [здра́ствуйте]. You can already read it; you will learn it in unit 3.",
+    "fr": "Cinq nouvelles lettres, dont le son ne change jamais :\n\n**Toujours durs :**\n- **Ж ж** — comme le *j* de *journal* : журна́л.\n- **Ш ш** — un *ch* dur, la langue plus en arrière : шко́ла.\n- **Ц ц** — *ts* en un seul son : центр.\n\n**Toujours mouillés :**\n- **Ч ч** — *tch* : чай.\n- **Щ щ** — un *ch* long et doux : борщ.\n\nUne consonne **dure** se prononce la langue basse ; une consonne **mouillée**, la langue levée vers le palais, comme pour commencer un [j].\n\nComme Ж et Ш sont toujours durs, on écrit **И** après eux mais on entend [ы] : маши́на = [машы́на].\n\nAttention : **Ш** n’est pas W, **Ц** n’est pas U, et **Ч** n’est pas le chiffre 4.\n\n**Phrase du jour :** **Здра́вствуйте !** = Bonjour (à un professeur ou à un inconnu). Le premier В ne se prononce pas : [здра́ствуйте]. Vous savez déjà la lire ; vous l’apprendrez à l’unité 3."
+   },
+   "examples": [
+    "s5_chay_borshch",
+    "s5_shkola_tsentr",
+    "s5_zhurnal"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_obshchezhitii",
+   "title": {
+    "ru": "Борщ тут?",
+    "ar": "هل البورش هنا؟",
+    "en": "Is the borsch here?",
+    "fr": "Le bortsch est ici ?"
+   },
+   "lines": [
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_obshchezhitii_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_obshchezhitii_2"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_obshchezhitii_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_obshchezhitii_4"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_obshchezhitii_5"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_obshchezhitii_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex5_g_hard",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف صلب دائمًا؟",
+    "en": "Which letter is always hard?",
+    "fr": "Quelle lettre est toujours dure ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ч"
+     },
+     {
+      "id": "b",
+      "text": "Ш"
+     },
+     {
+      "id": "c",
+      "text": "Щ"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Ч لينة دائمًا: чай.",
+     "en": "Ч is always soft: чай.",
+     "fr": "Ч est toujours mouillé : чай.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "Щ لينة دائمًا: борщ.",
+     "en": "Щ is always soft: борщ.",
+     "fr": "Щ est toujours mouillé : борщ.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "ex5_g_zh",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يُنطق مثل «ج» الشامية؟",
+    "en": "Which letter sounds like *s* in *pleasure*?",
+    "fr": "Quelle lettre se prononce comme le *j* de *journal* ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ж"
+     },
+     {
+      "id": "b",
+      "text": "Ш"
+     },
+     {
+      "id": "c",
+      "text": "Ч"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Ш مثل «ش»: шко́ла.",
+     "en": "Ш is *sh*: шко́ла.",
+     "fr": "Ш se prononce *ch* : шко́ла.",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "Ч مثل «تش»: чай.",
+     "en": "Ч is *ch*: чай.",
+     "fr": "Ч se prononce *tch* : чай.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex5_g_shch",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف «ش» طويلة لينة؟",
+    "en": "Which letter is a long, soft *sh*?",
+    "fr": "Quelle lettre est un *ch* long et mouillé ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ш"
+     },
+     {
+      "id": "b",
+      "text": "Щ"
+     },
+     {
+      "id": "c",
+      "text": "Ц"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Ш «ش» صلبة قصيرة: шко́ла. الطويلة اللينة هي Щ: борщ.",
+     "en": "Ш is a short hard *sh*: шко́ла. The long soft one is Щ: борщ.",
+     "fr": "Ш est un *ch* dur et bref : шко́ла. Le long et mouillé, c’est Щ : борщ.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "Ц مثل «تس»: центр.",
+     "en": "Ц is *ts*: центр.",
+     "fr": "Ц se prononce *ts* : центр.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex5_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": "Кто там?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то я, Том."
+     },
+     {
+      "id": "b",
+      "text": "Э́то ма́ма."
+     },
+     {
+      "id": "c",
+      "text": "Э́то мой журна́л."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يجيب: «Э́то я, Том.»",
+     "en": "Tom answers «Э́то я, Том.»",
+     "fr": "Tom répond « Э́то я, Том. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "السؤال «Кто там?» عن شخص. توم يقول: «Э́то я, Том.»",
+     "en": "«Кто там?» asks about a person. Tom says «Э́то я, Том.»",
+     "fr": "« Кто там ? » porte sur une personne. Tom dit « Э́то я, Том. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex5_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين البورش؟",
+    "en": "Where is the borsch?",
+    "fr": "Où est le bortsch ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Борщ тут."
+     },
+     {
+      "id": "b",
+      "text": "Борщ там."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Да, борщ тут.»",
+     "en": "Amina says «Да, борщ тут.»",
+     "fr": "Amina dit « Да, борщ тут. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex5_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا قدّمت أمينة لتوم أولًا؟",
+    "en": "What does Amina offer Tom first?",
+    "fr": "Qu’est-ce qu’Amina propose d’abord à Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чай"
+     },
+     {
+      "id": "b",
+      "text": "борщ"
+     },
+     {
+      "id": "c",
+      "text": "мёд"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "البورش جاء بعد ذلك. أولًا قالت: «Том, э́то чай.»",
+     "en": "Borsch comes later. First she says «Том, э́то чай.»",
+     "fr": "Le bortsch vient ensuite. D’abord, elle dit « Том, э́то чай. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "العسل هناك، لم تقدّمه. أولًا قالت: «Том, э́то чай.»",
+     "en": "The honey is over there; she does not offer it. First: «Том, э́то чай.»",
+     "fr": "Le miel est là-bas. D’abord : « Том, э́то чай. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex5_write_letters",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "كل الحروف الناقصة من هذا الدرس: Ж، Ш، Щ، Ч، Ц.",
+    "en": "All missing letters are from this lesson: Ж, Ш, Щ, Ч, Ц.",
+    "fr": "Toutes les lettres manquantes sont de cette leçon : Ж, Ш, Щ, Ч, Ц."
+   },
+   "payload": {
+    "text": "Э́то мой го́род. Тут {1}ко́ла, там {2}ентр. Э́то мой дом. {3}ай тут, бор{4} там. Э́то мой {5}урна́л. Па́па там, ма{6}и́на там.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ш"
+     ],
+     "2": [
+      "ц"
+     ],
+     "3": [
+      "Ч",
+      "ч"
+     ],
+     "4": [
+      "щ"
+     ],
+     "5": [
+      "ж"
+     ],
+     "6": [
+      "ш"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "борщ بالحرف Щ، الطويل اللين، وليس Ш.",
+     "en": "борщ is spelt with Щ, the long soft one, not Ш.",
+     "fr": "борщ s’écrit avec Щ, long et mouillé, pas avec Ш.",
+     "error_code": "wrong_letter"
+    },
+    "6": {
+     "ar": "маши́на بالحرف Ш: نكتب ши ونسمع [шы].",
+     "en": "маши́на has Ш: we write ши and hear [шы].",
+     "fr": "маши́на s’écrit avec Ш : on écrit ши et on entend [шы].",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q5_1_letter_ts",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يُنطق مثل «تس»؟",
+    "en": "Which letter is read *ts*?",
+    "fr": "Quelle lettre se lit *ts* ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ч"
+     },
+     {
+      "id": "b",
+      "text": "Ц"
+     },
+     {
+      "id": "c",
+      "text": "Щ"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Ч تُنطق «تش»: чай.",
+     "en": "Ч is *ch*: чай.",
+     "fr": "Ч se lit *tch* : чай.",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "Щ «ش» طويلة لينة: борщ.",
+     "en": "Щ is a long soft *sh*: борщ.",
+     "fr": "Щ est un *ch* long et mouillé : борщ.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q5_2_chay",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_hushing",
+   "prompt_target": "чай",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "chay",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "شاي",
+       "en": "tea",
+       "fr": "thé"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "أرز",
+       "en": "rice",
+       "fr": "riz"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أرز = рис.",
+     "en": "rice = рис.",
+     "fr": "riz = рис.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "ماء = вода́.",
+     "en": "water = вода́.",
+     "fr": "eau = вода́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q5_3_shkola",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_hushing",
+   "prompt_target": "шко́ла",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "shkola",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "بيت",
+       "en": "house",
+       "fr": "maison"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "مدرسة",
+       "en": "school",
+       "fr": "école"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "c"
+   },
+   "feedback": {
+    "a": {
+     "ar": "مدينة = го́род.",
+     "en": "city = го́род.",
+     "fr": "ville = го́род.",
+     "error_code": "wrong_word"
+    },
+    "b": {
+     "ar": "بيت = дом.",
+     "en": "house = дом.",
+     "fr": "maison = дом.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q5_4_zhurnal",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تقول «هذه مجلتي»؟",
+    "en": "How do you say “This is my magazine”?",
+    "fr": "Comment dit-on « C’est mon magazine » ?"
+   },
+   "concept": "zhurnal",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то мой журна́л."
+     },
+     {
+      "id": "b",
+      "text": "Э́то мой стол."
+     },
+     {
+      "id": "c",
+      "text": "Э́то мой дом."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "стол = طاولة. المجلة = журна́л.",
+     "en": "стол = table. Magazine = журна́л.",
+     "fr": "стол = table. Magazine = журна́л.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "дом = بيت. المجلة = журна́л.",
+     "en": "дом = house. Magazine = журна́л.",
+     "fr": "дом = maison. Magazine = журна́л.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q5_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_hushing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то чай? Нет, э́то борщ."
+     },
+     {
+      "id": "b",
+      "text": "Э́то чай? Да, э́то чай."
+     }
+    ],
+    "sentence": "s5_chay_borshch"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الجواب: «Нет, э́то борщ.»",
+     "en": "Listen to the answer: «Нет, э́то борщ.»",
+     "fr": "Écoutez la réponse : « Нет, э́то борщ. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q5_6_mashina",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_hushing",
+   "prompt_target": "маши́на",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "mashina",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "مركز",
+       "en": "centre",
+       "fr": "centre"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "سيارة",
+       "en": "car",
+       "fr": "voiture"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "مجلة",
+       "en": "magazine",
+       "fr": "magazine"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "مركز = центр.",
+     "en": "centre = центр.",
+     "fr": "centre = центр.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "مجلة = журна́л.",
+     "en": "magazine = журна́л.",
+     "fr": "magazine = журна́л.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chay"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "borshch"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zhurnal"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tsentr"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "shkola"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "mashina"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_shkola_tsentr"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_chay_borshch"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_zhurnal"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_mashina_papa"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_tsentr_bank"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_chay_myod"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_hushing"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex5_g_hard"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex5_g_zh"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex5_g_shch"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_obshchezhitii"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex5_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex5_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex5_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s5_chay_borshch"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s5_shkola_tsentr"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s5_mashina_papa"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex5_write_letters"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_1_letter_ts"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_2_chay"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_3_shkola"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_4_zhurnal"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_6_mashina"
+  }
+ ]
+}

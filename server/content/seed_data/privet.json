@@ -1,0 +1,1579 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "privet",
+  "level": "pre_a1",
+  "position": 1,
+  "topic": {
+   "slug": "zdravstvuyte",
+   "title": {
+    "ru": "Здра́вствуйте!",
+    "ar": "أول حديث",
+    "en": "First conversation",
+    "fr": "Première conversation"
+   }
+  },
+  "title": {
+   "ru": "Здра́вствуйте!",
+   "ar": "التحية",
+   "en": "Greetings",
+   "fr": "Les salutations"
+  },
+  "objective": {
+   "ru": "Могу́ поздоро́ваться, сказа́ть, как меня́ зову́т, и попроща́ться.",
+   "ar": "أستطيع أن أحيّي، وأقول اسمي، وأودّع.",
+   "en": "I can say hello, say my name and say goodbye.",
+   "fr": "Je sais saluer, dire mon nom et dire au revoir."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "zdravstvuyte",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "здравствуйте",
+    "pos": "phrase",
+    "stressed_form": "здра́вствуйте",
+    "transliteration": {
+     "lat": "zdravstvuyte",
+     "ar": "زدراستڤويتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "السلام عليكم، مرحبًا (رسمي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "hello (formal)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bonjour (poli)"
+    }
+   ],
+   "note": {
+    "ar": "الحرف В الأول لا يُنطق: [здра́ствуйт’э]. نقولها للمعلّم والغريب ولأكثر من شخص.",
+    "en": "The first В is silent: [здра́ствуйт’э]. Say it to a teacher, a stranger or a group.",
+    "fr": "Le premier В est muet : [здра́ствуйт’э]. À dire à un professeur, un inconnu ou un groupe."
+   }
+  },
+  {
+   "slug": "privet",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "привет",
+    "pos": "phrase",
+    "stressed_form": "приве́т",
+    "transliteration": {
+     "lat": "privet",
+     "ar": "پريڤيت"
+    }
+   },
+   "ar": [
+    {
+     "form": "مرحبًا، أهلًا (بين الأصدقاء)"
+    }
+   ],
+   "en": [
+    {
+     "form": "hi"
+    }
+   ],
+   "fr": [
+    {
+     "form": "salut"
+    }
+   ],
+   "note": {
+    "ar": "للأصدقاء والزملاء فقط.",
+    "en": "Only for friends and classmates.",
+    "fr": "Seulement entre amis et camarades."
+   }
+  },
+  {
+   "slug": "do_svidaniya",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "до свидания",
+    "pos": "phrase",
+    "stressed_form": "до свида́ния",
+    "transliteration": {
+     "lat": "do svidaniya",
+     "ar": "داسڤيدانيا"
+    }
+   },
+   "ar": [
+    {
+     "form": "مع السلامة، إلى اللقاء"
+    }
+   ],
+   "en": [
+    {
+     "form": "goodbye"
+    }
+   ],
+   "fr": [
+    {
+     "form": "au revoir"
+    }
+   ],
+   "note": {
+    "ar": "كلمتان تُنطقان معًا: [дасв’ида́н’ийа].",
+    "en": "Two words said as one: [дасв’ида́н’ийа].",
+    "fr": "Deux mots dits d’un trait : [дасв’ида́н’ийа]."
+   }
+  },
+  {
+   "slug": "poka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "пока",
+    "pos": "phrase",
+    "stressed_form": "пока́",
+    "transliteration": {
+     "lat": "poka",
+     "ar": "پاكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "باي، إلى اللقاء (بين الأصدقاء)"
+    }
+   ],
+   "en": [
+    {
+     "form": "bye"
+    }
+   ],
+   "fr": [
+    {
+     "form": "salut, à plus"
+    }
+   ],
+   "note": {
+    "ar": "وداع غير رسمي. يُنطق [пака́].",
+    "en": "Informal goodbye. Said [пака́].",
+    "fr": "Au revoir familier. Se prononce [пака́]."
+   }
+  },
+  {
+   "slug": "menya_zovut",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "меня зовут",
+    "pos": "phrase",
+    "stressed_form": "меня́ зову́т",
+    "transliteration": {
+     "lat": "menya zovut",
+     "ar": "مينيا زاڤوت"
+    }
+   },
+   "ar": [
+    {
+     "form": "اسمي…"
+    }
+   ],
+   "en": [
+    {
+     "form": "my name is…"
+    }
+   ],
+   "fr": [
+    {
+     "form": "je m’appelle…"
+    }
+   ],
+   "note": {
+    "ar": "حرفيًا «يسمّونني». نحفظها عبارة: Меня́ зову́т Ами́на.",
+    "en": "Literally “they call me”. Learn it as a phrase: Меня́ зову́т Ами́на.",
+    "fr": "Littéralement « on m’appelle ». À retenir telle quelle : Меня́ зову́т Ами́на."
+   }
+  },
+  {
+   "slug": "kak_vas_zovut",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "как вас зовут",
+    "pos": "phrase",
+    "stressed_form": "как вас зову́т",
+    "transliteration": {
+     "lat": "kak vas zovut",
+     "ar": "كاك ڤاس زاڤوت"
+    }
+   },
+   "ar": [
+    {
+     "form": "ما اسمك؟ (رسمي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "what is your name? (formal)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "comment vous appelez-vous ?"
+    }
+   ],
+   "note": {
+    "ar": "سؤال بأداة (ИК-2): النبر القوي على как.",
+    "en": "A question with a question word (ИК-2): strong stress on как.",
+    "fr": "Question avec mot interrogatif (ИК-2) : accent fort sur как."
+   }
+  },
+  {
+   "slug": "ty",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ты",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "ty",
+     "ar": "تي"
+    }
+   },
+   "ar": [
+    {
+     "form": "أنتَ، أنتِ (لصديق)"
+    }
+   ],
+   "en": [
+    {
+     "form": "you (to a friend)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "tu"
+    }
+   ],
+   "note": {
+    "ar": "لشخص واحد تعرفه جيدًا: صديق، طفل، أخ.",
+    "en": "For one person you know well: a friend, a child, a brother.",
+    "fr": "Pour une personne proche : un ami, un enfant, un frère."
+   }
+  },
+  {
+   "slug": "vy",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "вы",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "vy",
+     "ar": "ڤي"
+    }
+   },
+   "ar": [
+    {
+     "form": "أنتم؛ حضرتك (احترام)"
+    }
+   ],
+   "en": [
+    {
+     "form": "you (polite, or plural)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "vous"
+    }
+   ],
+   "note": {
+    "ar": "للمعلّم والغريب، ولأكثر من شخص.",
+    "en": "For a teacher, a stranger, or more than one person.",
+    "fr": "Pour un professeur, un inconnu, ou plusieurs personnes."
+   }
+  },
+  {
+   "slug": "drug",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "друг",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "صديق"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ami"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "dom",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дом",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "house, home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maison"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
+   ]
+  },
+  {
+   "slug": "ya",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "я",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "أنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "I"
+    }
+   ],
+   "fr": [
+    {
+     "form": "je, moi"
+    }
+   ]
+  },
+  {
+   "slug": "kot",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "кот",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "قط"
+    }
+   ],
+   "en": [
+    {
+     "form": "cat (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chat"
+    }
+   ]
+  },
+  {
+   "slug": "doma",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дома",
+    "pos": "adv",
+    "stressed_form": "до́ма"
+   },
+   "ar": [
+    {
+     "form": "في البيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "at home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "à la maison"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s12_zdravstvuyte",
+   "ru": {
+    "text": "Здравствуйте! Меня зовут Амина.",
+    "stressed_text": "Здра́вствуйте! Меня́ зову́т Ами́на."
+   },
+   "ar": {
+    "text": "مرحبًا! اسمي أمينة."
+   },
+   "en": {
+    "text": "Hello! My name is Amina."
+   },
+   "fr": {
+    "text": "Bonjour ! Je m’appelle Amina."
+   },
+   "lexemes": [
+    {
+     "concept": "zdravstvuyte",
+     "role": "target"
+    },
+    {
+     "concept": "menya_zovut",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s12_privet",
+   "ru": {
+    "text": "Привет! Это мой друг, это мой дом.",
+    "stressed_text": "Приве́т! Э́то мой друг, э́то мой дом."
+   },
+   "ar": {
+    "text": "أهلًا! هذا صديقي، وهذا بيتي."
+   },
+   "en": {
+    "text": "Hi! This is my friend, this is my house."
+   },
+   "fr": {
+    "text": "Salut ! C’est mon ami, c’est ma maison."
+   },
+   "lexemes": [
+    {
+     "concept": "privet",
+     "role": "target"
+    },
+    {
+     "concept": "drug",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    },
+    {
+     "concept": "dom",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s12_kak_vas",
+   "ru": {
+    "text": "Как вас зовут? Меня зовут Ахмед.",
+    "stressed_text": "Как вас зову́т? Меня́ зову́т Ахме́д."
+   },
+   "ar": {
+    "text": "ما اسمك؟ اسمي أحمد."
+   },
+   "en": {
+    "text": "What is your name? My name is Ahmed."
+   },
+   "fr": {
+    "text": "Comment vous appelez-vous ? Je m’appelle Ahmed."
+   },
+   "lexemes": [
+    {
+     "concept": "kak_vas_zovut",
+     "role": "target"
+    },
+    {
+     "concept": "menya_zovut",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s12_poka",
+   "ru": {
+    "text": "До свидания! Пока, мама!",
+    "stressed_text": "До свида́ния! Пока́, ма́ма!"
+   },
+   "ar": {
+    "text": "مع السلامة! باي يا ماما!"
+   },
+   "en": {
+    "text": "Goodbye! Bye, Mum!"
+   },
+   "fr": {
+    "text": "Au revoir ! Salut, maman !"
+   },
+   "lexemes": [
+    {
+     "concept": "do_svidaniya",
+     "role": "target"
+    },
+    {
+     "concept": "poka",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s12_ty",
+   "ru": {
+    "text": "Это ты? Да, я. Это мой кот.",
+    "stressed_text": "Э́то ты? Да, я. Э́то мой кот."
+   },
+   "ar": {
+    "text": "أهذا أنت؟ نعم، أنا. هذا قطي."
+   },
+   "en": {
+    "text": "Is that you? Yes, me. This is my cat."
+   },
+   "fr": {
+    "text": "C’est toi ? Oui, moi. C’est mon chat."
+   },
+   "lexemes": [
+    {
+     "concept": "ty",
+     "role": "target"
+    },
+    {
+     "concept": "ya",
+     "role": "example"
+    },
+    {
+     "concept": "kot",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "s12_vy",
+   "ru": {
+    "text": "Мама, вы дома? Да, дома.",
+    "stressed_text": "Ма́ма, вы до́ма? Да, до́ма."
+   },
+   "ar": {
+    "text": "ماما، هل أنتم في البيت؟ نعم، في البيت."
+   },
+   "en": {
+    "text": "Mum, are you (all) at home? Yes, at home."
+   },
+   "fr": {
+    "text": "Maman, vous êtes à la maison ? Oui, à la maison."
+   },
+   "lexemes": [
+    {
+     "concept": "vy",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    },
+    {
+     "concept": "doma",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phr_greeting"
+  },
+  {
+   "slug": "v_privet_1",
+   "ru": {
+    "text": "Здравствуйте!",
+    "stressed_text": "Здра́вствуйте!"
+   },
+   "ar": {
+    "text": "مرحبًا!"
+   },
+   "en": {
+    "text": "Hello!"
+   },
+   "fr": {
+    "text": "Bonjour !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_privet_2",
+   "ru": {
+    "text": "Здравствуйте! Как вас зовут?",
+    "stressed_text": "Здра́вствуйте! Как вас зову́т?"
+   },
+   "ar": {
+    "text": "مرحبًا! ما اسمك؟"
+   },
+   "en": {
+    "text": "Hello! What is your name?"
+   },
+   "fr": {
+    "text": "Bonjour ! Comment vous appelez-vous ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_privet_3",
+   "ru": {
+    "text": "Меня зовут Ахмед.",
+    "stressed_text": "Меня́ зову́т Ахме́д."
+   },
+   "ar": {
+    "text": "اسمي أحمد."
+   },
+   "en": {
+    "text": "My name is Ahmed."
+   },
+   "fr": {
+    "text": "Je m’appelle Ahmed."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_privet_4",
+   "ru": {
+    "text": "Хорошо. Меня зовут Ольга.",
+    "stressed_text": "Хорошо́. Меня́ зову́т О́льга."
+   },
+   "ar": {
+    "text": "جيد. اسمي أولغا."
+   },
+   "en": {
+    "text": "Good. My name is Olga."
+   },
+   "fr": {
+    "text": "Bien. Je m’appelle Olga."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_privet_5",
+   "ru": {
+    "text": "Привет, Ахмед! Я Том.",
+    "stressed_text": "Приве́т, Ахме́д! Я Том."
+   },
+   "ar": {
+    "text": "أهلًا يا أحمد! أنا توم."
+   },
+   "en": {
+    "text": "Hi, Ahmed! I’m Tom."
+   },
+   "fr": {
+    "text": "Salut, Ahmed ! Moi, c’est Tom."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_privet_6",
+   "ru": {
+    "text": "Привет, Том! Хорошо.",
+    "stressed_text": "Приве́т, Том! Хорошо́."
+   },
+   "ar": {
+    "text": "أهلًا يا توم! جميل."
+   },
+   "en": {
+    "text": "Hi, Tom! Great."
+   },
+   "fr": {
+    "text": "Salut, Tom ! Super."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_greeting",
+   "new": true,
+   "title": {
+    "ru": "Приве́тствие. Ты и вы",
+    "ar": "التحية: ты وвы",
+    "en": "Greetings: ты and вы",
+    "fr": "Saluer : ты et вы"
+   },
+   "explanation": {
+    "ar": "في الروسية طريقتان للكلام: **رسمية** و**ودّية**.\n\n- **вы**، **Здра́вствуйте!**، **До свида́ния!**: للمعلّم، والطبيب، والغريب، والأكبر سنًا، ولأكثر من شخص.\n- **ты**، **Приве́т!**، **Пока́!**: لصديق واحد، أو زميل، أو طفل، أو أحد أفراد الأسرة.\n\nإذا لم تعرف ماذا تقول فقل **вы**: لن يغضب أحد من الاحترام.\n\n**الاسم:** Меня́ зову́т Ахме́д. = اسمي أحمد. نحفظ العبارة كما هي، دون أن نغيّر Меня́. والسؤال الرسمي: Как вас зову́т?\n\nانتبه في النطق: Здра́вствуйте تُنطق [здра́ствуйт’э]، فالحرف В الأول لا يُنطق.",
+    "en": "Russian has two ways of speaking: **formal** and **friendly**.\n\n- **вы**, **Здра́вствуйте!**, **До свида́ния!**: to a teacher, a doctor, a stranger, an older person, or a group.\n- **ты**, **Приве́т!**, **Пока́!**: to one friend, a classmate, a child, or a family member.\n\nIf you are not sure, use **вы**: nobody minds politeness.\n\n**Your name:** Меня́ зову́т Ахме́д. = My name is Ahmed. Learn the phrase as it is. The formal question is Как вас зову́т?\n\nPronunciation: Здра́вствуйте is said [здра́ствуйт’э]: the first В is silent.",
+    "fr": "Le russe distingue, comme le français, le **vouvoiement** et le **tutoiement**.\n\n- **вы**, **Здра́вствуйте !**, **До свида́ния !** : pour un professeur, un médecin, un inconnu, une personne âgée ou un groupe.\n- **ты**, **Приве́т !**, **Пока́ !** : pour un ami, un camarade, un enfant ou un proche.\n\nDans le doute, dites **вы**, comme en français.\n\n**Votre nom :** Меня́ зову́т Ахме́д. = Je m’appelle Ahmed. On retient la phrase telle quelle. La question polie : Как вас зову́т ?\n\nPrononciation : Здра́вствуйте se dit [здра́ствуйт’э] : le premier В est muet."
+   },
+   "examples": [
+    "s12_zdravstvuyte",
+    "s12_privet",
+    "s12_kak_vas"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_privet",
+   "title": {
+    "ru": "Как вас зову́т?",
+    "ar": "ما اسمك؟",
+    "en": "What is your name?",
+    "fr": "Comment vous appelez-vous ?"
+   },
+   "lines": [
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_privet_1"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_privet_2"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_privet_3"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_privet_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_privet_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_privet_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex12_g_teacher",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "تدخل الصف وتقول للمعلّمة:",
+    "en": "You come into class and say to the teacher:",
+    "fr": "Vous entrez en classe et dites au professeur :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Здра́вствуйте!"
+     },
+     {
+      "id": "b",
+      "text": "Приве́т!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Приве́т للأصدقاء. للمعلّمة: Здра́вствуйте!",
+     "en": "Приве́т is for friends. To the teacher: Здра́вствуйте!",
+     "fr": "Приве́т, c’est entre amis. Au professeur : Здра́вствуйте !",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "ex12_g_friend",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "تقابل صديقك في السكن وتقول:",
+    "en": "You meet your friend in the hostel and say:",
+    "fr": "Vous croisez votre ami au foyer et dites :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Приве́т!"
+     },
+     {
+      "id": "b",
+      "text": "Здра́вствуйте!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ليست خطأ، لكنها رسمية جدًا مع صديق. نقول: Приве́т!",
+     "en": "Not wrong, but very formal with a friend. Say Приве́т!",
+     "fr": "Pas faux, mais très formel avec un ami. On dit Приве́т !",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "ex12_g_vy",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مع المعلّم نستعمل:",
+    "en": "With a teacher we use:",
+    "fr": "Avec un professeur on utilise :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "вы"
+     },
+     {
+      "id": "b",
+      "text": "ты"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ты للصديق. مع المعلّم: вы.",
+     "en": "ты is for a friend. With a teacher: вы.",
+     "fr": "ты, c’est pour un ami. Avec un professeur : вы.",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "ex12_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ما اسم الطالب الأول؟",
+    "en": "What is the first student’s name?",
+    "fr": "Comment s’appelle le premier étudiant ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ахме́д"
+     },
+     {
+      "id": "b",
+      "text": "Том"
+     },
+     {
+      "id": "c",
+      "text": "О́льга"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يأتي في الآخر.",
+     "en": "Tom comes in at the end.",
+     "fr": "Tom arrive à la fin.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "أولغا هي المعلّمة.",
+     "en": "Olga is the teacher.",
+     "fr": "Olga est la professeure.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex12_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": "Как вас зову́т?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Меня́ зову́т Ахме́д."
+     },
+     {
+      "id": "b",
+      "text": "Здра́вствуйте!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "السؤال عن الاسم. أحمد يقول: «Меня́ зову́т Ахме́д.»",
+     "en": "The question is about the name. Ahmed says «Меня́ зову́т Ахме́д.»",
+     "fr": "On demande le nom. Ahmed dit « Меня́ зову́т Ахме́д. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex12_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف حيّا توم أحمد؟",
+    "en": "How does Tom greet Ahmed?",
+    "fr": "Comment Tom salue-t-il Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Приве́т!"
+     },
+     {
+      "id": "b",
+      "text": "Здра́вствуйте!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم وأحمد زميلان: «Приве́т, Ахме́д!»",
+     "en": "Tom and Ahmed are classmates: «Приве́т, Ахме́д!»",
+     "fr": "Tom et Ahmed sont camarades : « Приве́т, Ахме́д ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex12_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: у، я، в، т، а، я.",
+    "en": "Missing letters: у, я, в, т, а, я.",
+    "fr": "Lettres manquantes : у, я, в, т, а, я."
+   },
+   "payload": {
+    "text": "Здра́вств{1}йте! Мен{2} зову́т Ами́на. Как {3}ас зову́т? Приве́{4}, мой друг! Пок{5}, ма́ма! До свида́ни{6}, па́па!",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "у"
+     ],
+     "2": [
+      "я"
+     ],
+     "3": [
+      "в"
+     ],
+     "4": [
+      "т"
+     ],
+     "5": [
+      "а"
+     ],
+     "6": [
+      "я"
+     ]
+    }
+   },
+   "feedback": {
+    "5": {
+     "ar": "نسمع [пака́] لكن نكتب пока́: О غير منبورة.",
+     "en": "We hear [пака́] but write пока́: unstressed О.",
+     "fr": "On entend [пака́] mais on écrit пока́ : О inaccentué.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q12_1_bye",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "تقول «مع السلامة» للمعلّمة:",
+    "en": "You say “goodbye” to the teacher:",
+    "fr": "Vous dites « au revoir » au professeur :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "До свида́ния!"
+     },
+     {
+      "id": "b",
+      "text": "Пока́!"
+     },
+     {
+      "id": "c",
+      "text": "Приве́т!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Пока́ للأصدقاء. للمعلّمة: До свида́ния!",
+     "en": "Пока́ is for friends. To the teacher: До свида́ния!",
+     "fr": "Пока́, c’est entre amis. Au professeur : До свида́ния !",
+     "error_code": "register"
+    },
+    "c": {
+     "ar": "Приве́т تحية عند اللقاء، لا عند الوداع.",
+     "en": "Приве́т is for meeting, not leaving.",
+     "fr": "Приве́т sert à saluer en arrivant, pas en partant.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q12_2_privet",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": "приве́т",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "privet",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "مرحبًا",
+       "en": "hi",
+       "fr": "salut"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مع السلامة",
+       "en": "goodbye",
+       "fr": "au revoir"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "اسمي",
+       "en": "my name is",
+       "fr": "je m’appelle"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع السلامة = до свида́ния.",
+     "en": "goodbye = до свида́ния.",
+     "fr": "au revoir = до свида́ния.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "اسمي = меня́ зову́т.",
+     "en": "my name is = меня́ зову́т.",
+     "fr": "je m’appelle = меня́ зову́т.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q12_3_name",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تقول «اسمي توم»؟",
+    "en": "How do you say “My name is Tom”?",
+    "fr": "Comment dit-on « Je m’appelle Tom » ?"
+   },
+   "concept": "menya_zovut",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Меня́ зову́т Том."
+     },
+     {
+      "id": "b",
+      "text": "Как вас зову́т?"
+     },
+     {
+      "id": "c",
+      "text": "Я зову́т Том."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "هذا سؤال: ما اسمك؟",
+     "en": "That is the question: what is your name?",
+     "fr": "C’est la question : comment vous appelez-vous ?",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "العبارة ثابتة: Меня́ зову́т, لا Я зову́т.",
+     "en": "The phrase is fixed: Меня́ зову́т, not Я зову́т.",
+     "fr": "La formule est figée : Меня́ зову́т, pas Я зову́т.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q12_4_ty",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مع صديقك تستعمل:",
+    "en": "With your friend you use:",
+    "fr": "Avec votre ami, vous utilisez :"
+   },
+   "concept": "ty",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ты"
+     },
+     {
+      "id": "b",
+      "text": "вы"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "вы للمعلّم والغريب. مع الصديق: ты.",
+     "en": "вы is for a teacher or a stranger. With a friend: ты.",
+     "fr": "вы, c’est pour un professeur ou un inconnu. Avec un ami : ты.",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "q12_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Здра́вствуйте! Как вас зову́т?"
+     },
+     {
+      "id": "b",
+      "text": "Здра́вствуйте! Меня́ зову́т О́льга."
+     }
+    ],
+    "sentence": "v_privet_2"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: الجملة سؤال عن الاسم.",
+     "en": "Listen: the sentence asks for a name.",
+     "fr": "Écoutez : la phrase demande un nom.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q12_6_poka",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_greeting",
+   "prompt_target": "пока́",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "poka",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "باي (بين الأصدقاء)",
+       "en": "bye",
+       "fr": "salut (en partant)"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مرحبًا",
+       "en": "hello",
+       "fr": "bonjour"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "نعم",
+       "en": "yes",
+       "fr": "oui"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مرحبًا = здра́вствуйте، приве́т.",
+     "en": "hello = здра́вствуйте, приве́т.",
+     "fr": "bonjour = здра́вствуйте, приве́т.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "نعم = да.",
+     "en": "yes = да.",
+     "fr": "oui = да.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zdravstvuyte"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "privet"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "do_svidaniya"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "poka"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "menya_zovut"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kak_vas_zovut"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ty"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vy"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_zdravstvuyte"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_privet"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_kak_vas"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_poka"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_ty"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_vy"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_greeting"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex12_g_teacher"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex12_g_friend"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex12_g_vy"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_privet"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex12_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex12_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex12_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s12_zdravstvuyte"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s12_kak_vas"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s12_poka"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex12_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_1_bye"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_2_privet"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_3_name"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_4_ty"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_5_listen"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_6_poka"
+  }
+ ]
+}

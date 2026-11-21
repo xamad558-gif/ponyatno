@@ -1,0 +1,1586 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "bukvy_povtorenie",
+  "level": "pre_a1",
+  "position": 7,
+  "topic": {
+   "slug": "bukvy_i_zvuki",
+   "title": {
+    "ru": "Бу́квы и зву́ки",
+    "ar": "الحروف والأصوات",
+    "en": "Letters and sounds",
+    "fr": "Lettres et sons"
+   }
+  },
+  "title": {
+   "ru": "Алфави́т",
+   "ar": "الأبجدية: مراجعة الوحدة 1",
+   "en": "The alphabet: unit 1 review",
+   "fr": "L’alphabet : révision de l’unité 1"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть весь алфави́т и вы́вески: БАНК, ЦЕНТР, ХЛЕБ.",
+   "ar": "أستطيع أن أقرأ الأبجدية كلها ولافتات الشارع.",
+   "en": "I can read the whole alphabet and street signs.",
+   "fr": "Je sais lire tout l’alphabet et les enseignes de la rue."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "alfavit",
+   "new": true,
+   "passive": true,
+   "ru": {
+    "form": "алфавит",
+    "pos": "noun",
+    "stressed_form": "алфави́т",
+    "gender": "m",
+    "transliteration": {
+     "lat": "alfavit",
+     "ar": "ألفاڤيت"
+    }
+   },
+   "ar": [
+    {
+     "form": "الأبجدية"
+    }
+   ],
+   "en": [
+    {
+     "form": "alphabet"
+    }
+   ],
+   "fr": [
+    {
+     "form": "alphabet"
+    }
+   ],
+   "note": {
+    "ar": "كلمة للاطلاع: تفهمها ولا نطلب منك كتابتها.",
+    "en": "A word to recognise; you will not be asked to write it.",
+    "fr": "Un mot à reconnaître ; on ne vous demandera pas de l’écrire."
+   }
+  },
+  {
+   "slug": "bank",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "банк",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بنك"
+    }
+   ],
+   "en": [
+    {
+     "form": "bank"
+    }
+   ],
+   "fr": [
+    {
+     "form": "banque"
+    }
+   ]
+  },
+  {
+   "slug": "tsentr",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "центр",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "مركز، وسط المدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "centre, city centre"
+    }
+   ],
+   "fr": [
+    {
+     "form": "centre, centre-ville"
+    }
+   ]
+  },
+  {
+   "slug": "khleb",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "хлеб",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "خبز"
+    }
+   ],
+   "en": [
+    {
+     "form": "bread"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pain"
+    }
+   ]
+  },
+  {
+   "slug": "chay",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "чай",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "شاي"
+    }
+   ],
+   "en": [
+    {
+     "form": "tea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "thé"
+    }
+   ]
+  },
+  {
+   "slug": "zhurnal",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "журнал",
+    "pos": "noun",
+    "stressed_form": "журна́л"
+   },
+   "ar": [
+    {
+     "form": "مجلة"
+    }
+   ],
+   "en": [
+    {
+     "form": "magazine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "magazine, revue"
+    }
+   ]
+  },
+  {
+   "slug": "gorod",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "город",
+    "pos": "noun",
+    "stressed_form": "го́род"
+   },
+   "ar": [
+    {
+     "form": "مدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "city, town"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ville"
+    }
+   ]
+  },
+  {
+   "slug": "voda",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "вода",
+    "pos": "noun",
+    "stressed_form": "вода́"
+   },
+   "ar": [
+    {
+     "form": "ماء"
+    }
+   ],
+   "en": [
+    {
+     "form": "water"
+    }
+   ],
+   "fr": [
+    {
+     "form": "eau"
+    }
+   ]
+  },
+  {
+   "slug": "myod",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мёд",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "عسل"
+    }
+   ],
+   "en": [
+    {
+     "form": "honey"
+    }
+   ],
+   "fr": [
+    {
+     "form": "miel"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
+   ]
+  },
+  {
+   "slug": "papa",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "папа",
+    "pos": "noun",
+    "stressed_form": "па́па"
+   },
+   "ar": [
+    {
+     "form": "أب"
+    }
+   ],
+   "en": [
+    {
+     "form": "dad, father"
+    }
+   ],
+   "fr": [
+    {
+     "form": "papa, père"
+    }
+   ]
+  },
+  {
+   "slug": "tut",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "тут",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s6_sign_bank",
+   "ru": {
+    "text": "БАНК",
+    "stressed_text": "БАНК"
+   },
+   "ar": {
+    "text": "لافتة: بنك"
+   },
+   "en": {
+    "text": "Sign: bank"
+   },
+   "fr": {
+    "text": "Enseigne : banque"
+   },
+   "lexemes": [
+    {
+     "concept": "bank",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phon_voiced"
+  },
+  {
+   "slug": "s6_sign_tsentr",
+   "ru": {
+    "text": "ЦЕНТР",
+    "stressed_text": "ЦЕНТР"
+   },
+   "ar": {
+    "text": "لافتة: المركز"
+   },
+   "en": {
+    "text": "Sign: city centre"
+   },
+   "fr": {
+    "text": "Panneau : centre-ville"
+   },
+   "lexemes": [
+    {
+     "concept": "tsentr",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s6_sign_khleb",
+   "ru": {
+    "text": "ХЛЕБ",
+    "stressed_text": "ХЛЕБ"
+   },
+   "ar": {
+    "text": "لافتة: خبز (مخبز)"
+   },
+   "en": {
+    "text": "Sign: bread (bakery)"
+   },
+   "fr": {
+    "text": "Enseigne : pain (boulangerie)"
+   },
+   "lexemes": [
+    {
+     "concept": "khleb",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phon_soft"
+  },
+  {
+   "slug": "s6_sign_chay",
+   "ru": {
+    "text": "ЧАЙ",
+    "stressed_text": "ЧАЙ"
+   },
+   "ar": {
+    "text": "لافتة: شاي"
+   },
+   "en": {
+    "text": "Sign: tea"
+   },
+   "fr": {
+    "text": "Enseigne : thé"
+   },
+   "lexemes": [
+    {
+     "concept": "chay",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phon_hushing"
+  },
+  {
+   "slug": "s6_mama_papa",
+   "ru": {
+    "text": "Мама тут, папа там.",
+    "stressed_text": "Ма́ма тут, па́па там."
+   },
+   "ar": {
+    "text": "ماما هنا، وبابا هناك."
+   },
+   "en": {
+    "text": "Mum is here, Dad is there."
+   },
+   "fr": {
+    "text": "Maman est ici, papa est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "mama",
+     "role": "example"
+    },
+    {
+     "concept": "papa",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_letters"
+  },
+  {
+   "slug": "s6_moy_gorod",
+   "ru": {
+    "text": "Это мой город.",
+    "stressed_text": "Э́то мой го́род."
+   },
+   "ar": {
+    "text": "هذه مدينتي."
+   },
+   "en": {
+    "text": "This is my city."
+   },
+   "fr": {
+    "text": "C’est ma ville."
+   },
+   "lexemes": [
+    {
+     "concept": "moy",
+     "role": "example"
+    },
+    {
+     "concept": "gorod",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_voiced"
+  },
+  {
+   "slug": "v_vyveski_1",
+   "ru": {
+    "text": "Мама, тут банк?",
+    "stressed_text": "Ма́ма, тут банк?"
+   },
+   "ar": {
+    "text": "ماما، هل البنك هنا؟"
+   },
+   "en": {
+    "text": "Mum, is the bank here?"
+   },
+   "fr": {
+    "text": "Maman, la banque est ici ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vyveski_2",
+   "ru": {
+    "text": "Нет, тут хлеб.",
+    "stressed_text": "Нет, тут хлеб."
+   },
+   "ar": {
+    "text": "لا، هنا خبز (مخبز)."
+   },
+   "en": {
+    "text": "No, here is bread (a bakery)."
+   },
+   "fr": {
+    "text": "Non, ici c’est du pain (une boulangerie)."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vyveski_3",
+   "ru": {
+    "text": "Банк там?",
+    "stressed_text": "Банк там?"
+   },
+   "ar": {
+    "text": "هل البنك هناك؟"
+   },
+   "en": {
+    "text": "Is the bank over there?"
+   },
+   "fr": {
+    "text": "La banque est là-bas ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vyveski_4",
+   "ru": {
+    "text": "Да, банк там. Там центр.",
+    "stressed_text": "Да, банк там. Там центр."
+   },
+   "ar": {
+    "text": "نعم، البنك هناك. هناك المركز."
+   },
+   "en": {
+    "text": "Yes, the bank is there. The centre is there."
+   },
+   "fr": {
+    "text": "Oui, la banque est là-bas. Le centre est là-bas."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_letters",
+   "new": false,
+   "title": {
+    "ru": "Бу́квы А, О, У, М, Т, К",
+    "ar": "الحروف А، О، У، М، Т، К",
+    "en": "The letters А, О, У, М, Т, К",
+    "fr": "Les lettres А, О, У, М, Т, К"
+   },
+   "explanation": {
+    "ar": "تُكتب الروسية بالحروف **السيريلية** من **اليسار إلى اليمين**. وكل صوت علّة يُكتب حرفًا كاملًا، فلا حركات فوق الحروف أو تحتها كما في العربية.\n\nحروف هذا الدرس:\n- **А а** — صوت [ا] مفتوح: ма́ма\n- **О о** — صوت [o]، الشفتان مستديرتان والفم مفتوح: кот\n- **У у** — صوت [u] مثل الضمة الطويلة «و»: тут\n- **М м** — مثل **م**: ма́ма\n- **Т т** — مثل **ت**، وليس **ط**: там\n- **К к** — مثل **ك**، وليس **ق**: кто\n\nفي العربية صوت واحد قريب من **О** و**У** معًا، لذلك يخلط المبتدئ بينهما. في **О** يكون الفم أوسع، وفي **У** تنضم الشفتان أكثر.\n\nانتبه: **У у** يشبه الحرف اللاتيني *y*، لكنه يُقرأ [u].\n\n**العلامة فوق الحرف** (ма́ма) تدل على **النبر**: المقطع الذي ننطقه أقوى وأطول. لا تُكتب في الكتب واللافتات، ونضعها هنا لتساعدك. شرح النبر في الدرس 8.",
+    "en": "Russian is written in **Cyrillic**, from **left to right**. Every vowel is a full letter.\n\nThe letters of this lesson:\n- **А а** — open [a]: ма́ма\n- **О о** — [o], rounded lips, open mouth: кот\n- **У у** — [u], as in *food*: тут\n- **М м** — like *m*: ма́ма\n- **Т т** — like *t*: там\n- **К к** — like *k*: кто\n\n**О** and **У** are easy to mix up: for **О** the mouth is more open, for **У** the lips are closer.\n\nCareful: **У у** looks like the Latin *y*, but it is read [u].\n\n**The mark above a vowel** (ма́ма) shows the **stress**: the syllable said louder and longer. Books and signs do not print it; we add it to help you. Lesson 8 explains stress.",
+    "fr": "Le russe s’écrit en **cyrillique**, de **gauche à droite**. Chaque voyelle est une lettre à part entière.\n\nLes lettres de cette leçon :\n- **А а** — [a] ouvert : ма́ма\n- **О о** — [o], lèvres arrondies, bouche ouverte : кот\n- **У у** — [u], comme *ou* dans *fou* : тут\n- **М м** — comme *m* : ма́ма\n- **Т т** — comme *t* : там\n- **К к** — comme *k* : кто\n\nOn confond facilement **О** et **У** : pour **О** la bouche est plus ouverte, pour **У** les lèvres sont plus serrées.\n\nAttention : **У у** ressemble au *y* latin, mais se lit [u].\n\n**Le signe au-dessus d’une voyelle** (ма́ма) indique l’**accent tonique** : la syllabe prononcée plus fort et plus longtemps. Les livres et les enseignes ne le notent pas ; nous l’ajoutons pour vous aider. La leçon 8 explique l’accent."
+   }
+  },
+  {
+   "code": "phon_y_i",
+   "new": false,
+   "title": {
+    "ru": "Бу́квы И, Ы, Э, Н, С, Р, П",
+    "ar": "الحروف И، Ы، Э، Н، С، Р، П",
+    "en": "The letters И, Ы, Э, Н, С, Р, П",
+    "fr": "Les lettres И, Ы, Э, Н, С, Р, П"
+   },
+   "explanation": {
+    "ar": "حروف هذا الدرس:\n- **И и** — صوت [i] مثل الياء الطويلة: рис\n- **Ы ы** — صوت [ɨ] ليس في العربية: сын\n- **Э э** — صوت [e] مفتوح، مثل الهمزة المكسورة في «إِذا»: э́то\n- **Н н** — مثل **ن**: нос\n- **С с** — مثل **س**: сын\n- **Р р** — مثل **ر**: рис\n- **П п** — صوت [p]، ليس في العربية: па́па\n\n**كيف تنطق Ы:** قل «ي» ثم اسحب لسانك إلى الخلف دون أن تحرك شفتيك. الفرق بين **И** و**Ы** يغيّر الكلمة، فلا تخلط بينهما.\n\n**كيف تنطق П:** أغلق الشفتين كما في **ب**، لكن أخرج الهواء بلا صوت من الحلق. إذا قلت «بابا» بدل па́па فهم الروسي كلمة أخرى.\n\nانتبه: **Н** يشبه *H* اللاتيني ويُقرأ [n]، و**С** يشبه *C* ويُقرأ [s]، و**Р** يشبه *P* ويُقرأ [r].",
+    "en": "The letters of this lesson:\n- **И и** — [i], as in *see*: рис\n- **Ы ы** — [ɨ], a sound English does not have: сын\n- **Э э** — open [e], as in *met*: э́то\n- **Н н** — [n]: нос\n- **С с** — [s]: сын\n- **Р р** — rolled [r]: рис\n- **П п** — [p]: па́па\n\n**How to say Ы:** say *ee*, then pull your tongue back without moving your lips. **И** and **Ы** change the word, so keep them apart.\n\nCareful: **Н** looks like Latin *H* but is [n], **С** looks like *C* but is [s], and **Р** looks like *P* but is [r].",
+    "fr": "Les lettres de cette leçon :\n- **И и** — [i], comme dans *lit* : рис\n- **Ы ы** — [ɨ], un son qui n’existe pas en français : сын\n- **Э э** — [e] ouvert, comme dans *mère* : э́то\n- **Н н** — [n] : нос\n- **С с** — [s] : сын\n- **Р р** — [r] roulé : рис\n- **П п** — [p] : па́па\n\n**Comment dire Ы :** dites *i*, puis reculez la langue sans bouger les lèvres. **И** et **Ы** changent le sens du mot : ne les confondez pas.\n\nAttention : **Н** ressemble au *H* latin mais se lit [n], **С** ressemble à *C* mais se lit [s], et **Р** ressemble à *P* mais se lit [r]."
+   }
+  },
+  {
+   "code": "phon_voiced",
+   "new": false,
+   "title": {
+    "ru": "Зво́нкие и глухи́е согла́сные",
+    "ar": "الحروف المجهورة والمهموسة",
+    "en": "Voiced and voiceless consonants",
+    "fr": "Consonnes sonores et sourdes"
+   },
+   "explanation": {
+    "ar": "حروف هذا الدرس:\n- **Д д** — مثل **د**: дом\n- **Б б** — مثل **ب**: банк\n- **В в** — صوت [v]، ليس في العربية: вода́\n- **Г г** — صوت [g] مثل **ج** المصرية: го́род\n- **З з** — مثل **ز**: зал\n- **Л л** — مثل **ل** المفخمة في «الله»: стол\n\n**الأزواج:** كثير من الحروف الروسية تأتي أزواجًا. الحرف المجهور يخرج مع صوت من الحلق، والمهموس هو الحرف نفسه بلا صوت. ضع يدك على حلقك لتشعر بالفرق:\n- **Б** ← **П**: банк، па́па\n- **Д** ← **Т**: дом، там\n- **Г** ← **К**: го́род، кот\n- **З** ← **С**: зал، сын\n\n**كيف تنطق В:** ضع أسنانك العليا على شفتك السفلى كما في **ف**، لكن أخرج معها صوتًا من الحلق. В ليست **و**، وليست **ب**.\n\nانتبه: **В** يشبه *B* اللاتيني ويُقرأ [v]، و**З** يشبه الرقم *3* ويُقرأ «ز».",
+    "en": "The letters of this lesson:\n- **Д д** — [d]: дом\n- **Б б** — [b]: банк\n- **В в** — [v]: вода́\n- **Г г** — [g], as in *go*: го́род\n- **З з** — [z]: зал\n- **Л л** — a dark [l], as in *full*: стол\n\n**Pairs:** many Russian consonants come in pairs. The voiced one is said with the voice, the voiceless one is the same sound without it. Put a hand on your throat to feel it:\n- **Б** ← **П**: банк, па́па\n- **Д** ← **Т**: дом, там\n- **Г** ← **К**: го́род, кот\n- **З** ← **С**: зал, сын\n\nCareful: **В** looks like Latin *B* but is [v], and **З** looks like the digit *3* but is [z].",
+    "fr": "Les lettres de cette leçon :\n- **Д д** — [d] : дом\n- **Б б** — [b] : банк\n- **В в** — [v] : вода́\n- **Г г** — [g], comme dans *gare* : го́род\n- **З з** — [z] : зал\n- **Л л** — un [l] dur, prononcé au fond de la bouche : стол\n\n**Les paires :** beaucoup de consonnes russes vont par paires. La sonore se prononce avec la voix, la sourde est le même son sans la voix. Posez la main sur la gorge pour le sentir :\n- **Б** ← **П** : банк, па́па\n- **Д** ← **Т** : дом, там\n- **Г** ← **К** : го́род, кот\n- **З** ← **С** : зал, сын\n\nAttention : **В** ressemble au *B* latin mais se lit [v], et **З** ressemble au chiffre *3* mais se lit [z]."
+   }
+  },
+  {
+   "code": "phon_iotated",
+   "new": false,
+   "title": {
+    "ru": "Бу́квы Е, Ё, Я, Ю, Й",
+    "ar": "الحروف Е، Ё، Я، Ю، Й",
+    "en": "The letters Е, Ё, Я, Ю, Й",
+    "fr": "Les lettres Е, Ё, Я, Ю, Й"
+   },
+   "explanation": {
+    "ar": "حروف هذا الدرس:\n- **Й й** — ياء قصيرة ساكنة، مثل **ي** في «باي»: май، мой\n- **Я я** — [йа] مثل «يا»: я\n- **Ю ю** — [йу] مثل «يو»: юг\n- **Е е** — [йэ] مثل «يِ»: нет\n- **Ё ё** — [йо] مثل «يو» المفتوحة: мёд، моё\n\n**قاعدة Я Ю Е Ё:** في أول الكلمة أو بعد حرف صوتي تُقرأ صوتين، ياء ثم حرف صوتي: я = [йа]، моё = [майо́]. وبعد حرف ساكن تُقرأ حرفًا صوتيًا واحدًا، لكنها تجعل الساكن قبلها **لينًا**: нет = [н’эт]، мёд = [м’от]. الساكن اللين ننطقه ولساننا مرفوع نحو سقف الفم، كأننا سنقول ي.\n\n**الأزواج:** А ← Я، У ← Ю، Э ← Е، О ← Ё.\n\n**Ё منبورة دائمًا.** وفي الكتب والجرائد تُكتب غالبًا بلا نقطتين: мед = мёд. نحن نكتب النقطتين لتعرف النطق.\n\nانتبه: **Я** ليست R معكوسة، و**Й** ليست И: мой كلمة من مقطع واحد.",
+    "en": "The letters of this lesson:\n- **Й й** — a short [j], as in *boy*: май, мой\n- **Я я** — [ja], as in *yard*: я\n- **Ю ю** — [ju], as in *you*: юг\n- **Е е** — [je], as in *yes*: нет\n- **Ё ё** — [jo], as in *yoghurt*: мёд, моё\n\n**The rule for Я Ю Е Ё:** at the start of a word or after a vowel they are two sounds, [j] plus a vowel: я = [йа], моё = [майо́]. After a consonant they are one vowel, but they make the consonant before them **soft**: нет = [н’эт], мёд = [м’от]. A soft consonant is said with the tongue raised towards the roof of the mouth, as if starting a [j].\n\n**Pairs:** А ← Я, У ← Ю, Э ← Е, О ← Ё.\n\n**Ё is always stressed.** Books and newspapers usually print it without the dots: мед = мёд. We keep the dots so you know how to say it.\n\nCareful: **Я** is not a backwards R, and **Й** is not И: мой has one syllable.",
+    "fr": "Les lettres de cette leçon :\n- **Й й** — un [j] bref, comme dans *paille* : май, мой\n- **Я я** — [ja], comme dans *yaourt* : я\n- **Ю ю** — [ju], comme dans *you* : юг\n- **Е е** — [je], comme dans *yéti* : нет\n- **Ё ё** — [jo], comme dans *yoga* : мёд, моё\n\n**La règle de Я Ю Е Ё :** en début de mot ou après une voyelle, ce sont deux sons, [j] puis une voyelle : я = [йа], моё = [майо́]. Après une consonne, c’est une seule voyelle, mais elle rend la consonne d’avant **mouillée** : нет = [н’эт], мёд = [м’от]. Une consonne mouillée se dit la langue levée vers le palais, comme pour commencer un [j].\n\n**Les paires :** А ← Я, У ← Ю, Э ← Е, О ← Ё.\n\n**Ё est toujours accentué.** Les livres et les journaux l’impriment souvent sans les points : мед = мёд. Nous gardons les points pour que vous sachiez le prononcer.\n\nAttention : **Я** n’est pas un R à l’envers, et **Й** n’est pas И : мой n’a qu’une syllabe."
+   }
+  },
+  {
+   "code": "phon_hushing",
+   "new": false,
+   "title": {
+    "ru": "Бу́квы Ж, Ш, Ц и Ч, Щ",
+    "ar": "صلبة دائمًا ولينة دائمًا: Ж، Ш، Ц وЧ، Щ",
+    "en": "Always hard, always soft: Ж, Ш, Ц and Ч, Щ",
+    "fr": "Toujours durs, toujours mouillés : Ж, Ш, Ц et Ч, Щ"
+   },
+   "explanation": {
+    "ar": "خمسة حروف جديدة، وكلها أصوات لا تتغير:\n\n**صلبة دائمًا:**\n- **Ж ж** — مثل «ج» الشامية، أو j في journal: журна́л.\n- **Ш ш** — مثل **ش**، لكن اللسان أبعد إلى الخلف: шко́ла.\n- **Ц ц** — «تس» معًا في صوت واحد: центр.\n\n**لينة دائمًا:**\n- **Ч ч** — «تش»: чай.\n- **Щ щ** — «ش» طويلة ناعمة: борщ.\n\nالحرف **الصلب** يُنطق واللسان منخفض، والحرف **اللين** يُنطق واللسان مرفوع نحو سقف الفم، كأننا سنقول ي.\n\nلأن Ж وШ صلبتان دائمًا، نكتب بعدهما **И** ونسمع [ы]: маши́на = [машы́на].\n\nانتبه: **Ш** ليست W، و**Ц** ليست U، و**Ч** ليست الرقم 4.",
+    "en": "Five new letters, and their sounds never change:\n\n**Always hard:**\n- **Ж ж** — like *s* in *pleasure*: журна́л.\n- **Ш ш** — a hard *sh*, the tongue further back: шко́ла.\n- **Ц ц** — *ts* as one sound, as in *cats*: центр.\n\n**Always soft:**\n- **Ч ч** — *ch* as in *chair*: чай.\n- **Щ щ** — a long, soft *sh*: борщ.\n\nA **hard** consonant is said with the tongue low; a **soft** one with the tongue raised towards the roof of the mouth, as if starting a [j].\n\nBecause Ж and Ш are always hard, we write **И** after them but hear [ы]: маши́на = [машы́на].\n\nCareful: **Ш** is not W, **Ц** is not U, and **Ч** is not the digit 4.",
+    "fr": "Cinq nouvelles lettres, dont le son ne change jamais :\n\n**Toujours durs :**\n- **Ж ж** — comme le *j* de *journal* : журна́л.\n- **Ш ш** — un *ch* dur, la langue plus en arrière : шко́ла.\n- **Ц ц** — *ts* en un seul son : центр.\n\n**Toujours mouillés :**\n- **Ч ч** — *tch* : чай.\n- **Щ щ** — un *ch* long et doux : борщ.\n\nUne consonne **dure** se prononce la langue basse ; une consonne **mouillée**, la langue levée vers le palais, comme pour commencer un [j].\n\nComme Ж et Ш sont toujours durs, on écrit **И** après eux mais on entend [ы] : маши́на = [машы́на].\n\nAttention : **Ш** n’est pas W, **Ц** n’est pas U, et **Ч** n’est pas le chiffre 4."
+   }
+  },
+  {
+   "code": "phon_soft",
+   "new": false,
+   "title": {
+    "ru": "Бу́квы Ь и Ъ, Х и Ф",
+    "ar": "العلامتان Ь وЪ، والحرفان Х وФ",
+    "en": "The signs Ь and Ъ, the letters Х and Ф",
+    "fr": "Les signes Ь et Ъ, les lettres Х et Ф"
+   },
+   "explanation": {
+    "ar": "بهذا الدرس تكتمل الأبجدية: 33 حرفًا.\n\n**حرفان بلا صوت:**\n- **Ь** (العلامة اللينة) لا يُنطق، بل يجعل الحرف قبله **لينًا**: день = [д’эн’]، дверь = [дв’эр’]. اللين يعني أن نرفع اللسان نحو سقف الفم، كأننا سنقول ي.\n- **Ъ** (العلامة الصلبة) لا يُنطق، بل **يفصل** الحرف قبله عن Е Ё Я Ю بعده، فنسمع [й]: подъе́зд = [пад’йэ́ст].\n\n**حرفان سهلان:**\n- **Х х** مثل **خ**: хлеб.\n- **Ф ф** مثل **ف**: ко́фе، шкаф.\n\nانتبه: **Х** ليست X اللاتينية، و**Ь** ليست b.",
+    "en": "With this lesson the alphabet is complete: 33 letters.\n\n**Two letters with no sound:**\n- **Ь** (soft sign) is not pronounced; it makes the consonant before it **soft**: день = [д’эн’], дверь = [дв’эр’]. Soft means the tongue is raised towards the roof of the mouth, as if starting a [j].\n- **Ъ** (hard sign) is not pronounced; it **separates** the consonant from Е Ё Я Ю, so you hear [й]: подъе́зд = [пад’йэ́ст].\n\n**Two easy letters:**\n- **Х х** is a throaty *h*, as in *loch*: хлеб.\n- **Ф ф** is *f*: ко́фе, шкаф.\n\nCareful: **Х** is not Latin X, and **Ь** is not b.",
+    "fr": "Avec cette leçon, l’alphabet est complet : 33 lettres.\n\n**Deux lettres sans son :**\n- **Ь** (signe mou) ne se prononce pas ; il **mouille** la consonne d’avant : день = [д’эн’], дверь = [дв’эр’]. Mouillé veut dire la langue levée vers le palais, comme pour commencer un [j].\n- **Ъ** (signe dur) ne se prononce pas ; il **sépare** la consonne de Е Ё Я Ю, on entend donc [й] : подъе́зд = [пад’йэ́ст].\n\n**Deux lettres faciles :**\n- **Х х** comme la *jota* espagnole : хлеб.\n- **Ф ф** comme *f* : ко́фе, шкаф.\n\nAttention : **Х** n’est pas le X latin, et **Ь** n’est pas b."
+   }
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_vyveski",
+   "title": {
+    "ru": "Тут банк?",
+    "ar": "هل البنك هنا؟",
+    "en": "Is the bank here?",
+    "fr": "La banque est ici ?"
+   },
+   "lines": [
+    {
+     "speaker": "Сын",
+     "sentence": "v_vyveski_1"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "v_vyveski_2"
+    },
+    {
+     "speaker": "Сын",
+     "sentence": "v_vyveski_3"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "v_vyveski_4"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex6_g_n",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "الحرف الروسي Н يُقرأ:",
+    "en": "The Russian letter Н is read:",
+    "fr": "La lettre russe Н se lit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "[н] مثل ن",
+       "en": "[n]",
+       "fr": "[n]"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "[х] مثل هـ",
+       "en": "[h]",
+       "fr": "[h]"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "[и] مثل إ",
+       "en": "[i]",
+       "fr": "[i]"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Н تشبه H اللاتينية لكنها [н]: нос.",
+     "en": "Н looks like Latin H but is [n]: нос.",
+     "fr": "Н ressemble au H latin mais se lit [n] : нос.",
+     "error_code": "false_friend"
+    },
+    "c": {
+     "ar": "[и] هو الحرف И. أما Н فهي [н].",
+     "en": "[i] is the letter И. Н is [n].",
+     "fr": "[i], c’est la lettre И. Н se lit [n].",
+     "error_code": "false_friend"
+    }
+   }
+  },
+  {
+   "slug": "ex6_g_r",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_y_i",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "الحرف الروسي Р يُقرأ:",
+    "en": "The Russian letter Р is read:",
+    "fr": "La lettre russe Р se lit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "[п] مثل ب",
+       "en": "[p]",
+       "fr": "[p]"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "[р] مثل ر",
+       "en": "[r]",
+       "fr": "[r]"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "[ф] مثل ف",
+       "en": "[f]",
+       "fr": "[f]"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Р تشبه P اللاتينية لكنها [р]: рис. أما [п] فهي П.",
+     "en": "Р looks like Latin P but is [r]: рис. [p] is П.",
+     "fr": "Р ressemble au P latin mais se lit [r] : рис. [p], c’est П.",
+     "error_code": "false_friend"
+    },
+    "c": {
+     "ar": "[ф] هو الحرف Ф: шкаф.",
+     "en": "[f] is the letter Ф: шкаф.",
+     "fr": "[f], c’est la lettre Ф : шкаф.",
+     "error_code": "false_friend"
+    }
+   }
+  },
+  {
+   "slug": "ex6_g_v",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_voiced",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "الحرف الروسي В يُقرأ:",
+    "en": "The Russian letter В is read:",
+    "fr": "La lettre russe В se lit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "[б] مثل ب",
+       "en": "[b]",
+       "fr": "[b]"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "[в] مثل ڤ",
+       "en": "[v]",
+       "fr": "[v]"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "[й] مثل ي",
+       "en": "[y]",
+       "fr": "[y]"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "В تشبه B اللاتينية لكنها [в]: вода́. أما [б] فهي Б.",
+     "en": "В looks like Latin B but is [v]: вода́. [b] is Б.",
+     "fr": "В ressemble au B latin mais se lit [v] : вода́. [b], c’est Б.",
+     "error_code": "false_friend"
+    },
+    "c": {
+     "ar": "[й] هو الحرف Й: май.",
+     "en": "[y] is the letter Й: май.",
+     "fr": "[j], c’est la lettre Й : май.",
+     "error_code": "false_friend"
+    }
+   }
+  },
+  {
+   "slug": "ex6_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_voiced",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين البنك؟",
+    "en": "Where is the bank?",
+    "fr": "Où est la banque ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Банк тут."
+     },
+     {
+      "id": "b",
+      "text": "Банк там."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "ماما تقول: «Да, банк там.»",
+     "en": "Mum says «Да, банк там.»",
+     "fr": "Maman dit « Да, банк там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex6_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يوجد هنا؟",
+    "en": "What is here?",
+    "fr": "Qu’est-ce qu’il y a ici ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "хлеб"
+     },
+     {
+      "id": "b",
+      "text": "банк"
+     },
+     {
+      "id": "c",
+      "text": "чай"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "البنك هناك. هنا: «Нет, тут хлеб.»",
+     "en": "The bank is over there. Here: «Нет, тут хлеб.»",
+     "fr": "La banque est là-bas. Ici : « Нет, тут хлеб. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "لا ذكر للشاي. ماما تقول: «Нет, тут хлеб.»",
+     "en": "No tea is mentioned. Mum says «Нет, тут хлеб.»",
+     "fr": "Pas de thé ici. Maman dit « Нет, тут хлеб. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex6_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مع مَن يتكلم الابن؟",
+    "en": "Who is the son talking to?",
+    "fr": "À qui parle le fils ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Па́па"
+     },
+     {
+      "id": "b",
+      "text": "Ма́ма"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "الابن يقول: «Ма́ма, тут банк?»",
+     "en": "The son says «Ма́ма, тут банк?»",
+     "fr": "Le fils dit « Ма́ма, тут банк ? »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex6_write_alphabet",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة في الأبجدية.",
+    "en": "Type the missing letters of the alphabet.",
+    "fr": "Tapez les lettres manquantes de l’alphabet."
+   },
+   "hint_explain": {
+    "ar": "33 حرفًا بالترتيب. الناقص: حرف بعد Б، وحرف بعد Ё، وحرف بعد Ф، وآخر حرف.",
+    "en": "33 letters in order. Missing: the letter after Б, after Ё, after Ф, and the last one.",
+    "fr": "33 lettres dans l’ordre. Il manque la lettre après Б, après Ё, après Ф, et la dernière."
+   },
+   "payload": {
+    "text": "А Б {1} Г Д Е Ё {2} З И Й К Л М Н О П Р С Т У Ф {3} Ц Ч Ш Щ Ъ Ы Ь Э Ю {4}",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "В",
+      "в"
+     ],
+     "2": [
+      "Ж",
+      "ж"
+     ],
+     "3": [
+      "Х",
+      "х"
+     ],
+     "4": [
+      "Я",
+      "я"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "بعد Б يأتي В، وليس Г.",
+     "en": "After Б comes В, not Г.",
+     "fr": "Après Б vient В, pas Г.",
+     "error_code": "wrong_letter"
+    },
+    "4": {
+     "ar": "آخر حرف في الأبجدية Я.",
+     "en": "The last letter is Я.",
+     "fr": "La dernière lettre est Я.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q6_1_small_d",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_voiced",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ما الحرف الصغير للحرف Д؟",
+    "en": "What is the small letter for Д?",
+    "fr": "Quelle est la minuscule de Д ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "д"
+     },
+     {
+      "id": "b",
+      "text": "б"
+     },
+     {
+      "id": "c",
+      "text": "л"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "б صغير Б.",
+     "en": "б is small Б.",
+     "fr": "б est la minuscule de Б.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "л صغير Л.",
+     "en": "л is small Л.",
+     "fr": "л est la minuscule de Л.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q6_2_soft_sign",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في أي كلمة العلامة اللينة Ь؟",
+    "en": "Which word has the soft sign Ь?",
+    "fr": "Quel mot contient le signe mou Ь ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "дом"
+     },
+     {
+      "id": "b",
+      "text": "день"
+     },
+     {
+      "id": "c",
+      "text": "чай"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "дом بلا Ь.",
+     "en": "дом has no Ь.",
+     "fr": "дом n’a pas de Ь.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "чай آخرها Й، وليس Ь.",
+     "en": "чай ends in Й, not Ь.",
+     "fr": "чай se termine par Й, pas par Ь.",
+     "error_code": "wrong_letter"
+    }
+   }
+  },
+  {
+   "slug": "q6_3_sign_khleb",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_soft",
+   "prompt_target": "ХЛЕБ",
+   "prompt_explain": {
+    "ar": "ماذا تعني هذه اللافتة؟",
+    "en": "What does this sign mean?",
+    "fr": "Que veut dire cette enseigne ?"
+   },
+   "concept": "khleb",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "بنك",
+       "en": "bank",
+       "fr": "banque"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "خبز",
+       "en": "bread",
+       "fr": "pain"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "شاي",
+       "en": "tea",
+       "fr": "thé"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "بنك = БАНК.",
+     "en": "bank = БАНК.",
+     "fr": "banque = БАНК.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "شاي = ЧАЙ.",
+     "en": "tea = ЧАЙ.",
+     "fr": "thé = ЧАЙ.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q6_4_ya",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_iotated",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "الحرف Я يُقرأ:",
+    "en": "The letter Я is read:",
+    "fr": "La lettre Я se lit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[йа]"
+     },
+     {
+      "id": "b",
+      "text": "[р]"
+     },
+     {
+      "id": "c",
+      "text": "[и]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Я ليست R معكوسة: я = [йа].",
+     "en": "Я is not a backwards R: я = [йа].",
+     "fr": "Я n’est pas un R à l’envers : я = [йа].",
+     "error_code": "false_friend"
+    },
+    "c": {
+     "ar": "[и] هو الحرف И.",
+     "en": "[и] is the letter И.",
+     "fr": "[и], c’est la lettre И.",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q6_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_letters",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ма́ма тут, па́па там."
+     },
+     {
+      "id": "b",
+      "text": "Па́па тут, ма́ма там."
+     }
+    ],
+    "sentence": "s6_mama_papa"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى أول كلمة: ма́ма.",
+     "en": "Listen to the first word: ма́ма.",
+     "fr": "Écoutez le premier mot : ма́ма.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q6_6_after_a",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_voiced",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي حرف يأتي بعد А في الأبجدية؟",
+    "en": "Which letter comes after А in the alphabet?",
+    "fr": "Quelle lettre vient après А dans l’alphabet ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "В"
+     },
+     {
+      "id": "b",
+      "text": "Б"
+     },
+     {
+      "id": "c",
+      "text": "Д"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "В تأتي بعد Б: А Б В.",
+     "en": "В comes after Б: А Б В.",
+     "fr": "В vient après Б : А Б В.",
+     "error_code": "wrong_letter"
+    },
+    "c": {
+     "ar": "Д بعيدة: А Б В Г Д.",
+     "en": "Д is further on: А Б В Г Д.",
+     "fr": "Д vient plus loin : А Б В Г Д.",
+     "error_code": "wrong_letter"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "alfavit"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "bank"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tsentr"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "khleb"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chay"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zhurnal"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "gorod"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "voda"
+  },
+  {
+   "position": 9,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "myod"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_sign_bank"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_sign_tsentr"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_sign_khleb"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_sign_chay"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_mama_papa"
+  },
+  {
+   "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_moy_gorod"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_letters"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_y_i"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_voiced"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_iotated"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_hushing"
+  },
+  {
+   "position": 21,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_soft"
+  },
+  {
+   "position": 22,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex6_g_n"
+  },
+  {
+   "position": 23,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex6_g_r"
+  },
+  {
+   "position": 24,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex6_g_v"
+  },
+  {
+   "position": 25,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_vyveski"
+  },
+  {
+   "position": 26,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex6_d1"
+  },
+  {
+   "position": 27,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex6_d2"
+  },
+  {
+   "position": 28,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex6_d3"
+  },
+  {
+   "position": 29,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s6_mama_papa"
+  },
+  {
+   "position": 30,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s6_moy_gorod"
+  },
+  {
+   "position": 31,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s6_sign_tsentr"
+  },
+  {
+   "position": 32,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex6_write_alphabet"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_1_small_d"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_2_soft_sign"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_3_sign_khleb"
+  },
+  {
+   "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_4_ya"
+  },
+  {
+   "position": 37,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_5_listen"
+  },
+  {
+   "position": 38,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_6_after_a"
+  }
+ ]
+}

@@ -1,0 +1,1558 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "intonatsiya",
+  "level": "pre_a1",
+  "position": 4,
+  "topic": {
+   "slug": "kak_zvuchit_slovo",
+   "title": {
+    "ru": "Как звучи́т сло́во",
+    "ar": "كيف تُنطق الكلمة",
+    "en": "How a word sounds",
+    "fr": "Comment sonne un mot"
+   }
+  },
+  "title": {
+   "ru": "Э́то банк?",
+   "ar": "السؤال والخبر",
+   "en": "Question or statement",
+   "fr": "Question ou affirmation"
+  },
+  "objective": {
+   "ru": "Могу́ спроси́ть: Где банк? Па́па до́ма?",
+   "ar": "أستطيع أن أميّز السؤال من الخبر بالصوت، وأسأل «أين؟».",
+   "en": "I can tell a question from a statement by the voice, and ask “where?”.",
+   "fr": "Je sais distinguer une question d’une affirmation à l’oreille, et demander « où ? »."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "gde",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "где",
+    "pos": "adv",
+    "transliteration": {
+     "lat": "gde",
+     "ar": "غدي"
+    }
+   },
+   "ar": [
+    {
+     "form": "أين"
+    }
+   ],
+   "en": [
+    {
+     "form": "where"
+    }
+   ],
+   "fr": [
+    {
+     "form": "où"
+    }
+   ],
+   "note": {
+    "ar": "كلمة سؤال: Где банк? = أين البنك؟",
+    "en": "A question word: Где банк? = Where is the bank?",
+    "fr": "Mot interrogatif : Где банк ? = Où est la banque ?"
+   }
+  },
+  {
+   "slug": "kak",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "как",
+    "pos": "adv",
+    "transliteration": {
+     "lat": "kak",
+     "ar": "كاك"
+    }
+   },
+   "ar": [
+    {
+     "form": "كيف"
+    }
+   ],
+   "en": [
+    {
+     "form": "how"
+    }
+   ],
+   "fr": [
+    {
+     "form": "comment"
+    }
+   ],
+   "note": {
+    "ar": "ونقولها وحدها إذا لم نسمع جيدًا: Как? = ماذا قلت؟",
+    "en": "Alone it also means “Sorry, what?”: Как?",
+    "fr": "Seul, il veut aussi dire « Pardon ? » : Как ?"
+   }
+  },
+  {
+   "slug": "vot",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "вот",
+    "pos": "phrase",
+    "transliteration": {
+     "lat": "vot",
+     "ar": "ڤوت"
+    }
+   },
+   "ar": [
+    {
+     "form": "ها هو، ها هي"
+    }
+   ],
+   "en": [
+    {
+     "form": "here is, here it is"
+    }
+   ],
+   "fr": [
+    {
+     "form": "voici, voilà"
+    }
+   ],
+   "note": {
+    "ar": "نشير بها إلى الشيء: Вот банк. = ها هو البنك.",
+    "en": "Used to point: Вот банк. = Here is the bank.",
+    "fr": "Pour montrer : Вот банк. = Voilà la banque."
+   }
+  },
+  {
+   "slug": "zdes",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "здесь",
+    "pos": "adv",
+    "transliteration": {
+     "lat": "zdes'",
+     "ar": "زديس"
+    }
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
+   ],
+   "note": {
+    "ar": "مثل тут تمامًا، لكنها أكثر رسمية.",
+    "en": "Same as тут, a bit more formal.",
+    "fr": "Comme тут, un peu plus soutenu."
+   }
+  },
+  {
+   "slug": "seychas",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сейчас",
+    "pos": "adv",
+    "stressed_form": "сейча́с",
+    "transliteration": {
+     "lat": "seychas",
+     "ar": "سيتشاس"
+    }
+   },
+   "ar": [
+    {
+     "form": "الآن"
+    }
+   ],
+   "en": [
+    {
+     "form": "now"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maintenant"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [сич’а́с].",
+    "en": "Said [сич’а́с].",
+    "fr": "Se prononce [сич’а́с]."
+   }
+  },
+  {
+   "slug": "doma",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "дома",
+    "pos": "adv",
+    "stressed_form": "до́ма",
+    "transliteration": {
+     "lat": "doma",
+     "ar": "دوما"
+    }
+   },
+   "ar": [
+    {
+     "form": "في البيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "at home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "à la maison"
+    }
+   ],
+   "note": {
+    "ar": "اقارن: дом = بيت، до́ма = في البيت.",
+    "en": "Compare: дом = house, до́ма = at home.",
+    "fr": "Comparez : дом = maison, до́ма = à la maison."
+   }
+  },
+  {
+   "slug": "bank",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "банк",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بنك"
+    }
+   ],
+   "en": [
+    {
+     "form": "bank"
+    }
+   ],
+   "fr": [
+    {
+     "form": "banque"
+    }
+   ]
+  },
+  {
+   "slug": "papa",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "папа",
+    "pos": "noun",
+    "stressed_form": "па́па"
+   },
+   "ar": [
+    {
+     "form": "أب"
+    }
+   ],
+   "en": [
+    {
+     "form": "dad, father"
+    }
+   ],
+   "fr": [
+    {
+     "form": "papa, père"
+    }
+   ]
+  },
+  {
+   "slug": "da",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "да",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "نعم"
+    }
+   ],
+   "en": [
+    {
+     "form": "yes"
+    }
+   ],
+   "fr": [
+    {
+     "form": "oui"
+    }
+   ]
+  },
+  {
+   "slug": "chay",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "чай",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "شاي"
+    }
+   ],
+   "en": [
+    {
+     "form": "tea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "thé"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
+    }
+   ]
+  },
+  {
+   "slug": "may",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "май",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "مايو، أيار"
+    }
+   ],
+   "en": [
+    {
+     "form": "May"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mai"
+    }
+   ]
+  },
+  {
+   "slug": "khorosho",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "хорошо",
+    "pos": "adv",
+    "stressed_form": "хорошо́"
+   },
+   "ar": [
+    {
+     "form": "جيد، حسنًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "good, fine, OK"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bien, d’accord"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s10_gde_bank",
+   "ru": {
+    "text": "Где банк? Вот банк.",
+    "stressed_text": "Где банк? Вот банк."
+   },
+   "ar": {
+    "text": "أين البنك؟ ها هو البنك."
+   },
+   "en": {
+    "text": "Where is the bank? Here is the bank."
+   },
+   "fr": {
+    "text": "Où est la banque ? Voilà la banque."
+   },
+   "lexemes": [
+    {
+     "concept": "gde",
+     "role": "target"
+    },
+    {
+     "concept": "vot",
+     "role": "target"
+    },
+    {
+     "concept": "bank",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "s10_papa_doma",
+   "ru": {
+    "text": "Папа дома? Да, дома.",
+    "stressed_text": "Па́па до́ма? Да, до́ма."
+   },
+   "ar": {
+    "text": "هل بابا في البيت؟ نعم، في البيت."
+   },
+   "en": {
+    "text": "Is Dad at home? Yes, at home."
+   },
+   "fr": {
+    "text": "Papa est à la maison ? Oui, à la maison."
+   },
+   "lexemes": [
+    {
+     "concept": "doma",
+     "role": "target"
+    },
+    {
+     "concept": "papa",
+     "role": "example"
+    },
+    {
+     "concept": "da",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "s10_gde_chay",
+   "ru": {
+    "text": "Где мой чай? Вот чай.",
+    "stressed_text": "Где мой чай? Вот чай."
+   },
+   "ar": {
+    "text": "أين شايي؟ ها هو الشاي."
+   },
+   "en": {
+    "text": "Where is my tea? Here is the tea."
+   },
+   "fr": {
+    "text": "Où est mon thé ? Voilà le thé."
+   },
+   "lexemes": [
+    {
+     "concept": "gde",
+     "role": "target"
+    },
+    {
+     "concept": "vot",
+     "role": "target"
+    },
+    {
+     "concept": "chay",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "s10_zdes",
+   "ru": {
+    "text": "Мама здесь, папа там.",
+    "stressed_text": "Ма́ма здесь, па́па там."
+   },
+   "ar": {
+    "text": "ماما هنا، وبابا هناك."
+   },
+   "en": {
+    "text": "Mum is here, Dad is there."
+   },
+   "fr": {
+    "text": "Maman est ici, papa est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "zdes",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    },
+    {
+     "concept": "papa",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "s10_seychas",
+   "ru": {
+    "text": "Сейчас май. Хорошо!",
+    "stressed_text": "Сейча́с май. Хорошо́!"
+   },
+   "ar": {
+    "text": "الآن شهر مايو. جميل!"
+   },
+   "en": {
+    "text": "It’s May now. Good!"
+   },
+   "fr": {
+    "text": "C’est mai maintenant. Bien !"
+   },
+   "lexemes": [
+    {
+     "concept": "seychas",
+     "role": "target"
+    },
+    {
+     "concept": "may",
+     "role": "example"
+    },
+    {
+     "concept": "khorosho",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "s10_kak",
+   "ru": {
+    "text": "Как? Это банк?",
+    "stressed_text": "Как? Э́то банк?"
+   },
+   "ar": {
+    "text": "ماذا؟ هل هذا بنك؟"
+   },
+   "en": {
+    "text": "Sorry, what? Is this a bank?"
+   },
+   "fr": {
+    "text": "Pardon ? C’est une banque ?"
+   },
+   "lexemes": [
+    {
+     "concept": "kak",
+     "role": "target"
+    },
+    {
+     "concept": "bank",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_intonation"
+  },
+  {
+   "slug": "v_gde_mama_1",
+   "ru": {
+    "text": "Папа, где мама?",
+    "stressed_text": "Па́па, где ма́ма?"
+   },
+   "ar": {
+    "text": "بابا، أين ماما؟"
+   },
+   "en": {
+    "text": "Dad, where is Mum?"
+   },
+   "fr": {
+    "text": "Papa, où est maman ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_mama_2",
+   "ru": {
+    "text": "Мама дома.",
+    "stressed_text": "Ма́ма до́ма."
+   },
+   "ar": {
+    "text": "ماما في البيت."
+   },
+   "en": {
+    "text": "Mum is at home."
+   },
+   "fr": {
+    "text": "Maman est à la maison."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_mama_3",
+   "ru": {
+    "text": "Дома? Сейчас?",
+    "stressed_text": "До́ма? Сейча́с?"
+   },
+   "ar": {
+    "text": "في البيت؟ الآن؟"
+   },
+   "en": {
+    "text": "At home? Now?"
+   },
+   "fr": {
+    "text": "À la maison ? Maintenant ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_mama_4",
+   "ru": {
+    "text": "Да, сейчас дома. Вот дом!",
+    "stressed_text": "Да, сейча́с до́ма. Вот дом!"
+   },
+   "ar": {
+    "text": "نعم، الآن في البيت. ها هو البيت!"
+   },
+   "en": {
+    "text": "Yes, at home now. Here is the house!"
+   },
+   "fr": {
+    "text": "Oui, à la maison maintenant. Voilà la maison !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_mama_5",
+   "ru": {
+    "text": "Где мой кот?",
+    "stressed_text": "Где мой кот?"
+   },
+   "ar": {
+    "text": "أين قطي؟"
+   },
+   "en": {
+    "text": "Where is my cat?"
+   },
+   "fr": {
+    "text": "Où est mon chat ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_mama_6",
+   "ru": {
+    "text": "Кот здесь.",
+    "stressed_text": "Кот здесь."
+   },
+   "ar": {
+    "text": "القط هنا."
+   },
+   "en": {
+    "text": "The cat is here."
+   },
+   "fr": {
+    "text": "Le chat est ici."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_intonation",
+   "new": true,
+   "title": {
+    "ru": "Интона́ция: вопро́с и сообще́ние",
+    "ar": "التنغيم: السؤال والخبر",
+    "en": "Intonation: question and statement",
+    "fr": "Intonation : question et affirmation"
+   },
+   "explanation": {
+    "ar": "في الروسية **الصوت وحده** يفرّق أحيانًا بين السؤال والخبر.\n\n**1. الخبر (ИК-1):** الصوت ينزل في آخر الجملة: Э́то банк. ↘\n\n**2. سؤال بأداة (ИК-2):** نبدأ بكلمة سؤال مثل где وкак، والنبر القوي عليها: **Где** банк? ↘\n\n**3. سؤال بلا أداة (ИК-3):** الصوت **يصعد بقوة** على الكلمة المسؤول عنها، ثم ينزل: Э́то **банк**? ↗\n\n**السؤال بنعم أو لا لا يحتاج أداة.** في العربية نقول «هل»، وفي الروسية نغيّر الصوت فقط:\n- Па́па до́ма. = بابا في البيت.\n- Па́па **до́ма**? = هل بابا في البيت؟\n\nالكلمات واحدة، والصوت يغيّر المعنى. استمع جيدًا وكرر.\n\n**عبارة اليوم:** **Как дела́? — Хорошо́!** = كيف الحال؟ — بخير! سؤال بأداة، فالنبر الأقوى على дела́. تتعلمها في الوحدة 4.",
+    "en": "In Russian, **the voice alone** sometimes separates a question from a statement.\n\n**1. Statement (ИК-1):** the voice falls at the end: Э́то банк. ↘\n\n**2. Question with a question word (ИК-2):** it starts with где, как…, which carries the strong stress: **Где** банк? ↘\n\n**3. Question without a question word (ИК-3):** the voice **rises sharply** on the word you ask about, then falls: Э́то **банк**? ↗\n\n**A yes/no question needs no extra word.** English changes the word order (*Is Dad…?*); Russian only changes the voice:\n- Па́па до́ма. = Dad is at home.\n- Па́па **до́ма**? = Is Dad at home?\n\nSame words, different tune, different meaning. Listen and repeat.\n\n**Phrase of the day:** **Как дела́? — Хорошо́!** = How are you? — Fine! A question with a question word; the main stress is on дела́. You will learn it in unit 4.",
+    "fr": "En russe, **la voix seule** distingue parfois une question d’une affirmation.\n\n**1. Affirmation (ИК-1) :** la voix descend à la fin : Э́то банк. ↘\n\n**2. Question avec un mot interrogatif (ИК-2) :** elle commence par где, как…, qui porte l’accent fort : **Где** банк ? ↘\n\n**3. Question sans mot interrogatif (ИК-3) :** la voix **monte nettement** sur le mot interrogé, puis redescend : Э́то **банк** ? ↗\n\n**Une question fermée n’a pas besoin de mot en plus**, comme « Papa est à la maison ? » en français parlé :\n- Па́па до́ма. = Papa est à la maison.\n- Па́па **до́ма** ? = Papa est à la maison ?\n\nMêmes mots, autre mélodie, autre sens. Écoutez et répétez.\n\n**Phrase du jour :** **Как дела́ ? — Хорошо́ !** = Ça va ? — Ça va bien ! Une question avec mot interrogatif ; l’accent principal est sur дела́. Vous l’apprendrez à l’unité 4."
+   },
+   "examples": [
+    "s10_gde_bank",
+    "s10_papa_doma",
+    "s10_zdes"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_gde_mama",
+   "title": {
+    "ru": "Где ма́ма?",
+    "ar": "أين ماما؟",
+    "en": "Where is Mum?",
+    "fr": "Où est maman ?"
+   },
+   "lines": [
+    {
+     "speaker": "Сын",
+     "sentence": "v_gde_mama_1"
+    },
+    {
+     "speaker": "Па́па",
+     "sentence": "v_gde_mama_2"
+    },
+    {
+     "speaker": "Сын",
+     "sentence": "v_gde_mama_3"
+    },
+    {
+     "speaker": "Па́па",
+     "sentence": "v_gde_mama_4"
+    },
+    {
+     "speaker": "Сын",
+     "sentence": "v_gde_mama_5"
+    },
+    {
+     "speaker": "Па́па",
+     "sentence": "v_gde_mama_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex10_g_statement",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في «Э́то банк.» الصوت في الآخر:",
+    "en": "In «Э́то банк.» the voice at the end:",
+    "fr": "Dans « Э́то банк. » la voix à la fin :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "ينزل: خبر",
+       "en": "falls: a statement",
+       "fr": "descend : affirmation"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "يصعد: سؤال",
+       "en": "rises: a question",
+       "fr": "monte : question"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في آخرها نقطة، فهي خبر والصوت ينزل.",
+     "en": "It ends with a full stop: a statement, the voice falls.",
+     "fr": "Elle finit par un point : affirmation, la voix descend.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex10_g_gde",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في «Где банк?» النبر الأقوى على:",
+    "en": "In «Где банк?» the strongest stress is on:",
+    "fr": "Dans « Где банк ? » l’accent le plus fort est sur :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "где"
+     },
+     {
+      "id": "b",
+      "text": "банк"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في السؤال بأداة (ИК-2) النبر القوي على الأداة: Где.",
+     "en": "In a question with a question word (ИК-2) the strong stress is on that word: Где.",
+     "fr": "Dans une question avec mot interrogatif (ИК-2), l’accent fort est sur ce mot : Где.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex10_g_yesno",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تسأل «هل هذا بنك؟»",
+    "en": "How do you ask “Is this a bank?”",
+    "fr": "Comment demander « C’est une banque ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то банк?"
+     },
+     {
+      "id": "b",
+      "text": "Где банк?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Где банк? = أين البنك؟ أما «هل» فلا كلمة لها: Э́то банк? بصوت يصعد.",
+     "en": "Где банк? = Where is the bank? A yes/no question uses no extra word: Э́то банк? with a rising voice.",
+     "fr": "Где банк ? = Où est la banque ? Une question fermée n’a pas de mot en plus : Э́то банк ? avec la voix qui monte.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex10_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين ماما؟",
+    "en": "Where is Mum?",
+    "fr": "Où est maman ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "до́ма"
+     },
+     {
+      "id": "b",
+      "text": "там"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "بابا يقول: «Ма́ма до́ма.»",
+     "en": "Dad says «Ма́ма до́ма.»",
+     "fr": "Papa dit « Ма́ма до́ма. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex10_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": "Где мой кот?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Кот здесь."
+     },
+     {
+      "id": "b",
+      "text": "Вот дом!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«Вот дом!» عن البيت. عن القط: «Кот здесь.»",
+     "en": "«Вот дом!» is about the house. About the cat: «Кот здесь.»",
+     "fr": "« Вот дом ! » parle de la maison. Pour le chat : « Кот здесь. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex10_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«До́ма? Сейча́с?» — هذا:",
+    "en": "«До́ма? Сейча́с?» is:",
+    "fr": "« До́ма ? Сейча́с ? » c’est :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "سؤال بلا أداة",
+       "en": "a question without a question word",
+       "fr": "une question sans mot interrogatif"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "خبر",
+       "en": "a statement",
+       "fr": "une affirmation"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الابن يسأل، والصوت يصعد (ИК-3).",
+     "en": "The son is asking; the voice rises (ИК-3).",
+     "fr": "Le fils pose une question ; la voix monte (ИК-3).",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex10_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: Г، В، о، е، ч.",
+    "en": "Missing letters: Г, В, о, е, ч.",
+    "fr": "Lettres manquantes : Г, В, о, е, ч."
+   },
+   "payload": {
+    "text": "{1}де банк? {2}от банк. Па́па д{3}ма? Да. Ма́ма зд{4}сь. Сей{5}а́с май.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "Г",
+      "г"
+     ],
+     "2": [
+      "В",
+      "в"
+     ],
+     "3": [
+      "о"
+     ],
+     "4": [
+      "е"
+     ],
+     "5": [
+      "ч"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "q10_1_gde",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": "где",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "gde",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "أين",
+       "en": "where",
+       "fr": "où"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "كيف",
+       "en": "how",
+       "fr": "comment"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "هنا",
+       "en": "here",
+       "fr": "ici"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "كيف = как.",
+     "en": "how = как.",
+     "fr": "comment = как.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "هنا = здесь، тут.",
+     "en": "here = здесь, тут.",
+     "fr": "ici = здесь, тут.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q10_2_seychas",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": "сейча́с",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "seychas",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "في البيت",
+       "en": "at home",
+       "fr": "à la maison"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "الآن",
+       "en": "now",
+       "fr": "maintenant"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "هناك",
+       "en": "there",
+       "fr": "là-bas"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "في البيت = до́ма.",
+     "en": "at home = до́ма.",
+     "fr": "à la maison = до́ма.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "هناك = там.",
+     "en": "there = там.",
+     "fr": "là-bas = там.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q10_3_vot",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تقول «ها هو البنك»؟",
+    "en": "How do you say “Here is the bank”?",
+    "fr": "Comment dit-on « Voilà la banque » ?"
+   },
+   "concept": "vot",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Вот банк."
+     },
+     {
+      "id": "b",
+      "text": "Где банк?"
+     },
+     {
+      "id": "c",
+      "text": "Как банк?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Где банк? = أين البنك؟",
+     "en": "Где банк? = Where is the bank?",
+     "fr": "Где банк ? = Où est la banque ?",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "как = كيف.",
+     "en": "как = how.",
+     "fr": "как = comment.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q10_4_yesno",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تسأل «هل بابا في البيت؟»",
+    "en": "How do you ask “Is Dad at home?”",
+    "fr": "Comment demander « Papa est à la maison ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Па́па до́ма?"
+     },
+     {
+      "id": "b",
+      "text": "Где па́па до́ма?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "السؤال بنعم أو لا بلا أداة: Па́па до́ма? والصوت يصعد على до́ма.",
+     "en": "A yes/no question has no question word: Па́па до́ма? with the voice rising on до́ма.",
+     "fr": "Une question fermée n’a pas de mot interrogatif : Па́па до́ма ? la voix monte sur до́ма.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q10_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Па́па до́ма? Да, до́ма."
+     },
+     {
+      "id": "b",
+      "text": "Па́па там? Нет, до́ма."
+     }
+    ],
+    "sentence": "s10_papa_doma"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الجواب: «Да, до́ма.»",
+     "en": "Listen to the answer: «Да, до́ма.»",
+     "fr": "Écoutez la réponse : « Да, до́ма. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q10_6_zdes",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_intonation",
+   "prompt_target": "здесь",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "zdes",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "هنا",
+       "en": "here",
+       "fr": "ici"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "هناك",
+       "en": "there",
+       "fr": "là-bas"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "الآن",
+       "en": "now",
+       "fr": "maintenant"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "هناك = там.",
+     "en": "there = там.",
+     "fr": "là-bas = там.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "الآن = сейча́с.",
+     "en": "now = сейча́с.",
+     "fr": "maintenant = сейча́с.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "gde"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kak"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vot"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zdes"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "seychas"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "doma"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_gde_bank"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_papa_doma"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_gde_chay"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_zdes"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_seychas"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_kak"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_intonation"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex10_g_statement"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex10_g_gde"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex10_g_yesno"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_gde_mama"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex10_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex10_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex10_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s10_gde_bank"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s10_papa_doma"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s10_gde_chay"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex10_write"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_1_gde"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_2_seychas"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_3_vot"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_4_yesno"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_6_zdes"
+  }
+ ]
+}

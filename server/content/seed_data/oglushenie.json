@@ -1,0 +1,1505 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "oglushenie",
+  "level": "pre_a1",
+  "position": 3,
+  "topic": {
+   "slug": "kak_zvuchit_slovo",
+   "title": {
+    "ru": "Как звучи́т сло́во",
+    "ar": "كيف تُنطق الكلمة",
+    "en": "How a word sounds",
+    "fr": "Comment sonne un mot"
+   }
+  },
+  "title": {
+   "ru": "Друг и сад",
+   "ar": "آخر الكلمة",
+   "en": "The end of a word",
+   "fr": "La fin du mot"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть: друг [друк], сад [сат], хлеб [хл’эп].",
+   "ar": "أستطيع أن أنطق آخر الكلمة كما يُنطق فعلًا: друг = [друк].",
+   "en": "I can say the end of a word as it really sounds: друг = [друк].",
+   "fr": "Je sais prononcer la fin du mot comme elle sonne : друг = [друк]."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "drug",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "друг",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "drug",
+     "ar": "دروك"
+    }
+   },
+   "ar": [
+    {
+     "form": "صديق"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ami"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [друк].",
+    "en": "Said [друк].",
+    "fr": "Se prononce [друк]."
+   }
+  },
+  {
+   "slug": "sad",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сад",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "sad",
+     "ar": "سات"
+    }
+   },
+   "ar": [
+    {
+     "form": "حديقة"
+    }
+   ],
+   "en": [
+    {
+     "form": "garden"
+    }
+   ],
+   "fr": [
+    {
+     "form": "jardin"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [сат].",
+    "en": "Said [сат].",
+    "fr": "Se prononce [сат]."
+   }
+  },
+  {
+   "slug": "glaz",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "глаз",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "glaz",
+     "ar": "غلاس"
+    }
+   },
+   "ar": [
+    {
+     "form": "عين"
+    }
+   ],
+   "en": [
+    {
+     "form": "eye"
+    }
+   ],
+   "fr": [
+    {
+     "form": "œil"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [глас].",
+    "en": "Said [глас].",
+    "fr": "Se prononce [глас]."
+   }
+  },
+  {
+   "slug": "zub",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "зуб",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "zub",
+     "ar": "زوپ"
+    }
+   },
+   "ar": [
+    {
+     "form": "سن، ضرس"
+    }
+   ],
+   "en": [
+    {
+     "form": "tooth"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dent"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [зуп].",
+    "en": "Said [зуп].",
+    "fr": "Se prononce [зуп]."
+   }
+  },
+  {
+   "slug": "nozh",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "нож",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "nozh",
+     "ar": "نوش"
+    }
+   },
+   "ar": [
+    {
+     "form": "سكين"
+    }
+   ],
+   "en": [
+    {
+     "form": "knife"
+    }
+   ],
+   "fr": [
+    {
+     "form": "couteau"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [нош].",
+    "en": "Said [нош].",
+    "fr": "Se prononce [нош]."
+   }
+  },
+  {
+   "slug": "muzh",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "муж",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "muzh",
+     "ar": "موش"
+    }
+   },
+   "ar": [
+    {
+     "form": "زوج"
+    }
+   ],
+   "en": [
+    {
+     "form": "husband"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mari"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [муш].",
+    "en": "Said [муш].",
+    "fr": "Se prononce [муш]."
+   }
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "dom",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дом",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "house, home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maison"
+    }
+   ]
+  },
+  {
+   "slug": "khleb",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "хлеб",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "خبز"
+    }
+   ],
+   "en": [
+    {
+     "form": "bread"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pain"
+    }
+   ]
+  },
+  {
+   "slug": "on",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "он",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "هو"
+    }
+   ],
+   "en": [
+    {
+     "form": "he"
+    }
+   ],
+   "fr": [
+    {
+     "form": "il"
+    }
+   ]
+  },
+  {
+   "slug": "nos",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "нос",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "أنف"
+    }
+   ],
+   "en": [
+    {
+     "form": "nose"
+    }
+   ],
+   "fr": [
+    {
+     "form": "nez"
+    }
+   ]
+  },
+  {
+   "slug": "net",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "нет",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "لا"
+    }
+   ],
+   "en": [
+    {
+     "form": "no"
+    }
+   ],
+   "fr": [
+    {
+     "form": "non"
+    }
+   ]
+  },
+  {
+   "slug": "golova",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "голова",
+    "pos": "noun",
+    "stressed_form": "голова́"
+   },
+   "ar": [
+    {
+     "form": "رأس"
+    }
+   ],
+   "en": [
+    {
+     "form": "head"
+    }
+   ],
+   "fr": [
+    {
+     "form": "tête"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s9_drug",
+   "ru": {
+    "text": "Это мой друг.",
+    "stressed_text": "Э́то мой друг."
+   },
+   "ar": {
+    "text": "هذا صديقي."
+   },
+   "en": {
+    "text": "This is my friend."
+   },
+   "fr": {
+    "text": "C’est mon ami."
+   },
+   "lexemes": [
+    {
+     "concept": "drug",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s9_sad",
+   "ru": {
+    "text": "Сад там, дом тут.",
+    "stressed_text": "Сад там, дом тут."
+   },
+   "ar": {
+    "text": "الحديقة هناك، والبيت هنا."
+   },
+   "en": {
+    "text": "The garden is there, the house is here."
+   },
+   "fr": {
+    "text": "Le jardin est là-bas, la maison ici."
+   },
+   "lexemes": [
+    {
+     "concept": "sad",
+     "role": "target"
+    },
+    {
+     "concept": "dom",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s9_nozh",
+   "ru": {
+    "text": "Хлеб тут, нож там.",
+    "stressed_text": "Хлеб тут, нож там."
+   },
+   "ar": {
+    "text": "الخبز هنا، والسكين هناك."
+   },
+   "en": {
+    "text": "The bread is here, the knife is there."
+   },
+   "fr": {
+    "text": "Le pain est ici, le couteau là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "nozh",
+     "role": "target"
+    },
+    {
+     "concept": "khleb",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s9_muzh",
+   "ru": {
+    "text": "Это мой муж. Он тут.",
+    "stressed_text": "Э́то мой муж. Он тут."
+   },
+   "ar": {
+    "text": "هذا زوجي. هو هنا."
+   },
+   "en": {
+    "text": "This is my husband. He is here."
+   },
+   "fr": {
+    "text": "C’est mon mari. Il est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "muzh",
+     "role": "target"
+    },
+    {
+     "concept": "on",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s9_zub",
+   "ru": {
+    "text": "Это зуб? Нет, это нос.",
+    "stressed_text": "Э́то зуб? Нет, э́то нос."
+   },
+   "ar": {
+    "text": "هل هذا سن؟ لا، هذا أنف."
+   },
+   "en": {
+    "text": "Is this a tooth? No, it’s a nose."
+   },
+   "fr": {
+    "text": "C’est une dent ? Non, c’est un nez."
+   },
+   "lexemes": [
+    {
+     "concept": "zub",
+     "role": "target"
+    },
+    {
+     "concept": "nos",
+     "role": "example"
+    },
+    {
+     "concept": "net",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "s9_glaz",
+   "ru": {
+    "text": "Глаз, нос, голова.",
+    "stressed_text": "Глаз, нос, голова́."
+   },
+   "ar": {
+    "text": "عين، أنف، رأس."
+   },
+   "en": {
+    "text": "Eye, nose, head."
+   },
+   "fr": {
+    "text": "Œil, nez, tête."
+   },
+   "lexemes": [
+    {
+     "concept": "glaz",
+     "role": "target"
+    },
+    {
+     "concept": "nos",
+     "role": "example"
+    },
+    {
+     "concept": "golova",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_devoicing"
+  },
+  {
+   "slug": "v_drug_1",
+   "ru": {
+    "text": "Амина, кто это?",
+    "stressed_text": "Ами́на, кто э́то?"
+   },
+   "ar": {
+    "text": "أمينة، مَن هذا؟"
+   },
+   "en": {
+    "text": "Amina, who is this?"
+   },
+   "fr": {
+    "text": "Amina, qui est-ce ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_drug_2",
+   "ru": {
+    "text": "Это мой муж.",
+    "stressed_text": "Э́то мой муж."
+   },
+   "ar": {
+    "text": "هذا زوجي."
+   },
+   "en": {
+    "text": "This is my husband."
+   },
+   "fr": {
+    "text": "C’est mon mari."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_drug_3",
+   "ru": {
+    "text": "Это сад?",
+    "stressed_text": "Э́то сад?"
+   },
+   "ar": {
+    "text": "هل هذه حديقة؟"
+   },
+   "en": {
+    "text": "Is this a garden?"
+   },
+   "fr": {
+    "text": "C’est un jardin ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_drug_4",
+   "ru": {
+    "text": "Да, сад. Там мой дом.",
+    "stressed_text": "Да, сад. Там мой дом."
+   },
+   "ar": {
+    "text": "نعم، حديقة. وهناك بيتي."
+   },
+   "en": {
+    "text": "Yes, a garden. My house is over there."
+   },
+   "fr": {
+    "text": "Oui, un jardin. Ma maison est là-bas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_drug_5",
+   "ru": {
+    "text": "Кто это? Друг?",
+    "stressed_text": "Кто э́то? Друг?"
+   },
+   "ar": {
+    "text": "مَن هذا؟ صديق؟"
+   },
+   "en": {
+    "text": "Who is this? A friend?"
+   },
+   "fr": {
+    "text": "Qui est-ce ? Un ami ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_drug_6",
+   "ru": {
+    "text": "Да, мой друг.",
+    "stressed_text": "Да, мой друг."
+   },
+   "ar": {
+    "text": "نعم، صديقي."
+   },
+   "en": {
+    "text": "Yes, my friend."
+   },
+   "fr": {
+    "text": "Oui, mon ami."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_devoicing",
+   "new": true,
+   "title": {
+    "ru": "Оглуше́ние на конце́ сло́ва",
+    "ar": "آخر الكلمة: المجهور يصير مهموسًا",
+    "en": "End of a word: voiced becomes voiceless",
+    "fr": "Fin de mot : la sonore devient sourde"
+   },
+   "explanation": {
+    "ar": "في الدرس 3 تعلّمنا الأزواج: Б–П، Д–Т، Г–К، З–С، Ж–Ш، В–Ф.\n\n**في آخر الكلمة** يُنطق الحرف المجهور مثل زوجه المهموس:\n\n- Б → [п]: хлеб = [хл’эп]، зуб = [зуп]\n- Д → [т]: сад = [сат]\n- Г → [к]: друг = [друк]\n- З → [с]: глаз = [глас]\n- Ж → [ш]: нож = [нош]، муж = [муш]\n\n**لكننا نكتب الحرف كما هو.** نكتب друг ونقول [друк].\n\nكيف تعرف ماذا تكتب؟ الحرف يرجع مجهورًا في أشكال الكلمة الأخرى (дру**г**а، са**д**ы). هذه الأشكال ستأتي لاحقًا، فاحفظ الكتابة الآن مع الكلمة.",
+    "en": "In lesson 3 we learnt the pairs Б–П, Д–Т, Г–К, З–С, Ж–Ш, В–Ф.\n\n**At the end of a word** a voiced letter sounds like its voiceless pair:\n\n- Б → [п]: хлеб = [хл’эп], зуб = [зуп]\n- Д → [т]: сад = [сат]\n- Г → [к]: друг = [друк]\n- З → [с]: глаз = [глас]\n- Ж → [ш]: нож = [нош], муж = [муш]\n\n**But the spelling does not change.** We write друг and say [друк].\n\nHow do you know what to write? The letter becomes voiced again in other forms (дру**г**а, са**д**ы). Those forms come later; for now learn the spelling with the word.",
+    "fr": "À la leçon 3, nous avons vu les paires Б–П, Д–Т, Г–К, З–С, Ж–Ш, В–Ф.\n\n**En fin de mot**, une consonne sonore se prononce comme sa sourde :\n\n- Б → [п] : хлеб = [хл’эп], зуб = [зуп]\n- Д → [т] : сад = [сат]\n- Г → [к] : друг = [друк]\n- З → [с] : глаз = [глас]\n- Ж → [ш] : нож = [нош], муж = [муш]\n\n**Mais l’orthographe ne change pas.** On écrit друг et on dit [друк].\n\nComment savoir quoi écrire ? La lettre redevient sonore dans d’autres formes (дру**г**а, са**д**ы). Ces formes viendront plus tard ; pour l’instant, apprenez l’orthographe avec le mot."
+   },
+   "examples": [
+    "s9_drug",
+    "s9_sad",
+    "s9_nozh"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_drug",
+   "title": {
+    "ru": "Кто э́то?",
+    "ar": "مَن هذا؟",
+    "en": "Who is this?",
+    "fr": "Qui est-ce ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_drug_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_drug_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_drug_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_drug_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_drug_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_drug_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex9_g_drug",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق друг؟",
+    "en": "How do you say друг?",
+    "fr": "Comment se prononce друг ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[друк]"
+     },
+     {
+      "id": "b",
+      "text": "[друг]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Г في آخر الكلمة تُنطق [к].",
+     "en": "A final Г sounds [к].",
+     "fr": "Un Г final se prononce [к].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex9_g_nozh",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق нож؟",
+    "en": "How do you say нож?",
+    "fr": "Comment se prononce нож ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[нож]"
+     },
+     {
+      "id": "b",
+      "text": "[нош]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "Ж في آخر الكلمة تُنطق [ш].",
+     "en": "A final Ж sounds [ш].",
+     "fr": "Un Ж final se prononce [ш].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex9_g_glaz",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كلمة «عين» تُكتب:",
+    "en": "The word for “eye” is spelt:",
+    "fr": "Le mot « œil » s’écrit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "глаз"
+     },
+     {
+      "id": "b",
+      "text": "глас"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "ex9_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مَن في الصورة الأولى؟",
+    "en": "Who is in the first photo?",
+    "fr": "Qui est sur la première photo ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "муж"
+     },
+     {
+      "id": "b",
+      "text": "друг"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الصديق في آخر الحوار. أولًا: «Э́то мой муж.»",
+     "en": "The friend comes last. First: «Э́то мой муж.»",
+     "fr": "L’ami vient à la fin. D’abord : « Э́то мой муж. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex9_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": "Э́то сад?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да, сад."
+     },
+     {
+      "id": "b",
+      "text": "Нет, дом."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Да, сад.»",
+     "en": "Amina says «Да, сад.»",
+     "fr": "Amina dit « Да, сад. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex9_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين بيت أمينة؟",
+    "en": "Where is Amina’s house?",
+    "fr": "Où est la maison d’Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Там."
+     },
+     {
+      "id": "b",
+      "text": "Тут."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Там мой дом.»",
+     "en": "Amina says «Там мой дом.»",
+     "fr": "Amina dit « Там мой дом. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex9_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "تسمع [к] [т] [п] [ш]، لكن الحروف الناقصة مجهورة: г، д، б، ж.",
+    "en": "You hear [к] [т] [п] [ш], but the missing letters are voiced: г, д, б, ж.",
+    "fr": "Vous entendez [к] [т] [п] [ш], mais les lettres manquantes sont sonores : г, д, б, ж."
+   },
+   "payload": {
+    "text": "Э́то мой дру{1}. Са{2} там. Хле{3} тут, но{4} там. Э́то зу{5}. Э́то мой му{6}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "г"
+     ],
+     "2": [
+      "д"
+     ],
+     "3": [
+      "б"
+     ],
+     "4": [
+      "ж"
+     ],
+     "5": [
+      "б"
+     ],
+     "6": [
+      "ж"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "2": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "3": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "4": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "5": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    },
+    "6": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q9_1_zub",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "[зуп] يُكتب:",
+    "en": "[зуп] is spelt:",
+    "fr": "[зуп] s’écrit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зуб"
+     },
+     {
+      "id": "b",
+      "text": "зуп"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الحرف المجهور في آخر الكلمة يُنطق مهموسًا، ونكتبه كما هو.",
+     "en": "A voiced letter at the end of a word sounds voiceless; we still write it.",
+     "fr": "Une consonne sonore en fin de mot devient sourde ; on l’écrit quand même.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q9_2_drug",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": "друг",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "drug",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "صديق",
+       "en": "friend",
+       "fr": "ami"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "زوج",
+       "en": "husband",
+       "fr": "mari"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "ابن",
+       "en": "son",
+       "fr": "fils"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "زوج = муж.",
+     "en": "husband = муж.",
+     "fr": "mari = муж.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "ابن = сын.",
+     "en": "son = сын.",
+     "fr": "fils = сын.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q9_3_nozh",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": "нож",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "nozh",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "سن",
+       "en": "tooth",
+       "fr": "dent"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "سكين",
+       "en": "knife",
+       "fr": "couteau"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "عين",
+       "en": "eye",
+       "fr": "œil"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "سن = зуб.",
+     "en": "tooth = зуб.",
+     "fr": "dent = зуб.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "عين = глаз.",
+     "en": "eye = глаз.",
+     "fr": "œil = глаз.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q9_4_khleb",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق хлеб؟",
+    "en": "How do you say хлеб?",
+    "fr": "Comment se prononce хлеб ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[хл’эп]"
+     },
+     {
+      "id": "b",
+      "text": "[хл’эб]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Б في آخر الكلمة تُنطق [п].",
+     "en": "A final Б sounds [п].",
+     "fr": "Un Б final se prononce [п].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q9_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Хлеб тут, нож там."
+     },
+     {
+      "id": "b",
+      "text": "Нож тут, хлеб там."
+     }
+    ],
+    "sentence": "s9_nozh"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى أول كلمة: хлеб.",
+     "en": "Listen to the first word: хлеб.",
+     "fr": "Écoutez le premier mot : хлеб.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q9_6_sad",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_devoicing",
+   "prompt_target": "сад",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "sad",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "بيت",
+       "en": "house",
+       "fr": "maison"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "حديقة",
+       "en": "garden",
+       "fr": "jardin"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "c"
+   },
+   "feedback": {
+    "a": {
+     "ar": "بيت = дом.",
+     "en": "house = дом.",
+     "fr": "maison = дом.",
+     "error_code": "wrong_word"
+    },
+    "b": {
+     "ar": "مدينة = го́род.",
+     "en": "city = го́род.",
+     "fr": "ville = го́род.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "drug"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sad"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "glaz"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zub"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "nozh"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "muzh"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_drug"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_sad"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_nozh"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_muzh"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_zub"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_glaz"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_devoicing"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex9_g_drug"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex9_g_nozh"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex9_g_glaz"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_drug"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex9_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex9_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex9_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s9_drug"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s9_sad"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s9_nozh"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex9_write"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_1_zub"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_2_drug"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_3_nozh"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_4_khleb"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_6_sad"
+  }
+ ]
+}
