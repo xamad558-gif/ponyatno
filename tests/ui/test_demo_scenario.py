@@ -315,7 +315,7 @@ def test_the_unit_test_closes_the_unit(person, screen):
     student = person()
     register(student, name="Amal Hassan", email=f"amal-unit-{run}@demo.test")
     student.wait_for_url("**/learn")
-    for slug in ("bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4"):
+    for slug in ("bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"):
         student.goto(f"{BASE}/learn")
         student.locator("button.topic").first.click()
         student.locator(f"li[data-slug={slug}] a.small-btn").click()

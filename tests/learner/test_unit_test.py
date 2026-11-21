@@ -18,7 +18,7 @@ def unit(db) -> int:
 
 
 def finish_unit(client, h, db):
-    for slug in ("bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4"):
+    for slug in ("bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"):
         a = start(client, h, db, slug)
         assert client.post(f"/api/v1/me/attempts/{a}/finish", headers=h).status_code == 200
 
@@ -37,7 +37,7 @@ def sit(client, h, db, right: bool) -> dict:
 
 
 def next_unit_opens(client, h, db) -> int:
-    return client.post("/api/v1/me/attempts", json={"lesson_id": lesson_id(db, "v-universitete")}, headers=h).status_code
+    return client.post("/api/v1/me/attempts", json={"lesson_id": lesson_id(db, "udarenie")}, headers=h).status_code
 
 
 def test_the_unit_test_opens_only_after_every_lesson_of_the_unit(client, db):
@@ -93,8 +93,8 @@ def test_the_course_map_shows_the_test_station(client, db):
     body = client.get("/api/v1/me/progress", headers=h).json()
     topic = next(tp for lv in body["levels"] for tp in lv["topics"] if tp["id"] == unit(db))
     assert topic["unit_test"]["passed"] is True
-    university = next(l for lv in body["levels"] for tp in lv["topics"] for l in tp["lessons"] if l["slug"] == "v-universitete")
-    assert university["open"] is True
+    unit2 = next(l for lv in body["levels"] for tp in lv["topics"] for l in tp["lessons"] if l["slug"] == "udarenie")
+    assert unit2["open"] is True
 
 
 def test_a_teacher_has_no_unit_test(client, db):
