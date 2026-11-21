@@ -18,7 +18,7 @@ def unit(db) -> int:
 
 
 def finish_unit(client, h, db):
-    for slug in ("bukvy_1", "bukvy_2", "bukvy_3"):
+    for slug in ("bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4"):
         a = start(client, h, db, slug)
         assert client.post(f"/api/v1/me/attempts/{a}/finish", headers=h).status_code == 200
 
