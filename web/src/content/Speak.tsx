@@ -11,14 +11,14 @@ export interface Audio { url: string }
 
 const plain = (text: string) => text.normalize("NFD").replace(/́/g, "").normalize("NFC");
 
-function russianVoice(): SpeechSynthesisVoice | null {
+export function russianVoice(): SpeechSynthesisVoice | null {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return null;
   const voices = window.speechSynthesis.getVoices();
   return voices.find((v) => v.lang === "ru-RU") ?? voices.find((v) => v.lang.toLowerCase().startsWith("ru")) ?? null;
 }
 
 // Voices load asynchronously in Chrome; re-render once they arrive.
-function useVoice(): SpeechSynthesisVoice | null {
+export function useVoice(): SpeechSynthesisVoice | null {
   const [voice, setVoice] = useState(russianVoice);
   useEffect(() => {
     if (!("speechSynthesis" in window)) return;

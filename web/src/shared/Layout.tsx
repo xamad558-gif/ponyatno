@@ -1,6 +1,9 @@
 import type { ReactNode } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
-import { homeOf, useSession, type Role } from "./session";
+import { STUDENT_LANGS, homeOf, isStudentLang, useSession, type Role } from "./session";
+
+// Each language is named in itself, so a student can find their own.
+const LANG_NAMES = { ar: "العربية", en: "English", fr: "Français" } as const;
 
 // Each subsystem adds its own menu entries (src/learner/nav.tsx), shown only
 // to the roles they are for.
@@ -10,7 +13,7 @@ const extraNav: NavItem[] = Object.values(navModules).flatMap((m) => m.navItems)
 const ownNav: NavItem[] = [{ to: "/learn", label: "my_course", roles: ["student"] }];
 
 export function Layout({ children }: { children: ReactNode }) {
-  const { account, t, signOut } = useSession();
+  const { account, t, lang, signOut, setLang } = useSession();
   const navigate = useNavigate();
   const items = account ? [...ownNav, ...extraNav].filter((i) => i.roles.includes(account.role)) : [];
   return (
@@ -24,6 +27,12 @@ export function Layout({ children }: { children: ReactNode }) {
         )}
         {account && (
           <div className="who">
+            {account.role === "student" && (
+              <select className="lang-switch" value={lang} aria-label={t("language")} title={t("language_note")}
+                onChange={(e) => setLang(isStudentLang(e.target.value) ? e.target.value : null)}>
+                {STUDENT_LANGS.map((l) => <option key={l} value={l}>{LANG_NAMES[l]}</option>)}
+              </select>
+            )}
             <span className="name">{account.full_name}</span>
             <span className={`badge role-${account.role}`}>{t(`role_${account.role}`)}</span>
             <button className="link" onClick={() => { signOut(); navigate("/login"); }}>{t("logout")}</button>

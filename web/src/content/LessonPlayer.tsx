@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ApiError, api, post } from "../shared/api";
 import { useSession } from "../shared/session";
@@ -212,7 +212,7 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
 
 export function LessonPlayer() {
   const { id } = useParams();
-  const { t } = useSession();
+  const { t, lang } = useSession();
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [index, setIndex] = useState(0);
   const [attemptId, setAttemptId] = useState<number | null>(null);
@@ -232,6 +232,17 @@ export function LessonPlayer() {
       })
       .catch(() => setError(true));
   }, [id]);
+
+  // A language switch reloads the texts only: same items in the same order,
+  // so the student keeps their place and the attempt goes on.
+  const shownLang = useRef(lang);
+  useEffect(() => {
+    if (shownLang.current === lang) return;
+    shownLang.current = lang;
+    api<Lesson>(`/api/v2/content/lessons/${id}`)
+      .then((l) => setLesson({ ...l, items: l.items.filter((i) => i.type !== "scene") }))
+      .catch(() => { /* keep the texts already shown */ });
+  }, [id, lang]);
 
   if (error) return <p className="pad">{t("error")}</p>;
   if (!lesson) return <p className="muted pad">{t("loading")}</p>;
