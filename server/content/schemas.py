@@ -334,3 +334,27 @@ class TopicMap(BaseModel):
     title_explain: str | None = None
     explain_lang: str
     lessons: list[LessonStation]
+
+
+# --- question bank ---------------------------------------------------------------
+
+class BankLesson(BaseModel):
+    id: int
+    title: str
+    title_explain: str | None = None
+    topic: str
+    questions: int
+    words: int
+
+
+class BankGrammar(BaseModel):
+    code: str
+    title: str
+    title_explain: str | None = None
+    level: str
+    questions: int
+
+
+class BankOverview(BaseModel):
+    lessons: list[BankLesson]
+    grammar: list[BankGrammar]

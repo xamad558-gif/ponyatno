@@ -11,14 +11,14 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, Header, Path, Query, Response
 from sqlalchemy.orm import Session
 
-from ..core.auth import get_current_user
+from ..core.auth import get_current_user, require_roles
 from ..core.constants import SUPPORTED_LANGS
 from ..core.db import get_session
 from ..core.errors import ApiError
 from ..core.models import UserAccount
 from ..core.storage import MediaUrls, get_media_urls
 from . import schemas
-from .services import course_map
+from .services import course_map, question_bank
 from .services.lesson_read import LessonAssembler, Languages, published_lesson
 
 MAX_BIGINT = 2**63 - 1
@@ -151,3 +151,15 @@ def topic(
     if found is None:
         raise ApiError(404, "topic_not_found", "Topic not found.")
     return found
+
+
+# --- question bank (teachers) ------------------------------------------------------
+
+@v1.get("/bank", response_model=schemas.BankOverview)
+def bank(
+    user: UserAccount = Depends(require_roles("teacher")),
+    session: Session = Depends(get_session),
+):
+    """Published lessons and grammar topics a teacher can set work from:
+    how many test questions and words each one has."""
+    return question_bank.overview(session, user.explain_lang, user.fallback_lang)
