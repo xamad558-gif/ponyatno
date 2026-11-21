@@ -1,4 +1,4 @@
-"""Learner API: accounts, practice attempts and progress.
+"""Learner API: accounts, practice attempts, progress and groups.
 
 The role inside the token is a hint for the client only. Every request reads
 the account again (``get_current_user``), so a role change or a switched-off
@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from fastapi import APIRouter, Depends, status
+from fastapi import APIRouter, Depends, Response, status
 from sqlalchemy.orm import Session
 
 from ..core.auth import get_current_user, require_roles
@@ -17,14 +17,16 @@ from ..core.db import get_session
 from ..core.models import UserAccount
 from ..core.settings import Settings, get_settings
 from .schemas import (
-    Account, AnswerRequest, AnswerResult, AttemptFinished, AttemptStarted,
-    LoginRequest, RegisterRequest, StartAttempt, TokenResponse,
+    Account, AnswerRequest, AnswerResult, AttemptFinished, AttemptStarted, GroupCreate,
+    InviteCreate, JoinRequest, LoginRequest, RegisterRequest, StartAttempt, TokenResponse,
 )
-from .services import accounts, attempts, progress
+from .services import accounts, attempts, groups, progress
 
 auth = APIRouter(prefix="/api/v1/auth", tags=["auth"])
 me_router = APIRouter(prefix="/api/v1/me", tags=["me"])
+groups_router = APIRouter(prefix="/api/v1/groups", tags=["groups"])
 student_only = require_roles("student")
+teacher_only = require_roles("teacher")
 
 
 def _token_response(account: UserAccount, settings: Settings) -> TokenResponse:
@@ -111,3 +113,65 @@ def my_errors(user: UserAccount = Depends(student_only), session: Session = Depe
         "window_days": progress.WINDOW_DAYS, "min_answers": progress.MIN_ANSWERS,
         "topics": progress.error_stats(session, [user.id], user.explain_lang),
     }
+
+
+@me_router.get("/groups")
+def my_groups(user: UserAccount = Depends(student_only), session: Session = Depends(get_session)) -> list[dict[str, Any]]:
+    return groups.list_for_student(session, user)
+
+
+@me_router.delete("/groups/{group_id}", status_code=status.HTTP_204_NO_CONTENT, response_class=Response)
+def leave_group(group_id: int, user: UserAccount = Depends(student_only), session: Session = Depends(get_session)) -> Response:
+    groups.leave(session, user, group_id)
+    session.commit()
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+# --- groups: teachers create and read, students join ------------------------------
+
+@groups_router.post("/join")
+def join_group(data: JoinRequest, user: UserAccount = Depends(student_only), session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = groups.join(session, user, data.code)
+    session.commit()
+    return result
+
+
+@groups_router.post("", status_code=status.HTTP_201_CREATED)
+def create_group(data: GroupCreate, user: UserAccount = Depends(teacher_only), session: Session = Depends(get_session)) -> dict[str, Any]:
+    group = groups.create(session, user, data.name)
+    result = {"id": group.id, "name": group.name, "members": 0}
+    session.commit()
+    return result
+
+
+@groups_router.get("")
+def list_groups(user: UserAccount = Depends(teacher_only), session: Session = Depends(get_session)) -> list[dict[str, Any]]:
+    return groups.list_for_teacher(session, user)
+
+
+@groups_router.post("/{group_id}/invites", status_code=status.HTTP_201_CREATED)
+def create_invite(group_id: int, data: InviteCreate, user: UserAccount = Depends(teacher_only),
+                  session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = groups.create_invite(session, user, group_id, data.max_uses, data.days)
+    session.commit()
+    return result
+
+
+@groups_router.get("/{group_id}/report")
+def group_report(group_id: int, user: UserAccount = Depends(teacher_only), session: Session = Depends(get_session)) -> dict[str, Any]:
+    return groups.report(session, user, group_id)
+
+
+@groups_router.delete("/{group_id}/members/{user_id}", status_code=status.HTTP_204_NO_CONTENT, response_class=Response)
+def remove_member(group_id: int, user_id: int, user: UserAccount = Depends(teacher_only),
+                  session: Session = Depends(get_session)) -> Response:
+    groups.remove_member(session, user, group_id, user_id)
+    session.commit()
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@groups_router.delete("/{group_id}", status_code=status.HTTP_204_NO_CONTENT, response_class=Response)
+def archive_group(group_id: int, user: UserAccount = Depends(teacher_only), session: Session = Depends(get_session)) -> Response:
+    groups.archive(session, user, group_id)
+    session.commit()
+    return Response(status_code=status.HTTP_204_NO_CONTENT)

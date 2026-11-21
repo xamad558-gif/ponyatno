@@ -96,3 +96,21 @@ class AttemptFinished(BaseModel):
     score: int
     correct: int
     total: int
+
+
+# --- groups ------------------------------------------------------------------------
+
+class GroupCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    name: str = Field(min_length=1, max_length=80)
+
+
+class InviteCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    max_uses: int = Field(default=50, ge=1, le=500)
+    days: int = Field(default=14, ge=1, le=90)
+
+
+class JoinRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    code: str = Field(min_length=4, max_length=32)

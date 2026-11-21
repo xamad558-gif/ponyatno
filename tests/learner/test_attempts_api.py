@@ -17,7 +17,7 @@ from server.content.seed import seed
 from server.core.db import get_session
 from server.core.errors import install_error_handlers
 from server.core.settings import Settings, get_settings
-from server.learner.api import auth, me_router
+from server.learner.api import auth, groups_router, me_router
 
 DSN = safe_test_dsn()
 SECRET = "s" * 40
@@ -49,6 +49,7 @@ def client(db):
     install_error_handlers(app)
     app.include_router(auth)
     app.include_router(me_router)
+    app.include_router(groups_router)
 
     def provide():
         with Session(bind=db, join_transaction_mode="create_savepoint") as s:
