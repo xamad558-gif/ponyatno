@@ -3,5 +3,6 @@ import "./strings";
 
 // Menu entries of the learner subsystem, picked up by the shared layout.
 export const navItems: { to: string; label: string; roles: Role[] }[] = [
+  { to: "/progress", label: "my_progress", roles: ["student"] },
   { to: "/teacher", label: "teacher_home", roles: ["teacher"] },
 ];
