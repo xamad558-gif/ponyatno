@@ -1,0 +1,1365 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "ya_znayu",
+  "level": "pre_a1",
+  "position": 1,
+  "topic": {
+   "slug": "ya_chitayu",
+   "title": {
+    "ru": "Я чита́ю",
+    "ar": "أول فعل",
+    "en": "My first verb",
+    "fr": "Mon premier verbe"
+   }
+  },
+  "title": {
+   "ru": "Я зна́ю",
+   "ar": "أعرف ولا أعرف",
+   "en": "I know, I don’t know",
+   "fr": "Je sais, je ne sais pas"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть: я зна́ю, я не зна́ю.",
+   "ar": "أستطيع أن أقول «أعرف» و«لا أعرف»، وأسأل «هل تعرف؟».",
+   "en": "I can say “I know”, “I don’t know” and ask “do you know?”.",
+   "fr": "Je sais dire « je sais », « je ne sais pas » et demander « tu sais ? »."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "znat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "знать",
+    "pos": "verb",
+    "transliteration": {
+     "lat": "znat'",
+     "ar": "زنات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يعرف"
+    }
+   ],
+   "en": [
+    {
+     "form": "to know"
+    }
+   ],
+   "fr": [
+    {
+     "form": "savoir, connaître"
+    }
+   ]
+  },
+  {
+   "slug": "vopros",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "вопрос",
+    "pos": "noun",
+    "stressed_form": "вопро́с",
+    "gender": "m",
+    "transliteration": {
+     "lat": "vopros",
+     "ar": "ڤاپروس"
+    }
+   },
+   "ar": [
+    {
+     "form": "سؤال"
+    }
+   ],
+   "en": [
+    {
+     "form": "question"
+    }
+   ],
+   "fr": [
+    {
+     "form": "question"
+    }
+   ]
+  },
+  {
+   "slug": "otvet",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ответ",
+    "pos": "noun",
+    "stressed_form": "отве́т",
+    "gender": "m",
+    "transliteration": {
+     "lat": "otvet",
+     "ar": "اتڤيت"
+    }
+   },
+   "ar": [
+    {
+     "form": "جواب"
+    }
+   ],
+   "en": [
+    {
+     "form": "answer"
+    }
+   ],
+   "fr": [
+    {
+     "form": "réponse"
+    }
+   ]
+  },
+  {
+   "slug": "adres",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "адрес",
+    "pos": "noun",
+    "stressed_form": "а́дрес",
+    "gender": "m",
+    "transliteration": {
+     "lat": "adres",
+     "ar": "آدريس"
+    }
+   },
+   "ar": [
+    {
+     "form": "عنوان"
+    }
+   ],
+   "en": [
+    {
+     "form": "address"
+    }
+   ],
+   "fr": [
+    {
+     "form": "adresse"
+    }
+   ]
+  },
+  {
+   "slug": "konechno",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "конечно",
+    "pos": "adv",
+    "stressed_form": "коне́чно",
+    "transliteration": {
+     "lat": "konechno",
+     "ar": "كانيشنا"
+    }
+   },
+   "ar": [
+    {
+     "form": "طبعًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "of course"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bien sûr"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [кан’э́шна]: чн هنا [шн].",
+    "en": "Said [кан’э́шна]: чн sounds like [шн].",
+    "fr": "Se prononce [кан’э́шна] : чн se dit [шн]."
+   }
+  },
+  {
+   "slug": "navernoe",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "наверное",
+    "pos": "adv",
+    "stressed_form": "наве́рное",
+    "transliteration": {
+     "lat": "navernoye",
+     "ar": "ناڤيرنايه"
+    }
+   },
+   "ar": [
+    {
+     "form": "ربما، على الأرجح"
+    }
+   ],
+   "en": [
+    {
+     "form": "probably"
+    }
+   ],
+   "fr": [
+    {
+     "form": "probablement"
+    }
+   ]
+  },
+  {
+   "slug": "ili",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "или",
+    "pos": "phrase",
+    "stressed_form": "и́ли",
+    "transliteration": {
+     "lat": "ili",
+     "ar": "إيلي"
+    }
+   },
+   "ar": [
+    {
+     "form": "أو، أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "or"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ou"
+    }
+   ]
+  }
+ ],
+ "verbs": [
+  {
+   "concept": "znat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "знаю",
+     "stressed_form": "зна́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "знаешь",
+     "stressed_form": "зна́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "знает",
+     "stressed_form": "зна́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "знаем",
+     "stressed_form": "зна́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "знаете",
+     "stressed_form": "зна́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "знают",
+     "stressed_form": "зна́ют"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "slug": "s29_znayu",
+   "ru": {
+    "text": "Я знаю, где мой дом. А ты?",
+    "stressed_text": "Я зна́ю, где мой дом. А ты?"
+   },
+   "ar": {
+    "text": "أنا أعرف أين بيتي. وأنت؟"
+   },
+   "en": {
+    "text": "I know where my house is. And you?"
+   },
+   "fr": {
+    "text": "Je sais où est ma maison. Et toi ?"
+   },
+   "lexemes": [
+    {
+     "concept": "znat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s29_ne_znayu",
+   "ru": {
+    "text": "Я не знаю. Извините.",
+    "stressed_text": "Я не зна́ю. Извини́те."
+   },
+   "ar": {
+    "text": "لا أعرف. عفوًا."
+   },
+   "en": {
+    "text": "I don’t know. Sorry."
+   },
+   "fr": {
+    "text": "Je ne sais pas. Excusez-moi."
+   },
+   "lexemes": [
+    {
+     "concept": "znat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s29_znaesh",
+   "ru": {
+    "text": "Ты знаешь адрес? Да, знаю: Москва, центр.",
+    "stressed_text": "Ты зна́ешь а́дрес? Да, зна́ю: Москва́, центр."
+   },
+   "ar": {
+    "text": "هل تعرف العنوان؟ نعم، أعرف: موسكو، المركز."
+   },
+   "en": {
+    "text": "Do you know the address? Yes: Moscow, the centre."
+   },
+   "fr": {
+    "text": "Tu connais l’adresse ? Oui : Moscou, le centre."
+   },
+   "lexemes": [
+    {
+     "concept": "adres",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s29_vopros",
+   "ru": {
+    "text": "Вопрос: где банк? Ответ: там.",
+    "stressed_text": "Вопро́с: где банк? Отве́т: там."
+   },
+   "ar": {
+    "text": "السؤال: أين البنك؟ الجواب: هناك."
+   },
+   "en": {
+    "text": "Question: where is the bank? Answer: over there."
+   },
+   "fr": {
+    "text": "Question : où est la banque ? Réponse : là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "vopros",
+     "role": "target"
+    },
+    {
+     "concept": "otvet",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "s29_konechno",
+   "ru": {
+    "text": "Ты знаешь, где банк? Конечно, знаю.",
+    "stressed_text": "Ты зна́ешь, где банк? Коне́чно, зна́ю."
+   },
+   "ar": {
+    "text": "هل تعرف أين البنك؟ طبعًا أعرف."
+   },
+   "en": {
+    "text": "Do you know where the bank is? Of course I do."
+   },
+   "fr": {
+    "text": "Tu sais où est la banque ? Bien sûr."
+   },
+   "lexemes": [
+    {
+     "concept": "konechno",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s29_ili",
+   "ru": {
+    "text": "Он врач или студент? Наверное, студент.",
+    "stressed_text": "Он врач и́ли студе́нт? Наве́рное, студе́нт."
+   },
+   "ar": {
+    "text": "هل هو طبيب أم طالب؟ ربما طالب."
+   },
+   "en": {
+    "text": "Is he a doctor or a student? Probably a student."
+   },
+   "fr": {
+    "text": "Il est médecin ou étudiant ? Probablement étudiant."
+   },
+   "lexemes": [
+    {
+     "concept": "ili",
+     "role": "target"
+    },
+    {
+     "concept": "navernoe",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "v_ty_znaesh_1",
+   "ru": {
+    "text": "Ахмед, ты знаешь, где банк?",
+    "stressed_text": "Ахме́д, ты зна́ешь, где банк?"
+   },
+   "ar": {
+    "text": "أحمد، هل تعرف أين البنك؟"
+   },
+   "en": {
+    "text": "Ahmed, do you know where the bank is?"
+   },
+   "fr": {
+    "text": "Ahmed, tu sais où est la banque ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ty_znaesh_2",
+   "ru": {
+    "text": "Банк? Конечно, знаю. Вот он, там, а там мой дом.",
+    "stressed_text": "Банк? Коне́чно, зна́ю. Вот он, там, а там мой дом."
+   },
+   "ar": {
+    "text": "البنك؟ طبعًا أعرف. ها هو هناك، وهناك بيتي."
+   },
+   "en": {
+    "text": "The bank? Of course. There it is, and over there is my house."
+   },
+   "fr": {
+    "text": "La banque ? Bien sûr. La voilà, et là-bas, c’est ma maison."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ty_znaesh_3",
+   "ru": {
+    "text": "Спасибо! А ты знаешь адрес?",
+    "stressed_text": "Спаси́бо! А ты зна́ешь а́дрес?"
+   },
+   "ar": {
+    "text": "شكرًا! وهل تعرف العنوان؟"
+   },
+   "en": {
+    "text": "Thanks! And do you know the address?"
+   },
+   "fr": {
+    "text": "Merci ! Et tu connais l’adresse ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ty_znaesh_4",
+   "ru": {
+    "text": "Адрес? Нет, не знаю.",
+    "stressed_text": "А́дрес? Нет, не зна́ю."
+   },
+   "ar": {
+    "text": "العنوان؟ لا، لا أعرف."
+   },
+   "en": {
+    "text": "The address? No, I don’t know it."
+   },
+   "fr": {
+    "text": "L’adresse ? Non, je ne sais pas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ty_znaesh_5",
+   "ru": {
+    "text": "Хорошо. Спасибо, мой друг!",
+    "stressed_text": "Хорошо́. Спаси́бо, мой друг!"
+   },
+   "ar": {
+    "text": "حسنًا. شكرًا يا صديقي!"
+   },
+   "en": {
+    "text": "OK. Thanks, my friend!"
+   },
+   "fr": {
+    "text": "D’accord. Merci, mon ami !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_ty_znaesh_6",
+   "ru": {
+    "text": "Пожалуйста!",
+    "stressed_text": "Пожа́луйста!"
+   },
+   "ar": {
+    "text": "عفوًا!"
+   },
+   "en": {
+    "text": "You’re welcome!"
+   },
+   "fr": {
+    "text": "De rien !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "verb_present_conj1",
+   "new": true,
+   "title": {
+    "ru": "Я зна́ю, ты зна́ешь",
+    "ar": "المضارع: я зна́ю، ты зна́ешь",
+    "en": "Present tense: я зна́ю, ты зна́ешь",
+    "fr": "Le présent : я зна́ю, ты зна́ешь"
+   },
+   "explanation": {
+    "ar": "الفعل الروسي يتغير مع الفاعل، كما يتغير الفعل العربي: أعرفُ، تعرفُ. لكن العربية تغيّر **أول** الفعل (أ، ت)، والروسية تغيّر **آخره**.\n\nنحذف ‎-ть من المصدر ونضيف النهاية:\n\n- знать ← зна- ← **я зна́ю** (أعرف)\n- знать ← зна- ← **ты зна́ешь** (تعرف)\n\n**‎-ю** مع я، و**‎-ешь** مع ты. والنبر لا يتحرك: зна́-ю، зна́-ешь.\n\n**النفي:** نضع **не** قبل الفعل: Я **не** зна́ю. وقد عرفناها في «Я не понима́ю».\n\n**الضمير:** في العربية يكفي «أعرف»، وفي الروسية نقول الضمير عادة: Я зна́ю. أما في الجواب القصير فيكفي الفعل: Ты зна́ешь? — Зна́ю.\n\n**عبارة اليوم:** Не зна́ю. = لا أعرف. من أكثر العبارات فائدة للطالب الجديد.",
+    "en": "A Russian verb changes its **ending** with the subject.\n\nDrop -ть from the infinitive and add the ending:\n\n- знать → зна- → **я зна́ю** (I know)\n- знать → зна- → **ты зна́ешь** (you know)\n\n**-ю** goes with я, **-ешь** with ты. The stress stays put: зна́-ю, зна́-ешь.\n\n**Negation:** put **не** before the verb: Я **не** зна́ю. You already know it from «Я не понима́ю».\n\n**The pronoun:** we usually say it: Я зна́ю. In a short answer the verb alone is enough: Ты зна́ешь? — Зна́ю.\n\n**Phrase of the day:** Не зна́ю. = I don’t know. One of the most useful phrases for a new student.",
+    "fr": "Comme en français (je sais, tu sais), la **fin du verbe** change avec le sujet.\n\nOn enlève -ть de l’infinitif et on ajoute la terminaison :\n\n- знать → зна- → **я зна́ю** (je sais)\n- знать → зна- → **ты зна́ешь** (tu sais)\n\n**-ю** va avec я, **-ешь** avec ты. L’accent ne bouge pas : зна́-ю, зна́-ешь.\n\n**La négation :** **не** se met avant le verbe : Я **не** зна́ю. Vous la connaissez déjà avec « Я не понима́ю ».\n\n**Le pronom :** on le dit d’habitude : Я зна́ю. Dans une réponse courte, le verbe suffit : Ты зна́ешь ? — Зна́ю.\n\n**Expression du jour :** Не зна́ю. = Je ne sais pas. Une des phrases les plus utiles pour un nouvel étudiant."
+   },
+   "examples": [
+    "s29_znayu",
+    "s29_ne_znayu",
+    "s29_znaesh"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_ty_znaesh",
+   "title": {
+    "ru": "Ты зна́ешь?",
+    "ar": "هل تعرف؟",
+    "en": "Do you know?",
+    "fr": "Tu sais ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_ty_znaesh_1"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_ty_znaesh_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_ty_znaesh_3"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_ty_znaesh_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_ty_znaesh_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_ty_znaesh_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex29_v1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Я ___.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зна́ю"
+     },
+     {
+      "id": "b",
+      "text": "зна́ешь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ешь مع ты. مع я نقول зна́ю.",
+     "en": "-ешь goes with ты; with я say зна́ю.",
+     "fr": "-ешь va avec ты ; avec я on dit зна́ю.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex29_v2",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل знать مع ты:",
+    "en": "Write знать with ты:",
+    "fr": "Écrivez знать avec ты :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: знать",
+    "en": "Infinitive: знать",
+    "fr": "Infinitif : знать"
+   },
+   "payload": {
+    "text": "Ты {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "знаешь"
+     ]
+    }
+   },
+   "feedback": {}
+  },
+  {
+   "slug": "ex29_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Ты ___ а́дрес?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зна́ешь"
+     },
+     {
+      "id": "b",
+      "text": "зна́ю"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع ты نقول зна́ешь.",
+     "en": "With ты say зна́ешь.",
+     "fr": "Avec ты on dit зна́ешь.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex29_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«لا أعرف» بالروسية:",
+    "en": "“I don’t know” in Russian:",
+    "fr": "« Je ne sais pas » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я не зна́ю."
+     },
+     {
+      "id": "b",
+      "text": "Я зна́ю не."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "не قبل الفعل: Я не зна́ю.",
+     "en": "не goes before the verb: Я не зна́ю.",
+     "fr": "не se met avant le verbe : Я не зна́ю.",
+     "error_code": "word_order"
+    }
+   }
+  },
+  {
+   "slug": "ex29_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "النهاية ‎-ю في зна́ю تدل على الفاعل:",
+    "en": "The ending -ю in зна́ю points to the subject:",
+    "fr": "La fin -ю dans зна́ю indique le sujet :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "я"
+     },
+     {
+      "id": "b",
+      "text": "ты"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ешь مع ты، و‎-ю مع я.",
+     "en": "-ешь is for ты, -ю for я.",
+     "fr": "-ешь est pour ты, -ю pour я.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex29_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "هل يعرف أحمد أين البنك؟",
+    "en": "Does Ahmed know where the bank is?",
+    "fr": "Ahmed sait-il où est la banque ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да"
+     },
+     {
+      "id": "b",
+      "text": "Нет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Коне́чно, зна́ю.»",
+     "en": "Ahmed says «Коне́чно, зна́ю.»",
+     "fr": "Ahmed dit « Коне́чно, зна́ю. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex29_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "هل يعرف أحمد العنوان؟",
+    "en": "Does Ahmed know the address?",
+    "fr": "Ahmed connaît-il l’adresse ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Нет"
+     },
+     {
+      "id": "b",
+      "text": "Да"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Нет, не зна́ю.»",
+     "en": "Ahmed says «Нет, не зна́ю.»",
+     "fr": "Ahmed dit « Нет, не зна́ю. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex29_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "بماذا يجيب أحمد على «Спаси́бо»؟",
+    "en": "How does Ahmed answer «Спаси́бо»?",
+    "fr": "Que répond Ahmed à « Спаси́бо » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пожа́луйста!"
+     },
+     {
+      "id": "b",
+      "text": "Спаси́бо!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "على «Спаси́бо» نجيب: «Пожа́луйста!»",
+     "en": "The answer to «Спаси́бо» is «Пожа́луйста!»",
+     "fr": "À « Спаси́бо », on répond « Пожа́луйста ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex29_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: ю، ешь، ю، с، т.",
+    "en": "Missing letters: ю, ешь, ю, с, т.",
+    "fr": "Lettres manquantes : ю, ешь, ю, с, т."
+   },
+   "payload": {
+    "text": "Я зна́{1}. Ты зна́{2}? Нет, я не зна́{3}. Вопро́{4} и отве́{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ю"
+     ],
+     "2": [
+      "ешь"
+     ],
+     "3": [
+      "ю"
+     ],
+     "4": [
+      "с"
+     ],
+     "5": [
+      "т"
+     ]
+    }
+   },
+   "feedback": {
+    "2": {
+     "ar": "مع ты: ‎-ешь.",
+     "en": "With ты: -ешь.",
+     "fr": "Avec ты : -ешь.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q29_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Ты ___?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зна́ешь"
+     },
+     {
+      "id": "b",
+      "text": "зна́ю"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع ты نقول зна́ешь.",
+     "en": "With ты say зна́ешь.",
+     "fr": "Avec ты on dit зна́ешь.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q29_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«سؤال» بالروسية:",
+    "en": "“A question” in Russian:",
+    "fr": "« Une question » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "вопро́с"
+     },
+     {
+      "id": "b",
+      "text": "отве́т"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "отве́т = جواب.",
+     "en": "отве́т = answer.",
+     "fr": "отве́т = réponse.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q29_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق коне́чно؟",
+    "en": "How is коне́чно pronounced?",
+    "fr": "Comment se prononce коне́чно ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[кан’э́шна]"
+     },
+     {
+      "id": "b",
+      "text": "[кан’э́чна]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "чн في коне́чно تُنطق [шн].",
+     "en": "In коне́чно, чн sounds like [шн].",
+     "fr": "Dans коне́чно, чн se dit [шн].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q29_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اختر الجملة الصحيحة.",
+    "en": "Choose the correct sentence.",
+    "fr": "Choisissez la bonne phrase."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я не зна́ю а́дрес."
+     },
+     {
+      "id": "b",
+      "text": "Я зна́ю не а́дрес."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "не قبل الفعل.",
+     "en": "не goes before the verb.",
+     "fr": "не se met avant le verbe.",
+     "error_code": "word_order"
+    }
+   }
+  },
+  {
+   "slug": "q29_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ты зна́ешь а́дрес? Да, зна́ю: Москва́, центр."
+     },
+     {
+      "id": "b",
+      "text": "Ты зна́ешь а́дрес? Нет, не зна́ю."
+     }
+    ],
+    "sentence": "s29_znaesh"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الجواب: «Да, зна́ю».",
+     "en": "The answer is «Да, зна́ю».",
+     "fr": "La réponse est « Да, зна́ю ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q29_6",
+   "kind": "fill_blank",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل знать مع я:",
+    "en": "Write знать with я:",
+    "fr": "Écrivez знать avec я :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: знать",
+    "en": "Infinitive: знать",
+    "fr": "Infinitif : знать"
+   },
+   "payload": {
+    "text": "Я {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "знаю"
+     ]
+    }
+   },
+   "feedback": {}
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "znat"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vopros"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "otvet"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "adres"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "konechno"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "navernoe"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ili"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_znayu"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_ne_znayu"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_znaesh"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_vopros"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_konechno"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_ili"
+  },
+  {
+   "position": 14,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "znat",
+   "options": {
+    "tenses": [
+     "present"
+    ],
+    "persons": [
+     1,
+     2
+    ],
+    "numbers": [
+     "sg"
+    ]
+   }
+  },
+  {
+   "position": 15,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex29_v1"
+  },
+  {
+   "position": 16,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex29_v2"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "verb_present_conj1"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex29_g1"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex29_g2"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex29_g3"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_ty_znaesh"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex29_d1"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex29_d2"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex29_d3"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s29_ne_znayu"
+  },
+  {
+   "position": 26,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s29_znaesh"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s29_konechno"
+  },
+  {
+   "position": 28,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex29_write"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_1"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_2"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_3"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_5"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_6"
+  }
+ ]
+}

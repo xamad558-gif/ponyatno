@@ -1,0 +1,1287 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "komandy",
+  "level": "pre_a1",
+  "position": 1,
+  "topic": {
+   "slug": "na_zanyatii",
+   "title": {
+    "ru": "На заня́тии",
+    "ar": "في الصف",
+    "en": "In class",
+    "fr": "En cours"
+   }
+  },
+  "title": {
+   "ru": "Чита́йте! Слу́шайте!",
+   "ar": "تعليمات المعلّم",
+   "en": "The teacher’s instructions",
+   "fr": "Les consignes du professeur"
+  },
+  "objective": {
+   "ru": "Понима́ю, что говори́т преподава́тель на заня́тии.",
+   "ar": "أستطيع أن أفهم تعليمات المعلّم في الصف.",
+   "en": "I can understand the teacher’s instructions in class.",
+   "fr": "Je comprends les consignes du professeur en cours."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "chitayte",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "читайте",
+    "pos": "phrase",
+    "stressed_form": "чита́йте",
+    "transliteration": {
+     "lat": "chitayte",
+     "ar": "تشيتايتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "اقرؤوا"
+    }
+   ],
+   "en": [
+    {
+     "form": "read"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lisez"
+    }
+   ]
+  },
+  {
+   "slug": "slushayte",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "слушайте",
+    "pos": "phrase",
+    "stressed_form": "слу́шайте",
+    "transliteration": {
+     "lat": "slushayte",
+     "ar": "سلوشايتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "استمعوا"
+    }
+   ],
+   "en": [
+    {
+     "form": "listen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "écoutez"
+    }
+   ]
+  },
+  {
+   "slug": "pishite",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "пишите",
+    "pos": "phrase",
+    "stressed_form": "пиши́те",
+    "transliteration": {
+     "lat": "pishite",
+     "ar": "پيشيتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "اكتبوا"
+    }
+   ],
+   "en": [
+    {
+     "form": "write"
+    }
+   ],
+   "fr": [
+    {
+     "form": "écrivez"
+    }
+   ]
+  },
+  {
+   "slug": "smotrite",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "смотрите",
+    "pos": "phrase",
+    "stressed_form": "смотри́те",
+    "transliteration": {
+     "lat": "smotrite",
+     "ar": "سماتريتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "انظروا"
+    }
+   ],
+   "en": [
+    {
+     "form": "look"
+    }
+   ],
+   "fr": [
+    {
+     "form": "regardez"
+    }
+   ]
+  },
+  {
+   "slug": "otvechayte",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "отвечайте",
+    "pos": "phrase",
+    "stressed_form": "отвеча́йте",
+    "transliteration": {
+     "lat": "otvechayte",
+     "ar": "اتڤيتشايتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "أجيبوا"
+    }
+   ],
+   "en": [
+    {
+     "form": "answer"
+    }
+   ],
+   "fr": [
+    {
+     "form": "répondez"
+    }
+   ]
+  },
+  {
+   "slug": "otkroyte",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "откройте",
+    "pos": "phrase",
+    "stressed_form": "откро́йте",
+    "transliteration": {
+     "lat": "otkroyte",
+     "ar": "اتكرويتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "افتحوا"
+    }
+   ],
+   "en": [
+    {
+     "form": "open"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ouvrez"
+    }
+   ]
+  },
+  {
+   "slug": "zakroyte",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "закройте",
+    "pos": "phrase",
+    "stressed_form": "закро́йте",
+    "transliteration": {
+     "lat": "zakroyte",
+     "ar": "زاكرويتيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "أغلقوا"
+    }
+   ],
+   "en": [
+    {
+     "form": "close"
+    }
+   ],
+   "fr": [
+    {
+     "form": "fermez"
+    }
+   ]
+  },
+  {
+   "slug": "vmeste",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "вместе",
+    "pos": "adv",
+    "stressed_form": "вме́сте",
+    "transliteration": {
+     "lat": "vmeste",
+     "ar": "ڤميستيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "معًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "together"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ensemble"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s24_chitayte",
+   "ru": {
+    "text": "Читайте, пожалуйста.",
+    "stressed_text": "Чита́йте, пожа́луйста."
+   },
+   "ar": {
+    "text": "اقرؤوا من فضلكم."
+   },
+   "en": {
+    "text": "Read, please."
+   },
+   "fr": {
+    "text": "Lisez, s’il vous plaît."
+   },
+   "lexemes": [
+    {
+     "concept": "chitayte",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_slushayte",
+   "ru": {
+    "text": "Слушайте и повторите.",
+    "stressed_text": "Слу́шайте и повтори́те."
+   },
+   "ar": {
+    "text": "استمعوا وكرّروا."
+   },
+   "en": {
+    "text": "Listen and repeat."
+   },
+   "fr": {
+    "text": "Écoutez et répétez."
+   },
+   "lexemes": [
+    {
+     "concept": "slushayte",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_pishite",
+   "ru": {
+    "text": "Пишите слово.",
+    "stressed_text": "Пиши́те сло́во."
+   },
+   "ar": {
+    "text": "اكتبوا الكلمة."
+   },
+   "en": {
+    "text": "Write the word."
+   },
+   "fr": {
+    "text": "Écrivez le mot."
+   },
+   "lexemes": [
+    {
+     "concept": "pishite",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_smotrite",
+   "ru": {
+    "text": "Смотрите, вот картина.",
+    "stressed_text": "Смотри́те, вот карти́на."
+   },
+   "ar": {
+    "text": "انظروا، هذه صورة."
+   },
+   "en": {
+    "text": "Look, here is a picture."
+   },
+   "fr": {
+    "text": "Regardez, voici une image."
+   },
+   "lexemes": [
+    {
+     "concept": "smotrite",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_otkroyte",
+   "ru": {
+    "text": "Откройте тетради.",
+    "stressed_text": "Откро́йте тетра́ди."
+   },
+   "ar": {
+    "text": "افتحوا الدفاتر."
+   },
+   "en": {
+    "text": "Open your notebooks."
+   },
+   "fr": {
+    "text": "Ouvrez vos cahiers."
+   },
+   "lexemes": [
+    {
+     "concept": "otkroyte",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_vmeste",
+   "ru": {
+    "text": "Ещё раз, вместе!",
+    "stressed_text": "Ещё раз, вме́сте!"
+   },
+   "ar": {
+    "text": "مرة أخرى، معًا!"
+   },
+   "en": {
+    "text": "Once more, together!"
+   },
+   "fr": {
+    "text": "Encore une fois, ensemble !"
+   },
+   "lexemes": [
+    {
+     "concept": "vmeste",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_zakroyte",
+   "ru": {
+    "text": "Закройте окно, пожалуйста.",
+    "stressed_text": "Закро́йте окно́, пожа́луйста."
+   },
+   "ar": {
+    "text": "أغلقوا النافذة من فضلكم."
+   },
+   "en": {
+    "text": "Close the window, please."
+   },
+   "fr": {
+    "text": "Fermez la fenêtre, s’il vous plaît."
+   },
+   "lexemes": [
+    {
+     "concept": "zakroyte",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s24_otvechayte",
+   "ru": {
+    "text": "Отвечайте: где книга?",
+    "stressed_text": "Отвеча́йте: где кни́га?"
+   },
+   "ar": {
+    "text": "أجيبوا: أين الكتاب؟"
+   },
+   "en": {
+    "text": "Answer: where is the book?"
+   },
+   "fr": {
+    "text": "Répondez : où est le livre ?"
+   },
+   "lexemes": [
+    {
+     "concept": "otvechayte",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "v_na_uroke_1",
+   "ru": {
+    "text": "Здравствуйте! Откройте тетради.",
+    "stressed_text": "Здра́вствуйте! Откро́йте тетра́ди."
+   },
+   "ar": {
+    "text": "مرحبًا! افتحوا الدفاتر."
+   },
+   "en": {
+    "text": "Hello! Open your notebooks."
+   },
+   "fr": {
+    "text": "Bonjour ! Ouvrez vos cahiers."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_uroke_2",
+   "ru": {
+    "text": "Извините, я не понимаю.",
+    "stressed_text": "Извини́те, я не понима́ю."
+   },
+   "ar": {
+    "text": "عفوًا، لا أفهم."
+   },
+   "en": {
+    "text": "Sorry, I don’t understand."
+   },
+   "fr": {
+    "text": "Excusez-moi, je ne comprends pas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_uroke_3",
+   "ru": {
+    "text": "Тетради. Вот, смотрите.",
+    "stressed_text": "Тетра́ди. Вот, смотри́те."
+   },
+   "ar": {
+    "text": "الدفاتر. هنا، انظروا."
+   },
+   "en": {
+    "text": "Notebooks. Here, look."
+   },
+   "fr": {
+    "text": "Les cahiers. Voilà, regardez."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_uroke_4",
+   "ru": {
+    "text": "Пишите?",
+    "stressed_text": "Пиши́те?"
+   },
+   "ar": {
+    "text": "نكتب؟"
+   },
+   "en": {
+    "text": "Do we write?"
+   },
+   "fr": {
+    "text": "On écrit ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_uroke_5",
+   "ru": {
+    "text": "Нет. Слушайте и повторите.",
+    "stressed_text": "Нет. Слу́шайте и повтори́те."
+   },
+   "ar": {
+    "text": "لا. استمعوا وكرّروا."
+   },
+   "en": {
+    "text": "No. Listen and repeat."
+   },
+   "fr": {
+    "text": "Non. Écoutez et répétez."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_uroke_6",
+   "ru": {
+    "text": "Ещё раз, вместе!",
+    "stressed_text": "Ещё раз, вме́сте!"
+   },
+   "ar": {
+    "text": "مرة أخرى، معًا!"
+   },
+   "en": {
+    "text": "Once more, together!"
+   },
+   "fr": {
+    "text": "Encore une fois, ensemble !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_classroom",
+   "new": true,
+   "title": {
+    "ru": "Слова́ на заня́тии",
+    "ar": "تعليمات الصف",
+    "en": "Classroom instructions",
+    "fr": "Les consignes en classe"
+   },
+   "explanation": {
+    "ar": "المعلّم يكلّم الصف كله، أو يكلّم طالبًا بأدب، فيقول **‎-те** في آخر الكلمة:\n\n- **Чита́йте!** = اقرؤوا. **Слу́шайте!** = استمعوا. **Отвеча́йте!** = أجيبوا.\n- **Пиши́те!** = اكتبوا. **Смотри́те!** = انظروا.\n- **Откро́йте!** = افتحوا. **Закро́йте!** = أغلقوا. **Повтори́те!** = كرّروا.\n\nمثل العربية: «اقرأ» لواحد، و«اقرؤوا» لجماعة أو احترامًا. والروسية تضيف ‎-те للجماعة وللاحترام معًا، كما في вы.\n\nنحفظ هذه الكلمات **عبارات جاهزة**. والأمر لصديق واحد بلا ‎-те يأتي لاحقًا.\n\n**عبارة اليوم:** Всё поня́тно? = هل كل شيء مفهوم؟ وهي اسم منصتنا: Поня́тно!",
+    "en": "The teacher speaks to the whole class, or politely to one student, so the word ends in **-те**:\n\n- **Чита́йте!** = read. **Слу́шайте!** = listen. **Отвеча́йте!** = answer.\n- **Пиши́те!** = write. **Смотри́те!** = look.\n- **Откро́йте!** = open. **Закро́йте!** = close. **Повтори́те!** = repeat.\n\nThe ending **-те** is for a group and for politeness, like вы.\n\nLearn these words as **ready phrases**. The friendly form for one person, without -те, comes later.\n\n**Phrase of the day:** Всё поня́тно? = Is everything clear? It is also the name of our platform: Поня́тно!",
+    "fr": "Le professeur parle à toute la classe, ou poliment à un étudiant : le mot finit par **-те** :\n\n- **Чита́йте !** = lisez. **Слу́шайте !** = écoutez. **Отвеча́йте !** = répondez.\n- **Пиши́те !** = écrivez. **Смотри́те !** = regardez.\n- **Откро́йте !** = ouvrez. **Закро́йте !** = fermez. **Повтори́те !** = répétez.\n\nComme en français, la forme en **-те** sert pour un groupe et pour le vouvoiement : c’est la forme de вы.\n\nOn apprend ces mots comme des **expressions toutes faites**. La forme pour un ami (sans -те) viendra plus tard.\n\n**Expression du jour :** Всё поня́тно ? = Tout est clair ? C’est aussi le nom de notre plateforme : Поня́тно !"
+   },
+   "examples": [
+    "s24_chitayte",
+    "s24_pishite",
+    "s24_otkroyte"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_na_uroke",
+   "title": {
+    "ru": "На уро́ке",
+    "ar": "في الحصة",
+    "en": "In the lesson",
+    "fr": "En cours"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_uroke_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_na_uroke_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_uroke_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_na_uroke_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_uroke_5"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_uroke_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex24_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "المعلّمة تريد أن تقرؤوا:",
+    "en": "The teacher wants you to read:",
+    "fr": "Le professeur veut que vous lisiez :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Чита́йте!"
+     },
+     {
+      "id": "b",
+      "text": "Слу́шайте!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Слу́шайте = استمعوا.",
+     "en": "Слу́шайте = listen.",
+     "fr": "Слу́шайте = écoutez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex24_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«اكتبوا» بالروسية:",
+    "en": "“Write” in Russian:",
+    "fr": "« Écrivez » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пиши́те!"
+     },
+     {
+      "id": "b",
+      "text": "Смотри́те!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Смотри́те = انظروا.",
+     "en": "Смотри́те = look.",
+     "fr": "Смотри́те = regardez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex24_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«انظروا» بالروسية:",
+    "en": "“Look” in Russian:",
+    "fr": "« Regardez » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Смотри́те!"
+     },
+     {
+      "id": "b",
+      "text": "Отвеча́йте!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Отвеча́йте = أجيبوا.",
+     "en": "Отвеча́йте = answer.",
+     "fr": "Отвеча́йте = répondez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex24_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تقول أولغا أولًا؟",
+    "en": "What does Olga say first?",
+    "fr": "Que dit Olga d’abord ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Откро́йте тетра́ди."
+     },
+     {
+      "id": "b",
+      "text": "Закро́йте окно́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تبدأ: «Откро́йте тетра́ди.»",
+     "en": "Olga begins: «Откро́йте тетра́ди.»",
+     "fr": "Olga commence : « Откро́йте тетра́ди. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex24_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يقول توم؟",
+    "en": "What does Tom say?",
+    "fr": "Que dit Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Я не понима́ю."
+     },
+     {
+      "id": "b",
+      "text": "Спаси́бо."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Извини́те, я не понима́ю.»",
+     "en": "Tom says «Извини́те, я не понима́ю.»",
+     "fr": "Tom dit « Извини́те, я не понима́ю. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex24_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "هل يكتبون الآن؟",
+    "en": "Do they write now?",
+    "fr": "Est-ce qu’ils écrivent maintenant ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Нет"
+     },
+     {
+      "id": "b",
+      "text": "Да"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Нет. Слу́шайте и повтори́те.»",
+     "en": "Olga says «Нет. Слу́шайте и повтори́те.»",
+     "fr": "Olga dit « Нет. Слу́шайте и повтори́те. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex24_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: й، й، и، и، о.",
+    "en": "Missing letters: й, й, и, и, о.",
+    "fr": "Lettres manquantes : й, й, и, и, о."
+   },
+   "payload": {
+    "text": "Чита́{1}те! Слу́ша{2}те! Пиш{3}те! Смотр{4}те! Откр{5}йте тетра́ди.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "й"
+     ],
+     "2": [
+      "й"
+     ],
+     "3": [
+      "и"
+     ],
+     "4": [
+      "и"
+     ],
+     "5": [
+      "о"
+     ]
+    }
+   },
+   "feedback": {
+    "3": {
+     "ar": "пиши́те: بعد ш نكتب и.",
+     "en": "пиши́те: after ш write и.",
+     "fr": "пиши́те : après ш on écrit и.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q24_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«أجيبوا» بالروسية:",
+    "en": "“Answer” in Russian:",
+    "fr": "« Répondez » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Отвеча́йте!"
+     },
+     {
+      "id": "b",
+      "text": "Слу́шайте!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Слу́шайте = استمعوا.",
+     "en": "Слу́шайте = listen.",
+     "fr": "Слу́шайте = écoutez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q24_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«افتحوا الدفاتر»:",
+    "en": "“Open your notebooks”:",
+    "fr": "« Ouvrez vos cahiers » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Откро́йте тетра́ди."
+     },
+     {
+      "id": "b",
+      "text": "Закро́йте тетра́ди."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Закро́йте = أغلقوا.",
+     "en": "Закро́йте = close.",
+     "fr": "Закро́йте = fermez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q24_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«معًا» بالروسية:",
+    "en": "“Together” in Russian:",
+    "fr": "« Ensemble » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "вме́сте"
+     },
+     {
+      "id": "b",
+      "text": "ещё раз"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ещё раз = مرة أخرى.",
+     "en": "ещё раз = once more.",
+     "fr": "ещё раз = encore une fois.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q24_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«استمعوا وكرّروا»:",
+    "en": "“Listen and repeat”:",
+    "fr": "« Écoutez et répétez » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Слу́шайте и повтори́те."
+     },
+     {
+      "id": "b",
+      "text": "Пиши́те и чита́йте."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Пиши́те и чита́йте = اكتبوا واقرؤوا.",
+     "en": "That means “write and read”.",
+     "fr": "Cela veut dire « écrivez et lisez ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q24_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Закро́йте окно́, пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "Откро́йте окно́, пожа́луйста."
+     }
+    ],
+    "sentence": "s24_zakroyte"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى أول الكلمة: за-кро́йте.",
+     "en": "Listen to the start: за-кро́йте.",
+     "fr": "Écoutez le début : за-кро́йте.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q24_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«اقرؤوا من فضلكم»:",
+    "en": "“Read, please”:",
+    "fr": "« Lisez, s’il vous plaît » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Чита́йте, пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "Чита́йте, спаси́бо."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "спаси́бо = شكرًا. «من فضلكم» = пожа́луйста.",
+     "en": "спаси́бо = thank you; “please” = пожа́луйста.",
+     "fr": "спаси́бо = merci ; « s’il vous plaît » = пожа́луйста.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chitayte"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "slushayte"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pishite"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "smotrite"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "otvechayte"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "otkroyte"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zakroyte"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vmeste"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_chitayte"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_slushayte"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_pishite"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_smotrite"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_otkroyte"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_vmeste"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_classroom"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex24_g1"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex24_g2"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex24_g3"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_na_uroke"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex24_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex24_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex24_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s24_chitayte"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s24_slushayte"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s24_otvechayte"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex24_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_1"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_2"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_3"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_4"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_5"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_6"
+  }
+ ]
+}

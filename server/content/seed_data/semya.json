@@ -1,0 +1,1295 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "semya",
+  "level": "pre_a1",
+  "position": 3,
+  "topic": {
+   "slug": "moi_veshchi",
+   "title": {
+    "ru": "Мои́ ве́щи",
+    "ar": "أشيائي",
+    "en": "My things",
+    "fr": "Mes affaires"
+   }
+  },
+  "title": {
+   "ru": "Моя́ семья́",
+   "ar": "أسرتي",
+   "en": "My family",
+   "fr": "Ma famille"
+  },
+  "objective": {
+   "ru": "Могу́ рассказа́ть о семье́.",
+   "ar": "أستطيع أن أعرّف بأسرتي وأسأل صديقي عن حاله واسمه.",
+   "en": "I can introduce my family and ask a friend how they are and their name.",
+   "fr": "Je sais présenter ma famille et demander à un ami comment il va et comment il s’appelle."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "semya",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "семья",
+    "pos": "noun",
+    "stressed_form": "семья́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "sem'ya",
+     "ar": "سيميا"
+    }
+   },
+   "ar": [
+    {
+     "form": "أسرة، عائلة"
+    }
+   ],
+   "en": [
+    {
+     "form": "family"
+    }
+   ],
+   "fr": [
+    {
+     "form": "famille"
+    }
+   ],
+   "note": {
+    "ar": "آخرها ‎-я: она́، моя́ семья́.",
+    "en": "Ends in -я: она́, моя́ семья́.",
+    "fr": "Finit par -я : она́, моя́ семья́."
+   }
+  },
+  {
+   "slug": "brat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "брат",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "brat",
+     "ar": "برات"
+    }
+   },
+   "ar": [
+    {
+     "form": "أخ"
+    }
+   ],
+   "en": [
+    {
+     "form": "brother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "frère"
+    }
+   ]
+  },
+  {
+   "slug": "sestra",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сестра",
+    "pos": "noun",
+    "stressed_form": "сестра́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "sestra",
+     "ar": "سيسترا"
+    }
+   },
+   "ar": [
+    {
+     "form": "أخت"
+    }
+   ],
+   "en": [
+    {
+     "form": "sister"
+    }
+   ],
+   "fr": [
+    {
+     "form": "sœur"
+    }
+   ]
+  },
+  {
+   "slug": "doch",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "дочь",
+    "pos": "noun",
+    "gender": "f",
+    "transliteration": {
+     "lat": "doch'",
+     "ar": "دوتش"
+    }
+   },
+   "ar": [
+    {
+     "form": "ابنة"
+    }
+   ],
+   "en": [
+    {
+     "form": "daughter"
+    }
+   ],
+   "fr": [
+    {
+     "form": "fille"
+    }
+   ],
+   "note": {
+    "ar": "آخرها ‎-ь وهي مؤنثة: моя́ дочь.",
+    "en": "Ends in -ь and is feminine: моя́ дочь.",
+    "fr": "Finit par -ь et est féminin : моя́ дочь."
+   }
+  },
+  {
+   "slug": "babushka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "бабушка",
+    "pos": "noun",
+    "stressed_form": "ба́бушка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "babushka",
+     "ar": "بابوشكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "جدة"
+    }
+   ],
+   "en": [
+    {
+     "form": "grandmother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "grand-mère"
+    }
+   ]
+  },
+  {
+   "slug": "dedushka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "дедушка",
+    "pos": "noun",
+    "stressed_form": "де́душка",
+    "gender": "m",
+    "transliteration": {
+     "lat": "dedushka",
+     "ar": "ديدوشكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "جد"
+    }
+   ],
+   "en": [
+    {
+     "form": "grandfather"
+    }
+   ],
+   "fr": [
+    {
+     "form": "grand-père"
+    }
+   ],
+   "note": {
+    "ar": "آخرها ‎-а لكنه رجل، مثل па́па: мой де́душка.",
+    "en": "Ends in -а but is a man, like па́па: мой де́душка.",
+    "fr": "Finit par -а mais c’est un homme, comme па́па : мой де́душка."
+   }
+  },
+  {
+   "slug": "kak_dela",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "как дела",
+    "pos": "phrase",
+    "stressed_form": "как дела́",
+    "transliteration": {
+     "lat": "kak dela",
+     "ar": "كاك ديلا"
+    }
+   },
+   "ar": [
+    {
+     "form": "كيف الحال؟"
+    }
+   ],
+   "en": [
+    {
+     "form": "how are you?"
+    }
+   ],
+   "fr": [
+    {
+     "form": "comment ça va ?"
+    }
+   ],
+   "note": {
+    "ar": "لصديق. والجواب: Хорошо́, спаси́бо.",
+    "en": "To a friend. The answer: Хорошо́, спаси́бо.",
+    "fr": "À un ami. La réponse : Хорошо́, спаси́бо."
+   }
+  },
+  {
+   "slug": "kak_tebya_zovut",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "как тебя зовут",
+    "pos": "phrase",
+    "stressed_form": "как тебя́ зову́т",
+    "transliteration": {
+     "lat": "kak tebya zovut",
+     "ar": "كاك تيبيا زافوت"
+    }
+   },
+   "ar": [
+    {
+     "form": "ما اسمك؟ (لصديق)"
+    }
+   ],
+   "en": [
+    {
+     "form": "what’s your name? (informal)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "comment tu t’appelles ?"
+    }
+   ],
+   "note": {
+    "ar": "مع ты. ومع вы نقول: Как вас зову́т?",
+    "en": "With ты. With вы: Как вас зову́т?",
+    "fr": "Avec ты. Avec вы : Как вас зову́т ?"
+   }
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s21_semya",
+   "ru": {
+    "text": "Вот моя семья.",
+    "stressed_text": "Вот моя́ семья́."
+   },
+   "ar": {
+    "text": "هذه أسرتي."
+   },
+   "en": {
+    "text": "Here is my family."
+   },
+   "fr": {
+    "text": "Voici ma famille."
+   },
+   "lexemes": [
+    {
+     "concept": "semya",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s21_brat",
+   "ru": {
+    "text": "Это мой брат. Он студент.",
+    "stressed_text": "Э́то мой брат. Он студе́нт."
+   },
+   "ar": {
+    "text": "هذا أخي. هو طالب."
+   },
+   "en": {
+    "text": "This is my brother. He is a student."
+   },
+   "fr": {
+    "text": "C’est mon frère. Il est étudiant."
+   },
+   "lexemes": [
+    {
+     "concept": "brat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s21_sestra",
+   "ru": {
+    "text": "Это моя сестра. Она врач.",
+    "stressed_text": "Э́то моя́ сестра́. Она́ врач."
+   },
+   "ar": {
+    "text": "هذه أختي. هي طبيبة."
+   },
+   "en": {
+    "text": "This is my sister. She is a doctor."
+   },
+   "fr": {
+    "text": "C’est ma sœur. Elle est médecin."
+   },
+   "lexemes": [
+    {
+     "concept": "sestra",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s21_dedushka",
+   "ru": {
+    "text": "Это мой дедушка, а это бабушка.",
+    "stressed_text": "Э́то мой де́душка, а э́то ба́бушка."
+   },
+   "ar": {
+    "text": "هذا جدي، وهذه جدتي."
+   },
+   "en": {
+    "text": "This is my grandfather, and this is my grandmother."
+   },
+   "fr": {
+    "text": "Voici mon grand-père, et voici ma grand-mère."
+   },
+   "lexemes": [
+    {
+     "concept": "dedushka",
+     "role": "target"
+    },
+    {
+     "concept": "babushka",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s21_dela",
+   "ru": {
+    "text": "Привет! Как дела? Хорошо, спасибо.",
+    "stressed_text": "Приве́т! Как дела́? Хорошо́, спаси́бо."
+   },
+   "ar": {
+    "text": "أهلًا! كيف الحال؟ بخير، شكرًا."
+   },
+   "en": {
+    "text": "Hi! How are you? Fine, thanks."
+   },
+   "fr": {
+    "text": "Salut ! Ça va ? Bien, merci."
+   },
+   "lexemes": [
+    {
+     "concept": "kak_dela",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "s21_zovut",
+   "ru": {
+    "text": "Как тебя зовут? Меня зовут Том.",
+    "stressed_text": "Как тебя́ зову́т? Меня́ зову́т Том."
+   },
+   "ar": {
+    "text": "ما اسمك؟ اسمي توم."
+   },
+   "en": {
+    "text": "What’s your name? My name is Tom."
+   },
+   "fr": {
+    "text": "Comment tu t’appelles ? Je m’appelle Tom."
+   },
+   "lexemes": [
+    {
+     "concept": "kak_tebya_zovut",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "s21_doch",
+   "ru": {
+    "text": "Это ваша дочь? Да, моя дочь.",
+    "stressed_text": "Э́то ва́ша дочь? Да, моя́ дочь."
+   },
+   "ar": {
+    "text": "هل هذه ابنتك؟ نعم، ابنتي."
+   },
+   "en": {
+    "text": "Is this your daughter? Yes, my daughter."
+   },
+   "fr": {
+    "text": "C’est votre fille ? Oui, c’est ma fille."
+   },
+   "lexemes": [
+    {
+     "concept": "doch",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "v_moya_semya_1",
+   "ru": {
+    "text": "Привет, Том! Как дела?",
+    "stressed_text": "Приве́т, Том! Как дела́?"
+   },
+   "ar": {
+    "text": "أهلًا يا توم! كيف الحال؟"
+   },
+   "en": {
+    "text": "Hi, Tom! How are you?"
+   },
+   "fr": {
+    "text": "Salut, Tom ! Ça va ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_semya_2",
+   "ru": {
+    "text": "Хорошо! Вот моя семья.",
+    "stressed_text": "Хорошо́! Вот моя́ семья́."
+   },
+   "ar": {
+    "text": "بخير! هذه أسرتي."
+   },
+   "en": {
+    "text": "Fine! Here is my family."
+   },
+   "fr": {
+    "text": "Bien ! Voici ma famille."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_semya_3",
+   "ru": {
+    "text": "Кто это?",
+    "stressed_text": "Кто э́то?"
+   },
+   "ar": {
+    "text": "مَن هذا؟"
+   },
+   "en": {
+    "text": "Who is this?"
+   },
+   "fr": {
+    "text": "Qui est-ce ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_semya_4",
+   "ru": {
+    "text": "Это мой брат, а это моя сестра.",
+    "stressed_text": "Э́то мой брат, а э́то моя́ сестра́."
+   },
+   "ar": {
+    "text": "هذا أخي، وهذه أختي."
+   },
+   "en": {
+    "text": "This is my brother, and this is my sister."
+   },
+   "fr": {
+    "text": "C’est mon frère, et c’est ma sœur."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_semya_5",
+   "ru": {
+    "text": "А это твоя бабушка?",
+    "stressed_text": "А э́то твоя́ ба́бушка?"
+   },
+   "ar": {
+    "text": "وهل هذه جدتك؟"
+   },
+   "en": {
+    "text": "And is this your grandmother?"
+   },
+   "fr": {
+    "text": "Et c’est ta grand-mère ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_semya_6",
+   "ru": {
+    "text": "Да, моя бабушка. И мой дедушка.",
+    "stressed_text": "Да, моя́ ба́бушка. И мой де́душка."
+   },
+   "ar": {
+    "text": "نعم، جدتي. وجدي."
+   },
+   "en": {
+    "text": "Yes, my grandmother. And my grandfather."
+   },
+   "fr": {
+    "text": "Oui, ma grand-mère. Et mon grand-père."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "poss_nom",
+   "new": false,
+   "title": {
+    "ru": "Мой, моя́, моё",
+    "ar": "«لي»: мой، моя́، моё",
+    "en": "My, your: мой, моя́, моё",
+    "fr": "Mon, ma : мой, моя́, моё"
+   },
+   "explanation": {
+    "ar": "**تطبيق:** نستعمل мой وмоя́ مع كلمات الأسرة.\n\n- **мой**: брат، де́душка، па́па، сын، муж.\n- **моя́**: сестра́، ба́бушка، ма́ма، дочь، семья́.\n\nانتبه: де́душка وпа́па آخرهما ‎-а، لكنهما رجلان: **мой** де́душка. وдочь آخرها ‎-ь وهي امرأة: **моя́** дочь.",
+    "en": "**Practice:** мой and моя́ with family words.\n\n- **мой**: брат, де́душка, па́па, сын, муж.\n- **моя́**: сестра́, ба́бушка, ма́ма, дочь, семья́.\n\nCareful: де́душка and па́па end in -а but are men: **мой** де́душка. дочь ends in -ь and is a woman: **моя́** дочь.",
+    "fr": "**Pratique :** мой et моя́ avec les mots de la famille.\n\n- **мой** : брат, де́душка, па́па, сын, муж.\n- **моя́** : сестра́, ба́бушка, ма́ма, дочь, семья́.\n\nAttention : де́душка et па́па finissent par -а mais ce sont des hommes : **мой** де́душка. дочь finit par -ь et c’est une femme : **моя́** дочь."
+   },
+   "examples": [
+    "s21_brat",
+    "s21_sestra",
+    "s21_doch"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_moya_semya",
+   "title": {
+    "ru": "Моя́ семья́",
+    "ar": "أسرتي",
+    "en": "My family",
+    "fr": "Ma famille"
+   },
+   "lines": [
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_moya_semya_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moya_semya_2"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_moya_semya_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moya_semya_4"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_moya_semya_5"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moya_semya_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex21_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": "___ де́душка",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "мой"
+     },
+     {
+      "id": "b",
+      "text": "моя́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "де́душка رجل، مثل па́па: мой.",
+     "en": "де́душка is a man, like па́па: мой.",
+     "fr": "де́душка est un homme, comme па́па : мой.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex21_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": "___ дочь",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "моя́"
+     },
+     {
+      "id": "b",
+      "text": "мой"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "дочь مؤنثة مع أن آخرها ‎-ь: моя́.",
+     "en": "дочь is feminine even with -ь: моя́.",
+     "fr": "дочь est féminin malgré le -ь : моя́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex21_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "لزميل جديد: «ما اسمك؟»",
+    "en": "To a new classmate: “What’s your name?”",
+    "fr": "À un nouveau camarade : « Comment tu t’appelles ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Как тебя́ зову́т?"
+     },
+     {
+      "id": "b",
+      "text": "Как вас зову́т?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Как вас зову́т? للأستاذ والغريب. مع الزميل نقول тебя́.",
+     "en": "Как вас зову́т? is for a teacher or a stranger. With a classmate: тебя́.",
+     "fr": "Как вас зову́т ? se dit au professeur ou à un inconnu. Avec un camarade : тебя́.",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "ex21_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يُري توم أمينة؟",
+    "en": "What does Tom show Amina?",
+    "fr": "Que montre Tom à Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "семья́"
+     },
+     {
+      "id": "b",
+      "text": "ко́мната"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Вот моя́ семья́.»",
+     "en": "Tom says «Вот моя́ семья́.»",
+     "fr": "Tom dit « Вот моя́ семья́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex21_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مَن في الصورة مع الأخ؟",
+    "en": "Who is in the photo with the brother?",
+    "fr": "Qui est sur la photo avec le frère ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "сестра́"
+     },
+     {
+      "id": "b",
+      "text": "подру́га"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «а э́то моя́ сестра́.»",
+     "en": "Tom says «а э́то моя́ сестра́.»",
+     "fr": "Tom dit « а э́то моя́ сестра́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex21_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف حال توم؟",
+    "en": "How is Tom?",
+    "fr": "Comment va Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Хорошо́"
+     },
+     {
+      "id": "b",
+      "text": "Не о́чень"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Хорошо́!»",
+     "en": "Tom says «Хорошо́!»",
+     "fr": "Tom dit « Хорошо́ ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex21_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، т، а، й، а.",
+    "en": "Missing letters: я, т, а, й, а.",
+    "fr": "Lettres manquantes : я, т, а, й, а."
+   },
+   "payload": {
+    "text": "Вот мо{1} семья́. Э́то мой бра{2}. Э́то моя́ сестр{3}. Э́то мо{4} де́душка. Как дел{5}?",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "т"
+     ],
+     "3": [
+      "а"
+     ],
+     "4": [
+      "й"
+     ],
+     "5": [
+      "а"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "де́душка رجل: мой.",
+     "en": "де́душка is a man: мой.",
+     "fr": "де́душка est un homme : мой.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q21_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أخت بالروسية:",
+    "en": "A sister in Russian:",
+    "fr": "Une sœur en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "сестра́"
+     },
+     {
+      "id": "b",
+      "text": "дочь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "дочь = ابنة.",
+     "en": "дочь = daughter.",
+     "fr": "дочь = fille.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q21_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "___ ба́бушка",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "моя́"
+     },
+     {
+      "id": "b",
+      "text": "мой"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ба́бушка امرأة وآخرها ‎-а: моя́.",
+     "en": "ба́бушка is a woman and ends in -а: моя́.",
+     "fr": "ба́бушка est une femme et finit par -а : моя́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q21_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "де́душка — ?",
+    "en": "де́душка — which pronoun?",
+    "fr": "де́душка — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "он"
+     },
+     {
+      "id": "b",
+      "text": "она́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "آخرها ‎-а، لكن де́душка رجل: он.",
+     "en": "It ends in -а, but де́душка is a man: он.",
+     "fr": "Il finit par -а, mais де́душка est un homme : он.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q21_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "Как дела́?",
+   "prompt_explain": {
+    "ar": "اختر الجواب.",
+    "en": "Choose the answer.",
+    "fr": "Choisissez la réponse."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Хорошо́, спаси́бо."
+     },
+     {
+      "id": "b",
+      "text": "Меня́ зову́т Том."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "هذا جواب «ما اسمك؟».",
+     "en": "That answers “What’s your name?”.",
+     "fr": "C’est la réponse à « Comment tu t’appelles ? ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q21_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то моя́ сестра́. Она́ врач."
+     },
+     {
+      "id": "b",
+      "text": "Э́то мой брат. Он врач."
+     }
+    ],
+    "sentence": "s21_sestra"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: сестра́، она́.",
+     "en": "Listen: сестра́, она́.",
+     "fr": "Écoutez : сестра́, она́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q21_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ابنة بالروسية:",
+    "en": "A daughter in Russian:",
+    "fr": "Une fille (enfant) en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "дочь"
+     },
+     {
+      "id": "b",
+      "text": "сестра́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "сестра́ = أخت.",
+     "en": "сестра́ = sister.",
+     "fr": "сестра́ = sœur.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "semya"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "brat"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sestra"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "doch"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "babushka"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "dedushka"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kak_dela"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kak_tebya_zovut"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_semya"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_brat"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_sestra"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_dedushka"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_dela"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_zovut"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "poss_nom"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex21_g1"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex21_g2"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex21_g3"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_moya_semya"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex21_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex21_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex21_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s21_semya"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s21_sestra"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s21_dela"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex21_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_1"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_2"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_3"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_4"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_5"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_6"
+  }
+ ]
+}

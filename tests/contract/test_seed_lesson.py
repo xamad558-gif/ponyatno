@@ -331,11 +331,12 @@ def test_the_topic_map_lists_its_lessons_as_stations_in_order(client, db, seeded
     assert body["lessons"][0]["objective_explain"].startswith("I can read")
 
 
-def test_pre_a1_has_three_units_in_course_order(client, db, seeded):
+def test_pre_a1_has_six_units_in_course_order(client, db, seeded):
     body = get_json(client, db, "/api/v1/content/levels")
     topics = body["levels"][0]["topics"]
-    assert [t["slug"] for t in topics] == ["bukvy_i_zvuki", "kak_zvuchit_slovo", "zdravstvuyte"]
-    assert [t["lessons_count"] for t in topics] == [7, 5, 6]
+    assert [t["slug"] for t in topics] == [
+        "bukvy_i_zvuki", "kak_zvuchit_slovo", "zdravstvuyte", "moi_veshchi", "na_zanyatii", "ya_chitayu"]
+    assert [t["lessons_count"] for t in topics] == [7, 5, 6, 5, 5, 5]
     unit3 = db.execute(text("SELECT id FROM topic WHERE slug = 'zdravstvuyte'")).scalar_one()
     stations = get_json(client, db, f"/api/v1/content/topics/{unit3}", explain="fr")["lessons"]
     assert [s["slug"] for s in stations] == [
@@ -410,3 +411,26 @@ def test_a_sentence_carries_its_stress_marks(client, db, seeded):
     sentence = next(i for i in items if i["type"] == "sentence")
     assert sentence["target"]["text"] == "Мама тут."
     assert sentence["target"]["stressed_text"] == "Ма́ма тут."
+
+
+def test_unit_6_teaches_the_first_verb_with_its_six_forms(client, db, seeded):
+    unit6 = db.execute(text("SELECT id FROM topic WHERE slug = 'ya_chitayu'")).scalar_one()
+    stations = get_json(client, db, f"/api/v1/content/topics/{unit6}", explain="ar")["lessons"]
+    assert [s["slug"] for s in stations] == [
+        "ya_znayu", "on_chitaet", "my_vy_oni", "moy_den", "pre_a1_povtorenie"]
+    forms = db.execute(text(
+        "SELECT f.stressed_form FROM verb_form f JOIN lexeme x ON x.id = f.verb_lexeme_id "
+        "WHERE x.lang = 'ru' AND x.form = 'знать' ORDER BY f.number DESC, f.person"
+    )).scalars().all()
+    assert forms == ["зна́ю", "зна́ешь", "зна́ет", "зна́ем", "зна́ете", "зна́ют"]
+
+
+def test_every_new_unit_exercise_grades_its_own_answer(db, seeded, session):
+    rows = db.execute(text(
+        "SELECT e.id, e.correct FROM exercise e JOIN lesson s ON s.id = e.lesson_id "
+        "JOIN topic t ON t.id = s.topic_id WHERE t.slug IN ('moi_veshchi', 'na_zanyatii', 'ya_chitayu')"
+    )).all()
+    assert len(rows) == 5 * 13 + 5 * 13 + 4 * 15 + 13
+    for exercise_id, correct in rows:
+        assert grade(session, exercise_id=exercise_id, answer=correct)
+        assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})

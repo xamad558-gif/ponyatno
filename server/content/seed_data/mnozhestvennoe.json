@@ -1,0 +1,1207 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "mnozhestvennoe",
+  "level": "pre_a1",
+  "position": 4,
+  "topic": {
+   "slug": "moi_veshchi",
+   "title": {
+    "ru": "Мои́ ве́щи",
+    "ar": "أشيائي",
+    "en": "My things",
+    "fr": "Mes affaires"
+   }
+  },
+  "title": {
+   "ru": "Кни́ги, столы́, о́кна",
+   "ar": "الجمع",
+   "en": "The plural",
+   "fr": "Le pluriel"
+  },
+  "objective": {
+   "ru": "Могу́ образова́ть мно́жественное число́.",
+   "ar": "أستطيع أن أكوّن جمع الأسماء.",
+   "en": "I can make nouns plural.",
+   "fr": "Je sais mettre les noms au pluriel."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "oni",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "они",
+    "pos": "pronoun",
+    "stressed_form": "они́",
+    "transliteration": {
+     "lat": "oni",
+     "ar": "آني"
+    }
+   },
+   "ar": [
+    {
+     "form": "هم، هنّ؛ (لغير العاقل) هي"
+    }
+   ],
+   "en": [
+    {
+     "form": "they"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ils, elles"
+    }
+   ]
+  },
+  {
+   "slug": "moi",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "мои",
+    "pos": "pronoun",
+    "stressed_form": "мои́",
+    "transliteration": {
+     "lat": "moi",
+     "ar": "ماي"
+    }
+   },
+   "ar": [
+    {
+     "form": "لي (للجمع)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my (plural)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mes"
+    }
+   ],
+   "note": {
+    "ar": "صيغة واحدة لكل الأجناس: мои́ кни́ги، мои́ столы́. ومثلها твои́ وва́ши.",
+    "en": "One form for every gender: мои́ кни́ги, мои́ столы́. Likewise твои́, ва́ши.",
+    "fr": "Une seule forme pour tous les genres : мои́ кни́ги, мои́ столы́. De même твои́, ва́ши."
+   }
+  },
+  {
+   "slug": "urok",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "урок",
+    "pos": "noun",
+    "stressed_form": "уро́к",
+    "gender": "m",
+    "transliteration": {
+     "lat": "urok",
+     "ar": "اوروك"
+    }
+   },
+   "ar": [
+    {
+     "form": "درس، حصة"
+    }
+   ],
+   "en": [
+    {
+     "form": "lesson, class"
+    }
+   ],
+   "fr": [
+    {
+     "form": "cours, leçon"
+    }
+   ]
+  },
+  {
+   "slug": "kartina",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "картина",
+    "pos": "noun",
+    "stressed_form": "карти́на",
+    "gender": "f",
+    "transliteration": {
+     "lat": "kartina",
+     "ar": "كارتينا"
+    }
+   },
+   "ar": [
+    {
+     "form": "لوحة، صورة"
+    }
+   ],
+   "en": [
+    {
+     "form": "picture, painting"
+    }
+   ],
+   "fr": [
+    {
+     "form": "tableau, image"
+    }
+   ]
+  },
+  {
+   "slug": "oshibka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ошибка",
+    "pos": "noun",
+    "stressed_form": "оши́бка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "oshibka",
+     "ar": "اشيپكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "خطأ"
+    }
+   ],
+   "en": [
+    {
+     "form": "mistake"
+    }
+   ],
+   "fr": [
+    {
+     "form": "faute, erreur"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [аши́пка].",
+    "en": "Said [аши́пка].",
+    "fr": "Se prononce [аши́пка]."
+   }
+  },
+  {
+   "slug": "parta",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "парта",
+    "pos": "noun",
+    "stressed_form": "па́рта",
+    "gender": "f",
+    "transliteration": {
+     "lat": "parta",
+     "ar": "پارتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "طاولة الدرس"
+    }
+   ],
+   "en": [
+    {
+     "form": "school desk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pupitre"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s22_knigi",
+   "ru": {
+    "text": "Это мои книги.",
+    "stressed_text": "Э́то мои́ кни́ги."
+   },
+   "ar": {
+    "text": "هذه كتبي."
+   },
+   "en": {
+    "text": "These are my books."
+   },
+   "fr": {
+    "text": "Ce sont mes livres."
+   },
+   "lexemes": [
+    {
+     "concept": "moi",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s22_kartiny",
+   "ru": {
+    "text": "Вот картины. Они тут.",
+    "stressed_text": "Вот карти́ны. Они́ тут."
+   },
+   "ar": {
+    "text": "ها هي اللوحات. هي هنا."
+   },
+   "en": {
+    "text": "Here are the pictures. They are here."
+   },
+   "fr": {
+    "text": "Voici les tableaux. Ils sont ici."
+   },
+   "lexemes": [
+    {
+     "concept": "kartina",
+     "role": "target"
+    },
+    {
+     "concept": "oni",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s22_studenty",
+   "ru": {
+    "text": "Кто это? Это студенты.",
+    "stressed_text": "Кто э́то? Э́то студе́нты."
+   },
+   "ar": {
+    "text": "مَن هؤلاء؟ هؤلاء طلاب."
+   },
+   "en": {
+    "text": "Who are they? They are students."
+   },
+   "fr": {
+    "text": "Qui est-ce ? Ce sont des étudiants."
+   },
+   "lexemes": [],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s22_uroki",
+   "ru": {
+    "text": "Уроки здесь, а зал там.",
+    "stressed_text": "Уро́ки здесь, а зал там."
+   },
+   "ar": {
+    "text": "الحصص هنا، والقاعة هناك."
+   },
+   "en": {
+    "text": "The classes are here, and the hall is over there."
+   },
+   "fr": {
+    "text": "Les cours sont ici, et la salle est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "urok",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s22_oshibki",
+   "ru": {
+    "text": "Тут ошибки? Нет. Хорошо!",
+    "stressed_text": "Тут оши́бки? Нет. Хорошо́!"
+   },
+   "ar": {
+    "text": "هل هنا أخطاء؟ لا. جيد!"
+   },
+   "en": {
+    "text": "Are there mistakes here? No. Good!"
+   },
+   "fr": {
+    "text": "Il y a des fautes ? Non. Bien !"
+   },
+   "lexemes": [
+    {
+     "concept": "oshibka",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s22_okna",
+   "ru": {
+    "text": "Окна там, а двери здесь.",
+    "stressed_text": "О́кна там, а две́ри здесь."
+   },
+   "ar": {
+    "text": "النوافذ هناك، والأبواب هنا."
+   },
+   "en": {
+    "text": "The windows are over there, and the doors are here."
+   },
+   "fr": {
+    "text": "Les fenêtres sont là-bas, et les portes sont ici."
+   },
+   "lexemes": [],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s22_party",
+   "ru": {
+    "text": "Где парты? Вот они.",
+    "stressed_text": "Где па́рты? Вот они́."
+   },
+   "ar": {
+    "text": "أين طاولات الدرس؟ ها هي."
+   },
+   "en": {
+    "text": "Where are the desks? Here they are."
+   },
+   "fr": {
+    "text": "Où sont les pupitres ? Les voici."
+   },
+   "lexemes": [
+    {
+     "concept": "parta",
+     "role": "target"
+    },
+    {
+     "concept": "oni",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "v_gde_ruchki_1",
+   "ru": {
+    "text": "Амина, где ручки?",
+    "stressed_text": "Ами́на, где ру́чки?"
+   },
+   "ar": {
+    "text": "أمينة، أين الأقلام؟"
+   },
+   "en": {
+    "text": "Amina, where are the pens?"
+   },
+   "fr": {
+    "text": "Amina, où sont les stylos ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ruchki_2",
+   "ru": {
+    "text": "Вот они. А где книги?",
+    "stressed_text": "Вот они́. А где кни́ги?"
+   },
+   "ar": {
+    "text": "ها هي. وأين الكتب؟"
+   },
+   "en": {
+    "text": "Here they are. And where are the books?"
+   },
+   "fr": {
+    "text": "Les voici. Et où sont les livres ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ruchki_3",
+   "ru": {
+    "text": "Книги там. И словари там.",
+    "stressed_text": "Кни́ги там. И словари́ там."
+   },
+   "ar": {
+    "text": "الكتب هناك. والقواميس هناك أيضًا."
+   },
+   "en": {
+    "text": "The books are over there. And the dictionaries too."
+   },
+   "fr": {
+    "text": "Les livres sont là-bas. Et les dictionnaires aussi."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ruchki_4",
+   "ru": {
+    "text": "Это твоя тетрадь? Тут ошибки!",
+    "stressed_text": "Э́то твоя́ тетра́дь? Тут оши́бки!"
+   },
+   "ar": {
+    "text": "هل هذا دفترك؟ هنا أخطاء!"
+   },
+   "en": {
+    "text": "Is this your notebook? There are mistakes here!"
+   },
+   "fr": {
+    "text": "C’est ton cahier ? Il y a des fautes !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ruchki_5",
+   "ru": {
+    "text": "Ошибки? Где?",
+    "stressed_text": "Оши́бки? Где?"
+   },
+   "ar": {
+    "text": "أخطاء؟ أين؟"
+   },
+   "en": {
+    "text": "Mistakes? Where?"
+   },
+   "fr": {
+    "text": "Des fautes ? Où ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ruchki_6",
+   "ru": {
+    "text": "Вот, тут и тут.",
+    "stressed_text": "Вот, тут и тут."
+   },
+   "ar": {
+    "text": "هنا، وهنا."
+   },
+   "en": {
+    "text": "Here, and here."
+   },
+   "fr": {
+    "text": "Là, et là."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "noun_plural_nom",
+   "new": true,
+   "title": {
+    "ru": "Мно́жественное число́",
+    "ar": "الجمع",
+    "en": "The plural",
+    "fr": "Le pluriel"
+   },
+   "explanation": {
+    "ar": "في العربية جموع كثيرة نحفظها: كتاب ← كتب، درس ← دروس. وفي الروسية يتغير **آخر الكلمة** فقط:\n\n- **он** (حرف ساكن): نضيف **‎-ы**: студе́нт ← студе́нты، стол ← столы́.\n- **она́** (‎-а): ‎-а ← **‎-ы**: ко́мната ← ко́мнаты، карти́на ← карти́ны.\n- **‎-ь** و**‎-я** ← **‎-и**: тетра́дь ← тетра́ди، слова́рь ← словари́.\n- **оно́** (‎-о / ‎-е) ← **‎-а / ‎-я**: окно́ ← о́кна، мо́ре ← моря́.\n\n**قاعدة الحروف السبعة:** بعد **г к х ж ш ч щ** نكتب **‎-и** لا ‎-ы: уро́к ← уро́ки، кни́га ← кни́ги، ру́чка ← ру́чки، нож ← ножи́.\n\n**لا مثنى في الروسية:** كتابان أو كتب كثيرة، كلها جمع.\n\nفي الجمع ضمير واحد **они́**، وكلمة واحدة **мои́** لكل الأجناس: Где мои́ кни́ги? — Вот они́.\n\n**النبر قد ينتقل:** окно́ ← **о́**кна، стол ← стол**ы́**. استمع إلى كل كلمة.",
+    "en": "The plural changes only **the ending**:\n\n- **он** (consonant): add **-ы**: студе́нт → студе́нты, стол → столы́.\n- **она́** (-а): -а → **-ы**: ко́мната → ко́мнаты, карти́на → карти́ны.\n- **-ь** and **-я** → **-и**: тетра́дь → тетра́ди, слова́рь → словари́.\n- **оно́** (-о / -е) → **-а / -я**: окно́ → о́кна, мо́ре → моря́.\n\n**The seven-letter rule:** after **г к х ж ш ч щ** write **-и**, never -ы: уро́к → уро́ки, кни́га → кни́ги, ру́чка → ру́чки, нож → ножи́.\n\nThe plural has one pronoun, **они́**, and one word **мои́** for every gender: Где мои́ кни́ги? — Вот они́.\n\n**The stress can move:** окно́ → **о́**кна, стол → стол**ы́**. Listen to each word.",
+    "fr": "Le pluriel change seulement **la fin du mot** :\n\n- **он** (consonne) : on ajoute **-ы** : студе́нт → студе́нты, стол → столы́.\n- **она́** (-а) : -а → **-ы** : ко́мната → ко́мнаты, карти́на → карти́ны.\n- **-ь** et **-я** → **-и** : тетра́дь → тетра́ди, слова́рь → словари́.\n- **оно́** (-о / -е) → **-а / -я** : окно́ → о́кна, мо́ре → моря́.\n\n**La règle des sept lettres :** après **г к х ж ш ч щ** on écrit **-и**, jamais -ы : уро́к → уро́ки, кни́га → кни́ги, ру́чка → ру́чки, нож → ножи́.\n\nAu pluriel il y a un seul pronom, **они́**, et un seul mot **мои́** pour tous les genres : Где мои́ кни́ги ? — Вот они́.\n\n**L’accent peut bouger :** окно́ → **о́**кна, стол → стол**ы́**. Écoutez chaque mot."
+   },
+   "examples": [
+    "s22_knigi",
+    "s22_studenty",
+    "s22_uroki",
+    "s22_okna"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_gde_ruchki",
+   "title": {
+    "ru": "Где ру́чки?",
+    "ar": "أين الأقلام؟",
+    "en": "Where are the pens?",
+    "fr": "Où sont les stylos ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_ruchki_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_ruchki_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_ruchki_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_ruchki_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_ruchki_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_ruchki_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex22_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع студе́нт:",
+    "en": "The plural of студе́нт:",
+    "fr": "Le pluriel de студе́нт :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "студе́нты"
+     },
+     {
+      "id": "b",
+      "text": "студе́нта"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-а ليست جمع المذكر. نضيف ‎-ы: студе́нты.",
+     "en": "-а is not the plural here. Add -ы: студе́нты.",
+     "fr": "-а n’est pas le pluriel ici. On ajoute -ы : студе́нты.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex22_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع уро́к:",
+    "en": "The plural of уро́к:",
+    "fr": "Le pluriel de уро́к :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "уро́ки"
+     },
+     {
+      "id": "b",
+      "text": "уро́кы"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "بعد к نكتب ‎-и: уро́ки.",
+     "en": "After к write -и: уро́ки.",
+     "fr": "Après к on écrit -и : уро́ки.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "ex22_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع окно́:",
+    "en": "The plural of окно́:",
+    "fr": "Le pluriel de окно́ :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "о́кна"
+     },
+     {
+      "id": "b",
+      "text": "окны́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-о في المحايد تصير ‎-а: о́кна.",
+     "en": "Neuter -о becomes -а: о́кна.",
+     "fr": "Le -о neutre devient -а : о́кна.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex22_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين الكتب؟",
+    "en": "Where are the books?",
+    "fr": "Où sont les livres ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "там"
+     },
+     {
+      "id": "b",
+      "text": "тут"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Кни́ги там.»",
+     "en": "Tom says «Кни́ги там.»",
+     "fr": "Tom dit « Кни́ги там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex22_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا وجدت أمينة في الدفتر؟",
+    "en": "What does Amina find in the notebook?",
+    "fr": "Que trouve Amina dans le cahier ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "оши́бки"
+     },
+     {
+      "id": "b",
+      "text": "карти́ны"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Тут оши́бки!»",
+     "en": "Amina says «Тут оши́бки!»",
+     "fr": "Amina dit « Тут оши́бки ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex22_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تقول أمينة عن الأقلام؟",
+    "en": "What does Amina say about the pens?",
+    "fr": "Que dit Amina des stylos ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Вот они́."
+     },
+     {
+      "id": "b",
+      "text": "Вот она́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ру́чки جمع: они́.",
+     "en": "ру́чки is plural: они́.",
+     "fr": "ру́чки est au pluriel : они́.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex22_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: и، и، ы، а، и.",
+    "en": "Missing letters: и, и, ы, а, и.",
+    "fr": "Lettres manquantes : и, и, ы, а, и."
+   },
+   "payload": {
+    "text": "Э́то мо{1} кни́г{2}. Вот студе́нт{3}. Где о́кн{4}? Вот он{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "и"
+     ],
+     "2": [
+      "и"
+     ],
+     "3": [
+      "ы"
+     ],
+     "4": [
+      "а"
+     ],
+     "5": [
+      "и"
+     ]
+    }
+   },
+   "feedback": {
+    "2": {
+     "ar": "بعد г نكتب ‎-и.",
+     "en": "After г write -и.",
+     "fr": "Après г on écrit -и.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q22_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع ко́мната:",
+    "en": "The plural of ко́мната:",
+    "fr": "Le pluriel de ко́мната :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ко́мнаты"
+     },
+     {
+      "id": "b",
+      "text": "ко́мнати"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "بعد т نكتب ‎-ы، و‎-и بعد г к х ж ш ч щ فقط.",
+     "en": "After т write -ы; -и only after г к х ж ш ч щ.",
+     "fr": "Après т on écrit -ы ; -и seulement après г к х ж ш ч щ.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q22_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع ру́чка:",
+    "en": "The plural of ру́чка:",
+    "fr": "Le pluriel de ру́чка :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ру́чки"
+     },
+     {
+      "id": "b",
+      "text": "ру́чкы"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "بعد к نكتب ‎-и: ру́чки.",
+     "en": "After к write -и: ру́чки.",
+     "fr": "Après к on écrit -и : ру́чки.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q22_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع мо́ре:",
+    "en": "The plural of мо́ре:",
+    "fr": "Le pluriel de мо́ре :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "моря́"
+     },
+     {
+      "id": "b",
+      "text": "мо́ри"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-е في المحايد تصير ‎-я: моря́.",
+     "en": "Neuter -е becomes -я: моря́.",
+     "fr": "Le -е neutre devient -я : моря́.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q22_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": "Где кни́ги? — Вот ___.",
+   "prompt_explain": {
+    "ar": "اختر الضمير.",
+    "en": "Choose the pronoun.",
+    "fr": "Choisissez le pronom."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "они́"
+     },
+     {
+      "id": "b",
+      "text": "она́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "кни́ги جمع: они́.",
+     "en": "кни́ги is plural: они́.",
+     "fr": "кни́ги est au pluriel : они́.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q22_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Где па́рты? Вот они́."
+     },
+     {
+      "id": "b",
+      "text": "Где па́рта? Вот она́."
+     }
+    ],
+    "sentence": "s22_party"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: па́рты، они́.",
+     "en": "Listen: па́рты, они́.",
+     "fr": "Écoutez : па́рты, они́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q22_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": "___ кни́ги",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "мои́"
+     },
+     {
+      "id": "b",
+      "text": "моя́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "кни́ги جمع: мои́.",
+     "en": "кни́ги is plural: мои́.",
+     "fr": "кни́ги est au pluriel : мои́.",
+     "error_code": "rule"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "oni"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "moi"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "urok"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kartina"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "oshibka"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "parta"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_knigi"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_kartiny"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_studenty"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_uroki"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_oshibki"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_okna"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "noun_plural_nom"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex22_g1"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex22_g2"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex22_g3"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_gde_ruchki"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex22_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex22_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex22_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s22_knigi"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s22_kartiny"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s22_okna"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex22_write"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_1"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_2"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_3"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_4"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_5"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_6"
+  }
+ ]
+}
