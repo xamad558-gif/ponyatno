@@ -308,3 +308,46 @@ def test_homework_a_test_and_word_review(person, screen):
     student.goto(f"{BASE}/homework")
     student.wait_for_selector(".hw")
     assert student.locator(".hw").count() == 1
+
+
+def test_the_unit_test_closes_the_unit(person, screen):
+    run = uuid.uuid4().hex[:6]
+    student = person()
+    register(student, name="Amal Hassan", email=f"amal-unit-{run}@demo.test")
+    student.wait_for_url("**/learn")
+    for slug in ("bukvy_1", "bukvy_2", "bukvy_3"):
+        student.goto(f"{BASE}/learn")
+        student.locator("button.topic").first.click()
+        student.locator(f"li[data-slug={slug}] a.small-btn").click()
+        student.wait_for_selector(".player")
+        finish_lesson(student)
+
+    # The test station opens once every lesson of the unit is done.
+    student.goto(f"{BASE}/learn")
+    student.locator("button.topic").first.click()
+    station = student.locator("li[data-slug=unit-test]")
+    station.locator("a.small-btn").click()
+    student.get_by_role("button", name="ابدأ الاختبار").click()
+    student.wait_for_selector(".exercise")
+    for _ in range(12):
+        exercise = student.locator(".exercise")
+        if exercise.locator(".option").count():
+            exercise.locator(".option").first.click()
+        else:
+            for blank in exercise.locator("input.blank").all():
+                blank.fill("а")
+        if student.get_by_role("button", name="سلّم الاختبار").count():
+            student.once("dialog", lambda dialog: dialog.accept())
+            student.get_by_role("button", name="سلّم الاختبار").click()
+            break
+        before = student.locator(".player .row .muted").first.inner_text()
+        student.get_by_role("button", name="التالي").click()
+        student.wait_for_function("(b) => document.querySelector('.player .row .muted').innerText !== b", arg=before)
+    verdict = student.locator(".center [role=status]")
+    verdict.wait_for()
+    text = verdict.inner_text()
+    assert "نجحت" in text or "70%" in text
+    if "نجحت" not in text:
+        assert student.get_by_role("button", name="أعد الاختبار").count() == 1
+    shot(student, screen, "12-unit-test-result")
+    no_sideways_scroll(student)

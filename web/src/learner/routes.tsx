@@ -4,6 +4,7 @@ import { HomeworkPage } from "./HomeworkPage";
 import { ProgressPage } from "./ProgressPage";
 import { QuizPage } from "./QuizPage";
 import { ReviewPage } from "./ReviewPage";
+import { UnitTestPage } from "./UnitTestPage";
 import { TeacherHome } from "./TeacherHome";
 import "./learner.css";
 
@@ -14,6 +15,7 @@ export const routes = [
   { path: "/progress", element: <RequireRole roles={["student"]}><ProgressPage /></RequireRole> },
   { path: "/homework", element: <RequireRole roles={["student"]}><HomeworkPage /></RequireRole> },
   { path: "/homework/:id/quiz", element: <RequireRole roles={["student"]}><QuizPage /></RequireRole> },
+  { path: "/unit/:topicId", element: <RequireRole roles={["student"]}><UnitTestPage /></RequireRole> },
   { path: "/review", element: <RequireRole roles={["student"]}><ReviewPage /></RequireRole> },
   { path: "/teacher", element: <RequireRole roles={["teacher"]}><TeacherHome /></RequireRole> },
 ];

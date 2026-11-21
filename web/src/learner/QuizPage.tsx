@@ -12,6 +12,7 @@ interface Question {
 interface Paper { attempt_id: number; title: string; questions: Question[] }
 interface Result {
   score: number; correct: number; total: number;
+  unit?: { topic_id: number; passed: boolean; pass_score: number };
   results: { question_id: number; is_correct: boolean; answered: boolean; expected: { id?: string } | null; feedback: string | null }[];
 }
 
@@ -27,10 +28,18 @@ function newToken(): string {
   return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
 }
 
-// A test set as homework. Answers are saved one by one, but no verdict is
-// shown until the test is handed in: the server keeps the answers.
+// A test set as homework.
 export function QuizPage() {
   const { id } = useParams();
+  const { t } = useSession();
+  return <QuizRunner key={id} startUrl={`/api/v1/me/assignments/${id}/quiz`} back="/homework" backLabel={t("back_homework")} />;
+}
+
+// One sitting of a test — homework or a unit test. Answers are saved one by
+// one, but no verdict is shown until the test is handed in.
+export function QuizRunner({ startUrl, back, backLabel, onRetry }: {
+  startUrl: string; back: string; backLabel: string; onRetry?: () => void;
+}) {
   const { t } = useSession();
   const [paper, setPaper] = useState<Paper | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -41,13 +50,13 @@ export function QuizPage() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    post<Paper>(`/api/v1/me/assignments/${id}/quiz`, {}).then((p) => {
+    post<Paper>(startUrl, {}).then((p) => {
       setPaper(p);
       setSaved(new Set(p.questions.filter((q) => q.answered).map((q) => q.id)));
       const first = p.questions.findIndex((q) => !q.answered);
       setIndex(first === -1 ? p.questions.length - 1 : first);
     }).catch((e) => setError(e instanceof ApiError && e.code === "quiz_done" ? t("quiz_done_already") : t("err_unknown")));
-  }, [id]);
+  }, [startUrl]);
 
   const question = paper?.questions[index];
   const parts = useMemo(() => (question?.text ?? "").split(/(\{\d+\})/), [question]);
@@ -75,7 +84,7 @@ export function QuizPage() {
     } finally { setBusy(false); }
   }
 
-  if (error) return <div className="card"><p>{error}</p><Link to="/homework">{t("back_homework")}</Link></div>;
+  if (error) return <div className="card"><p>{error}</p><Link to={back}>{backLabel}</Link></div>;
   if (!paper || !question) return <p className="muted pad">{t("loading")}</p>;
 
   if (result) return (
@@ -83,6 +92,12 @@ export function QuizPage() {
       <div className="card center">
         <h1><Ru>{paper.title}</Ru></h1>
         <p className="big">{t("your_score")}: <bdi dir="ltr">{result.score}% · {result.correct} / {result.total}</bdi></p>
+        {result.unit && (
+          <div className={`verdict ${result.unit.passed ? "ok" : "bad"}`} role="status">
+            <strong>{result.unit.passed ? t("unit_passed") : t("unit_failed").replace("{n}", String(result.unit.pass_score))}</strong>
+            {!result.unit.passed && onRetry && <p><button className="btn" onClick={onRetry}>{t("retake")}</button></p>}
+          </div>
+        )}
       </div>
       <div className="card"><ol className="result-list">
         {paper.questions.map((q) => {
@@ -98,7 +113,7 @@ export function QuizPage() {
           );
         })}
       </ol></div>
-      <Link className="btn secondary" to="/homework">{t("back_homework")}</Link>
+      <Link className="btn secondary" to={back}>{backLabel}</Link>
     </div>
   );
 

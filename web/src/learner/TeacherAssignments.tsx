@@ -37,13 +37,20 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
   }, []);
   useEffect(() => { setMessage(null); load(); }, [groupId]);
 
+  // How many questions the bank holds for the current choice: a test can never
+  // be longer than that, so a larger request is cut down and the teacher is told.
+  const byGrammar = type === "quiz" && from === "grammar";
+  const available = !bank ? 0 : byGrammar
+    ? bank.grammar.find((g) => g.code === grammar)?.questions ?? 0
+    : bank.lessons.find((l) => l.id === lesson)?.questions ?? 0;
+  const questions = Math.max(1, Math.min(count, available || count));
+
   async function submit(event: FormEvent) {
     event.preventDefault();
-    const byGrammar = type === "quiz" && from === "grammar";
     const body = {
       type, title: title || null, due_days: days,
       ...(byGrammar ? { grammar_code: grammar } : { lesson_id: lesson }),
-      ...(type === "quiz" ? { count } : {}),
+      ...(type === "quiz" ? { count: questions } : {}),
     };
     try {
       await post(`/api/v1/groups/${groupId}/assignments`, body);
@@ -100,6 +107,9 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
           )}
           {type === "quiz" && (
             <label>{t("questions_n")}<input type="number" min={1} max={50} value={count} onChange={(e) => setCount(Number(e.target.value))} /></label>
+          )}
+          {type === "quiz" && available > 0 && count > available && (
+            <p className="wide small muted" role="note">{t("few_questions").split("{n}").join(String(available))}</p>
           )}
           <label>{t("due_days")}<input type="number" min={1} max={60} value={days} onChange={(e) => setDays(Number(e.target.value))} /></label>
           <label className="wide">{t("hw_title")}<input value={title} maxLength={120} onChange={(e) => setTitle(e.target.value)} /></label>

@@ -14,6 +14,7 @@ from sqlalchemy.orm import Session
 
 from ..core.auth import get_current_user, require_roles
 from ..core.db import get_session
+from ..core.errors import ApiError
 from ..core.models import UserAccount
 from ..core.settings import Settings, get_settings
 from ..content.services import question_bank as bank
@@ -22,7 +23,7 @@ from .schemas import (
     InviteCreate, JoinRequest, LoginRequest, QuizAnswerRequest, RegisterRequest, ReviewRequest,
     StartAttempt, TokenResponse,
 )
-from .services import accounts, assignments, attempts, groups, progress, quizzes
+from .services import accounts, assignments, attempts, groups, progress, quizzes, unit_tests
 from .services.review_card import ReviewCardService
 
 auth = APIRouter(prefix="/api/v1/auth", tags=["auth"])
@@ -203,6 +204,22 @@ def delete_assignment(group_id: int, assignment_id: int, user: UserAccount = Dep
     assignments.delete(session, user, group_id, assignment_id)
     session.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@me_router.get("/units/{topic_id}/test")
+def unit_test_status(topic_id: int, user: UserAccount = Depends(student_only),
+                     session: Session = Depends(get_session)) -> dict[str, Any]:
+    if bank.unit_title(session, topic_id) is None:
+        raise ApiError(404, "unit_not_found", "Unit not found.")
+    return {"title": bank.unit_title(session, topic_id), **unit_tests.status(session, user, topic_id)}
+
+
+@me_router.post("/units/{topic_id}/test")
+def start_unit_test(topic_id: int, user: UserAccount = Depends(student_only),
+                    session: Session = Depends(get_session)) -> dict[str, Any]:
+    result = unit_tests.start(session, user, topic_id)
+    session.commit()
+    return result
 
 
 @me_router.get("/assignments")

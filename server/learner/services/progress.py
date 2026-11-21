@@ -5,9 +5,10 @@ error statistics from ``attempt_answer`` every time (ТД-3). The same function
 builds the error list for one student and for a teacher's group (ФТ-5).
 
 Stations open in course order: the first lesson of the course is open, and
-each next lesson opens when the previous one is completed. The topic test
-(ФТ-12) will sit between topics; until it exists a topic opens when every
-lesson of the previous topic is completed.
+each next lesson opens when the previous one is completed. Between units
+sits the unit test (ФТ-12): the first lesson of the next unit opens only once
+the test of the previous unit is passed (see :mod:`unit_tests`). A unit with
+no test questions has no test and does not hold the next one back.
 """
 
 from __future__ import annotations
@@ -21,6 +22,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from ...content.models.curriculum import Lesson, Level, Topic
+from ...content.services import question_bank as bank
 from ...content.models.material import GrammarRule
 from ...core.constants import LessonStatus, ProgressStatus, PublishStatus
 from ...core.models import UserAccount
@@ -52,10 +54,17 @@ def _statuses(session: Session, user_id: int) -> dict[int, LessonProgress]:
     return {p.lesson_id: p for p in session.scalars(select(LessonProgress).where(LessonProgress.user_id == user_id))}
 
 
-def open_lessons(stations: list[Station], progress: dict[int, LessonProgress]) -> set[int]:
+def open_lessons(stations: list[Station], progress: dict[int, LessonProgress],
+                 tested: set[int] | None = None, passed: set[int] | None = None) -> set[int]:
+    """``tested``: units that have a test; ``passed``: units whose test the student passed."""
+    tested, passed = tested or set(), passed or set()
     opened: set[int] = set()
     previous_done = True
+    previous_topic: int | None = None
     for station in stations:
+        if previous_topic is not None and station.topic.id != previous_topic                 and previous_topic in tested and previous_topic not in passed:
+            previous_done = False
+        previous_topic = station.topic.id
         if previous_done:
             opened.add(station.lesson.id)
         row = progress.get(station.lesson.id)
@@ -63,8 +72,15 @@ def open_lessons(stations: list[Station], progress: dict[int, LessonProgress]) -
     return opened
 
 
+def _gates(session: Session, user: UserAccount) -> tuple[dict[int, int], set[int]]:
+    from . import unit_tests  # local import: unit_tests reads this module's course order
+
+    return bank.questions_per_unit(session), unit_tests.passed_units(session, user.id)
+
+
 def is_open(session: Session, user: UserAccount, lesson_id: int) -> bool:
-    return lesson_id in open_lessons(course_order(session), _statuses(session, user.id))
+    questions, passed = _gates(session, user)
+    return lesson_id in open_lessons(course_order(session), _statuses(session, user.id), set(questions), passed)
 
 
 def _text(values: dict[str, str] | None, lang: str, fallback: str = "en") -> str | None:
@@ -76,7 +92,11 @@ def _text(values: dict[str, str] | None, lang: str, fallback: str = "en") -> str
 def course_progress(session: Session, user: UserAccount) -> dict[str, Any]:
     stations = course_order(session)
     progress = _statuses(session, user.id)
-    opened = open_lessons(stations, progress)
+    questions, passed = _gates(session, user)
+    opened = open_lessons(stations, progress, set(questions), passed)
+    from . import unit_tests
+
+    tries = unit_tests.results(session, user.id)
     levels: dict[str, dict[str, Any]] = {}
     for st in stations:
         level = levels.setdefault(st.level.code, {
@@ -103,6 +123,14 @@ def course_progress(session: Session, user: UserAccount) -> dict[str, Any]:
     out_levels = []
     for level in levels.values():
         level["topics"] = list(level["topics"].values())
+        for topic in level["topics"]:
+            mine = tries.get(topic["id"], {"attempts": 0, "best_score": None, "passed": False})
+            count = questions.get(topic["id"], 0)
+            topic["unit_test"] = {
+                "exists": count > 0, "question_count": min(unit_tests.QUESTIONS, count),
+                "available": count > 0 and topic["completed"] == topic["total"],
+                "pass_score": unit_tests.PASS_SCORE, **mine,
+            }
         out_levels.append(level)
     total = sum(lv["total"] for lv in out_levels)
     completed = sum(lv["completed"] for lv in out_levels)

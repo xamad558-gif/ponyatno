@@ -45,21 +45,32 @@ def start(session: Session, student: UserAccount, assignment_id: int) -> dict[st
         raise ApiError(422, "not_a_quiz", "This assignment is not a test.")
     if row.status == assignments.COMPLETED:
         raise ApiError(409, "quiz_done", "You have already handed this test in.")
-    attempts_module.one_at_a_time(session, f"attempt:{student.id}:quiz:{assignment.quiz_id}")
+    attempt = open_attempt(session, student, assignment.quiz_id)
+    assignments.mark_started(row)
+    return {**paper(session, student, attempt), "assignment_id": assignment.id}
+
+
+def open_attempt(session: Session, student: UserAccount, quiz_id: int) -> Attempt:
+    """The student's open sitting of this test, or a new one."""
+    attempts_module.one_at_a_time(session, f"attempt:{student.id}:quiz:{quiz_id}")
     attempt = session.scalars(
-        select(Attempt).where(Attempt.user_id == student.id, Attempt.quiz_id == assignment.quiz_id,
+        select(Attempt).where(Attempt.user_id == student.id, Attempt.quiz_id == quiz_id,
                               Attempt.kind == AttemptKind.QUIZ, Attempt.status == AttemptStatus.IN_PROGRESS)
     ).first()
     if attempt is None:
         attempt = Attempt(user_id=student.id, kind=AttemptKind.QUIZ, status=AttemptStatus.IN_PROGRESS,
-                          quiz_id=assignment.quiz_id, started_at=_now())
+                          quiz_id=quiz_id, started_at=_now())
         session.add(attempt)
         session.flush()
-    assignments.mark_started(row)
+    return attempt
+
+
+def paper(session: Session, student: UserAccount, attempt: Attempt) -> dict[str, Any]:
+    """The questions of a sitting, in the student's language, without answers."""
     answered = _answers(session, attempt.id)
-    quiz = session.get(Quiz, assignment.quiz_id)
+    quiz = session.get(Quiz, attempt.quiz_id)
     return {
-        "attempt_id": attempt.id, "assignment_id": assignment.id, "title": quiz.title,
+        "attempt_id": attempt.id, "title": quiz.title,
         "questions": [
             {"id": q.id, "position": q.position, "answered": q.id in answered,
              **bank.localize(q.prompt_snapshot, student.explain_lang, student.fallback_lang)}
@@ -125,4 +136,12 @@ def finish(session: Session, student: UserAccount, attempt_id: int) -> dict[str,
             "feedback": None if given and given.is_correct
             else bank.feedback_text(texts, student.explain_lang, student.fallback_lang),
         })
-    return {"attempt_id": attempt.id, "score": attempt.score, "correct": correct, "total": total, "results": results}
+    result = {"attempt_id": attempt.id, "score": attempt.score, "correct": correct, "total": total, "results": results}
+    quiz = session.get(Quiz, attempt.quiz_id)
+    if quiz is not None and quiz.topic_id is not None and quiz.study_group_id is None:
+        from .unit_tests import PASS_SCORE  # local import: unit_tests builds on this module
+
+        # A unit test (ФТ-12): passing it opens the next unit.
+        result["unit"] = {"topic_id": quiz.topic_id, "passed": (attempt.score or 0) >= PASS_SCORE,
+                          "pass_score": PASS_SCORE}
+    return result

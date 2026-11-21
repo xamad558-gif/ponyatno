@@ -5,7 +5,8 @@ import { useSession } from "../shared/session";
 import { answersLabel } from "./strings";
 
 interface Lesson { id: number; slug: string; position: number; title: string; status: string; score: number | null; open: boolean }
-interface Topic { id: number; title: string; title_explain: string | null; total: number; completed: number; lessons: Lesson[] }
+interface UnitTest { exists: boolean; available: boolean; passed: boolean; best_score: number | null }
+interface Topic { id: number; title: string; title_explain: string | null; total: number; completed: number; lessons: Lesson[]; unit_test: UnitTest }
 interface Level { code: string; title: string; title_explain: string | null; total: number; completed: number; topics: Topic[] }
 interface Progress { total: number; completed: number; levels: Level[] }
 interface ErrorTopic { grammar_code: string; title: string; title_explain: string | null; answers: number; wrong: number; share: number; enough_data: boolean; recommended_lesson: { id: number; title: string } | null }
@@ -51,7 +52,7 @@ export function ProgressPage() {
   }
 
   if (!progress || !errors) return <p className="muted pad">{t("loading")}</p>;
-  const current = progress.levels.flatMap((lv) => lv.topics).find((tp) => tp.completed < tp.total) ?? progress.levels[0]?.topics[0];
+  const current = progress.levels.flatMap((lv) => lv.topics).find((tp) => tp.completed < tp.total || (tp.unit_test.exists && !tp.unit_test.passed)) ?? progress.levels[0]?.topics[0];
   const ranked = errors.topics.filter((e) => e.enough_data && e.wrong > 0).slice(0, 4);
   const early = errors.topics.filter((e) => !e.enough_data);
 
@@ -77,7 +78,10 @@ export function ProgressPage() {
                 {l.status === "completed" ? "✓" : l.position}
               </span>
             ))}
-            <span className="st test lock">{t("unit_test")}</span>
+            {current.unit_test.exists && (current.unit_test.available || current.unit_test.passed
+              ? <Link to={`/unit/${current.id}`} className={`st test ${current.unit_test.passed ? "done" : "cur"}`}>
+                  {current.unit_test.passed ? "✓ " : ""}{t("unit_test")}</Link>
+              : <span className="st test lock">{t("unit_test")}</span>)}
           </div>
           <p className="muted small">{t("in_order")}</p>
         </section>

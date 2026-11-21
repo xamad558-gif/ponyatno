@@ -230,8 +230,34 @@ addStrings({
     hw_questions: "вопр.", hw_words: "слов", from_grammar: "по теме грамматики", from_lesson: "по уроку",
     err_bank_empty: "По этой теме пока нет вопросов.", err_no_students: "В группе нет студентов.",
     hw_created: "Задание отправлено студентам группы.",
+    few_questions: "В банке по этому выбору только {n} вопр. — в тесте будет {n}.",
     attempts_n: "Попыток", best_score: "Лучший балл", words_reviewed: "Повторено слов",
     delete_hw: "Удалить задание", delete_hw_note: "оно исчезнет у студентов, их ответы и результаты сохранятся",
     confirm_delete_hw: "Удалить задание «{name}»? Студенты перестанут его видеть, их ответы сохранятся.",
+  },
+});
+
+// The unit test (ФТ-12).
+addStrings({
+  ar: {
+    unit_test_about: "{q} أسئلة من دروس الوحدة كلها. النجاح من {n}%، وبه تُفتح الوحدة التالية.",
+    unit_tries: "محاولاتك: {a}", best: "أفضل نتيجة", unit_passed_short: "ناجح",
+    unit_passed: "نجحت! فُتحت الوحدة التالية.", unit_failed: "لم تصل إلى {n}%. راجع الأخطاء ثم أعد الاختبار؛ ستأتيك أسئلة أخرى.",
+    retake: "أعد الاختبار", unit_locked: "أكمل دروس الوحدة كلها أولًا.", unit_no_test: "لا اختبار لهذه الوحدة بعد.",
+    back_course: "إلى مساري", unit_test_title: "اختبار الوحدة",
+  },
+  en: {
+    unit_test_about: "{q} questions from every lesson of the unit. {n}% to pass; passing opens the next unit.",
+    unit_tries: "Your tries: {a}", best: "Best", unit_passed_short: "passed",
+    unit_passed: "Passed! The next unit is open.", unit_failed: "Below {n}%. Look at the mistakes and try again; you will get other questions.",
+    retake: "Take it again", unit_locked: "Finish every lesson of the unit first.", unit_no_test: "This unit has no test yet.",
+    back_course: "Back to my course", unit_test_title: "Unit test",
+  },
+  fr: {
+    unit_test_about: "{q} questions sur toutes les leçons de l’unité. Il faut {n} % pour réussir ; cela ouvre l’unité suivante.",
+    unit_tries: "Vos essais : {a}", best: "Meilleur", unit_passed_short: "réussi",
+    unit_passed: "Réussi ! L’unité suivante est ouverte.", unit_failed: "Moins de {n} %. Revoyez les erreurs et recommencez ; vous aurez d’autres questions.",
+    retake: "Recommencer", unit_locked: "Terminez d’abord toutes les leçons de l’unité.", unit_no_test: "Pas encore de test pour cette unité.",
+    back_course: "Retour au parcours", unit_test_title: "Test de l’unité",
   },
 });
