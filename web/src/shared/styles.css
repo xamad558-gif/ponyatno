@@ -112,6 +112,7 @@ button { font: inherit; cursor: pointer; }
 .alpha-pic { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; background: #efe9dd; }
 .alpha-pic.none { display: grid; place-items: center; font-size: 48px; color: var(--muted); }
 .alpha-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.review-note { border-color: var(--accent); margin: 0; }
 .level-card.start-here { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent) inset; }
 .start-note { color: var(--accent); font-weight: 700; }
 .alpha-tabs { display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
@@ -134,3 +135,8 @@ button { font: inherit; cursor: pointer; }
 .unit-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
 .unit-card { height: 100%; gap: 6px; }
 .unit-card.active { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue) inset; }
+.unit-card { color: inherit; text-decoration: none; box-sizing: border-box; }
+.unit-card:hover { border-color: var(--blue); }
+.unit-head { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 18px; align-items: center; }
+.unit-head h1 { margin: 0 0 4px; }
+@media (max-width: 640px) { .unit-head { grid-template-columns: 1fr; } .unit-head .cover { max-height: 220px; } }

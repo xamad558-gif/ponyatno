@@ -54,11 +54,12 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       .finally(() => setReady(true));
   }, []);
 
-  // Quick switch from the header: students only, this browser only, and kept
-  // per account, so on a shared computer one student's choice never reaches
-  // the next one (or a teacher). Bound during render, before any child fetches.
-  const student = account?.role === "student";
-  langStore.bind(student ? account.id : null);
+  // Quick switch from the header: students and the language reviewer (an
+  // editor), this browser only, and kept per account, so on a shared computer
+  // one person's choice never reaches the next one (or a teacher). Bound
+  // during render, before any child fetches.
+  const reader = account?.role === "student" || account?.role === "editor";
+  langStore.bind(reader ? account.id : null);
   const [, bump] = useState(0);
   const picked = langStore.get();
 
@@ -81,7 +82,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     bump((n) => n + 1);
   }, []);
 
-  const lang = student && isStudentLang(picked) ? picked : asLang(account?.ui_lang);
+  const lang = reader && isStudentLang(picked) ? picked : asLang(account?.ui_lang);
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = dirOf(lang);
@@ -101,7 +102,7 @@ export function useSession(): Session {
   return value;
 }
 
-export const homeOf = (role: Role) => (role === "student" ? "/learn" : `/${role}`);
+export const homeOf = (role: Role) => (role === "student" || role === "editor" ? "/learn" : `/${role}`);
 
 // The client only hides what the server refuses anyway: every route below is
 // also guarded by the API (401/403/404).

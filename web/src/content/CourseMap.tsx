@@ -25,11 +25,13 @@ export function CourseMap() {
   if (!levels) return <p className="muted pad">{t("loading")}</p>;
 
   // The alphabet intro is offered until the student has seen it or finished a lesson.
-  const showIntro = !alphabetSeen(account?.id) && !progress.anyCompleted;
+  const reviewer = account?.role === "editor";
+  const showIntro = !reviewer && !alphabetSeen(account?.id) && !progress.anyCompleted;
 
   return (
     <div className="stack">
       <h1>{t("my_course")}</h1>
+      {reviewer && <p className="card review-note" role="note">{t("review_mode")}</p>}
       <div className="level-grid">
         <Link to="/learn/alphabet" className={`card level-card ${showIntro ? "start-here" : ""}`} data-level="alphabet"
           data-slug={showIntro ? "alphabet-intro" : undefined}>
