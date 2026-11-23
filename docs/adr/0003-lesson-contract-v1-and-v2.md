@@ -1,6 +1,6 @@
 # ADR 0003: Lesson contract v1 and v2
 
-- Status: Proposed by `xamad558-gif`; training-track review pending
+- Status: Accepted 2026-11-23; training track agreed (`@abouelkomsan10`), decision log Д-59
 - Date: 2026-11-07
 - Closes: R2
 
