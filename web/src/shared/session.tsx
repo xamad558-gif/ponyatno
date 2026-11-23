@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Navigate } from "react-router-dom";
-import { api, langStore, tokenStore } from "./api";
+import { ApiError, accountStore, api, langStore, tokenStore } from "./api";
 import { dirOf, translator, type Lang } from "./i18n";
 
 export type Role = "student" | "teacher" | "editor" | "admin";
@@ -44,13 +44,19 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const [account, setAccount] = useState<Account | null>(null);
   const [ready, setReady] = useState(false);
 
-  // A stored token is checked against the server: the role shown always comes
-  // from the account, never from what the browser remembers.
+  // A stored token is checked against the server: the role shown comes from
+  // the account. Only the server's "no" (401) ends the session. Without a
+  // network (НФТ-2) the last account seen in this tab is shown, so lessons
+  // read before stay readable; the server still checks every real request.
   useEffect(() => {
     if (!tokenStore.get()) { setReady(true); return; }
     api<Account>("/api/v1/auth/me")
-      .then(setAccount)
-      .catch(() => tokenStore.set(null))
+      .then((me) => { accountStore.set(me); setAccount(me); })
+      .catch((e) => {
+        if (e instanceof ApiError) { tokenStore.set(null); accountStore.set(null); return; }
+        const last = accountStore.get<Account>();
+        if (last) setAccount(last);
+      })
       .finally(() => setReady(true));
   }, []);
 
@@ -65,16 +71,19 @@ export function SessionProvider({ children }: { children: ReactNode }) {
 
   const signIn = useCallback((token: string, next: Account) => {
     tokenStore.set(token);
+    accountStore.set(next);
     setAccount(next);
   }, []);
   const signOut = useCallback(() => {
     tokenStore.set(null);
+    accountStore.set(null);
     langStore.set(null);
     setAccount(null);
   }, []);
   // A saved account language replaces the quick choice.
   const updateAccount = useCallback((next: Account) => {
     langStore.set(null);
+    accountStore.set(next);
     setAccount(next);
   }, []);
   const setLang = useCallback((next: StudentLang | null) => {
