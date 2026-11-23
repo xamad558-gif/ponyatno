@@ -9,6 +9,7 @@ export class ApiError extends Error {
 }
 
 const TOKEN_KEY = "ponyatno.token";
+const ACCOUNT_KEY = "ponyatno.account";
 
 // sessionStorage: closing the tab ends the session. Wrapped because private
 // windows may refuse storage.
@@ -21,6 +22,21 @@ export const tokenStore = {
       if (token) sessionStorage.setItem(TOKEN_KEY, token);
       else sessionStorage.removeItem(TOKEN_KEY);
     } catch { /* storage unavailable: the session lives in memory only */ }
+  },
+};
+
+// The account last confirmed by the server, kept beside the token and cleared
+// with it. Used only when the server cannot be reached (НФТ-2): it never
+// replaces the server's answer, and the server checks every real request.
+export const accountStore = {
+  get<T>(): T | null {
+    try { const raw = sessionStorage.getItem(ACCOUNT_KEY); return raw ? (JSON.parse(raw) as T) : null; } catch { return null; }
+  },
+  set(account: object | null) {
+    try {
+      if (account) sessionStorage.setItem(ACCOUNT_KEY, JSON.stringify(account));
+      else sessionStorage.removeItem(ACCOUNT_KEY);
+    } catch { /* storage unavailable */ }
   },
 };
 
