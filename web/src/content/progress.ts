@@ -19,16 +19,18 @@ export interface CourseProgress {
   tests: Record<number, UnitTest>;
   levels: Record<string, { total: number; completed: number }>;
   anyCompleted: boolean;
+  // False until the answer (or its failure) arrives: the lock state is unknown before.
+  ready: boolean;
 }
 
-const EMPTY: CourseProgress = { lessons: {}, tests: {}, levels: {}, anyCompleted: false };
+const EMPTY: CourseProgress = { lessons: {}, tests: {}, levels: {}, anyCompleted: false, ready: false };
 
 export function useCourseProgress(): CourseProgress {
   const [progress, setProgress] = useState<CourseProgress>(EMPTY);
   useEffect(() => {
     api<ProgressBody>("/api/v1/me/progress")
       .then((p) => {
-        const next: CourseProgress = { lessons: {}, tests: {}, levels: {}, anyCompleted: false };
+        const next: CourseProgress = { lessons: {}, tests: {}, levels: {}, anyCompleted: false, ready: true };
         p.levels.forEach((lv) => {
           next.levels[lv.code] = { total: lv.total, completed: lv.completed };
           lv.topics.forEach((tp) => {
@@ -41,7 +43,7 @@ export function useCourseProgress(): CourseProgress {
         });
         setProgress(next);
       })
-      .catch(() => setProgress(EMPTY));
+      .catch(() => setProgress({ ...EMPTY, ready: true }));
   }, []);
   return progress;
 }

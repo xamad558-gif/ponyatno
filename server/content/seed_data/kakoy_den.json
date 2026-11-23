@@ -1,0 +1,1305 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "kakoy_den",
+  "level": "pre_a1",
+  "position": 4,
+  "topic": {
+   "slug": "na_zanyatii",
+   "title": {
+    "ru": "На заня́тии",
+    "ar": "في الصف",
+    "en": "In class",
+    "fr": "En cours"
+   }
+  },
+  "title": {
+   "ru": "Сего́дня понеде́льник",
+   "ar": "أيام الأسبوع",
+   "en": "The days of the week",
+   "fr": "Les jours de la semaine"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть, како́й сего́дня день.",
+   "ar": "أستطيع أن أقول أي يوم اليوم وغدًا.",
+   "en": "I can say what day it is today and tomorrow.",
+   "fr": "Je sais dire quel jour on est aujourd’hui et demain."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "ponedelnik",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "понедельник",
+    "pos": "noun",
+    "stressed_form": "понеде́льник",
+    "gender": "m",
+    "transliteration": {
+     "lat": "ponedel'nik",
+     "ar": "پانيديلنيك"
+    }
+   },
+   "ar": [
+    {
+     "form": "الاثنين"
+    }
+   ],
+   "en": [
+    {
+     "form": "Monday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lundi"
+    }
+   ]
+  },
+  {
+   "slug": "vtornik",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "вторник",
+    "pos": "noun",
+    "stressed_form": "вто́рник",
+    "gender": "m",
+    "transliteration": {
+     "lat": "vtornik",
+     "ar": "ڤتورنيك"
+    }
+   },
+   "ar": [
+    {
+     "form": "الثلاثاء"
+    }
+   ],
+   "en": [
+    {
+     "form": "Tuesday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mardi"
+    }
+   ]
+  },
+  {
+   "slug": "sreda",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "среда",
+    "pos": "noun",
+    "stressed_form": "среда́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "sreda",
+     "ar": "سريدا"
+    }
+   },
+   "ar": [
+    {
+     "form": "الأربعاء"
+    }
+   ],
+   "en": [
+    {
+     "form": "Wednesday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mercredi"
+    }
+   ]
+  },
+  {
+   "slug": "chetverg",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "четверг",
+    "pos": "noun",
+    "stressed_form": "четве́рг",
+    "gender": "m",
+    "transliteration": {
+     "lat": "chetverg",
+     "ar": "تشيتڤيرك"
+    }
+   },
+   "ar": [
+    {
+     "form": "الخميس"
+    }
+   ],
+   "en": [
+    {
+     "form": "Thursday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "jeudi"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [ч’итв’э́рк].",
+    "en": "Said [ч’итв’э́рк].",
+    "fr": "Se prononce [ч’итв’э́рк]."
+   }
+  },
+  {
+   "slug": "pyatnitsa",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "пятница",
+    "pos": "noun",
+    "stressed_form": "пя́тница",
+    "gender": "f",
+    "transliteration": {
+     "lat": "pyatnitsa",
+     "ar": "پياتنيتسا"
+    }
+   },
+   "ar": [
+    {
+     "form": "الجمعة"
+    }
+   ],
+   "en": [
+    {
+     "form": "Friday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "vendredi"
+    }
+   ]
+  },
+  {
+   "slug": "subbota",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "суббота",
+    "pos": "noun",
+    "stressed_form": "суббо́та",
+    "gender": "f",
+    "transliteration": {
+     "lat": "subbota",
+     "ar": "سوبوتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "السبت"
+    }
+   ],
+   "en": [
+    {
+     "form": "Saturday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "samedi"
+    }
+   ]
+  },
+  {
+   "slug": "voskresenye",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "воскресенье",
+    "pos": "noun",
+    "stressed_form": "воскресе́нье",
+    "gender": "n",
+    "transliteration": {
+     "lat": "voskresen'ye",
+     "ar": "ڤاسكريسينيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "الأحد"
+    }
+   ],
+   "en": [
+    {
+     "form": "Sunday"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dimanche"
+    }
+   ]
+  },
+  {
+   "slug": "segodnya",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сегодня",
+    "pos": "adv",
+    "stressed_form": "сего́дня",
+    "transliteration": {
+     "lat": "segodnya",
+     "ar": "سيڤودنيا"
+    }
+   },
+   "ar": [
+    {
+     "form": "اليوم"
+    }
+   ],
+   "en": [
+    {
+     "form": "today"
+    }
+   ],
+   "fr": [
+    {
+     "form": "aujourd’hui"
+    }
+   ],
+   "note": {
+    "ar": "г هنا تُنطق [в]: [с’иво́дн’а].",
+    "en": "The г is said [в]: [с’иво́дн’а].",
+    "fr": "Le г se dit [в] : [с’иво́дн’а]."
+   }
+  },
+  {
+   "slug": "zavtra",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "завтра",
+    "pos": "adv",
+    "stressed_form": "за́втра",
+    "transliteration": {
+     "lat": "zavtra",
+     "ar": "زاڤترا"
+    }
+   },
+   "ar": [
+    {
+     "form": "غدًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "tomorrow"
+    }
+   ],
+   "fr": [
+    {
+     "form": "demain"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s27_segodnya",
+   "ru": {
+    "text": "Сегодня понедельник. Где мой словарь?",
+    "stressed_text": "Сего́дня понеде́льник. Где мой слова́рь?"
+   },
+   "ar": {
+    "text": "اليوم الاثنين. أين قاموسي؟"
+   },
+   "en": {
+    "text": "Today is Monday. Where is my dictionary?"
+   },
+   "fr": {
+    "text": "Aujourd’hui, c’est lundi. Où est mon dictionnaire ?"
+   },
+   "lexemes": [
+    {
+     "concept": "segodnya",
+     "role": "target"
+    },
+    {
+     "concept": "ponedelnik",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "s27_zavtra",
+   "ru": {
+    "text": "Завтра вторник. Урок здесь, комната пять.",
+    "stressed_text": "За́втра вто́рник. Уро́к здесь, ко́мната пять."
+   },
+   "ar": {
+    "text": "غدًا الثلاثاء. الحصة هنا، في الغرفة خمسة."
+   },
+   "en": {
+    "text": "Tomorrow is Tuesday. The lesson is here, room five."
+   },
+   "fr": {
+    "text": "Demain, c’est mardi. Le cours est ici, salle cinq."
+   },
+   "lexemes": [
+    {
+     "concept": "zavtra",
+     "role": "target"
+    },
+    {
+     "concept": "vtornik",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "s27_sreda",
+   "ru": {
+    "text": "Сегодня среда? Нет, четверг.",
+    "stressed_text": "Сего́дня среда́? Нет, четве́рг."
+   },
+   "ar": {
+    "text": "هل اليوم الأربعاء؟ لا، الخميس."
+   },
+   "en": {
+    "text": "Is today Wednesday? No, Thursday."
+   },
+   "fr": {
+    "text": "Aujourd’hui, c’est mercredi ? Non, jeudi."
+   },
+   "lexemes": [
+    {
+     "concept": "sreda",
+     "role": "target"
+    },
+    {
+     "concept": "chetverg",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "s27_pyatnitsa",
+   "ru": {
+    "text": "Завтра пятница. Мой друг дома. Очень хорошо!",
+    "stressed_text": "За́втра пя́тница. Мой друг до́ма. О́чень хорошо́!"
+   },
+   "ar": {
+    "text": "غدًا الجمعة. صديقي في البيت. جيد جدًا!"
+   },
+   "en": {
+    "text": "Tomorrow is Friday. My friend is at home. Very good!"
+   },
+   "fr": {
+    "text": "Demain, c’est vendredi. Mon ami est à la maison. Très bien !"
+   },
+   "lexemes": [
+    {
+     "concept": "pyatnitsa",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "s27_subbota",
+   "ru": {
+    "text": "Суббота? Я дома. Мама и папа тоже дома.",
+    "stressed_text": "Суббо́та? Я до́ма. Ма́ма и па́па то́же до́ма."
+   },
+   "ar": {
+    "text": "السبت؟ أنا في البيت. وماما وبابا في البيت أيضًا."
+   },
+   "en": {
+    "text": "Saturday? I’m at home. Mum and Dad are at home too."
+   },
+   "fr": {
+    "text": "Samedi ? Je suis à la maison. Maman et papa aussi."
+   },
+   "lexemes": [
+    {
+     "concept": "subbota",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "s27_voskresenye",
+   "ru": {
+    "text": "Сегодня воскресенье. Урок? Нет, я дома.",
+    "stressed_text": "Сего́дня воскресе́нье. Уро́к? Нет, я до́ма."
+   },
+   "ar": {
+    "text": "اليوم الأحد. حصة؟ لا، أنا في البيت."
+   },
+   "en": {
+    "text": "Today is Sunday. A lesson? No, I’m at home."
+   },
+   "fr": {
+    "text": "Aujourd’hui, c’est dimanche. Un cours ? Non, je suis à la maison."
+   },
+   "lexemes": [
+    {
+     "concept": "voskresenye",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "v_segodnya_urok_1",
+   "ru": {
+    "text": "Амина, сегодня урок?",
+    "stressed_text": "Ами́на, сего́дня уро́к?"
+   },
+   "ar": {
+    "text": "أمينة، هل عندنا حصة اليوم؟"
+   },
+   "en": {
+    "text": "Amina, is there a lesson today?"
+   },
+   "fr": {
+    "text": "Amina, on a cours aujourd’hui ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_segodnya_urok_2",
+   "ru": {
+    "text": "Сегодня? Нет. Сегодня суббота, я дома.",
+    "stressed_text": "Сего́дня? Нет. Сего́дня суббо́та, я до́ма."
+   },
+   "ar": {
+    "text": "اليوم؟ لا. اليوم السبت، وأنا في البيت."
+   },
+   "en": {
+    "text": "Today? No. Today is Saturday, I’m at home."
+   },
+   "fr": {
+    "text": "Aujourd’hui ? Non. C’est samedi, je suis à la maison."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_segodnya_urok_3",
+   "ru": {
+    "text": "А завтра?",
+    "stressed_text": "А за́втра?"
+   },
+   "ar": {
+    "text": "وغدًا؟"
+   },
+   "en": {
+    "text": "And tomorrow?"
+   },
+   "fr": {
+    "text": "Et demain ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_segodnya_urok_4",
+   "ru": {
+    "text": "Завтра воскресенье. Урок — понедельник, комната пять.",
+    "stressed_text": "За́втра воскресе́нье. Уро́к — понеде́льник, ко́мната пять."
+   },
+   "ar": {
+    "text": "غدًا الأحد. الحصة يوم الاثنين، في الغرفة خمسة."
+   },
+   "en": {
+    "text": "Tomorrow is Sunday. The lesson is on Monday, room five."
+   },
+   "fr": {
+    "text": "Demain, c’est dimanche. Le cours, c’est lundi, salle cinq."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_segodnya_urok_5",
+   "ru": {
+    "text": "Понедельник, комната пять… Хорошо. Спасибо!",
+    "stressed_text": "Понеде́льник, ко́мната пять… Хорошо́. Спаси́бо!"
+   },
+   "ar": {
+    "text": "الاثنين، الغرفة خمسة… حسنًا. شكرًا!"
+   },
+   "en": {
+    "text": "Monday, room five… OK. Thanks!"
+   },
+   "fr": {
+    "text": "Lundi, salle cinq… D’accord. Merci !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_segodnya_urok_6",
+   "ru": {
+    "text": "Пока, Том!",
+    "stressed_text": "Пока́, Том!"
+   },
+   "ar": {
+    "text": "إلى اللقاء يا توم!"
+   },
+   "en": {
+    "text": "Bye, Tom!"
+   },
+   "fr": {
+    "text": "Salut, Tom !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_days",
+   "new": true,
+   "title": {
+    "ru": "Дни неде́ли",
+    "ar": "أيام الأسبوع",
+    "en": "The days of the week",
+    "fr": "Les jours de la semaine"
+   },
+   "explanation": {
+    "ar": "**الأسبوع الروسي يبدأ يوم الاثنين**، والعطلة السبت والأحد.\n\n1. **понеде́льник** — الاثنين\n2. **вто́рник** — الثلاثاء: من **второ́й** «الثاني»\n3. **среда́** — الأربعاء: «الوسط»\n4. **четве́рг** — الخميس: من **четы́ре** «أربعة»\n5. **пя́тница** — الجمعة: من **пять** «خمسة»\n6. **суббо́та** — السبت\n7. **воскресе́нье** — الأحد\n\n**مثل العربية:** أسماء بعض الأيام أعداد. الاثنين والثلاثاء والأربعاء والخميس في العربية، ووто́рник وчетве́рг وпя́тница في الروسية. لكن العد يبدأ من الاثنين، فـпя́тница «الخامس» هي الجمعة.\n\n**الحرف الصغير:** أسماء الأيام تُكتب بحرف صغير في وسط الجملة: Сего́дня пя́тница.\n\n**الجملة بسيطة:** Сего́дня понеде́льник. За́втра вто́рник. بلا فعل، كما في العربية: «اليوم الاثنين».\n\nوتُنطق **сего́дня** [с’иво́дн’а]: г هنا صوت [в].",
+    "en": "**The Russian week starts on Monday**; the weekend is Saturday and Sunday.\n\n1. **понеде́льник** — Monday\n2. **вто́рник** — Tuesday: from **второ́й** “second”\n3. **среда́** — Wednesday: “the middle”\n4. **четве́рг** — Thursday: from **четы́ре** “four”\n5. **пя́тница** — Friday: from **пять** “five”\n6. **суббо́та** — Saturday\n7. **воскресе́нье** — Sunday\n\nSome day names are numbers, counted from Monday: пя́тница, “the fifth”, is Friday.\n\n**Small letter:** days are written with a small letter inside a sentence: Сего́дня пя́тница.\n\n**A simple sentence:** Сего́дня понеде́льник. За́втра вто́рник. No verb is needed.\n\n**сего́дня** is said [с’иво́дн’а]: here г sounds like [в].",
+    "fr": "**La semaine russe commence le lundi** ; le week-end, ce sont samedi et dimanche.\n\n1. **понеде́льник** — lundi\n2. **вто́рник** — mardi : de **второ́й** « deuxième »\n3. **среда́** — mercredi : « le milieu »\n4. **четве́рг** — jeudi : de **четы́ре** « quatre »\n5. **пя́тница** — vendredi : de **пять** « cinq »\n6. **суббо́та** — samedi\n7. **воскресе́нье** — dimanche\n\nCertains noms de jours sont des nombres, comptés à partir du lundi : пя́тница, « le cinquième », c’est vendredi.\n\n**Minuscule :** comme en français, les jours s’écrivent avec une minuscule : Сего́дня пя́тница.\n\n**Une phrase simple :** Сего́дня понеде́льник. За́втра вто́рник. Sans verbe.\n\n**сего́дня** se prononce [с’иво́дн’а] : ici le г se dit [в]."
+   },
+   "examples": [
+    "s27_segodnya",
+    "s27_zavtra",
+    "s27_sreda"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_segodnya_urok",
+   "title": {
+    "ru": "Сего́дня уро́к?",
+    "ar": "هل عندنا حصة اليوم؟",
+    "en": "Is there a lesson today?",
+    "fr": "On a cours aujourd’hui ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_segodnya_urok_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_segodnya_urok_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_segodnya_urok_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_segodnya_urok_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_segodnya_urok_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_segodnya_urok_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex27_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«الخميس» بالروسية:",
+    "en": "“Thursday” in Russian:",
+    "fr": "« Jeudi » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "четве́рг"
+     },
+     {
+      "id": "b",
+      "text": "вто́рник"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "вто́рник من «الثاني»، فهو الثلاثاء.",
+     "en": "вто́рник comes from “second”: Tuesday.",
+     "fr": "вто́рник vient de « deuxième » : mardi.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex27_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "بعد понеде́льник يأتي:",
+    "en": "After понеде́льник comes:",
+    "fr": "Après понеде́льник vient :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "вто́рник"
+     },
+     {
+      "id": "b",
+      "text": "суббо́та"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الأسبوع الروسي: понеде́льник ثم вто́рник.",
+     "en": "The Russian week: понеде́льник, then вто́рник.",
+     "fr": "La semaine russe : понеде́льник, puis вто́рник.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex27_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي جملة مكتوبة صحيحة؟",
+    "en": "Which sentence is written correctly?",
+    "fr": "Quelle phrase est bien écrite ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Сего́дня пя́тница."
+     },
+     {
+      "id": "b",
+      "text": "Сего́дня Пя́тница."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أسماء الأيام بحرف صغير: пя́тница.",
+     "en": "Days take a small letter: пя́тница.",
+     "fr": "Les jours prennent une minuscule : пя́тница.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "ex27_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي يوم اليوم؟",
+    "en": "What day is it today?",
+    "fr": "Quel jour sommes-nous ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "суббо́та"
+     },
+     {
+      "id": "b",
+      "text": "пя́тница"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Сего́дня суббо́та.»",
+     "en": "Amina says «Сего́дня суббо́та.»",
+     "fr": "Amina dit « Сего́дня суббо́та. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex27_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي يوم غدًا؟",
+    "en": "What day is tomorrow?",
+    "fr": "Quel jour sera demain ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "воскресе́нье"
+     },
+     {
+      "id": "b",
+      "text": "понеде́льник"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«За́втра воскресе́нье.» والحصة يوم الاثنين.",
+     "en": "«За́втра воскресе́нье.» The lesson is on Monday.",
+     "fr": "« За́втра воскресе́нье. » Le cours est lundi.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex27_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "متى الحصة؟",
+    "en": "When is the lesson?",
+    "fr": "Quand est le cours ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "понеде́льник"
+     },
+     {
+      "id": "b",
+      "text": "среда́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Уро́к — понеде́льник.»",
+     "en": "Amina says «Уро́к — понеде́льник.»",
+     "fr": "Amina dit « Уро́к — понеде́льник. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex27_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، а، а، г، а.",
+    "en": "Missing letters: я, а, а, г, а.",
+    "fr": "Lettres manquantes : я, а, а, г, а."
+   },
+   "payload": {
+    "text": "Сего́дн{1} понеде́льник. За́втр{2} вто́рник. Сред{3}, четве́р{4}, пя́тниц{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "а"
+     ],
+     "4": [
+      "г"
+     ],
+     "5": [
+      "а"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "نسمع [к] في آخر четве́рг، ونكتب г.",
+     "en": "We hear [к] at the end of четве́рг but write г.",
+     "fr": "On entend [к] à la fin de четве́рг, mais on écrit г.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q27_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«الجمعة» بالروسية:",
+    "en": "“Friday” in Russian:",
+    "fr": "« Vendredi » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "пя́тница"
+     },
+     {
+      "id": "b",
+      "text": "пять"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "пять = 5. الجمعة = пя́тница.",
+     "en": "пять = 5; Friday = пя́тница.",
+     "fr": "пять = 5 ; vendredi = пя́тница.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q27_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق сего́дня؟",
+    "en": "How is сего́дня pronounced?",
+    "fr": "Comment se prononce сего́дня ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[с’иво́дн’а]"
+     },
+     {
+      "id": "b",
+      "text": "[с’иго́дн’а]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "г في сего́дня تُنطق [в].",
+     "en": "The г in сего́дня is said [в].",
+     "fr": "Le г de сего́дня se dit [в].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q27_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«غدًا» بالروسية:",
+    "en": "“Tomorrow” in Russian:",
+    "fr": "« Demain » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "за́втра"
+     },
+     {
+      "id": "b",
+      "text": "сего́дня"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "сего́дня = اليوم.",
+     "en": "сего́дня = today.",
+     "fr": "сего́дня = aujourd’hui.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q27_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«الأحد» بالروسية:",
+    "en": "“Sunday” in Russian:",
+    "fr": "« Dimanche » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "воскресе́нье"
+     },
+     {
+      "id": "b",
+      "text": "суббо́та"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "суббо́та = السبت.",
+     "en": "суббо́та = Saturday.",
+     "fr": "суббо́та = samedi.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q27_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Сего́дня среда́? Нет, четве́рг."
+     },
+     {
+      "id": "b",
+      "text": "Сего́дня среда́? Да, среда́."
+     }
+    ],
+    "sentence": "s27_sreda"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الجواب «Нет, четве́рг».",
+     "en": "The answer is «Нет, четве́рг».",
+     "fr": "La réponse est « Нет, четве́рг ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q27_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أول يوم في الأسبوع الروسي:",
+    "en": "The first day of the Russian week:",
+    "fr": "Le premier jour de la semaine russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "понеде́льник"
+     },
+     {
+      "id": "b",
+      "text": "воскресе́нье"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الأسبوع الروسي يبدأ يوم الاثنين: понеде́льник.",
+     "en": "The Russian week starts on Monday: понеде́льник.",
+     "fr": "La semaine russe commence le lundi : понеде́льник.",
+     "error_code": "rule"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ponedelnik"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vtornik"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sreda"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chetverg"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pyatnitsa"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "subbota"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "voskresenye"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "segodnya"
+  },
+  {
+   "position": 9,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zavtra"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_segodnya"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_zavtra"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_sreda"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_pyatnitsa"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_subbota"
+  },
+  {
+   "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_voskresenye"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_days"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex27_g1"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex27_g2"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex27_g3"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_segodnya_urok"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex27_d1"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex27_d2"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex27_d3"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s27_segodnya"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s27_zavtra"
+  },
+  {
+   "position": 26,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s27_sreda"
+  },
+  {
+   "position": 27,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex27_write"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_1"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_2"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_3"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_4"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_5"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_6"
+  }
+ ]
+}

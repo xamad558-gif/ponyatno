@@ -4,13 +4,15 @@ import { STUDENT_LANGS, homeOf, isStudentLang, useSession, type Role } from "./s
 
 // Each language is named in itself, so a student can find their own.
 const LANG_NAMES = { ar: "العربية", en: "English", fr: "Français" } as const;
+// The reviewer reads the course in a student's language but works in Russian:
+// «Русский» brings back the account's own interface language.
 
 // Each subsystem adds its own menu entries (src/learner/nav.tsx), shown only
 // to the roles they are for.
 type NavItem = { to: string; label: string; roles: Role[] };
 const navModules = import.meta.glob<{ navItems: NavItem[] }>("../learner/nav.tsx", { eager: true });
 const extraNav: NavItem[] = Object.values(navModules).flatMap((m) => m.navItems);
-const ownNav: NavItem[] = [{ to: "/learn", label: "my_course", roles: ["student"] }];
+const ownNav: NavItem[] = [{ to: "/learn", label: "my_course", roles: ["student", "editor"] }];
 
 export function Layout({ children }: { children: ReactNode }) {
   const { account, t, lang, signOut, setLang } = useSession();
@@ -27,10 +29,11 @@ export function Layout({ children }: { children: ReactNode }) {
         )}
         {account && (
           <div className="who">
-            {account.role === "student" && (
+            {(account.role === "student" || account.role === "editor") && (
               <select className="lang-switch" value={lang} aria-label={t("language")} title={t("language_note")}
                 onChange={(e) => setLang(isStudentLang(e.target.value) ? e.target.value : null)}>
                 {STUDENT_LANGS.map((l) => <option key={l} value={l}>{LANG_NAMES[l]}</option>)}
+                {account.role === "editor" && <option value="ru">Русский</option>}
               </select>
             )}
             <span className="name">{account.full_name}</span>

@@ -3,6 +3,7 @@ import { addStrings, type Lang } from "../shared/i18n";
 addStrings({
   ar: {
     level_start: "لم تبدأ بعد",
+    review_mode: "وضع المراجعة: كل المستويات والدروس مفتوحة، والإجابات تُفحص في المتصفح ولا تُحفظ.",
     unit_station: "اختبار الوحدة", unit_station_note: "النجاح منه يفتح الوحدة التالية", locked: "مقفل", next: "التالي", back: "السابق", check: "تحقّق", show_translation: "اعرض الترجمة", listen: "استمع", listen_tts: "صوت المتصفح، إلى أن تُضاف التسجيلات", correct: "صحيح!",
     wrong: "ليس صحيحًا", expected: "الإجابة الصحيحة", finish: "أنهِ الدرس", done_title: "أحسنت!",
     done_score: "إجابات صحيحة", to_map: "العودة إلى الخريطة", open: "افتح", lesson_word: "كلمة",
@@ -18,6 +19,7 @@ addStrings({
   },
   en: {
     level_start: "Not started yet",
+    review_mode: "Review mode: every level and lesson is open; answers are checked in the browser and not saved.",
     unit_station: "Unit test", unit_station_note: "Passing it opens the next unit", locked: "Locked", next: "Next", back: "Back", check: "Check", show_translation: "Show translation", listen: "Listen", listen_tts: "Browser voice until recordings are added", correct: "Correct!",
     wrong: "Not quite", expected: "Expected answer", finish: "Finish the lesson", done_title: "Well done!",
     done_score: "correct answers", to_map: "Back to the map", open: "Open", lesson_word: "Word",
@@ -33,6 +35,7 @@ addStrings({
   },
   fr: {
     level_start: "Pas encore commencé",
+    review_mode: "Mode relecture : tous les niveaux et toutes les leçons sont ouverts ; les réponses sont vérifiées dans le navigateur et ne sont pas enregistrées.",
     unit_station: "Test de l’unité", unit_station_note: "Le réussir ouvre l’unité suivante", locked: "Verrouillé", next: "Suivant", back: "Précédent", check: "Vérifier", show_translation: "Voir la traduction", listen: "Écouter", listen_tts: "Voix du navigateur, en attendant les enregistrements", correct: "Correct !",
     wrong: "Pas tout à fait", expected: "Réponse attendue", finish: "Terminer la leçon", done_title: "Bravo !",
     done_score: "réponses correctes", to_map: "Retour à la carte", open: "Ouvrir", lesson_word: "Mot",
@@ -48,6 +51,7 @@ addStrings({
   },
   ru: {
     level_start: "Ещё не начат",
+    review_mode: "Режим проверки: открыты все уровни и уроки; ответы проверяются в браузере и не сохраняются.",
     unit_station: "Итоговый тест", unit_station_note: "Открывает следующую тему", locked: "Закрыто", next: "Далее", back: "Назад", check: "Проверить", show_translation: "Показать перевод", listen: "Слушать", listen_tts: "Голос браузера, пока нет записей", correct: "Верно!",
     wrong: "Неверно", expected: "Правильный ответ", finish: "Завершить урок", done_title: "Отлично!",
     done_score: "верных ответов", to_map: "К карте", open: "Открыть", lesson_word: "Слово",

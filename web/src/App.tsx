@@ -5,7 +5,11 @@ import { CourseMap } from "./content/CourseMap";
 import { LevelPage } from "./content/LevelPage";
 import { LessonPlayer } from "./content/LessonPlayer";
 import { Layout } from "./shared/Layout";
-import { RequireRole, SessionProvider, homeOf, useSession } from "./shared/session";
+import { RequireRole, SessionProvider, homeOf, useSession, type Role } from "./shared/session";
+
+// Who reads the course: students, and the language reviewer (an editor) who
+// opens every lesson with nothing locked and nothing recorded.
+const READERS: Role[] = ["student", "editor"];
 
 // Each subsystem contributes its own routes. The learner part (sign-in,
 // progress, teacher dashboard) lives in src/learner/routes.tsx; a build
@@ -29,11 +33,12 @@ export function App() {
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/learn" element={<RequireRole roles={["student"]}><CourseMap /></RequireRole>} />
-            <Route path="/learn/level/:code" element={<RequireRole roles={["student"]}><LevelPage /></RequireRole>} />
-            <Route path="/learn/alphabet" element={<RequireRole roles={["student"]}><Alphabet /></RequireRole>} />
-            <Route path="/learn/alphabet/:view" element={<RequireRole roles={["student"]}><Alphabet /></RequireRole>} />
-            <Route path="/learn/lesson/:id" element={<RequireRole roles={["student"]}><LessonPlayer /></RequireRole>} />
+            <Route path="/learn" element={<RequireRole roles={READERS}><CourseMap /></RequireRole>} />
+            <Route path="/learn/level/:code" element={<RequireRole roles={READERS}><LevelPage /></RequireRole>} />
+            <Route path="/learn/level/:code/:unit" element={<RequireRole roles={READERS}><LevelPage /></RequireRole>} />
+            <Route path="/learn/alphabet" element={<RequireRole roles={READERS}><Alphabet /></RequireRole>} />
+            <Route path="/learn/alphabet/:view" element={<RequireRole roles={READERS}><Alphabet /></RequireRole>} />
+            <Route path="/learn/lesson/:id" element={<RequireRole roles={READERS}><LessonPlayer /></RequireRole>} />
             {learnerRoutes.map((r) => <Route key={r.path} path={r.path} element={r.element} />)}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

@@ -1,0 +1,1333 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "moy_moya",
+  "level": "pre_a1",
+  "position": 2,
+  "topic": {
+   "slug": "moi_veshchi",
+   "title": {
+    "ru": "Мои́ ве́щи",
+    "ar": "أشيائي",
+    "en": "My things",
+    "fr": "Mes affaires"
+   }
+  },
+  "title": {
+   "ru": "Мой, моя́, моё",
+   "ar": "هذا لي",
+   "en": "This is mine",
+   "fr": "C’est à moi"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть: э́то мой, моя́, моё.",
+   "ar": "أستطيع أن أقول «هذا لي» وأسأل «هل هذا لك؟».",
+   "en": "I can say “this is mine” and ask “is this yours?”.",
+   "fr": "Je sais dire « c’est à moi » et demander « c’est à toi ? »."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "moya",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "моя",
+    "pos": "pronoun",
+    "stressed_form": "моя́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "moya",
+     "ar": "مايا"
+    }
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (للمؤنث)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my (feminine)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ma"
+    }
+   ]
+  },
+  {
+   "slug": "tvoy",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "твой",
+    "pos": "pronoun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "tvoy",
+     "ar": "تڤوي"
+    }
+   },
+   "ar": [
+    {
+     "form": "لك، ـكَ (للمذكر)"
+    }
+   ],
+   "en": [
+    {
+     "form": "your (informal, masculine)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ton"
+    }
+   ],
+   "note": {
+    "ar": "مع ты: صديق، زميل.",
+    "en": "With ты: a friend, a classmate.",
+    "fr": "Avec ты : un ami, un camarade."
+   }
+  },
+  {
+   "slug": "tvoya",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "твоя",
+    "pos": "pronoun",
+    "stressed_form": "твоя́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "tvoya",
+     "ar": "تڤايا"
+    }
+   },
+   "ar": [
+    {
+     "form": "لك (للمؤنث)"
+    }
+   ],
+   "en": [
+    {
+     "form": "your (informal, feminine)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ta"
+    }
+   ]
+  },
+  {
+   "slug": "tvoyo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "твоё",
+    "pos": "pronoun",
+    "gender": "n",
+    "transliteration": {
+     "lat": "tvoyo",
+     "ar": "تڤايو"
+    }
+   },
+   "ar": [
+    {
+     "form": "لك (للمحايد)"
+    }
+   ],
+   "en": [
+    {
+     "form": "your (informal, neuter)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ton (neutre)"
+    }
+   ]
+  },
+  {
+   "slug": "vash",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ваш",
+    "pos": "pronoun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "vash",
+     "ar": "ڤاش"
+    }
+   },
+   "ar": [
+    {
+     "form": "لكم؛ لحضرتك (للمذكر)"
+    }
+   ],
+   "en": [
+    {
+     "form": "your (formal or plural, masculine)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "votre (masculin)"
+    }
+   ],
+   "note": {
+    "ar": "مع вы: الأستاذ، والغريب، وأكثر من شخص.",
+    "en": "With вы: a teacher, a stranger, several people.",
+    "fr": "Avec вы : un professeur, un inconnu, plusieurs personnes."
+   }
+  },
+  {
+   "slug": "vasha",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ваша",
+    "pos": "pronoun",
+    "stressed_form": "ва́ша",
+    "gender": "f",
+    "transliteration": {
+     "lat": "vasha",
+     "ar": "ڤاشا"
+    }
+   },
+   "ar": [
+    {
+     "form": "لكم؛ لحضرتك (للمؤنث)"
+    }
+   ],
+   "en": [
+    {
+     "form": "your (formal, feminine)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "votre (féminin)"
+    }
+   ]
+  },
+  {
+   "slug": "vashe",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ваше",
+    "pos": "pronoun",
+    "stressed_form": "ва́ше",
+    "gender": "n",
+    "transliteration": {
+     "lat": "vashe",
+     "ar": "ڤاشه"
+    }
+   },
+   "ar": [
+    {
+     "form": "لكم؛ لحضرتك (للمحايد)"
+    }
+   ],
+   "en": [
+    {
+     "form": "your (formal, neuter)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "votre (neutre)"
+    }
+   ]
+  },
+  {
+   "slug": "pasport",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "паспорт",
+    "pos": "noun",
+    "stressed_form": "па́спорт",
+    "gender": "m",
+    "transliteration": {
+     "lat": "pasport",
+     "ar": "پاسپارت"
+    }
+   },
+   "ar": [
+    {
+     "form": "جواز السفر"
+    }
+   ],
+   "en": [
+    {
+     "form": "passport"
+    }
+   ],
+   "fr": [
+    {
+     "form": "passeport"
+    }
+   ]
+  },
+  {
+   "slug": "kniga",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "книга",
+    "pos": "noun",
+    "stressed_form": "кни́га"
+   },
+   "ar": [
+    {
+     "form": "كتاب"
+    }
+   ],
+   "en": [
+    {
+     "form": "book"
+    }
+   ],
+   "fr": [
+    {
+     "form": "livre"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s20_kniga",
+   "ru": {
+    "text": "Это моя книга.",
+    "stressed_text": "Э́то моя́ кни́га."
+   },
+   "ar": {
+    "text": "هذا كتابي."
+   },
+   "en": {
+    "text": "This is my book."
+   },
+   "fr": {
+    "text": "C’est mon livre."
+   },
+   "lexemes": [
+    {
+     "concept": "moya",
+     "role": "target"
+    },
+    {
+     "concept": "kniga",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s20_telefon",
+   "ru": {
+    "text": "Это твой телефон? Да, мой.",
+    "stressed_text": "Э́то твой телефо́н? Да, мой."
+   },
+   "ar": {
+    "text": "هل هذا هاتفك؟ نعم، هاتفي."
+   },
+   "en": {
+    "text": "Is this your phone? Yes, it’s mine."
+   },
+   "fr": {
+    "text": "C’est ton téléphone ? Oui, c’est le mien."
+   },
+   "lexemes": [
+    {
+     "concept": "tvoy",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s20_sumka",
+   "ru": {
+    "text": "Это твоя сумка? Нет, не моя.",
+    "stressed_text": "Э́то твоя́ су́мка? Нет, не моя́."
+   },
+   "ar": {
+    "text": "هل هذه حقيبتكِ؟ لا، ليست لي."
+   },
+   "en": {
+    "text": "Is this your bag? No, it’s not mine."
+   },
+   "fr": {
+    "text": "C’est ton sac ? Non, ce n’est pas le mien."
+   },
+   "lexemes": [
+    {
+     "concept": "tvoya",
+     "role": "target"
+    },
+    {
+     "concept": "moya",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s20_pasport",
+   "ru": {
+    "text": "Это ваш паспорт? Да, мой. Спасибо!",
+    "stressed_text": "Э́то ваш па́спорт? Да, мой. Спаси́бо!"
+   },
+   "ar": {
+    "text": "هل هذا جوازك؟ نعم، جوازي. شكرًا!"
+   },
+   "en": {
+    "text": "Is this your passport? Yes, it’s mine. Thank you!"
+   },
+   "fr": {
+    "text": "C’est votre passeport ? Oui, c’est le mien. Merci !"
+   },
+   "lexemes": [
+    {
+     "concept": "vash",
+     "role": "target"
+    },
+    {
+     "concept": "pasport",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s20_komnata",
+   "ru": {
+    "text": "Ваша комната здесь.",
+    "stressed_text": "Ва́ша ко́мната здесь."
+   },
+   "ar": {
+    "text": "غرفتكم هنا."
+   },
+   "en": {
+    "text": "Your room is here."
+   },
+   "fr": {
+    "text": "Votre chambre est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "vasha",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s20_mesto",
+   "ru": {
+    "text": "Это твоё место? Да, моё.",
+    "stressed_text": "Э́то твоё ме́сто? Да, моё."
+   },
+   "ar": {
+    "text": "هل هذا مكانك؟ نعم، مكاني."
+   },
+   "en": {
+    "text": "Is this your seat? Yes, it’s mine."
+   },
+   "fr": {
+    "text": "C’est ta place ? Oui, c’est la mienne."
+   },
+   "lexemes": [
+    {
+     "concept": "tvoyo",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s20_vashe",
+   "ru": {
+    "text": "Ваше письмо тут.",
+    "stressed_text": "Ва́ше письмо́ тут."
+   },
+   "ar": {
+    "text": "رسالتكم هنا."
+   },
+   "en": {
+    "text": "Your letter is here."
+   },
+   "fr": {
+    "text": "Votre lettre est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "vashe",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "v_vash_pasport_1",
+   "ru": {
+    "text": "Здравствуйте! Это ваш паспорт?",
+    "stressed_text": "Здра́вствуйте! Э́то ваш па́спорт?"
+   },
+   "ar": {
+    "text": "مرحبًا! هل هذا جوازك؟"
+   },
+   "en": {
+    "text": "Hello! Is this your passport?"
+   },
+   "fr": {
+    "text": "Bonjour ! C’est votre passeport ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vash_pasport_2",
+   "ru": {
+    "text": "Да, мой. Спасибо!",
+    "stressed_text": "Да, мой. Спаси́бо!"
+   },
+   "ar": {
+    "text": "نعم، جوازي. شكرًا!"
+   },
+   "en": {
+    "text": "Yes, it’s mine. Thank you!"
+   },
+   "fr": {
+    "text": "Oui, c’est le mien. Merci !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vash_pasport_3",
+   "ru": {
+    "text": "А это ваша сумка?",
+    "stressed_text": "А э́то ва́ша су́мка?"
+   },
+   "ar": {
+    "text": "وهل هذه حقيبتك؟"
+   },
+   "en": {
+    "text": "And is this your bag?"
+   },
+   "fr": {
+    "text": "Et c’est votre sac ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vash_pasport_4",
+   "ru": {
+    "text": "Нет, не моя. Моя сумка там.",
+    "stressed_text": "Нет, не моя́. Моя́ су́мка там."
+   },
+   "ar": {
+    "text": "لا، ليست لي. حقيبتي هناك."
+   },
+   "en": {
+    "text": "No, it’s not mine. My bag is over there."
+   },
+   "fr": {
+    "text": "Non, ce n’est pas le mien. Mon sac est là-bas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vash_pasport_5",
+   "ru": {
+    "text": "Хорошо. Вот ключ. Ваша комната здесь.",
+    "stressed_text": "Хорошо́. Вот ключ. Ва́ша ко́мната здесь."
+   },
+   "ar": {
+    "text": "حسنًا. هذا المفتاح. غرفتك هنا."
+   },
+   "en": {
+    "text": "Fine. Here is the key. Your room is here."
+   },
+   "fr": {
+    "text": "Bien. Voici la clé. Votre chambre est ici."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_vash_pasport_6",
+   "ru": {
+    "text": "Спасибо! До свидания!",
+    "stressed_text": "Спаси́бо! До свида́ния!"
+   },
+   "ar": {
+    "text": "شكرًا! مع السلامة!"
+   },
+   "en": {
+    "text": "Thank you! Goodbye!"
+   },
+   "fr": {
+    "text": "Merci ! Au revoir !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "poss_nom",
+   "new": true,
+   "title": {
+    "ru": "Мой, моя́, моё",
+    "ar": "«لي»: мой، моя́، моё",
+    "en": "My, your: мой, моя́, моё",
+    "fr": "Mon, ma : мой, моя́, моё"
+   },
+   "explanation": {
+    "ar": "في العربية نضيف **ضميرًا متصلًا** إلى الاسم: كتابي، كتابكَ، كتابكم. ويتغير الضمير مع **صاحب الشيء**.\n\nفي الروسية نضع كلمة **قبل الاسم**، وهي تتغير مع **جنس الشيء نفسه**:\n\n- **он** ← **мой**، **твой**، **ваш**: мой телефо́н، твой па́спорт.\n- **она́** ← **моя́**، **твоя́**، **ва́ша**: моя́ кни́га، ва́ша ко́мната.\n- **оно́** ← **моё**، **твоё**، **ва́ше**: моё письмо́، твоё ме́сто.\n\nفأمينة تقول **мой** телефо́н، وتوم يقول **моя́** кни́га: الكلمة تتبع الشيء، لا الشخص.\n\n**твой** مع ты (صديق، زميل)، و**ваш** مع вы (الأستاذ، الغريب، أكثر من شخص).\n\n**الجواب القصير:** Э́то твоя́ су́мка? — Да, **моя́**. / Нет, не **моя́**.",
+    "en": "In Arabic an ending on the noun changes with the **owner**. In Russian a word goes **before the noun**, and it changes with the **gender of the thing**:\n\n- **он** → **мой**, **твой**, **ваш**: мой телефо́н, твой па́спорт.\n- **она́** → **моя́**, **твоя́**, **ва́ша**: моя́ кни́га, ва́ша ко́мната.\n- **оно́** → **моё**, **твоё**, **ва́ше**: моё письмо́, твоё ме́сто.\n\nSo Amina says **мой** телефо́н and Tom says **моя́** кни́га: the word follows the thing, not the person.\n\n**твой** goes with ты (a friend, a classmate), **ваш** with вы (a teacher, a stranger, several people).\n\n**Short answer:** Э́то твоя́ су́мка? — Да, **моя́**. / Нет, не **моя́**.",
+    "fr": "Comme en français (mon livre, ma chambre), le mot change avec le **genre de la chose**, pas avec la personne. Le russe a trois genres :\n\n- **он** → **мой**, **твой**, **ваш** : мой телефо́н, твой па́спорт.\n- **она́** → **моя́**, **твоя́**, **ва́ша** : моя́ кни́га, ва́ша ко́мната.\n- **оно́** → **моё**, **твоё**, **ва́ше** : моё письмо́, твоё ме́сто.\n\nAttention : le genre est celui du mot russe. Une lettre, c’est письмо́ (neutre) : **моё** письмо́.\n\n**твой** va avec ты (un ami, un camarade), **ваш** avec вы (un professeur, un inconnu, plusieurs personnes).\n\n**Réponse courte :** Э́то твоя́ су́мка ? — Да, **моя́**. / Нет, не **моя́**."
+   },
+   "examples": [
+    "s20_kniga",
+    "s20_telefon",
+    "s20_mesto",
+    "s20_vashe"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_vash_pasport",
+   "title": {
+    "ru": "Э́то ваш па́спорт?",
+    "ar": "هل هذا جوازك؟",
+    "en": "Is this your passport?",
+    "fr": "C’est votre passeport ?"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_vash_pasport_1"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_vash_pasport_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_vash_pasport_3"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_vash_pasport_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_vash_pasport_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_vash_pasport_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex20_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": "Э́то ___ кни́га.",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "моя́"
+     },
+     {
+      "id": "b",
+      "text": "мой"
+     },
+     {
+      "id": "c",
+      "text": "моё"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "кни́га مؤنثة (‎-а): моя́.",
+     "en": "кни́га is feminine (-а): моя́.",
+     "fr": "кни́га est féminin (-а) : моя́.",
+     "error_code": "gender"
+    },
+    "c": {
+     "ar": "кни́га مؤنثة (‎-а): моя́.",
+     "en": "кни́га is feminine (-а): моя́.",
+     "fr": "кни́га est féminin (-а) : моя́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex20_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "لصديقك: «هل هذا مكانك؟»",
+    "en": "To a friend: “Is this your seat?”",
+    "fr": "À un ami : « C’est ta place ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то твоё ме́сто?"
+     },
+     {
+      "id": "b",
+      "text": "Э́то твой ме́сто?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ме́сто محايد (‎-о): твоё.",
+     "en": "ме́сто is neuter (-о): твоё.",
+     "fr": "ме́сто est neutre (-о) : твоё.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex20_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "للأستاذة: «هل هذا قلمكِ؟»",
+    "en": "To the teacher: “Is this your pen?”",
+    "fr": "Au professeur : « C’est votre stylo ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то ва́ша ру́чка?"
+     },
+     {
+      "id": "b",
+      "text": "Э́то твоя́ ру́чка?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع الأستاذة نقول вы، فنقول ва́ша.",
+     "en": "With a teacher we use вы, so ва́ша.",
+     "fr": "Avec un professeur on dit вы, donc ва́ша.",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "ex20_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "هل الجواز لأحمد؟",
+    "en": "Is the passport Ahmed’s?",
+    "fr": "Le passeport est-il à Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да"
+     },
+     {
+      "id": "b",
+      "text": "Нет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Да, мой.»",
+     "en": "Ahmed says «Да, мой.»",
+     "fr": "Ahmed dit « Да, мой. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex20_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين حقيبة أحمد؟",
+    "en": "Where is Ahmed’s bag?",
+    "fr": "Où est le sac d’Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "там"
+     },
+     {
+      "id": "b",
+      "text": "здесь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Моя́ су́мка там.»",
+     "en": "Ahmed says «Моя́ су́мка там.»",
+     "fr": "Ahmed dit « Моя́ су́мка там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex20_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تعطي أولغا أحمد؟",
+    "en": "What does Olga give Ahmed?",
+    "fr": "Que donne Olga à Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ключ"
+     },
+     {
+      "id": "b",
+      "text": "телефо́н"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Вот ключ.»",
+     "en": "Olga says «Вот ключ.»",
+     "fr": "Olga dit « Вот ключ. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex20_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، й، й، а، о.",
+    "en": "Missing letters: я, й, й, а, о.",
+    "fr": "Lettres manquantes : я, й, й, а, о."
+   },
+   "payload": {
+    "text": "Э́то мо{1} кни́га. Э́то тво{2} телефо́н? Да, мо{3}. Где ва́ш{4} ко́мната? Где моё письм{5}?",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "й"
+     ],
+     "3": [
+      "й"
+     ],
+     "4": [
+      "а"
+     ],
+     "5": [
+      "о"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "кни́га مؤنثة: моя́.",
+     "en": "кни́га is feminine: моя́.",
+     "fr": "кни́га est féminin : моя́.",
+     "error_code": "gender"
+    },
+    "4": {
+     "ar": "ко́мната مؤنثة: ва́ша.",
+     "en": "ко́мната is feminine: ва́ша.",
+     "fr": "ко́мната est féminin : ва́ша.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q20_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "моё ___",
+   "prompt_explain": {
+    "ar": "أي كلمة تأتي بعد моё؟",
+    "en": "Which word goes after моё?",
+    "fr": "Quel mot va après моё ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "окно́"
+     },
+     {
+      "id": "b",
+      "text": "су́мка"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "су́мка مؤنثة: моя́ су́мка.",
+     "en": "су́мка is feminine: моя́ су́мка.",
+     "fr": "су́мка est féminin : моя́ су́мка.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q20_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "للأستاذ: «غرفتكم هنا».",
+    "en": "To the teacher: “Your room is here.”",
+    "fr": "Au professeur : « Votre chambre est ici. »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ва́ша ко́мната здесь."
+     },
+     {
+      "id": "b",
+      "text": "Ваш ко́мната здесь."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ко́мната مؤنثة: ва́ша.",
+     "en": "ко́мната is feminine: ва́ша.",
+     "fr": "ко́мната est féminin : ва́ша.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q20_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جواز السفر بالروسية:",
+    "en": "A passport in Russian:",
+    "fr": "Un passeport en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "па́спорт"
+     },
+     {
+      "id": "b",
+      "text": "письмо́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "письмо́ = رسالة.",
+     "en": "письмо́ = letter.",
+     "fr": "письмо́ = lettre.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q20_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "لصديقك: «هل هذا هاتفك؟»",
+    "en": "To a friend: “Is this your phone?”",
+    "fr": "À un ami : « C’est ton téléphone ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то твой телефо́н?"
+     },
+     {
+      "id": "b",
+      "text": "Э́то твоя́ телефо́н?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "телефо́н مذكر: твой.",
+     "en": "телефо́н is masculine: твой.",
+     "fr": "телефо́н est masculin : твой.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q20_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то твоя́ су́мка? Нет, не моя́."
+     },
+     {
+      "id": "b",
+      "text": "Э́то твоя́ су́мка? Да, моя́."
+     }
+    ],
+    "sentence": "s20_sumka"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الجواب: «Нет, не моя́».",
+     "en": "The answer is «Нет, не моя́».",
+     "fr": "La réponse est « Нет, не моя́ ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q20_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "Э́то твоя́ су́мка? — Нет, не ___.",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "моя́"
+     },
+     {
+      "id": "b",
+      "text": "мой"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "су́мка مؤنثة: моя́.",
+     "en": "су́мка is feminine: моя́.",
+     "fr": "су́мка est féminin : моя́.",
+     "error_code": "gender"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "moya"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tvoy"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tvoya"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tvoyo"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vash"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vasha"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vashe"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pasport"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_kniga"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_telefon"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_sumka"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_pasport"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_komnata"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_mesto"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "poss_nom"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex20_g1"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex20_g2"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex20_g3"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_vash_pasport"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex20_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex20_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex20_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s20_kniga"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s20_telefon"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s20_pasport"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex20_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_1"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_2"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_3"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_4"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_5"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_6"
+  }
+ ]
+}

@@ -1,0 +1,1622 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "moy_den",
+  "level": "pre_a1",
+  "position": 4,
+  "topic": {
+   "slug": "ya_chitayu",
+   "title": {
+    "ru": "Я чита́ю",
+    "ar": "أول فعل",
+    "en": "My first verb",
+    "fr": "Mon premier verbe"
+   }
+  },
+  "title": {
+   "ru": "Мой день",
+   "ar": "ماذا أفعل اليوم؟",
+   "en": "What I do today",
+   "fr": "Ma journée"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть, что я де́лаю сего́дня.",
+   "ar": "أستطيع أن أقول جملًا بسيطة عن يومي.",
+   "en": "I can say simple sentences about my day.",
+   "fr": "Je sais dire des phrases simples sur ma journée."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "delat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "делать",
+    "pos": "verb",
+    "stressed_form": "де́лать",
+    "transliteration": {
+     "lat": "delat'",
+     "ar": "ديلات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يفعل، يعمل (شيئًا)"
+    }
+   ],
+   "en": [
+    {
+     "form": "to do"
+    }
+   ],
+   "fr": [
+    {
+     "form": "faire"
+    }
+   ]
+  },
+  {
+   "slug": "rabotat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "работать",
+    "pos": "verb",
+    "stressed_form": "рабо́тать",
+    "transliteration": {
+     "lat": "rabotat'",
+     "ar": "رابوتات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يعمل، يشتغل"
+    }
+   ],
+   "en": [
+    {
+     "form": "to work"
+    }
+   ],
+   "fr": [
+    {
+     "form": "travailler"
+    }
+   ]
+  },
+  {
+   "slug": "slushat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "слушать",
+    "pos": "verb",
+    "stressed_form": "слу́шать",
+    "transliteration": {
+     "lat": "slushat'",
+     "ar": "سلوشات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يستمع"
+    }
+   ],
+   "en": [
+    {
+     "form": "to listen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "écouter"
+    }
+   ]
+  },
+  {
+   "slug": "otdykhat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "отдыхать",
+    "pos": "verb",
+    "stressed_form": "отдыха́ть",
+    "transliteration": {
+     "lat": "otdykhat'",
+     "ar": "اتديخات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يستريح"
+    }
+   ],
+   "en": [
+    {
+     "form": "to rest"
+    }
+   ],
+   "fr": [
+    {
+     "form": "se reposer"
+    }
+   ]
+  },
+  {
+   "slug": "mnogo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "много",
+    "pos": "adv",
+    "stressed_form": "мно́го",
+    "transliteration": {
+     "lat": "mnogo",
+     "ar": "منوغا"
+    }
+   },
+   "ar": [
+    {
+     "form": "كثيرًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "a lot"
+    }
+   ],
+   "fr": [
+    {
+     "form": "beaucoup"
+    }
+   ]
+  },
+  {
+   "slug": "malo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "мало",
+    "pos": "adv",
+    "stressed_form": "ма́ло",
+    "transliteration": {
+     "lat": "malo",
+     "ar": "مالا"
+    }
+   },
+   "ar": [
+    {
+     "form": "قليلًا (لا يكفي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "little, not much"
+    }
+   ],
+   "fr": [
+    {
+     "form": "peu"
+    }
+   ]
+  },
+  {
+   "slug": "tolko",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "только",
+    "pos": "adv",
+    "stressed_form": "то́лько",
+    "transliteration": {
+     "lat": "tol'ko",
+     "ar": "تولكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "فقط"
+    }
+   ],
+   "en": [
+    {
+     "form": "only"
+    }
+   ],
+   "fr": [
+    {
+     "form": "seulement"
+    }
+   ]
+  },
+  {
+   "slug": "ves_den",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "весь день",
+    "pos": "phrase",
+    "transliteration": {
+     "lat": "ves' den'",
+     "ar": "ڤيس دين"
+    }
+   },
+   "ar": [
+    {
+     "form": "طوال اليوم"
+    }
+   ],
+   "en": [
+    {
+     "form": "all day"
+    }
+   ],
+   "fr": [
+    {
+     "form": "toute la journée"
+    }
+   ]
+  },
+  {
+   "slug": "chitat",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "читать",
+    "pos": "verb",
+    "stressed_form": "чита́ть"
+   },
+   "ar": [
+    {
+     "form": "يقرأ"
+    }
+   ],
+   "en": [
+    {
+     "form": "to read"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lire"
+    }
+   ]
+  }
+ ],
+ "verbs": [
+  {
+   "concept": "delat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "делаю",
+     "stressed_form": "де́лаю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "делаешь",
+     "stressed_form": "де́лаешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "делает",
+     "stressed_form": "де́лает"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "делаем",
+     "stressed_form": "де́лаем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "делаете",
+     "stressed_form": "де́лаете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "делают",
+     "stressed_form": "де́лают"
+    }
+   ]
+  },
+  {
+   "concept": "rabotat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "работаю",
+     "stressed_form": "рабо́таю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "работаешь",
+     "stressed_form": "рабо́таешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "работает",
+     "stressed_form": "рабо́тает"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "работаем",
+     "stressed_form": "рабо́таем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "работаете",
+     "stressed_form": "рабо́таете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "работают",
+     "stressed_form": "рабо́тают"
+    }
+   ]
+  },
+  {
+   "concept": "slushat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "слушаю",
+     "stressed_form": "слу́шаю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "слушаешь",
+     "stressed_form": "слу́шаешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "слушает",
+     "stressed_form": "слу́шает"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "слушаем",
+     "stressed_form": "слу́шаем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "слушаете",
+     "stressed_form": "слу́шаете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "слушают",
+     "stressed_form": "слу́шают"
+    }
+   ]
+  },
+  {
+   "concept": "otdykhat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "отдыхаю",
+     "stressed_form": "отдыха́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "отдыхаешь",
+     "stressed_form": "отдыха́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "отдыхает",
+     "stressed_form": "отдыха́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "отдыхаем",
+     "stressed_form": "отдыха́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "отдыхаете",
+     "stressed_form": "отдыха́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "отдыхают",
+     "stressed_form": "отдыха́ют"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "slug": "s32_delaesh",
+   "ru": {
+    "text": "Что ты делаешь? Я читаю.",
+    "stressed_text": "Что ты де́лаешь? Я чита́ю."
+   },
+   "ar": {
+    "text": "ماذا تفعل؟ أقرأ."
+   },
+   "en": {
+    "text": "What are you doing? I’m reading."
+   },
+   "fr": {
+    "text": "Qu’est-ce que tu fais ? Je lis."
+   },
+   "lexemes": [
+    {
+     "concept": "delat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s32_rabotaet",
+   "ru": {
+    "text": "Папа много работает.",
+    "stressed_text": "Па́па мно́го рабо́тает."
+   },
+   "ar": {
+    "text": "بابا يعمل كثيرًا."
+   },
+   "en": {
+    "text": "Dad works a lot."
+   },
+   "fr": {
+    "text": "Papa travaille beaucoup."
+   },
+   "lexemes": [
+    {
+     "concept": "rabotat",
+     "role": "target"
+    },
+    {
+     "concept": "mnogo",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s32_slushaem",
+   "ru": {
+    "text": "Мы слушаем радио.",
+    "stressed_text": "Мы слу́шаем ра́дио."
+   },
+   "ar": {
+    "text": "نحن نستمع إلى الراديو."
+   },
+   "en": {
+    "text": "We are listening to the radio."
+   },
+   "fr": {
+    "text": "Nous écoutons la radio."
+   },
+   "lexemes": [
+    {
+     "concept": "slushat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s32_otdykhayut",
+   "ru": {
+    "text": "Сегодня суббота. Они отдыхают.",
+    "stressed_text": "Сего́дня суббо́та. Они́ отдыха́ют."
+   },
+   "ar": {
+    "text": "اليوم السبت. هم يستريحون."
+   },
+   "en": {
+    "text": "Today is Saturday. They are resting."
+   },
+   "fr": {
+    "text": "Aujourd’hui c’est samedi. Ils se reposent."
+   },
+   "lexemes": [
+    {
+     "concept": "otdykhat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s32_malo",
+   "ru": {
+    "text": "Я мало отдыхаю, а мой брат много отдыхает.",
+    "stressed_text": "Я ма́ло отдыха́ю, а мой брат мно́го отдыха́ет."
+   },
+   "ar": {
+    "text": "أنا أستريح قليلًا، وأخي يستريح كثيرًا."
+   },
+   "en": {
+    "text": "I rest little, and my brother rests a lot."
+   },
+   "fr": {
+    "text": "Je me repose peu, et mon frère se repose beaucoup."
+   },
+   "lexemes": [
+    {
+     "concept": "malo",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s32_ves_den",
+   "ru": {
+    "text": "Мама работает весь день.",
+    "stressed_text": "Ма́ма рабо́тает весь день."
+   },
+   "ar": {
+    "text": "ماما تعمل طوال اليوم."
+   },
+   "en": {
+    "text": "Mum works all day."
+   },
+   "fr": {
+    "text": "Maman travaille toute la journée."
+   },
+   "lexemes": [
+    {
+     "concept": "ves_den",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s32_tolko",
+   "ru": {
+    "text": "Сегодня я только отдыхаю.",
+    "stressed_text": "Сего́дня я то́лько отдыха́ю."
+   },
+   "ar": {
+    "text": "اليوم أستريح فقط."
+   },
+   "en": {
+    "text": "Today I’m only resting."
+   },
+   "fr": {
+    "text": "Aujourd’hui, je me repose seulement."
+   },
+   "lexemes": [
+    {
+     "concept": "tolko",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "v_chto_ty_delaesh_1",
+   "ru": {
+    "text": "Привет, Том! Что ты делаешь?",
+    "stressed_text": "Приве́т, Том! Что ты де́лаешь?"
+   },
+   "ar": {
+    "text": "أهلًا يا توم! ماذا تفعل؟"
+   },
+   "en": {
+    "text": "Hi, Tom! What are you doing?"
+   },
+   "fr": {
+    "text": "Salut, Tom ! Qu’est-ce que tu fais ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_ty_delaesh_2",
+   "ru": {
+    "text": "Привет! Я работаю.",
+    "stressed_text": "Приве́т! Я рабо́таю."
+   },
+   "ar": {
+    "text": "أهلًا! أنا أعمل."
+   },
+   "en": {
+    "text": "Hi! I’m working."
+   },
+   "fr": {
+    "text": "Salut ! Je travaille."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_ty_delaesh_3",
+   "ru": {
+    "text": "Сегодня суббота! Ты много работаешь.",
+    "stressed_text": "Сего́дня суббо́та! Ты мно́го рабо́таешь."
+   },
+   "ar": {
+    "text": "اليوم السبت! أنت تعمل كثيرًا."
+   },
+   "en": {
+    "text": "It’s Saturday! You work a lot."
+   },
+   "fr": {
+    "text": "C’est samedi ! Tu travailles beaucoup."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_ty_delaesh_4",
+   "ru": {
+    "text": "Да. А ты что делаешь?",
+    "stressed_text": "Да. А ты что де́лаешь?"
+   },
+   "ar": {
+    "text": "نعم. وأنتِ ماذا تفعلين؟"
+   },
+   "en": {
+    "text": "Yes. And what are you doing?"
+   },
+   "fr": {
+    "text": "Oui. Et toi, qu’est-ce que tu fais ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_ty_delaesh_5",
+   "ru": {
+    "text": "Я отдыхаю и слушаю радио.",
+    "stressed_text": "Я отдыха́ю и слу́шаю ра́дио."
+   },
+   "ar": {
+    "text": "أنا أستريح وأستمع إلى الراديو."
+   },
+   "en": {
+    "text": "I’m resting and listening to the radio."
+   },
+   "fr": {
+    "text": "Je me repose et j’écoute la radio."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_ty_delaesh_6",
+   "ru": {
+    "text": "Хорошо! Завтра я тоже отдыхаю.",
+    "stressed_text": "Хорошо́! За́втра я то́же отдыха́ю."
+   },
+   "ar": {
+    "text": "جيد! وغدًا أستريح أنا أيضًا."
+   },
+   "en": {
+    "text": "Nice! Tomorrow I’m resting too."
+   },
+   "fr": {
+    "text": "Bien ! Demain, je me repose aussi."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "verb_present_conj1",
+   "new": false,
+   "title": {
+    "ru": "Я зна́ю, ты зна́ешь",
+    "ar": "المضارع: я зна́ю، ты зна́ешь",
+    "en": "Present tense: я зна́ю, ты зна́ешь",
+    "fr": "Le présent : я зна́ю, ты зна́ешь"
+   },
+   "explanation": {
+    "ar": "**تطبيق:** الأفعال الأربعة الجديدة تُصرَّف كلها مثل чита́ть:\n\n- де́лать: де́ла**ю**، де́ла**ешь**، де́ла**ет**، де́ла**ем**، де́ла**ете**، де́ла**ют**\n\nوالنبر يبقى في مكانه: рабо́таю، рабо́тает؛ слу́шаю، слу́шают.",
+    "en": "**Practice:** the four new verbs all follow чита́ть:\n\n- де́лать: де́ла**ю**, де́ла**ешь**, де́ла**ет**, де́ла**ем**, де́ла**ете**, де́ла**ют**\n\nThe stress does not move: рабо́таю, рабо́тает; слу́шаю, слу́шают.",
+    "fr": "**Pratique :** les quatre nouveaux verbes se conjuguent comme чита́ть :\n\n- де́лать : де́ла**ю**, де́ла**ешь**, де́ла**ет**, де́ла**ем**, де́ла**ете**, де́ла**ют**\n\nL’accent ne bouge pas : рабо́таю, рабо́тает ; слу́шаю, слу́шают."
+   },
+   "examples": [
+    "s32_delaesh",
+    "s32_rabotaet"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_chto_ty_delaesh",
+   "title": {
+    "ru": "Что ты де́лаешь?",
+    "ar": "ماذا تفعل؟",
+    "en": "What are you doing?",
+    "fr": "Qu’est-ce que tu fais ?"
+   },
+   "lines": [
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_chto_ty_delaesh_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_chto_ty_delaesh_2"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_chto_ty_delaesh_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_chto_ty_delaesh_4"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_chto_ty_delaesh_5"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_chto_ty_delaesh_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex32_v1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Что ты ___?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́лаешь"
+     },
+     {
+      "id": "b",
+      "text": "де́лаю"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ю مع я. مع ты: ‎-ешь.",
+     "en": "-ю is for я; with ты: -ешь.",
+     "fr": "-ю est pour я ; avec ты : -ешь.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex32_v2",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل отдыха́ть مع они́:",
+    "en": "Write отдыха́ть with они́:",
+    "fr": "Écrivez отдыха́ть avec они́ :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: отдыха́ть",
+    "en": "Infinitive: отдыха́ть",
+    "fr": "Infinitif : отдыха́ть"
+   },
+   "payload": {
+    "text": "Они́ {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "отдыхают"
+     ]
+    }
+   },
+   "feedback": {}
+  },
+  {
+   "slug": "ex32_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Па́па ___.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "рабо́тает"
+     },
+     {
+      "id": "b",
+      "text": "рабо́таю"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "па́па = он: ‎-ет.",
+     "en": "па́па = он: -ет.",
+     "fr": "па́па = он : -ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex32_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Мы ___ ра́дио.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "слу́шаем"
+     },
+     {
+      "id": "b",
+      "text": "слу́шают"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ют مع они́. مع мы: ‎-ем.",
+     "en": "-ют is for они́; with мы: -ем.",
+     "fr": "-ют est pour они́ ; avec мы : -ем.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex32_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Вы ___ сего́дня?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "отдыха́ете"
+     },
+     {
+      "id": "b",
+      "text": "отдыха́ешь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ешь مع ты. مع вы: ‎-ете.",
+     "en": "-ешь is for ты; with вы: -ете.",
+     "fr": "-ешь est pour ты ; avec вы : -ете.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex32_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يفعل توم الآن؟",
+    "en": "What is Tom doing now?",
+    "fr": "Que fait Tom maintenant ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "рабо́тает"
+     },
+     {
+      "id": "b",
+      "text": "отдыха́ет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Я рабо́таю.»",
+     "en": "Tom says «Я рабо́таю.»",
+     "fr": "Tom dit « Я рабо́таю. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex32_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تفعل أمينة؟",
+    "en": "What is Amina doing?",
+    "fr": "Que fait Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "отдыха́ет"
+     },
+     {
+      "id": "b",
+      "text": "рабо́тает"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Я отдыха́ю и слу́шаю ра́дио.»",
+     "en": "Amina says «Я отдыха́ю и слу́шаю ра́дио.»",
+     "fr": "Amina dit « Я отдыха́ю и слу́шаю ра́дио. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex32_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يفعل توم غدًا؟",
+    "en": "What is Tom doing tomorrow?",
+    "fr": "Que fait Tom demain ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "отдыха́ет"
+     },
+     {
+      "id": "b",
+      "text": "рабо́тает"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «За́втра я то́же отдыха́ю.»",
+     "en": "Tom says «За́втра я то́же отдыха́ю.»",
+     "fr": "Tom dit « За́втра я то́же отдыха́ю. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex32_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: ешь، ю، ет، ем، ют.",
+    "en": "Missing letters: ешь, ю, ет, ем, ют.",
+    "fr": "Lettres manquantes : ешь, ю, ет, ем, ют."
+   },
+   "payload": {
+    "text": "Что ты де́ла{1}? Я рабо́та{2}. Па́па отдыха́{3}. Мы слу́ша{4} ра́дио. Они́ мно́го рабо́та{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ешь"
+     ],
+     "2": [
+      "ю"
+     ],
+     "3": [
+      "ет"
+     ],
+     "4": [
+      "ем"
+     ],
+     "5": [
+      "ют"
+     ]
+    }
+   },
+   "feedback": {
+    "5": {
+     "ar": "они́: ‎-ют.",
+     "en": "они́: -ют.",
+     "fr": "они́ : -ют.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q32_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«يستريح» بالروسية:",
+    "en": "“To rest” in Russian:",
+    "fr": "« Se reposer » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "отдыха́ть"
+     },
+     {
+      "id": "b",
+      "text": "рабо́тать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "рабо́тать = يعمل.",
+     "en": "рабо́тать = to work.",
+     "fr": "рабо́тать = travailler.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q32_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Я ___ весь день.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "рабо́таю"
+     },
+     {
+      "id": "b",
+      "text": "рабо́тает"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع я: ‎-ю.",
+     "en": "With я: -ю.",
+     "fr": "Avec я : -ю.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q32_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": "Что они́ ___?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́лают"
+     },
+     {
+      "id": "b",
+      "text": "де́лаем"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ем مع мы. مع они́: ‎-ют.",
+     "en": "-ем is for мы; with они́: -ют.",
+     "fr": "-ем est pour мы ; avec они́ : -ют.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q32_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عكس мно́го:",
+    "en": "The opposite of мно́го:",
+    "fr": "Le contraire de мно́го :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ма́ло"
+     },
+     {
+      "id": "b",
+      "text": "то́лько"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "то́лько = فقط.",
+     "en": "то́лько = only.",
+     "fr": "то́лько = seulement.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q32_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Па́па мно́го рабо́тает."
+     },
+     {
+      "id": "b",
+      "text": "Па́па ма́ло рабо́тает."
+     }
+    ],
+    "sentence": "s32_rabotaet"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: мно́го = كثيرًا.",
+     "en": "Listen: мно́го = a lot.",
+     "fr": "Écoutez : мно́го = beaucoup.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q32_6",
+   "kind": "fill_blank",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل слу́шать مع мы:",
+    "en": "Write слу́шать with мы:",
+    "fr": "Écrivez слу́шать avec мы :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: слу́шать",
+    "en": "Infinitive: слу́шать",
+    "fr": "Infinitif : слу́шать"
+   },
+   "payload": {
+    "text": "Мы {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "слушаем"
+     ]
+    }
+   },
+   "feedback": {}
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "delat"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "rabotat"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "slushat"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "otdykhat"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "mnogo"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "malo"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tolko"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ves_den"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s32_delaesh"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s32_rabotaet"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s32_slushaem"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s32_otdykhayut"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s32_malo"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s32_ves_den"
+  },
+  {
+   "position": 15,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "delat",
+   "options": {
+    "tenses": [
+     "present"
+    ]
+   }
+  },
+  {
+   "position": 16,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "rabotat",
+   "options": {
+    "tenses": [
+     "present"
+    ]
+   }
+  },
+  {
+   "position": 17,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "slushat",
+   "options": {
+    "tenses": [
+     "present"
+    ]
+   }
+  },
+  {
+   "position": 18,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "otdykhat",
+   "options": {
+    "tenses": [
+     "present"
+    ]
+   }
+  },
+  {
+   "position": 19,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex32_v1"
+  },
+  {
+   "position": 20,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex32_v2"
+  },
+  {
+   "position": 21,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "verb_present_conj1"
+  },
+  {
+   "position": 22,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex32_g1"
+  },
+  {
+   "position": 23,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex32_g2"
+  },
+  {
+   "position": 24,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex32_g3"
+  },
+  {
+   "position": 25,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_chto_ty_delaesh"
+  },
+  {
+   "position": 26,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex32_d1"
+  },
+  {
+   "position": 27,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex32_d2"
+  },
+  {
+   "position": 28,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex32_d3"
+  },
+  {
+   "position": 29,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s32_delaesh"
+  },
+  {
+   "position": 30,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s32_rabotaet"
+  },
+  {
+   "position": 31,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s32_tolko"
+  },
+  {
+   "position": 32,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex32_write"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q32_1"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q32_2"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q32_3"
+  },
+  {
+   "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q32_4"
+  },
+  {
+   "position": 37,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q32_5"
+  },
+  {
+   "position": 38,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q32_6"
+  }
+ ]
+}

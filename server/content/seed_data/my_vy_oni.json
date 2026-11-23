@@ -1,0 +1,1604 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "my_vy_oni",
+  "level": "pre_a1",
+  "position": 3,
+  "topic": {
+   "slug": "ya_chitayu",
+   "title": {
+    "ru": "Я чита́ю",
+    "ar": "أول فعل",
+    "en": "My first verb",
+    "fr": "Mon premier verbe"
+   }
+  },
+  "title": {
+   "ru": "Мы, вы, они́",
+   "ar": "نحن في الصف",
+   "en": "We are in class",
+   "fr": "Nous sommes en cours"
+  },
+  "objective": {
+   "ru": "Могу́ спряга́ть глаго́л во всех лица́х.",
+   "ar": "أستطيع أن أصرّف الفعل مع كل الضمائر.",
+   "en": "I can conjugate the verb with every pronoun.",
+   "fr": "Je sais conjuguer le verbe avec tous les pronoms."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "my",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "мы",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "my",
+     "ar": "مي"
+    }
+   },
+   "ar": [
+    {
+     "form": "نحن"
+    }
+   ],
+   "en": [
+    {
+     "form": "we"
+    }
+   ],
+   "fr": [
+    {
+     "form": "nous"
+    }
+   ]
+  },
+  {
+   "slug": "gruppa",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "группа",
+    "pos": "noun",
+    "stressed_form": "гру́ппа",
+    "gender": "f",
+    "transliteration": {
+     "lat": "gruppa",
+     "ar": "غروپا"
+    }
+   },
+   "ar": [
+    {
+     "form": "مجموعة، شعبة"
+    }
+   ],
+   "en": [
+    {
+     "form": "group, class"
+    }
+   ],
+   "fr": [
+    {
+     "form": "groupe"
+    }
+   ]
+  },
+  {
+   "slug": "uprazhnenie",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "упражнение",
+    "pos": "noun",
+    "stressed_form": "упражне́ние",
+    "gender": "n",
+    "transliteration": {
+     "lat": "uprazhneniye",
+     "ar": "اوپراجنينيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "تمرين"
+    }
+   ],
+   "en": [
+    {
+     "form": "exercise"
+    }
+   ],
+   "fr": [
+    {
+     "form": "exercice"
+    }
+   ]
+  },
+  {
+   "slug": "zadanie",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "задание",
+    "pos": "noun",
+    "stressed_form": "зада́ние",
+    "gender": "n",
+    "transliteration": {
+     "lat": "zadaniye",
+     "ar": "زادانيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "مهمة، تكليف"
+    }
+   ],
+   "en": [
+    {
+     "form": "task, assignment"
+    }
+   ],
+   "fr": [
+    {
+     "form": "consigne, devoir"
+    }
+   ]
+  },
+  {
+   "slug": "pravilo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "правило",
+    "pos": "noun",
+    "stressed_form": "пра́вило",
+    "gender": "n",
+    "transliteration": {
+     "lat": "pravilo",
+     "ar": "پراڤيلا"
+    }
+   },
+   "ar": [
+    {
+     "form": "قاعدة"
+    }
+   ],
+   "en": [
+    {
+     "form": "rule"
+    }
+   ],
+   "fr": [
+    {
+     "form": "règle"
+    }
+   ]
+  },
+  {
+   "slug": "dialog",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "диалог",
+    "pos": "noun",
+    "stressed_form": "диало́г",
+    "gender": "m",
+    "transliteration": {
+     "lat": "dialog",
+     "ar": "دياڵوك"
+    }
+   },
+   "ar": [
+    {
+     "form": "حوار"
+    }
+   ],
+   "en": [
+    {
+     "form": "dialogue"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dialogue"
+    }
+   ]
+  },
+  {
+   "slug": "yazyk",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "язык",
+    "pos": "noun",
+    "stressed_form": "язы́к",
+    "gender": "m",
+    "transliteration": {
+     "lat": "yazyk",
+     "ar": "يازيك"
+    }
+   },
+   "ar": [
+    {
+     "form": "لغة؛ لسان"
+    }
+   ],
+   "en": [
+    {
+     "form": "language; tongue"
+    }
+   ],
+   "fr": [
+    {
+     "form": "langue"
+    }
+   ],
+   "note": {
+    "ar": "ру́сский язы́к = اللغة الروسية.",
+    "en": "ру́сский язы́к = the Russian language.",
+    "fr": "ру́сский язы́к = la langue russe."
+   }
+  },
+  {
+   "slug": "znat",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "знать",
+    "pos": "verb"
+   },
+   "ar": [
+    {
+     "form": "يعرف"
+    }
+   ],
+   "en": [
+    {
+     "form": "to know"
+    }
+   ],
+   "fr": [
+    {
+     "form": "savoir, connaître"
+    }
+   ]
+  },
+  {
+   "slug": "chitat",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "читать",
+    "pos": "verb",
+    "stressed_form": "чита́ть"
+   },
+   "ar": [
+    {
+     "form": "يقرأ"
+    }
+   ],
+   "en": [
+    {
+     "form": "to read"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lire"
+    }
+   ]
+  },
+  {
+   "slug": "ponimat",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "понимать",
+    "pos": "verb",
+    "stressed_form": "понима́ть"
+   },
+   "ar": [
+    {
+     "form": "يفهم"
+    }
+   ],
+   "en": [
+    {
+     "form": "to understand"
+    }
+   ],
+   "fr": [
+    {
+     "form": "comprendre"
+    }
+   ]
+  }
+ ],
+ "verbs": [
+  {
+   "concept": "chitat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "читаю",
+     "stressed_form": "чита́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "читаешь",
+     "stressed_form": "чита́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "читает",
+     "stressed_form": "чита́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "читаем",
+     "stressed_form": "чита́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "читаете",
+     "stressed_form": "чита́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "читают",
+     "stressed_form": "чита́ют"
+    }
+   ]
+  },
+  {
+   "concept": "znat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "знаю",
+     "stressed_form": "зна́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "знаешь",
+     "stressed_form": "зна́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "знает",
+     "stressed_form": "зна́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "знаем",
+     "stressed_form": "зна́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "знаете",
+     "stressed_form": "зна́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "знают",
+     "stressed_form": "зна́ют"
+    }
+   ]
+  },
+  {
+   "concept": "ponimat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "понимаю",
+     "stressed_form": "понима́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "понимаешь",
+     "stressed_form": "понима́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "понимает",
+     "stressed_form": "понима́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "понимаем",
+     "stressed_form": "понима́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "понимаете",
+     "stressed_form": "понима́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "понимают",
+     "stressed_form": "понима́ют"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "slug": "s31_my",
+   "ru": {
+    "text": "Мы читаем текст.",
+    "stressed_text": "Мы чита́ем текст."
+   },
+   "ar": {
+    "text": "نحن نقرأ نصًا."
+   },
+   "en": {
+    "text": "We are reading a text."
+   },
+   "fr": {
+    "text": "Nous lisons un texte."
+   },
+   "lexemes": [
+    {
+     "concept": "my",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "s31_vy",
+   "ru": {
+    "text": "Вы понимаете правило?",
+    "stressed_text": "Вы понима́ете пра́вило?"
+   },
+   "ar": {
+    "text": "هل تفهمون القاعدة؟"
+   },
+   "en": {
+    "text": "Do you understand the rule?"
+   },
+   "fr": {
+    "text": "Vous comprenez la règle ?"
+   },
+   "lexemes": [
+    {
+     "concept": "pravilo",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "s31_oni",
+   "ru": {
+    "text": "Они знают ответ.",
+    "stressed_text": "Они́ зна́ют отве́т."
+   },
+   "ar": {
+    "text": "هم يعرفون الجواب."
+   },
+   "en": {
+    "text": "They know the answer."
+   },
+   "fr": {
+    "text": "Ils connaissent la réponse."
+   },
+   "lexemes": [],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "s31_gruppa",
+   "ru": {
+    "text": "Моя группа читает диалог.",
+    "stressed_text": "Моя́ гру́ппа чита́ет диало́г."
+   },
+   "ar": {
+    "text": "مجموعتي تقرأ الحوار."
+   },
+   "en": {
+    "text": "My group is reading the dialogue."
+   },
+   "fr": {
+    "text": "Mon groupe lit le dialogue."
+   },
+   "lexemes": [
+    {
+     "concept": "gruppa",
+     "role": "target"
+    },
+    {
+     "concept": "dialog",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_3sg"
+  },
+  {
+   "slug": "s31_zadanie",
+   "ru": {
+    "text": "Мы понимаем задание.",
+    "stressed_text": "Мы понима́ем зада́ние."
+   },
+   "ar": {
+    "text": "نحن نفهم المهمة."
+   },
+   "en": {
+    "text": "We understand the task."
+   },
+   "fr": {
+    "text": "Nous comprenons la consigne."
+   },
+   "lexemes": [
+    {
+     "concept": "zadanie",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "s31_uprazhnenie",
+   "ru": {
+    "text": "Упражнение один: читаем вместе.",
+    "stressed_text": "Упражне́ние оди́н: чита́ем вме́сте."
+   },
+   "ar": {
+    "text": "التمرين رقم واحد: نقرأ معًا."
+   },
+   "en": {
+    "text": "Exercise one: we read together."
+   },
+   "fr": {
+    "text": "Exercice un : on lit ensemble."
+   },
+   "lexemes": [
+    {
+     "concept": "uprazhnenie",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "s31_yazyk",
+   "ru": {
+    "text": "Язык? Мы понимаем немного.",
+    "stressed_text": "Язы́к? Мы понима́ем немно́го."
+   },
+   "ar": {
+    "text": "اللغة؟ نحن نفهم قليلًا."
+   },
+   "en": {
+    "text": "The language? We understand a little."
+   },
+   "fr": {
+    "text": "La langue ? On comprend un peu."
+   },
+   "lexemes": [
+    {
+     "concept": "yazyk",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "v_my_chitaem_1",
+   "ru": {
+    "text": "Сегодня мы читаем диалог. Вы понимаете?",
+    "stressed_text": "Сего́дня мы чита́ем диало́г. Вы понима́ете?"
+   },
+   "ar": {
+    "text": "اليوم نقرأ حوارًا. هل تفهمون؟"
+   },
+   "en": {
+    "text": "Today we are reading a dialogue. Do you understand?"
+   },
+   "fr": {
+    "text": "Aujourd’hui nous lisons un dialogue. Vous comprenez ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_my_chitaem_2",
+   "ru": {
+    "text": "Да, мы понимаем.",
+    "stressed_text": "Да, мы понима́ем."
+   },
+   "ar": {
+    "text": "نعم، نفهم."
+   },
+   "en": {
+    "text": "Yes, we understand."
+   },
+   "fr": {
+    "text": "Oui, nous comprenons."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_my_chitaem_3",
+   "ru": {
+    "text": "А правило вы знаете?",
+    "stressed_text": "А пра́вило вы зна́ете?"
+   },
+   "ar": {
+    "text": "وهل تعرفون القاعدة؟"
+   },
+   "en": {
+    "text": "And do you know the rule?"
+   },
+   "fr": {
+    "text": "Et la règle, vous la connaissez ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_my_chitaem_4",
+   "ru": {
+    "text": "Знаем. Вот упражнение.",
+    "stressed_text": "Зна́ем. Вот упражне́ние."
+   },
+   "ar": {
+    "text": "نعرفها. هذا هو التمرين."
+   },
+   "en": {
+    "text": "We do. Here is the exercise."
+   },
+   "fr": {
+    "text": "Oui. Voici l’exercice."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_my_chitaem_5",
+   "ru": {
+    "text": "Хорошо! Ахмед и Том, вы читаете?",
+    "stressed_text": "Хорошо́! Ахме́д и Том, вы чита́ете?"
+   },
+   "ar": {
+    "text": "جيد! أحمد وتوم، هل تقرآن؟"
+   },
+   "en": {
+    "text": "Good! Ahmed and Tom, are you reading?"
+   },
+   "fr": {
+    "text": "Bien ! Ahmed et Tom, vous lisez ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_my_chitaem_6",
+   "ru": {
+    "text": "Да, мы читаем вместе.",
+    "stressed_text": "Да, мы чита́ем вме́сте."
+   },
+   "ar": {
+    "text": "نعم، نقرأ معًا."
+   },
+   "en": {
+    "text": "Yes, we are reading together."
+   },
+   "fr": {
+    "text": "Oui, nous lisons ensemble."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "verb_present_pl",
+   "new": true,
+   "title": {
+    "ru": "Мы чита́ем, они́ чита́ют",
+    "ar": "المضارع مع мы، вы، они́",
+    "en": "Present with мы, вы, они́",
+    "fr": "Le présent avec мы, вы, они́"
+   },
+   "explanation": {
+    "ar": "بقيت ثلاث صيغ للجمع:\n\n- **мы** чита́**ем** (نقرأ)\n- **вы** чита́**ете** (تقرؤون، أو تقرأ حضرتك)\n- **они́** чита́**ют** (يقرؤون)\n\nفالجدول كاملًا:\n\n- я чита́**ю** · ты чита́**ешь** · он / она́ чита́**ет**\n- мы чита́**ем** · вы чита́**ете** · они́ чита́**ют**\n\n**الحرف ‎-е-** في النهايات ‎-ешь و‎-ет و‎-ем و‎-ете علامة **التصريف الأول**. وзнать وпонима́ть مثل чита́ть تمامًا.\n\n**вы** للجماعة وللاحترام، مثل «حضرتك»: Вы понима́ете, О́льга? لأستاذة واحدة.\n\n**гру́ппа مفرد:** معناها جماعة، لكنها كلمة مفردة، فنقول Гру́ппа чита́**ет**، لا чита́ют.",
+    "en": "Three plural forms are left:\n\n- **мы** чита́**ем** (we read)\n- **вы** чита́**ете** (you read: several people, or one person politely)\n- **они́** чита́**ют** (they read)\n\nThe full table:\n\n- я чита́**ю** · ты чита́**ешь** · он / она́ чита́**ет**\n- мы чита́**ем** · вы чита́**ете** · они́ чита́**ют**\n\nThe **-е-** in -ешь, -ет, -ем, -ете marks the **first conjugation**. знать and понима́ть work exactly like чита́ть.\n\n**вы** is for a group and for politeness: Вы понима́ете, О́льга? to one teacher.\n\n**гру́ппа is singular:** it means a group of people, but the word is singular: Гру́ппа чита́**ет**, not чита́ют.",
+    "fr": "Il reste trois formes au pluriel :\n\n- **мы** чита́**ем** (nous lisons)\n- **вы** чита́**ете** (vous lisez : plusieurs personnes, ou une seule en vouvoyant)\n- **они́** чита́**ют** (ils lisent)\n\nLe tableau complet :\n\n- я чита́**ю** · ты чита́**ешь** · он / она́ чита́**ет**\n- мы чита́**ем** · вы чита́**ете** · они́ чита́**ют**\n\nLe **-е-** de -ешь, -ет, -ем, -ете marque la **première conjugaison**. знать et понима́ть se conjuguent exactement comme чита́ть.\n\n**вы** sert pour un groupe et pour le vouvoiement : Вы понима́ете, О́льга ? à une seule professeure.\n\n**гру́ппа est au singulier :** comme « le groupe » en français : Гру́ппа чита́**ет**, pas чита́ют."
+   },
+   "examples": [
+    "s31_my",
+    "s31_vy",
+    "s31_oni",
+    "s31_gruppa"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_my_chitaem",
+   "title": {
+    "ru": "Мы чита́ем",
+    "ar": "نحن نقرأ",
+    "en": "We are reading",
+    "fr": "Nous lisons"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_my_chitaem_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_my_chitaem_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_my_chitaem_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_my_chitaem_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_my_chitaem_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_my_chitaem_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex31_v1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Мы ___.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чита́ем"
+     },
+     {
+      "id": "b",
+      "text": "чита́ете"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ете مع вы. مع мы: ‎-ем.",
+     "en": "-ете is for вы; with мы: -ем.",
+     "fr": "-ете est pour вы ; avec мы : -ем.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex31_v2",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل понима́ть مع они́:",
+    "en": "Write понима́ть with они́:",
+    "fr": "Écrivez понима́ть avec они́ :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: понима́ть",
+    "en": "Infinitive: понима́ть",
+    "fr": "Infinitif : понима́ть"
+   },
+   "payload": {
+    "text": "Они́ {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "понимают"
+     ]
+    }
+   },
+   "feedback": {}
+  },
+  {
+   "slug": "ex31_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Вы ___?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зна́ете"
+     },
+     {
+      "id": "b",
+      "text": "зна́ем"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ем مع мы. مع вы: ‎-ете.",
+     "en": "-ем is for мы; with вы: -ете.",
+     "fr": "-ем est pour мы ; avec вы : -ете.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex31_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Они́ ___ текст.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чита́ют"
+     },
+     {
+      "id": "b",
+      "text": "чита́ет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "они́ جمع: ‎-ют.",
+     "en": "они́ is plural: -ют.",
+     "fr": "они́ est au pluriel : -ют.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex31_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "للأستاذة: «هل تفهمين؟»",
+    "en": "To the teacher: “Do you understand?”",
+    "fr": "À la professeure : « Vous comprenez ? »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Вы понима́ете?"
+     },
+     {
+      "id": "b",
+      "text": "Ты понима́ешь?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع الأستاذة نقول вы: понима́ете.",
+     "en": "With a teacher use вы: понима́ете.",
+     "fr": "Avec une professeure on dit вы : понима́ете.",
+     "error_code": "register"
+    }
+   }
+  },
+  {
+   "slug": "ex31_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يقرؤون اليوم؟",
+    "en": "What are they reading today?",
+    "fr": "Que lisent-ils aujourd’hui ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "диало́г"
+     },
+     {
+      "id": "b",
+      "text": "текст"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Сего́дня мы чита́ем диало́г.»",
+     "en": "Olga says «Сего́дня мы чита́ем диало́г.»",
+     "fr": "Olga dit « Сего́дня мы чита́ем диало́г. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex31_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "هل يعرفون القاعدة؟",
+    "en": "Do they know the rule?",
+    "fr": "Connaissent-ils la règle ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да"
+     },
+     {
+      "id": "b",
+      "text": "Нет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Зна́ем.»",
+     "en": "Amina says «Зна́ем.»",
+     "fr": "Amina dit « Зна́ем. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex31_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف يقرأ أحمد وتوم؟",
+    "en": "How are Ahmed and Tom reading?",
+    "fr": "Comment lisent Ahmed et Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "вме́сте"
+     },
+     {
+      "id": "b",
+      "text": "до́ма"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Мы чита́ем вме́сте.»",
+     "en": "Ahmed says «Мы чита́ем вме́сте.»",
+     "fr": "Ahmed dit « Мы чита́ем вме́сте. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex31_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: ем، ете، ют، ет، ю.",
+    "en": "Missing letters: ем, ете, ют, ет, ю.",
+    "fr": "Lettres manquantes : ем, ете, ют, ет, ю."
+   },
+   "payload": {
+    "text": "Мы чита́{1}. Вы понима́{2}? Они́ зна́{3} отве́т. Гру́ппа чита́{4}. Я зна́{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ем"
+     ],
+     "2": [
+      "ете"
+     ],
+     "3": [
+      "ют"
+     ],
+     "4": [
+      "ет"
+     ],
+     "5": [
+      "ю"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "гру́ппа مفرد: чита́ет.",
+     "en": "гру́ппа is singular: чита́ет.",
+     "fr": "гру́ппа est au singulier : чита́ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q31_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Они́ ___.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "понима́ют"
+     },
+     {
+      "id": "b",
+      "text": "понима́ет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "они́ جمع: ‎-ют.",
+     "en": "они́ is plural: -ют.",
+     "fr": "они́ est au pluriel : -ют.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q31_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«مهمة، تكليف» بالروسية:",
+    "en": "“A task” in Russian:",
+    "fr": "« Une consigne » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зада́ние"
+     },
+     {
+      "id": "b",
+      "text": "пра́вило"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "пра́вило = قاعدة.",
+     "en": "пра́вило = rule.",
+     "fr": "пра́вило = règle.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q31_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Мы ___ пра́вило.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зна́ем"
+     },
+     {
+      "id": "b",
+      "text": "зна́ете"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ете مع вы. مع мы: ‎-ем.",
+     "en": "-ете is for вы; with мы: -ем.",
+     "fr": "-ете est pour вы ; avec мы : -ем.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q31_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Моя́ гру́ппа ___.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чита́ет"
+     },
+     {
+      "id": "b",
+      "text": "чита́ют"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "гру́ппа مفرد: чита́ет.",
+     "en": "гру́ппа is singular: чита́ет.",
+     "fr": "гру́ппа est au singulier : чита́ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q31_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Они́ зна́ют отве́т."
+     },
+     {
+      "id": "b",
+      "text": "Он зна́ет отве́т."
+     }
+    ],
+    "sentence": "s31_oni"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: они́ зна́ют.",
+     "en": "Listen: они́ зна́ют.",
+     "fr": "Écoutez : они́ зна́ют.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q31_6",
+   "kind": "fill_blank",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل знать مع вы:",
+    "en": "Write знать with вы:",
+    "fr": "Écrivez знать avec вы :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: знать",
+    "en": "Infinitive: знать",
+    "fr": "Infinitif : знать"
+   },
+   "payload": {
+    "text": "Вы {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "знаете"
+     ]
+    }
+   },
+   "feedback": {}
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "my"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "gruppa"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "uprazhnenie"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "zadanie"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pravilo"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "dialog"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "yazyk"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_my"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_vy"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_oni"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_gruppa"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_zadanie"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_uprazhnenie"
+  },
+  {
+   "position": 14,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "chitat",
+   "options": {
+    "tenses": [
+     "present"
+    ],
+    "persons": [
+     1,
+     2,
+     3
+    ],
+    "numbers": [
+     "pl"
+    ]
+   }
+  },
+  {
+   "position": 15,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "znat",
+   "options": {
+    "tenses": [
+     "present"
+    ],
+    "persons": [
+     1,
+     2,
+     3
+    ],
+    "numbers": [
+     "pl"
+    ]
+   }
+  },
+  {
+   "position": 16,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "ponimat",
+   "options": {
+    "tenses": [
+     "present"
+    ],
+    "persons": [
+     1,
+     2,
+     3
+    ],
+    "numbers": [
+     "pl"
+    ]
+   }
+  },
+  {
+   "position": 17,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex31_v1"
+  },
+  {
+   "position": 18,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex31_v2"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "verb_present_pl"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex31_g1"
+  },
+  {
+   "position": 21,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex31_g2"
+  },
+  {
+   "position": 22,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex31_g3"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_my_chitaem"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex31_d1"
+  },
+  {
+   "position": 25,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex31_d2"
+  },
+  {
+   "position": 26,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex31_d3"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s31_my"
+  },
+  {
+   "position": 28,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s31_vy"
+  },
+  {
+   "position": 29,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s31_yazyk"
+  },
+  {
+   "position": 30,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex31_write"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_1"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_2"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_3"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_4"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_5"
+  },
+  {
+   "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_6"
+  }
+ ]
+}

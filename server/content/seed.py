@@ -43,12 +43,15 @@ from .services.lesson_item import LessonItemService
 
 SEED_DATA = Path(__file__).parent / "seed_data"
 DATA = SEED_DATA / "university_lesson.json"
-# Pre-A1, units 1–3 in course order. A unit is a topic; its lessons keep
+# Pre-A1, units 1–6 in course order. A unit is a topic; its lessons keep
 # their position inside it.
 PRE_A1 = [
     "bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie",
     "udarenie", "reduktsiya", "oglushenie", "intonatsiya", "zvuki_povtorenie",
     "privet", "kto_eto", "chto_eto", "otkuda", "vezhlivo", "znakomstvo_povtorenie",
+    "on_ona_ono", "moy_moya", "semya", "mnozhestvennoe", "veshchi_povtorenie",
+    "komandy", "chisla_1", "chisla_2", "kakoy_den", "zanyatie_povtorenie",
+    "ya_znayu", "on_chitaet", "my_vy_oni", "moy_den", "pre_a1_povtorenie",
 ]
 FIRST_LESSONS = [SEED_DATA / f"{slug}.json" for slug in PRE_A1]
 # The order of the course. Pre-A1 comes first: a student who cannot read yet

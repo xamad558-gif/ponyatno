@@ -1,0 +1,1520 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "on_chitaet",
+  "level": "pre_a1",
+  "position": 2,
+  "topic": {
+   "slug": "ya_chitayu",
+   "title": {
+    "ru": "Я чита́ю",
+    "ar": "أول فعل",
+    "en": "My first verb",
+    "fr": "Mon premier verbe"
+   }
+  },
+  "title": {
+   "ru": "Он чита́ет",
+   "ar": "ماذا يفعل زميلي؟",
+   "en": "What is my classmate doing?",
+   "fr": "Que fait mon camarade ?"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть, что де́лает друг: он чита́ет, она́ понима́ет.",
+   "ar": "أستطيع أن أقول ماذا يفعل غيري: он чита́ет، она́ понима́ет.",
+   "en": "I can say what someone else is doing: он чита́ет, она́ понима́ет.",
+   "fr": "Je sais dire ce que fait quelqu’un : он чита́ет, она́ понима́ет."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "chitat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "читать",
+    "pos": "verb",
+    "stressed_form": "чита́ть",
+    "transliteration": {
+     "lat": "chitat'",
+     "ar": "تشيتات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يقرأ"
+    }
+   ],
+   "en": [
+    {
+     "form": "to read"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lire"
+    }
+   ]
+  },
+  {
+   "slug": "ponimat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "понимать",
+    "pos": "verb",
+    "stressed_form": "понима́ть",
+    "transliteration": {
+     "lat": "ponimat'",
+     "ar": "پانيمات"
+    }
+   },
+   "ar": [
+    {
+     "form": "يفهم"
+    }
+   ],
+   "en": [
+    {
+     "form": "to understand"
+    }
+   ],
+   "fr": [
+    {
+     "form": "comprendre"
+    }
+   ]
+  },
+  {
+   "slug": "tekst",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "текст",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "tekst",
+     "ar": "تيكست"
+    }
+   },
+   "ar": [
+    {
+     "form": "نص"
+    }
+   ],
+   "en": [
+    {
+     "form": "text"
+    }
+   ],
+   "fr": [
+    {
+     "form": "texte"
+    }
+   ]
+  },
+  {
+   "slug": "gazeta",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "газета",
+    "pos": "noun",
+    "stressed_form": "газе́та",
+    "gender": "f",
+    "transliteration": {
+     "lat": "gazeta",
+     "ar": "غازيتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "جريدة"
+    }
+   ],
+   "en": [
+    {
+     "form": "newspaper"
+    }
+   ],
+   "fr": [
+    {
+     "form": "journal"
+    }
+   ]
+  },
+  {
+   "slug": "po_russki",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "по-русски",
+    "pos": "adv",
+    "stressed_form": "по-ру́сски",
+    "transliteration": {
+     "lat": "po-russki",
+     "ar": "پا روسكي"
+    }
+   },
+   "ar": [
+    {
+     "form": "بالروسية"
+    }
+   ],
+   "en": [
+    {
+     "form": "in Russian"
+    }
+   ],
+   "fr": [
+    {
+     "form": "en russe"
+    }
+   ]
+  },
+  {
+   "slug": "po_angliyski",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "по-английски",
+    "pos": "adv",
+    "stressed_form": "по-англи́йски",
+    "transliteration": {
+     "lat": "po-angliyski",
+     "ar": "پا انگليسكي"
+    }
+   },
+   "ar": [
+    {
+     "form": "بالإنجليزية"
+    }
+   ],
+   "en": [
+    {
+     "form": "in English"
+    }
+   ],
+   "fr": [
+    {
+     "form": "en anglais"
+    }
+   ]
+  },
+  {
+   "slug": "po_arabski",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "по-арабски",
+    "pos": "adv",
+    "stressed_form": "по-ара́бски",
+    "transliteration": {
+     "lat": "po-arabski",
+     "ar": "پا ارابسكي"
+    }
+   },
+   "ar": [
+    {
+     "form": "بالعربية"
+    }
+   ],
+   "en": [
+    {
+     "form": "in Arabic"
+    }
+   ],
+   "fr": [
+    {
+     "form": "en arabe"
+    }
+   ]
+  },
+  {
+   "slug": "nemnogo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "немного",
+    "pos": "adv",
+    "stressed_form": "немно́го",
+    "transliteration": {
+     "lat": "nemnogo",
+     "ar": "نيمنوغا"
+    }
+   },
+   "ar": [
+    {
+     "form": "قليلًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "a little"
+    }
+   ],
+   "fr": [
+    {
+     "form": "un peu"
+    }
+   ]
+  },
+  {
+   "slug": "znat",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "знать",
+    "pos": "verb"
+   },
+   "ar": [
+    {
+     "form": "يعرف"
+    }
+   ],
+   "en": [
+    {
+     "form": "to know"
+    }
+   ],
+   "fr": [
+    {
+     "form": "savoir, connaître"
+    }
+   ]
+  }
+ ],
+ "verbs": [
+  {
+   "concept": "chitat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "читаю",
+     "stressed_form": "чита́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "читаешь",
+     "stressed_form": "чита́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "читает",
+     "stressed_form": "чита́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "читаем",
+     "stressed_form": "чита́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "читаете",
+     "stressed_form": "чита́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "читают",
+     "stressed_form": "чита́ют"
+    }
+   ]
+  },
+  {
+   "concept": "ponimat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "понимаю",
+     "stressed_form": "понима́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "понимаешь",
+     "stressed_form": "понима́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "понимает",
+     "stressed_form": "понима́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "понимаем",
+     "stressed_form": "понима́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "понимаете",
+     "stressed_form": "понима́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "понимают",
+     "stressed_form": "понима́ют"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "slug": "s30_chitaet",
+   "ru": {
+    "text": "Том читает текст.",
+    "stressed_text": "Том чита́ет текст."
+   },
+   "ar": {
+    "text": "توم يقرأ نصًا."
+   },
+   "en": {
+    "text": "Tom is reading a text."
+   },
+   "fr": {
+    "text": "Tom lit un texte."
+   },
+   "lexemes": [
+    {
+     "concept": "chitat",
+     "role": "target"
+    },
+    {
+     "concept": "tekst",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_3sg"
+  },
+  {
+   "slug": "s30_zhurnal",
+   "ru": {
+    "text": "Амина читает журнал.",
+    "stressed_text": "Ами́на чита́ет журна́л."
+   },
+   "ar": {
+    "text": "أمينة تقرأ مجلة."
+   },
+   "en": {
+    "text": "Amina is reading a magazine."
+   },
+   "fr": {
+    "text": "Amina lit un magazine."
+   },
+   "lexemes": [
+    {
+     "concept": "chitat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_3sg"
+  },
+  {
+   "slug": "s30_ponimaet",
+   "ru": {
+    "text": "Он понимает по-русски.",
+    "stressed_text": "Он понима́ет по-ру́сски."
+   },
+   "ar": {
+    "text": "هو يفهم الروسية."
+   },
+   "en": {
+    "text": "He understands Russian."
+   },
+   "fr": {
+    "text": "Il comprend le russe."
+   },
+   "lexemes": [
+    {
+     "concept": "ponimat",
+     "role": "target"
+    },
+    {
+     "concept": "po_russki",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_3sg"
+  },
+  {
+   "slug": "s30_nemnogo",
+   "ru": {
+    "text": "Я немного понимаю по-русски.",
+    "stressed_text": "Я немно́го понима́ю по-ру́сски."
+   },
+   "ar": {
+    "text": "أفهم الروسية قليلًا."
+   },
+   "en": {
+    "text": "I understand a little Russian."
+   },
+   "fr": {
+    "text": "Je comprends un peu le russe."
+   },
+   "lexemes": [
+    {
+     "concept": "nemnogo",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s30_po_arabski",
+   "ru": {
+    "text": "Ахмед читает по-арабски и по-английски.",
+    "stressed_text": "Ахме́д чита́ет по-ара́бски и по-англи́йски."
+   },
+   "ar": {
+    "text": "أحمد يقرأ بالعربية والإنجليزية."
+   },
+   "en": {
+    "text": "Ahmed reads Arabic and English."
+   },
+   "fr": {
+    "text": "Ahmed lit l’arabe et l’anglais."
+   },
+   "lexemes": [
+    {
+     "concept": "po_arabski",
+     "role": "target"
+    },
+    {
+     "concept": "po_angliyski",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_3sg"
+  },
+  {
+   "slug": "s30_ty",
+   "ru": {
+    "text": "Ты понимаешь? Да, понимаю.",
+    "stressed_text": "Ты понима́ешь? Да, понима́ю."
+   },
+   "ar": {
+    "text": "هل تفهم؟ نعم، أفهم."
+   },
+   "en": {
+    "text": "Do you understand? Yes, I do."
+   },
+   "fr": {
+    "text": "Tu comprends ? Oui."
+   },
+   "lexemes": [
+    {
+     "concept": "ponimat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_conj1"
+  },
+  {
+   "slug": "s30_gazeta",
+   "ru": {
+    "text": "Где газета? Папа читает.",
+    "stressed_text": "Где газе́та? Па́па чита́ет."
+   },
+   "ar": {
+    "text": "أين الجريدة؟ بابا يقرأ."
+   },
+   "en": {
+    "text": "Where is the newspaper? Dad is reading."
+   },
+   "fr": {
+    "text": "Où est le journal ? Papa lit."
+   },
+   "lexemes": [
+    {
+     "concept": "gazeta",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "verb_present_3sg"
+  },
+  {
+   "slug": "v_chto_on_chitaet_1",
+   "ru": {
+    "text": "Амина, где Том?",
+    "stressed_text": "Ами́на, где Том?"
+   },
+   "ar": {
+    "text": "أمينة، أين توم؟"
+   },
+   "en": {
+    "text": "Amina, where is Tom?"
+   },
+   "fr": {
+    "text": "Amina, où est Tom ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_on_chitaet_2",
+   "ru": {
+    "text": "Вот он. Он читает.",
+    "stressed_text": "Вот он. Он чита́ет."
+   },
+   "ar": {
+    "text": "ها هو. هو يقرأ."
+   },
+   "en": {
+    "text": "There he is. He is reading."
+   },
+   "fr": {
+    "text": "Le voilà. Il lit."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_on_chitaet_3",
+   "ru": {
+    "text": "Что он читает?",
+    "stressed_text": "Что он чита́ет?"
+   },
+   "ar": {
+    "text": "ماذا يقرأ؟"
+   },
+   "en": {
+    "text": "What is he reading?"
+   },
+   "fr": {
+    "text": "Qu’est-ce qu’il lit ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_on_chitaet_4",
+   "ru": {
+    "text": "Текст. Он читает по-русски.",
+    "stressed_text": "Текст. Он чита́ет по-ру́сски."
+   },
+   "ar": {
+    "text": "نصًا. هو يقرأ بالروسية."
+   },
+   "en": {
+    "text": "A text. He is reading in Russian."
+   },
+   "fr": {
+    "text": "Un texte. Il lit en russe."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_on_chitaet_5",
+   "ru": {
+    "text": "А он понимает?",
+    "stressed_text": "А он понима́ет?"
+   },
+   "ar": {
+    "text": "وهل يفهم؟"
+   },
+   "en": {
+    "text": "And does he understand?"
+   },
+   "fr": {
+    "text": "Et il comprend ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_chto_on_chitaet_6",
+   "ru": {
+    "text": "Немного понимает.",
+    "stressed_text": "Немно́го понима́ет."
+   },
+   "ar": {
+    "text": "يفهم قليلًا."
+   },
+   "en": {
+    "text": "He understands a little."
+   },
+   "fr": {
+    "text": "Il comprend un peu."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "verb_present_3sg",
+   "new": true,
+   "title": {
+    "ru": "Он чита́ет",
+    "ar": "المضارع مع он / она́: ‎-ет",
+    "en": "Present with он / она́: -ет",
+    "fr": "Le présent avec он / она́ : -ет"
+   },
+   "explanation": {
+    "ar": "مع **он** و**она́** نضيف **‎-ет**:\n\n- чита́ть ← **он чита́ет**، **она́ чита́ет**\n- понима́ть ← **он понима́ет**، **она́ понима́ет**\n- знать ← **он зна́ет**\n\n**الفرق عن العربية:** في العربية «يقرأ» للرجل و«تقرأ» للمرأة. أما الروسية فلها صيغة واحدة: он чита́ет، она́ чита́ет. وكذلك مع الأسماء: Том чита́ет، Ами́на чита́ет، па́па чита́ет.\n\nالجدول حتى الآن: я чита́**ю** · ты чита́**ешь** · он / она́ чита́**ет**.\n\n**بأي لغة؟** نقول **по-ру́сски** و**по-ара́бски** و**по-англи́йски** بعد الفعل: Я понима́ю по-ру́сски. ولا نقول هنا «ру́сский».\n\n**عبارة اليوم:** Вы понима́ете по-ру́сски? = هل تفهم الروسية؟",
+    "en": "With **он** and **она́** add **-ет**:\n\n- чита́ть → **он чита́ет**, **она́ чита́ет**\n- понима́ть → **он понима́ет**, **она́ понима́ет**\n- знать → **он зна́ет**\n\nOne form for “he” and “she”: он чита́ет, она́ чита́ет. The same with names: Том чита́ет, Ами́на чита́ет, па́па чита́ет.\n\nSo far: я чита́**ю** · ты чита́**ешь** · он / она́ чита́**ет**.\n\n**Which language?** Say **по-ру́сски**, **по-ара́бски**, **по-англи́йски** after the verb: Я понима́ю по-ру́сски.\n\n**Phrase of the day:** Вы понима́ете по-ру́сски? = Do you understand Russian?",
+    "fr": "Avec **он** et **она́**, on ajoute **-ет** :\n\n- чита́ть → **он чита́ет**, **она́ чита́ет**\n- понима́ть → **он понима́ет**, **она́ понима́ет**\n- знать → **он зна́ет**\n\nUne seule forme pour « il » et « elle » : он чита́ет, она́ чита́ет. De même avec les noms : Том чита́ет, Ами́на чита́ет, па́па чита́ет.\n\nJusqu’ici : я чита́**ю** · ты чита́**ешь** · он / она́ чита́**ет**.\n\n**Quelle langue ?** On dit **по-ру́сски**, **по-ара́бски**, **по-англи́йски** après le verbe : Я понима́ю по-ру́сски.\n\n**Expression du jour :** Вы понима́ете по-ру́сски ? = Vous comprenez le russe ?"
+   },
+   "examples": [
+    "s30_chitaet",
+    "s30_zhurnal",
+    "s30_ponimaet"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_chto_on_chitaet",
+   "title": {
+    "ru": "Что он чита́ет?",
+    "ar": "ماذا يقرأ؟",
+    "en": "What is he reading?",
+    "fr": "Qu’est-ce qu’il lit ?"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_chto_on_chitaet_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_chto_on_chitaet_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_chto_on_chitaet_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_chto_on_chitaet_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_chto_on_chitaet_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_chto_on_chitaet_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex30_v1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": "Он ___ текст.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чита́ет"
+     },
+     {
+      "id": "b",
+      "text": "чита́ю"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ю مع я. مع он: ‎-ет.",
+     "en": "-ю is for я; with он: -ет.",
+     "fr": "-ю est pour я ; avec он : -ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex30_v2",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل понима́ть مع она́:",
+    "en": "Write понима́ть with она́:",
+    "fr": "Écrivez понима́ть avec она́ :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: понима́ть",
+    "en": "Infinitive: понима́ть",
+    "fr": "Infinitif : понима́ть"
+   },
+   "payload": {
+    "text": "Она́ {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "понимает"
+     ]
+    }
+   },
+   "feedback": {}
+  },
+  {
+   "slug": "ex30_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": "Она́ ___ по-ру́сски.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "понима́ет"
+     },
+     {
+      "id": "b",
+      "text": "понима́ешь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ешь مع ты. مع она́: ‎-ет.",
+     "en": "-ешь is for ты; with она́: -ет.",
+     "fr": "-ешь est pour ты ; avec она́ : -ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex30_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": "Ами́на ___ журна́л.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чита́ет"
+     },
+     {
+      "id": "b",
+      "text": "чита́ю"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Ами́на = она́، فنقول чита́ет.",
+     "en": "Ами́на = она́, so чита́ет.",
+     "fr": "Ами́на = она́, donc чита́ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex30_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«هو يفهم العربية»:",
+    "en": "“He understands Arabic”:",
+    "fr": "« Il comprend l’arabe » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Он понима́ет по-ара́бски."
+     },
+     {
+      "id": "b",
+      "text": "Он понима́ет ара́бский."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع понима́ть نقول по-ара́бски.",
+     "en": "With понима́ть say по-ара́бски.",
+     "fr": "Avec понима́ть on dit по-ара́бски.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex30_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يفعل توم؟",
+    "en": "What is Tom doing?",
+    "fr": "Que fait Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Он чита́ет."
+     },
+     {
+      "id": "b",
+      "text": "Он до́ма."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Он чита́ет.»",
+     "en": "Amina says «Он чита́ет.»",
+     "fr": "Amina dit « Он чита́ет. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex30_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "بأي لغة يقرأ توم؟",
+    "en": "In which language is Tom reading?",
+    "fr": "En quelle langue Tom lit-il ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "по-ру́сски"
+     },
+     {
+      "id": "b",
+      "text": "по-англи́йски"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Он чита́ет по-ру́сски.»",
+     "en": "Amina says «Он чита́ет по-ру́сски.»",
+     "fr": "Amina dit « Он чита́ет по-ру́сски. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex30_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "هل يفهم توم؟",
+    "en": "Does Tom understand?",
+    "fr": "Tom comprend-il ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "немно́го"
+     },
+     {
+      "id": "b",
+      "text": "о́чень хорошо́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Немно́го понима́ет.»",
+     "en": "Amina says «Немно́го понима́ет.»",
+     "fr": "Amina dit « Немно́го понима́ет. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex30_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: ет، ет، ю، ешь، и.",
+    "en": "Missing letters: ет, ет, ю, ешь, и.",
+    "fr": "Lettres manquantes : ет, ет, ю, ешь, и."
+   },
+   "payload": {
+    "text": "Том чита́{1} текст. Ами́на понима́{2} по-ру́сски. Я чита́{3}. Ты понима́{4}? По-ара́бск{5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ет"
+     ],
+     "2": [
+      "ет"
+     ],
+     "3": [
+      "ю"
+     ],
+     "4": [
+      "ешь"
+     ],
+     "5": [
+      "и"
+     ]
+    }
+   },
+   "feedback": {
+    "2": {
+     "ar": "Ами́на = она́: ‎-ет.",
+     "en": "Ами́на = она́: -ет.",
+     "fr": "Ами́на = она́ : -ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q30_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": "Он ___.",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "чита́ет"
+     },
+     {
+      "id": "b",
+      "text": "чита́ешь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ешь مع ты. مع он: ‎-ет.",
+     "en": "-ешь is for ты; with он: -ет.",
+     "fr": "-ешь est pour ты ; avec он : -ет.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q30_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«قليلًا» بالروسية:",
+    "en": "“A little” in Russian:",
+    "fr": "« Un peu » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "немно́го"
+     },
+     {
+      "id": "b",
+      "text": "о́чень"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "о́чень = جدًا.",
+     "en": "о́чень = very.",
+     "fr": "о́чень = très.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q30_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": "Я понима́ю ___.",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "по-ру́сски"
+     },
+     {
+      "id": "b",
+      "text": "ру́сский"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع понима́ть نقول по-ру́сски.",
+     "en": "With понима́ть say по-ру́сски.",
+     "fr": "Avec понима́ть on dit по-ру́сски.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q30_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«جريدة» بالروسية:",
+    "en": "“A newspaper” in Russian:",
+    "fr": "« Un journal » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "газе́та"
+     },
+     {
+      "id": "b",
+      "text": "журна́л"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "журна́л = مجلة.",
+     "en": "журна́л = magazine.",
+     "fr": "журна́л = magazine.",
+     "error_code": "false_friend"
+    }
+   }
+  },
+  {
+   "slug": "q30_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Он понима́ет по-ру́сски."
+     },
+     {
+      "id": "b",
+      "text": "Она́ понима́ет по-ру́сски."
+     }
+    ],
+    "sentence": "s30_ponimaet"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الضمير: он.",
+     "en": "Listen to the pronoun: он.",
+     "fr": "Écoutez le pronom : он.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q30_6",
+   "kind": "fill_blank",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الفعل знать مع он:",
+    "en": "Write знать with он:",
+    "fr": "Écrivez знать avec он :"
+   },
+   "hint_explain": {
+    "ar": "المصدر: знать",
+    "en": "Infinitive: знать",
+    "fr": "Infinitif : знать"
+   },
+   "payload": {
+    "text": "Он {1}.",
+    "blanks": [
+     "1"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "знает"
+     ]
+    }
+   },
+   "feedback": {}
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chitat"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ponimat"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tekst"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "gazeta"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "po_russki"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "po_angliyski"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "po_arabski"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "nemnogo"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_chitaet"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_zhurnal"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_ponimaet"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_nemnogo"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_po_arabski"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_ty"
+  },
+  {
+   "position": 15,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "chitat",
+   "options": {
+    "tenses": [
+     "present"
+    ],
+    "persons": [
+     1,
+     2,
+     3
+    ],
+    "numbers": [
+     "sg"
+    ]
+   }
+  },
+  {
+   "position": 16,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "ponimat",
+   "options": {
+    "tenses": [
+     "present"
+    ],
+    "persons": [
+     1,
+     2,
+     3
+    ],
+    "numbers": [
+     "sg"
+    ]
+   }
+  },
+  {
+   "position": 17,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex30_v1"
+  },
+  {
+   "position": 18,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "ex30_v2"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "verb_present_3sg"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex30_g1"
+  },
+  {
+   "position": 21,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex30_g2"
+  },
+  {
+   "position": 22,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex30_g3"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_chto_on_chitaet"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex30_d1"
+  },
+  {
+   "position": 25,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex30_d2"
+  },
+  {
+   "position": 26,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex30_d3"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s30_chitaet"
+  },
+  {
+   "position": 28,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s30_ponimaet"
+  },
+  {
+   "position": 29,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s30_gazeta"
+  },
+  {
+   "position": 30,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex30_write"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_1"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_2"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_3"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_4"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_5"
+  },
+  {
+   "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_6"
+  }
+ ]
+}
