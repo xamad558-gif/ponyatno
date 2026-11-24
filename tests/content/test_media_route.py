@@ -75,6 +75,10 @@ def test_nothing_outside_the_folder_or_missing_is_served(client, db, key):
     assert client.get(f"/media/{picture(db, key)}").status_code == 404
 
 
-@pytest.mark.parametrize("asset_id", ["img_999999999", "aud_123", "img_x", "1"])
+@pytest.mark.parametrize("asset_id", [
+    "img_999999999", "aud_123", "img_x", "1", "img_", "img_0", "img_-1", "img_+1", "img_1 ", "img_１",
+    "img_²", "img_٣",                      # superscript two, Arabic-Indic three: isdigit() says yes
+    f"img_{2**63 - 1}", f"img_{2**63}", "img_" + "9" * 40,   # BIGINT edge, just above it, far above it
+])
 def test_an_unknown_or_malformed_id_is_404(client, asset_id):
     assert client.get(f"/media/{asset_id}").status_code == 404
