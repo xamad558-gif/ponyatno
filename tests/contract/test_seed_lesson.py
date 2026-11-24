@@ -434,3 +434,37 @@ def test_every_new_unit_exercise_grades_its_own_answer(db, seeded, session):
     for exercise_id, correct in rows:
         assert grade(session, exercise_id=exercise_id, answer=correct)
         assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})
+
+
+# --- unit 1 pictures --------------------------------------------------------------------
+
+def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):
+    body = first(client, db, seeded, "ar")
+    words = {i["lexeme"]["form"]: i for i in body["items"] if i["type"] == "vocabulary"}
+    picture = words["мама"]["image"]
+    assert picture["url"] == f"https://media.test/{picture['asset_id']}" and picture["asset_id"].startswith("img_")
+    assert picture["alt_explain"] and picture["width"] and picture["height"]
+    assert words["там"]["image"] is None            # an abstract word has no picture on purpose
+    dialogue = next(i for i in body["items"] if i["type"] == "dialogue")
+    assert dialogue["lines"][0]["image"] and dialogue["lines"][0]["image"]["alt_explain"]
+    assert all(line["image"] is None for line in dialogue["lines"][1:])
+
+
+def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded):
+    from server.content.media import media_path
+    rows = db.execute(text("SELECT storage_key, status, source, license, alt FROM media_asset WHERE storage_key LIKE 'unit1/%'")).all()
+    assert len(rows) == 31                           # 24 words and 7 dialogue scenes
+    for key, status, source, license_, alt in rows:
+        assert status == "published" and source == "ai_generated" and license_.strip()
+        assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
+
+
+def test_seeding_again_adds_no_picture_twice(session, db):
+    seed(session)
+    session.flush()
+    before = db.execute(text("SELECT count(*) FROM media_asset")).scalar_one()
+    db.execute(text("UPDATE concept SET image_id = NULL WHERE slug = 'kot'"))
+    seed(session)
+    session.flush()
+    assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
+    assert db.execute(text("SELECT image_id FROM concept WHERE slug = 'kot'")).scalar_one() is not None

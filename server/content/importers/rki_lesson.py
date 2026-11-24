@@ -28,9 +28,11 @@ from ..models.lexical import (
     sentence_group_seq,
 )
 from ..models.material import Dialogue, DialogueLine, Exercise, GrammarRule
+from ..models.media import MediaAsset
 from ..services.lesson_item import LessonItemService
 
 FORMAT = "rki-lesson/1"
+MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml"}
 TEST_STEP = 8
 CHOICE_KINDS = {"mcq", "listen"}
 COPIED_KINDS = {"fill_blank", "match", "order"}
@@ -307,6 +309,52 @@ class RkiLessonImporter:
 
     # -- run -----------------------------------------------------------------
 
+    # --- pictures --------------------------------------------------------------
+    #
+    # A word's picture and a dialogue's scene (shown with its first line). The
+    # file lives under server/content/media/ at ``file``; the row is shared by
+    # every lesson that points at the same file. Pictures are attached also when
+    # the lesson is already in the database, and never replace one already set.
+
+    def _picture(self, spec: dict) -> MediaAsset:
+        key = spec["file"]
+        found = self._one(MediaAsset, storage_key=key)
+        if found:
+            return found
+        suffix = key[key.rfind("."):].lower()
+        if suffix not in MIME:
+            raise LessonFileError(f"picture {key!r}: unknown file type")
+        return self._add(
+            MediaAsset(
+                storage_key=key,
+                mime=MIME[suffix],
+                width=spec.get("width"),
+                height=spec.get("height"),
+                **present(alt=spec.get("alt")),
+                source=spec["source"],
+                license=spec["license"],
+                status="published",
+            )
+        )
+
+    def _attach_pictures(self) -> None:
+        for entry in self.doc.get("concepts", []):
+            if not entry.get("image"):
+                continue
+            concept = self._one(Concept, slug=entry["slug"])
+            if concept is not None and concept.image_id is None:
+                concept.image_id = self._picture(entry["image"]).id
+        for entry in self.doc.get("dialogues", []):
+            if not entry.get("image"):
+                continue
+            dialogue = self._one(Dialogue, topic_id=self.topic.id, slug=entry["slug"])
+            if dialogue is None:
+                continue
+            first = self._one(DialogueLine, dialogue_id=dialogue.id, position=1)
+            if first is not None and first.image_id is None:
+                first.image_id = self._picture(entry["image"]).id
+        self.session.flush()
+
     def run(self) -> ImportResult:
         self.level = self._one(Level, code=self.meta["level"])
         if self.level is None:
@@ -315,6 +363,7 @@ class RkiLessonImporter:
 
         found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
         if found:
+            self._attach_pictures()
             return ImportResult(lesson_id=found.id, created=False)
 
         self.lesson = self._add(
@@ -350,6 +399,7 @@ class RkiLessonImporter:
                 options={**(item.get("options") or {}), "step": item["step"]},
                 **self._item_refs(item),
             )
+        self._attach_pictures()
         return ImportResult(lesson_id=self.lesson.id, created=True)
 
 

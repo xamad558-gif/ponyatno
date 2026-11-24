@@ -48,6 +48,7 @@
    "ar": [{"form": "مايو، أيار"}], "en": [{"form": "May"}], "fr": [{"form": "mai"}],
    "note": {"ar": "أسماء الشهور بالروسية تُكتب بحرف صغير: май.", "en": "Month names are written in small letters in Russian: май.", "fr": "En russe, les noms de mois s’écrivent en minuscule : май."}},
   {"slug": "myod", "new": true, "passive": false,
+   "image": {"file": "unit1/l4_myod.jpg", "width": 741, "height": 702, "alt": {"ar": "عسل", "en": "honey", "fr": "miel"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."},
    "ru": {"form": "мёд", "pos": "noun", "gender": "m", "transliteration": {"lat": "myod", "ar": "ميوت"}},
    "ar": [{"form": "عسل"}], "en": [{"form": "honey"}], "fr": [{"form": "miel"}],
    "note": {"ar": "يُنطق [м’от]: Ё تجعل М لينة، وД في آخر الكلمة تُسمع [т].", "en": "Said [м’от]: Ё makes the М soft, and the final Д sounds [т].", "fr": "Se prononce [м’от] : Ё mouille le М, et le Д final sonne [т]."}},
@@ -96,6 +97,7 @@
  ],
  "dialogues": [
   {"slug": "v_magazine", "title": {"ru": "Э́то мёд?", "ar": "هل هذا عسل؟", "en": "Is this honey?", "fr": "C’est du miel ?"},
+   "image": {"file": "unit1/l4_scene.jpg", "width": 741, "height": 702, "alt": {"ar": "الابن وأمه في دكان: كيس أرز قريب، وجرة عسل على رف بعيد", "en": "A boy and his mother in a shop: rice nearby, a jar of honey on a far shelf", "fr": "Un garçon et sa mère dans une épicerie : du riz tout près, un pot de miel au loin"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."},
    "lines": [
     {"speaker": "Сын", "sentence": "s_dlg1"}, {"speaker": "Ма́ма", "sentence": "s_dlg2"},
     {"speaker": "Сын", "sentence": "s_dlg3"}, {"speaker": "Ма́ма", "sentence": "s_dlg4"},
