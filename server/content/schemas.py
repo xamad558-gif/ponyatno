@@ -162,6 +162,10 @@ class ExerciseOption(BaseModel):
     # comparison); absent when the option is Russian text.
     text_explain: str | None = None
     image: Image | None = None
+    # v2 only, added after v1 froze (Д-35): why this choice is wrong, in the
+    # student's language. Sent with client-mode exercises, which already carry
+    # their answer in `validation`, so it reveals nothing new.
+    feedback_explain: str | None = None
 
 
 class ExerciseItem(ItemBase):
@@ -177,6 +181,9 @@ class ExerciseItem(ItemBase):
     options: list[ExerciseOption] = Field(default_factory=list)
     grammar_code: str | None = None
     validation: dict | None = None
+    # v2 only (Д-35): for a fill-in, why a wrong entry in each gap is wrong,
+    # keyed like `validation.blanks`. Client mode only, as above.
+    blank_feedback_explain: dict[str, str] = Field(default_factory=dict)
     image: Image | None = None
     spots: list[ImageSpot] = Field(default_factory=list)
 
@@ -281,11 +288,20 @@ def to_v1(lesson: LessonResponse) -> LessonResponseV1:
         and not (isinstance(item, ExerciseItem) and item.exercise_type == "locate")
     ]
     kept = {item.item_id for item in items}
+    # Gaps in the v2-only explanations of wrong answers are not v1's to report.
     missing = [
-        entry for entry in lesson.lang.missing_explanations if entry.item_id in kept
+        entry for entry in lesson.lang.missing_explanations
+        if entry.item_id in kept and not entry.field.endswith(".feedback")
     ]
     data = lesson.model_dump()
     data["items"] = [item.model_dump() for item in items]
+    # The explanations of wrong answers are a v2 addition (Д-35): a v1
+    # client gets the empty values its schema allows, never the texts.
+    for entry in data["items"]:
+        if entry["type"] == "exercise":
+            entry["blank_feedback_explain"] = {}
+            for option in entry["options"]:
+                option["feedback_explain"] = None
     data["lang"]["missing_explanations"] = [entry.model_dump() for entry in missing]
     return LessonResponseV1.model_validate(data)
 

@@ -28,3 +28,7 @@ That is not true for a client built on the earlier contract. Its item union reje
 ## Verification
 
 `tests/contract/test_lesson_endpoint.py` runs an independent model of the earlier client (`tests/contract/old_consumer.py`): it rejects v2 with both errors above and reads v1.
+
+## Addendum 2026-11-24: wrong-answer explanations in v2
+
+v2 adds `options[].feedback_explain` and, for `fill_blank`, `blank_feedback_explain` (Д-35): why an answer is wrong, in the student's language. They are sent only in client mode, where `validation` already carries the answer. In v1 they stay empty (`null` and `{}`), so a v1 client never receives the texts. Pending the training track's review, as every contract change is.
