@@ -33,6 +33,3 @@ tmp/
 node_modules/
 dist/
 
-# Alphabet pictures: kept local until they are approved.
-web/public/alphabet/
-web/public/levels/
