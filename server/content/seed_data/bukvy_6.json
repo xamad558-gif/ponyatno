@@ -43,7 +43,8 @@
     "transliteration": {
      "lat": "khleb",
      "ar": "خليب"
-    }
+    },
+    "audio": "audio/pre_a1/w_khleb.mp3"
    },
    "ar": [
     {
@@ -90,7 +91,8 @@
     "transliteration": {
      "lat": "kofe",
      "ar": "كوفي"
-    }
+    },
+    "audio": "audio/pre_a1/w_kofe.mp3"
    },
    "ar": [
     {
@@ -136,7 +138,8 @@
     "transliteration": {
      "lat": "shkaf",
      "ar": "شكاف"
-    }
+    },
+    "audio": "audio/pre_a1/w_shkaf.mp3"
    },
    "ar": [
     {
@@ -182,7 +185,8 @@
     "transliteration": {
      "lat": "den'",
      "ar": "دين"
-    }
+    },
+    "audio": "audio/pre_a1/w_den.mp3"
    },
    "ar": [
     {
@@ -216,7 +220,8 @@
     "transliteration": {
      "lat": "dver'",
      "ar": "دڤير"
-    }
+    },
+    "audio": "audio/pre_a1/w_dver.mp3"
    },
    "ar": [
     {
@@ -263,7 +268,8 @@
     "transliteration": {
      "lat": "pod'yezd",
      "ar": "پادْيِيست"
-    }
+    },
+    "audio": "audio/pre_a1/w_podyezd.mp3"
    },
    "ar": [
     {
@@ -547,7 +553,8 @@
    "slug": "s5_moy_shkaf",
    "ru": {
     "text": "Это мой шкаф. Стол тут.",
-    "stressed_text": "Э́то мой шкаф. Стол тут."
+    "stressed_text": "Э́то мой шкаф. Стол тут.",
+    "audio": "audio/pre_a1/s_a205086df9.mp3"
    },
    "ar": {
     "text": "هذه خزانتي. والطاولة هنا."
@@ -586,7 +593,8 @@
    "slug": "s5_khleb_tut",
    "ru": {
     "text": "Хлеб тут, мёд там.",
-    "stressed_text": "Хлеб тут, мёд там."
+    "stressed_text": "Хлеб тут, мёд там.",
+    "audio": "audio/pre_a1/s_4626052f49.mp3"
    },
    "ar": {
     "text": "الخبز هنا، والعسل هناك."
@@ -621,7 +629,8 @@
    "slug": "s5_dom_podyezd",
    "ru": {
     "text": "Это мой дом. Тут подъезд.",
-    "stressed_text": "Э́то мой дом. Тут подъе́зд."
+    "stressed_text": "Э́то мой дом. Тут подъе́зд.",
+    "audio": "audio/pre_a1/s_97bb483f68.mp3"
    },
    "ar": {
     "text": "هذا بيتي. هنا مدخل العمارة."
@@ -656,7 +665,8 @@
    "slug": "sb6_kofe_chay",
    "ru": {
     "text": "Это кофе? Нет, это чай.",
-    "stressed_text": "Э́то ко́фе? Нет, э́то чай."
+    "stressed_text": "Э́то ко́фе? Нет, э́то чай.",
+    "audio": "audio/pre_a1/s_b389108d2b.mp3"
    },
    "ar": {
     "text": "هل هذه قهوة؟ لا، هذا شاي."
@@ -687,7 +697,8 @@
    "slug": "sb6_dver_shkaf",
    "ru": {
     "text": "Дверь тут, шкаф там.",
-    "stressed_text": "Дверь тут, шкаф там."
+    "stressed_text": "Дверь тут, шкаф там.",
+    "audio": "audio/pre_a1/s_d56fd5cb17.mp3"
    },
    "ar": {
     "text": "الباب هنا، والخزانة هناك."
@@ -722,7 +733,8 @@
    "slug": "sb6_moy_den",
    "ru": {
     "text": "Мама, это мой день!",
-    "stressed_text": "Ма́ма, э́то мой день!"
+    "stressed_text": "Ма́ма, э́то мой день!",
+    "audio": "audio/pre_a1/s_a55899420c.mp3"
    },
    "ar": {
     "text": "ماما، هذا يومي!"
@@ -753,7 +765,8 @@
    "slug": "v_obshchezhitii_utro_1",
    "ru": {
     "text": "Амина, кофе тут?",
-    "stressed_text": "Ами́на, ко́фе тут?"
+    "stressed_text": "Ами́на, ко́фе тут?",
+    "audio": "audio/pre_a1/s_335882507c.mp3"
    },
    "ar": {
     "text": "أمينة، هل القهوة هنا؟"
@@ -770,7 +783,8 @@
    "slug": "v_obshchezhitii_utro_2",
    "ru": {
     "text": "Нет, тут чай. Кофе там.",
-    "stressed_text": "Нет, тут чай. Ко́фе там."
+    "stressed_text": "Нет, тут чай. Ко́фе там.",
+    "audio": "audio/pre_a1/s_eda1c3c7b8.mp3"
    },
    "ar": {
     "text": "لا، هنا شاي. القهوة هناك."
@@ -787,7 +801,8 @@
    "slug": "v_obshchezhitii_utro_3",
    "ru": {
     "text": "Хлеб там?",
-    "stressed_text": "Хлеб там?"
+    "stressed_text": "Хлеб там?",
+    "audio": "audio/pre_a1/s_cecbbca212.mp3"
    },
    "ar": {
     "text": "هل الخبز هناك؟"
@@ -804,7 +819,8 @@
    "slug": "v_obshchezhitii_utro_4",
    "ru": {
     "text": "Да, хлеб там. Мёд тут.",
-    "stressed_text": "Да, хлеб там. Мёд тут."
+    "stressed_text": "Да, хлеб там. Мёд тут.",
+    "audio": "audio/pre_a1/s_0aaeca11dc.mp3"
    },
    "ar": {
     "text": "نعم، الخبز هناك. والعسل هنا."
@@ -821,7 +837,8 @@
    "slug": "v_obshchezhitii_utro_5",
    "ru": {
     "text": "Кофе, хлеб, мёд! Это мой день!",
-    "stressed_text": "Ко́фе, хлеб, мёд! Э́то мой день!"
+    "stressed_text": "Ко́фе, хлеб, мёд! Э́то мой день!",
+    "audio": "audio/pre_a1/s_c3ac94bd70.mp3"
    },
    "ar": {
     "text": "قهوة وخبز وعسل! هذا يومي!"

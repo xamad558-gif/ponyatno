@@ -43,7 +43,8 @@
     "transliteration": {
      "lat": "chay",
      "ar": "تشاي"
-    }
+    },
+    "audio": "audio/pre_a1/w_chay.mp3"
    },
    "ar": [
     {
@@ -89,7 +90,8 @@
     "transliteration": {
      "lat": "borshch",
      "ar": "بورشّ"
-    }
+    },
+    "audio": "audio/pre_a1/w_borshch.mp3"
    },
    "ar": [
     {
@@ -136,7 +138,8 @@
     "transliteration": {
      "lat": "zhurnal",
      "ar": "جورنال"
-    }
+    },
+    "audio": "audio/pre_a1/w_zhurnal.mp3"
    },
    "ar": [
     {
@@ -182,7 +185,8 @@
     "transliteration": {
      "lat": "tsentr",
      "ar": "تسينتر"
-    }
+    },
+    "audio": "audio/pre_a1/w_tsentr.mp3"
    },
    "ar": [
     {
@@ -229,7 +233,8 @@
     "transliteration": {
      "lat": "shkola",
      "ar": "شكولا"
-    }
+    },
+    "audio": "audio/pre_a1/w_shkola.mp3"
    },
    "ar": [
     {
@@ -276,7 +281,8 @@
     "transliteration": {
      "lat": "mashina",
      "ar": "ماشينا"
-    }
+    },
+    "audio": "audio/pre_a1/w_mashina.mp3"
    },
    "ar": [
     {
@@ -560,7 +566,8 @@
    "slug": "s5_shkola_tsentr",
    "ru": {
     "text": "Это мой город. Тут школа, там центр.",
-    "stressed_text": "Э́то мой го́род. Тут шко́ла, там центр."
+    "stressed_text": "Э́то мой го́род. Тут шко́ла, там центр.",
+    "audio": "audio/pre_a1/s_caffae43d5.mp3"
    },
    "ar": {
     "text": "هذه مدينتي. هنا المدرسة، وهناك المركز."
@@ -603,7 +610,8 @@
    "slug": "s5_chay_borshch",
    "ru": {
     "text": "Это чай? Нет, это борщ.",
-    "stressed_text": "Э́то чай? Нет, э́то борщ."
+    "stressed_text": "Э́то чай? Нет, э́то борщ.",
+    "audio": "audio/pre_a1/s_1da63143c3.mp3"
    },
    "ar": {
     "text": "هل هذا شاي؟ لا، هذا بورش."
@@ -634,7 +642,8 @@
    "slug": "s5_zhurnal",
    "ru": {
     "text": "Это журнал? Да, мой журнал.",
-    "stressed_text": "Э́то журна́л? Да, мой журна́л."
+    "stressed_text": "Э́то журна́л? Да, мой журна́л.",
+    "audio": "audio/pre_a1/s_86fdce09f9.mp3"
    },
    "ar": {
     "text": "هل هذه مجلة؟ نعم، مجلتي."
@@ -665,7 +674,8 @@
    "slug": "s5_mashina_papa",
    "ru": {
     "text": "Машина тут, папа там.",
-    "stressed_text": "Маши́на тут, па́па там."
+    "stressed_text": "Маши́на тут, па́па там.",
+    "audio": "audio/pre_a1/s_9b5e57827d.mp3"
    },
    "ar": {
     "text": "السيارة هنا، وبابا هناك."
@@ -700,7 +710,8 @@
    "slug": "s5_tsentr_bank",
    "ru": {
     "text": "Центр там. Банк там.",
-    "stressed_text": "Центр там. Банк там."
+    "stressed_text": "Центр там. Банк там.",
+    "audio": "audio/pre_a1/s_cb563c5e7d.mp3"
    },
    "ar": {
     "text": "المركز هناك. والبنك هناك."
@@ -731,7 +742,8 @@
    "slug": "s5_chay_myod",
    "ru": {
     "text": "Чай тут, мёд там. Стол тут.",
-    "stressed_text": "Чай тут, мёд там. Стол тут."
+    "stressed_text": "Чай тут, мёд там. Стол тут.",
+    "audio": "audio/pre_a1/s_3d86d75cb6.mp3"
    },
    "ar": {
     "text": "الشاي هنا، والعسل هناك. والطاولة هنا."
@@ -770,7 +782,8 @@
    "slug": "v_obshchezhitii_1",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -787,7 +800,8 @@
    "slug": "v_obshchezhitii_2",
    "ru": {
     "text": "Это я, Том.",
-    "stressed_text": "Э́то я, Том."
+    "stressed_text": "Э́то я, Том.",
+    "audio": "audio/pre_a1/s_398e4bc0dc.mp3"
    },
    "ar": {
     "text": "أنا، توم."
@@ -804,7 +818,8 @@
    "slug": "v_obshchezhitii_3",
    "ru": {
     "text": "Том, это чай. Мёд там, вода тут.",
-    "stressed_text": "Том, э́то чай. Мёд там, вода́ тут."
+    "stressed_text": "Том, э́то чай. Мёд там, вода́ тут.",
+    "audio": "audio/pre_a1/s_03b7879718.mp3"
    },
    "ar": {
     "text": "توم، هذا شاي. العسل هناك، والماء هنا."
@@ -821,7 +836,8 @@
    "slug": "v_obshchezhitii_4",
    "ru": {
     "text": "Борщ тут?",
-    "stressed_text": "Борщ тут?"
+    "stressed_text": "Борщ тут?",
+    "audio": "audio/pre_a1/s_64f9831c7e.mp3"
    },
    "ar": {
     "text": "هل البورش هنا؟"
@@ -838,7 +854,8 @@
    "slug": "v_obshchezhitii_5",
    "ru": {
     "text": "Да, борщ тут. Рис там.",
-    "stressed_text": "Да, борщ тут. Рис там."
+    "stressed_text": "Да, борщ тут. Рис там.",
+    "audio": "audio/pre_a1/s_eb5af7124e.mp3"
    },
    "ar": {
     "text": "نعم، البورش هنا. والأرز هناك."
@@ -855,7 +872,8 @@
    "slug": "v_obshchezhitii_6",
    "ru": {
     "text": "Борщ? Да! Это мой борщ!",
-    "stressed_text": "Борщ? Да! Э́то мой борщ!"
+    "stressed_text": "Борщ? Да! Э́то мой борщ!",
+    "audio": "audio/pre_a1/s_6564bb30f8.mp3"
    },
    "ar": {
     "text": "بورش؟ نعم! هذا بورشي!"
