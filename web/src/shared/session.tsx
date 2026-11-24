@@ -60,11 +60,11 @@ export function SessionProvider({ children }: { children: ReactNode }) {
       .finally(() => setReady(true));
   }, []);
 
-  // Quick switch from the header: students and the language reviewer (an
-  // editor), this browser only, and kept per account, so on a shared computer
+  // Quick switch from the header: students, the language reviewer (an
+  // editor) and an administrator, this browser only, and kept per account, so on a shared computer
   // one person's choice never reaches the next one (or a teacher). Bound
   // during render, before any child fetches.
-  const reader = account?.role === "student" || account?.role === "editor";
+  const reader = account?.role === "student" || account?.role === "editor" || account?.role === "admin";
   langStore.bind(reader ? account.id : null);
   const [, bump] = useState(0);
   const picked = langStore.get();
