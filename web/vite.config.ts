@@ -79,5 +79,6 @@ export default defineConfig({
       devOptions: { enabled: false },
     }),
   ],
-  server: { port: 5173, proxy: { "/api": "http://127.0.0.1:8000" } },
+  // /media serves lesson pictures until object storage exists (server/content/media.py).
+  server: { port: 5173, proxy: { "/api": "http://127.0.0.1:8000", "/media": "http://127.0.0.1:8000" } },
 });

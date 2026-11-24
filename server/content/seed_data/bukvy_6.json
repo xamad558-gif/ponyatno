@@ -64,6 +64,18 @@
     "ar": "Х مثل «خ». وБ في آخر الكلمة تُسمع [п]: [хл’эп].",
     "en": "Х is like a throaty *h*, as in *loch*. The final Б sounds [п]: [хл’эп].",
     "fr": "Х se prononce comme la *jota* espagnole. Le Б final sonne [п] : [хл’эп]."
+   },
+   "image": {
+    "file": "unit1/l6_khleb.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "خبز",
+     "en": "bread",
+     "fr": "pain"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -99,6 +111,18 @@
     "ar": "Ф مثل «ف».",
     "en": "Ф is *f*.",
     "fr": "Ф se prononce *f*."
+   },
+   "image": {
+    "file": "unit1/l6_kofe.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "قهوة",
+     "en": "coffee",
+     "fr": "café"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -133,6 +157,18 @@
     "ar": "Ш من الدرس 5، وФ مثل «ف».",
     "en": "Ш is from lesson 5; Ф is *f*.",
     "fr": "Ш vient de la leçon 5 ; Ф est un *f*."
+   },
+   "image": {
+    "file": "unit1/l6_shkaf.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "خزانة، دولاب",
+     "en": "wardrobe, cupboard",
+     "fr": "armoire, placard"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -201,6 +237,18 @@
     "ar": "Ь يجعل Р قبله لينة: [дв’эр’].",
     "en": "Ь makes the Р before it soft: [дв’эр’].",
     "fr": "Ь mouille le Р : [дв’эр’]."
+   },
+   "image": {
+    "file": "unit1/l6_dver.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "باب",
+     "en": "door",
+     "fr": "porte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -236,6 +284,18 @@
     "ar": "Ъ يفصل Д عن Е فنسمع [й]: [пад’йэ́ст].",
     "en": "Ъ separates Д from Е, so you hear [й]: [пад’йэ́ст].",
     "fr": "Ъ sépare Д de Е, on entend donc [й] : [пад’йэ́ст]."
+   },
+   "image": {
+    "file": "unit1/l6_podyezd.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مدخل العمارة",
+     "en": "entrance (of a block of flats)",
+     "fr": "entrée d’immeuble"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -827,7 +887,19 @@
      "speaker": "Том",
      "sentence": "v_obshchezhitii_utro_5"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l6_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
+     "en": "The dormitory kitchen in the morning: where is the coffee?",
+     "fr": "La cuisine du foyer le matin : où est le café ?"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

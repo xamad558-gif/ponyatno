@@ -64,6 +64,18 @@
     "ar": "Ч تُنطق مثل «تش»، وهي لينة دائمًا.",
     "en": "Ч sounds like *ch* in *chair* and is always soft.",
     "fr": "Ч se prononce *tch* et reste toujours mouillé."
+   },
+   "image": {
+    "file": "unit1/l5_chay.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "شاي",
+     "en": "tea",
+     "fr": "thé"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -98,6 +110,18 @@
     "ar": "Щ «ش» طويلة لينة، أطول وأنعم من Ш.",
     "en": "Щ is a long, soft *sh*, softer than Ш.",
     "fr": "Щ est un *ch* long et mouillé, plus doux que Ш."
+   },
+   "image": {
+    "file": "unit1/l5_borshch.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "بورش (حساء الشمندر)",
+     "en": "borsch (beetroot soup)",
+     "fr": "bortsch (soupe de betterave)"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -133,6 +157,18 @@
     "ar": "Ж مثل «ج» الشامية، أي j في الفرنسية journal، وهي صلبة دائمًا.",
     "en": "Ж is like *s* in *pleasure*, always hard.",
     "fr": "Ж se prononce comme le *j* de *journal*, toujours dur."
+   },
+   "image": {
+    "file": "unit1/l5_zhurnal.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مجلة",
+     "en": "magazine",
+     "fr": "magazine, revue"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -167,6 +203,18 @@
     "ar": "Ц مثل «تس» معًا، وهي صلبة دائمًا.",
     "en": "Ц is *ts* as in *cats*, always hard.",
     "fr": "Ц se prononce *ts*, toujours dur."
+   },
+   "image": {
+    "file": "unit1/l5_tsentr.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مركز، وسط المدينة",
+     "en": "centre, city centre",
+     "fr": "centre, centre-ville"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -202,6 +250,18 @@
     "ar": "Ш مثل «ش» لكنها صلبة دائمًا.",
     "en": "Ш is a hard *sh*.",
     "fr": "Ш est un *ch* dur."
+   },
+   "image": {
+    "file": "unit1/l5_shkola.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مدرسة",
+     "en": "school",
+     "fr": "école"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -237,6 +297,18 @@
     "ar": "بعد Ш نكتب И ونسمع [ы]: [машы́на]، لأن Ш صلبة دائمًا.",
     "en": "After Ш we write И but hear [ы]: [машы́на], because Ш is always hard.",
     "fr": "Après Ш on écrit И mais on entend [ы] : [машы́на], car Ш est toujours dur."
+   },
+   "image": {
+    "file": "unit1/l5_mashina.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "سيارة",
+     "en": "car",
+     "fr": "voiture"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -853,7 +925,19 @@
      "speaker": "Том",
      "sentence": "v_obshchezhitii_6"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l5_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
+     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
+     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

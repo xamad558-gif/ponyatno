@@ -69,7 +69,19 @@
     {
      "form": "papa, père"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l2_papa.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أب",
+     "en": "dad, father",
+     "fr": "papa, père"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "syn",
@@ -104,7 +116,19 @@
     {
      "form": "fils"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l2_syn.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "ابن",
+     "en": "son",
+     "fr": "fils"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "nos",
@@ -134,7 +158,19 @@
     {
      "form": "nez"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l2_nos.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "أنف",
+     "en": "nose",
+     "fr": "nez"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "ris",
@@ -166,7 +202,19 @@
     {
      "form": "riz"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l2_ris.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "أرز",
+     "en": "rice",
+     "fr": "riz"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "eto",
@@ -645,7 +693,19 @@
      "speaker": "Ма́ма",
      "sentence": "s_dlg4"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l2_scene.jpg",
+    "width": 702,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
+     "en": "A boy and his mother look at a family photo with his father",
+     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

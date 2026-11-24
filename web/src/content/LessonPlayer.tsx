@@ -9,15 +9,16 @@ import "./strings";
 // Lesson contract v2 (only the fields this player shows).
 interface Target { text: string; stressed_text?: string | null; marked_text?: string | null; audio?: Audio | null }
 interface Explain { text: string }
+interface Picture { url: string; width?: number | null; height?: number | null; alt_explain?: string | null }
 interface Example { target: Target; explain: Explain | null }
 interface Option { id: string; text_target: string | null; text_explain?: string | null; feedback_explain?: string | null }
 // An option is Russian text, or a choice in the student's language.
 const optionLabel = (o?: Option) => (o ? o.text_target ?? o.text_explain ?? null : null);
 type Item =
-  | { type: "vocabulary"; item_id: number; lexeme: { form: string; stressed_form: string | null; gender: string | null; plural_form: string | null; transliteration: Record<string, string>; audio?: Audio | null }; explanations: { form: string; note: string | null }[]; examples: Example[] }
+  | { type: "vocabulary"; item_id: number; lexeme: { form: string; stressed_form: string | null; gender: string | null; plural_form: string | null; transliteration: Record<string, string>; audio?: Audio | null }; explanations: { form: string; note: string | null }[]; examples: Example[]; image?: Picture | null }
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
   | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
-  | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null }[] }
+  | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null; image?: Picture | null }[] }
   | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string> }
   | { type: "verb"; item_id: number; lexeme: { form: string; stressed_form: string | null }; explanations: { form: string }[]; forms: { form: string; stressed_form: string | null; person: number | null; number: string; tense: string }[] }
   | { type: "scene"; item_id: number };
@@ -141,6 +142,13 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   );
 }
 
+// A lesson picture: the alt text is in the student's language; the size, when
+// known, keeps the page from jumping while it loads.
+function LessonPicture({ picture, className }: { picture: Picture; className: string }) {
+  return <img className={className} src={picture.url} alt={picture.alt_explain ?? ""} loading="lazy"
+    width={picture.width ?? undefined} height={picture.height ?? undefined} />;
+}
+
 function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptId: number | null; ready: boolean; onAnswered: (r: Result) => void }) {
   const { t, lang } = useSession();
   const [reveal, setReveal] = useState(false);
@@ -151,6 +159,7 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
       return (
         <div className="item word">
           <div className="kind">{t("lesson_word")}</div>
+          {item.image && <LessonPicture picture={item.image} className="word-pic" />}
           <div className="big"><Ru>{lex.stressed_form || lex.form}</Ru> <Speak text={lex.stressed_form || lex.form} audio={lex.audio} /></div>
           {translit && <div className="muted">{translit}</div>}
           <div className="meaning">{item.explanations.map((e) => e.form).join("، ")}</div>
@@ -182,6 +191,7 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
         <div className="item">
           <div className="kind">{t("lesson_dialogue")}</div>
           <h2><Ru>{item.title_target}</Ru></h2>
+          {item.lines.filter((l) => l.image).slice(0, 1).map((l, i) => <LessonPicture key={i} picture={l.image!} className="scene-pic" />)}
           <table className="dialogue"><tbody>
             {item.lines.map((l, i) => (
               <tr key={i}><th><Ru>{l.speaker}</Ru></th><td><Ru>{shown(l.target)}</Ru> <Speak text={shown(l.target)} audio={l.target.audio} /></td><td className="muted">{l.explain?.text}</td></tr>
