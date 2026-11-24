@@ -728,7 +728,19 @@
      "speaker": "Ма́ма",
      "sentence": "v_vyveski_4"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l7_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأمه في الشارع: مخبز بلافتة «ХЛЕБ» قريب، وبنك بلافتة «БАНК» بعيد",
+     "en": "A boy and his mother in the street: a bakery with a «ХЛЕБ» sign nearby, a bank with a «БАНК» sign far away",
+     "fr": "Un garçon et sa mère dans la rue : une boulangerie « ХЛЕБ » tout près, une banque « БАНК » au loin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

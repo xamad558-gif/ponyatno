@@ -13,8 +13,10 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
+from .admin.api import admin as admin_api
 from .content.api import v1 as content_v1
 from .content.api import v2 as content_v2
+from .content.media import media as content_media
 from .core.db import get_session
 from .core.errors import ApiError, install_error_handlers
 from .core.settings import get_settings
@@ -36,9 +38,11 @@ def create_app() -> FastAPI:
     install_error_handlers(app)
     app.include_router(content_v1)
     app.include_router(content_v2)
+    app.include_router(content_media)
     app.include_router(learner_auth)
     app.include_router(learner_me)
     app.include_router(learner_groups)
+    app.include_router(admin_api)
 
     @app.get("/health", tags=["service"])
     def health() -> dict[str, str]:

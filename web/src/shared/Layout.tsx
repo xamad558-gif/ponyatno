@@ -4,8 +4,8 @@ import { STUDENT_LANGS, homeOf, isStudentLang, useSession, type Role } from "./s
 
 // Each language is named in itself, so a student can find their own.
 const LANG_NAMES = { ar: "العربية", en: "English", fr: "Français" } as const;
-// The reviewer reads the course in a student's language but works in Russian:
-// «Русский» brings back the account's own interface language.
+// The reviewer and the administrator may read the site in a student's language
+// but work in Russian: «Русский» brings back the account's own interface language.
 
 // Each subsystem adds its own menu entries (src/learner/nav.tsx), shown only
 // to the roles they are for.
@@ -29,11 +29,11 @@ export function Layout({ children }: { children: ReactNode }) {
         )}
         {account && (
           <div className="who">
-            {(account.role === "student" || account.role === "editor") && (
+            {(account.role === "student" || account.role === "editor" || account.role === "admin") && (
               <select className="lang-switch" value={lang} aria-label={t("language")} title={t("language_note")}
                 onChange={(e) => setLang(isStudentLang(e.target.value) ? e.target.value : null)}>
                 {STUDENT_LANGS.map((l) => <option key={l} value={l}>{LANG_NAMES[l]}</option>)}
-                {account.role === "editor" && <option value="ru">Русский</option>}
+                {(account.role === "editor" || account.role === "admin") && <option value="ru">Русский</option>}
               </select>
             )}
             <span className="name">{account.full_name}</span>

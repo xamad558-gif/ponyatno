@@ -91,7 +91,19 @@
     {
      "form": "banque"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_bank.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "بنك",
+     "en": "bank",
+     "fr": "banque"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "dom",
@@ -129,7 +141,19 @@
     {
      "form": "maison"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_dom.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "بيت",
+     "en": "house, home",
+     "fr": "maison"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "voda",
@@ -165,7 +189,19 @@
     {
      "form": "eau"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_voda.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "ماء",
+     "en": "water",
+     "fr": "eau"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "gorod",
@@ -201,7 +237,19 @@
     {
      "form": "ville"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_gorod.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مدينة",
+     "en": "city, town",
+     "fr": "ville"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "zal",
@@ -234,7 +282,19 @@
     {
      "form": "salle"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_zal.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "قاعة",
+     "en": "hall",
+     "fr": "salle"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "stol",
@@ -267,7 +327,19 @@
     {
      "form": "table, bureau"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_stol.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "طاولة",
+     "en": "table, desk",
+     "fr": "table, bureau"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "mama",
@@ -787,7 +859,19 @@
      "speaker": "Па́па",
      "sentence": "s_dlg6"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit1/l3_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+     "en": "A boy and his father in a city street by a bank, a house behind them",
+     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

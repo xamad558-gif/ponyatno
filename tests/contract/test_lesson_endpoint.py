@@ -399,14 +399,14 @@ def test_client_mode_sends_validation_without_option_flags(client, world):
     entry = item(fetch(client, world), world.items["exercise"])
     assert entry["validation"] == {"correct_option_id": "a"}
     assert entry["options"] == [
-        {"id": "a", "text_target": "учусь", "text_explain": None, "image": None},
-        {"id": "b", "text_target": "учишься", "text_explain": None, "image": None},
+        {"id": "a", "text_target": "учусь", "text_explain": None, "image": None, "feedback_explain": None},
+        {"id": "b", "text_target": "учишься", "text_explain": None, "image": None, "feedback_explain": None},
     ]
 
 
 def test_an_option_in_the_explanation_language_follows_the_student(client, world):
     arabic = item(fetch(client, world), world.items["server"])
-    assert arabic["options"][1] == {"id": "b", "text_target": None, "text_explain": "لا", "image": None}
+    assert arabic["options"][1] == {"id": "b", "text_target": None, "text_explain": "لا", "image": None, "feedback_explain": None}
     french = fetch(client, world, world.french)
     assert item(french, world.items["server"])["options"][1]["text_explain"] == "no"
     assert (world.items["server"], "option.b", "en") in missing(french)
@@ -418,6 +418,9 @@ def test_server_mode_sends_no_answer_at_all(client, world):
     entry = item(fetch(client, world), world.items["server"])
     assert entry["validation"] is None
     assert "correct" not in json.dumps(entry["options"])
+    # Explanations of wrong answers travel with the answer key only (Д-35).
+    assert all(o["feedback_explain"] is None for o in entry["options"])
+    assert entry["blank_feedback_explain"] == {}
 
 
 def test_storage_keys_never_appear(client, world):
