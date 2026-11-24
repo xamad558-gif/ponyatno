@@ -44,7 +44,8 @@
     "transliteration": {
      "lat": "moloko",
      "ar": "مالاكو"
-    }
+    },
+    "audio": "audio/pre_a1/w_moloko.mp3"
    },
    "ar": [
     {
@@ -78,7 +79,8 @@
     "transliteration": {
      "lat": "khorosho",
      "ar": "خاراشو"
-    }
+    },
+    "audio": "audio/pre_a1/w_khorosho.mp3"
    },
    "ar": [
     {
@@ -113,7 +115,8 @@
     "transliteration": {
      "lat": "Moskva",
      "ar": "ماسكفا"
-    }
+    },
+    "audio": "audio/pre_a1/w_moskva.mp3"
    },
    "ar": [
     {
@@ -148,7 +151,8 @@
     "transliteration": {
      "lat": "sobaka",
      "ar": "ساباكا"
-    }
+    },
+    "audio": "audio/pre_a1/w_sobaka.mp3"
    },
    "ar": [
     {
@@ -183,7 +187,8 @@
     "transliteration": {
      "lat": "golova",
      "ar": "غالافا"
-    }
+    },
+    "audio": "audio/pre_a1/w_golova.mp3"
    },
    "ar": [
     {
@@ -218,7 +223,8 @@
     "transliteration": {
      "lat": "doroga",
      "ar": "داروغا"
-    }
+    },
+    "audio": "audio/pre_a1/w_doroga.mp3"
    },
    "ar": [
     {
@@ -467,7 +473,8 @@
    "slug": "s8_moloko",
    "ru": {
     "text": "Это молоко? Да, молоко.",
-    "stressed_text": "Э́то молоко́? Да, молоко́."
+    "stressed_text": "Э́то молоко́? Да, молоко́.",
+    "audio": "audio/pre_a1/s_df14f500d7.mp3"
    },
    "ar": {
     "text": "هل هذا حليب؟ نعم، حليب."
@@ -494,7 +501,8 @@
    "slug": "s8_moskva",
    "ru": {
     "text": "Москва — город.",
-    "stressed_text": "Москва́ — го́род."
+    "stressed_text": "Москва́ — го́род.",
+    "audio": "audio/pre_a1/s_0a840ed49b.mp3"
    },
    "ar": {
     "text": "موسكو مدينة."
@@ -521,7 +529,8 @@
    "slug": "s8_sobaka",
    "ru": {
     "text": "Тут собака, там кот.",
-    "stressed_text": "Тут соба́ка, там кот."
+    "stressed_text": "Тут соба́ка, там кот.",
+    "audio": "audio/pre_a1/s_3594eb59cb.mp3"
    },
    "ar": {
     "text": "هنا كلب، وهناك قط."
@@ -556,7 +565,8 @@
    "slug": "s8_khorosho",
    "ru": {
     "text": "Мама тут? Хорошо!",
-    "stressed_text": "Ма́ма тут? Хорошо́!"
+    "stressed_text": "Ма́ма тут? Хорошо́!",
+    "audio": "audio/pre_a1/s_c122f5c12f.mp3"
    },
    "ar": {
     "text": "ماما هنا؟ جيد!"
@@ -583,7 +593,8 @@
    "slug": "s8_doroga",
    "ru": {
     "text": "Дорога там. Там центр.",
-    "stressed_text": "Доро́га там. Там центр."
+    "stressed_text": "Доро́га там. Там центр.",
+    "audio": "audio/pre_a1/s_c4c63fe4c3.mp3"
    },
    "ar": {
     "text": "الطريق هناك. هناك المركز."
@@ -610,7 +621,8 @@
    "slug": "s8_golova",
    "ru": {
     "text": "Голова, нос, рука.",
-    "stressed_text": "Голова́, нос, рука́."
+    "stressed_text": "Голова́, нос, рука́.",
+    "audio": "audio/pre_a1/s_246ebeee73.mp3"
    },
    "ar": {
     "text": "رأس، أنف، يد."
@@ -641,7 +653,8 @@
    "slug": "v_moloko_1",
    "ru": {
     "text": "Мама, это молоко?",
-    "stressed_text": "Ма́ма, э́то молоко́?"
+    "stressed_text": "Ма́ма, э́то молоко́?",
+    "audio": "audio/pre_a1/s_66f3995d43.mp3"
    },
    "ar": {
     "text": "ماما، هل هذا حليب؟"
@@ -658,7 +671,8 @@
    "slug": "v_moloko_2",
    "ru": {
     "text": "Да, молоко. Тут хлеб.",
-    "stressed_text": "Да, молоко́. Тут хлеб."
+    "stressed_text": "Да, молоко́. Тут хлеб.",
+    "audio": "audio/pre_a1/s_d0a6f1617a.mp3"
    },
    "ar": {
     "text": "نعم، حليب. وهنا خبز."
@@ -675,7 +689,8 @@
    "slug": "v_moloko_3",
    "ru": {
     "text": "Хорошо! Собака тут?",
-    "stressed_text": "Хорошо́! Соба́ка тут?"
+    "stressed_text": "Хорошо́! Соба́ка тут?",
+    "audio": "audio/pre_a1/s_bddec33bdc.mp3"
    },
    "ar": {
     "text": "حسنًا! هل الكلب هنا؟"
@@ -692,7 +707,8 @@
    "slug": "v_moloko_4",
    "ru": {
     "text": "Нет, собака там. Кот тут.",
-    "stressed_text": "Нет, соба́ка там. Кот тут."
+    "stressed_text": "Нет, соба́ка там. Кот тут.",
+    "audio": "audio/pre_a1/s_cdf3522a63.mp3"
    },
    "ar": {
     "text": "لا، الكلب هناك. القط هنا."

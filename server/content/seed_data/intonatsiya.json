@@ -42,7 +42,8 @@
     "transliteration": {
      "lat": "gde",
      "ar": "غدي"
-    }
+    },
+    "audio": "audio/pre_a1/w_gde.mp3"
    },
    "ar": [
     {
@@ -75,7 +76,8 @@
     "transliteration": {
      "lat": "kak",
      "ar": "كاك"
-    }
+    },
+    "audio": "audio/pre_a1/w_kak.mp3"
    },
    "ar": [
     {
@@ -108,7 +110,8 @@
     "transliteration": {
      "lat": "vot",
      "ar": "ڤوت"
-    }
+    },
+    "audio": "audio/pre_a1/w_vot.mp3"
    },
    "ar": [
     {
@@ -141,7 +144,8 @@
     "transliteration": {
      "lat": "zdes'",
      "ar": "زديس"
-    }
+    },
+    "audio": "audio/pre_a1/w_zdes.mp3"
    },
    "ar": [
     {
@@ -175,7 +179,8 @@
     "transliteration": {
      "lat": "seychas",
      "ar": "سيتشاس"
-    }
+    },
+    "audio": "audio/pre_a1/w_seychas.mp3"
    },
    "ar": [
     {
@@ -209,7 +214,8 @@
     "transliteration": {
      "lat": "doma",
      "ar": "دوما"
-    }
+    },
+    "audio": "audio/pre_a1/w_doma.mp3"
    },
    "ar": [
     {
@@ -458,7 +464,8 @@
    "slug": "s10_gde_bank",
    "ru": {
     "text": "Где банк? Вот банк.",
-    "stressed_text": "Где банк? Вот банк."
+    "stressed_text": "Где банк? Вот банк.",
+    "audio": "audio/pre_a1/s_5f5fd46e9e.mp3"
    },
    "ar": {
     "text": "أين البنك؟ ها هو البنك."
@@ -489,7 +496,8 @@
    "slug": "s10_papa_doma",
    "ru": {
     "text": "Папа дома? Да, дома.",
-    "stressed_text": "Па́па до́ма? Да, до́ма."
+    "stressed_text": "Па́па до́ма? Да, до́ма.",
+    "audio": "audio/pre_a1/s_618adcbb4f.mp3"
    },
    "ar": {
     "text": "هل بابا في البيت؟ نعم، في البيت."
@@ -520,7 +528,8 @@
    "slug": "s10_gde_chay",
    "ru": {
     "text": "Где мой чай? Вот чай.",
-    "stressed_text": "Где мой чай? Вот чай."
+    "stressed_text": "Где мой чай? Вот чай.",
+    "audio": "audio/pre_a1/s_13b0c376c0.mp3"
    },
    "ar": {
     "text": "أين شايي؟ ها هو الشاي."
@@ -555,7 +564,8 @@
    "slug": "s10_zdes",
    "ru": {
     "text": "Мама здесь, папа там.",
-    "stressed_text": "Ма́ма здесь, па́па там."
+    "stressed_text": "Ма́ма здесь, па́па там.",
+    "audio": "audio/pre_a1/s_f16e3efbe5.mp3"
    },
    "ar": {
     "text": "ماما هنا، وبابا هناك."
@@ -590,7 +600,8 @@
    "slug": "s10_seychas",
    "ru": {
     "text": "Сейчас май. Хорошо!",
-    "stressed_text": "Сейча́с май. Хорошо́!"
+    "stressed_text": "Сейча́с май. Хорошо́!",
+    "audio": "audio/pre_a1/s_42ea95692b.mp3"
    },
    "ar": {
     "text": "الآن شهر مايو. جميل!"
@@ -621,7 +632,8 @@
    "slug": "s10_kak",
    "ru": {
     "text": "Как? Это банк?",
-    "stressed_text": "Как? Э́то банк?"
+    "stressed_text": "Как? Э́то банк?",
+    "audio": "audio/pre_a1/s_9c6656169c.mp3"
    },
    "ar": {
     "text": "ماذا؟ هل هذا بنك؟"
@@ -648,7 +660,8 @@
    "slug": "v_gde_mama_1",
    "ru": {
     "text": "Папа, где мама?",
-    "stressed_text": "Па́па, где ма́ма?"
+    "stressed_text": "Па́па, где ма́ма?",
+    "audio": "audio/pre_a1/s_52eaec5bce.mp3"
    },
    "ar": {
     "text": "بابا، أين ماما؟"
@@ -665,7 +678,8 @@
    "slug": "v_gde_mama_2",
    "ru": {
     "text": "Мама дома.",
-    "stressed_text": "Ма́ма до́ма."
+    "stressed_text": "Ма́ма до́ма.",
+    "audio": "audio/pre_a1/s_952df27aa8.mp3"
    },
    "ar": {
     "text": "ماما في البيت."
@@ -682,7 +696,8 @@
    "slug": "v_gde_mama_3",
    "ru": {
     "text": "Дома? Сейчас?",
-    "stressed_text": "До́ма? Сейча́с?"
+    "stressed_text": "До́ма? Сейча́с?",
+    "audio": "audio/pre_a1/s_e1c2e61890.mp3"
    },
    "ar": {
     "text": "في البيت؟ الآن؟"
@@ -699,7 +714,8 @@
    "slug": "v_gde_mama_4",
    "ru": {
     "text": "Да, сейчас дома. Вот дом!",
-    "stressed_text": "Да, сейча́с до́ма. Вот дом!"
+    "stressed_text": "Да, сейча́с до́ма. Вот дом!",
+    "audio": "audio/pre_a1/s_de960d721d.mp3"
    },
    "ar": {
     "text": "نعم، الآن في البيت. ها هو البيت!"
@@ -716,7 +732,8 @@
    "slug": "v_gde_mama_5",
    "ru": {
     "text": "Где мой кот?",
-    "stressed_text": "Где мой кот?"
+    "stressed_text": "Где мой кот?",
+    "audio": "audio/pre_a1/s_d73ed900c7.mp3"
    },
    "ar": {
     "text": "أين قطي؟"
@@ -733,7 +750,8 @@
    "slug": "v_gde_mama_6",
    "ru": {
     "text": "Кот здесь.",
-    "stressed_text": "Кот здесь."
+    "stressed_text": "Кот здесь.",
+    "audio": "audio/pre_a1/s_fd56adc9fc.mp3"
    },
    "ar": {
     "text": "القط هنا."

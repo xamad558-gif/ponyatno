@@ -43,7 +43,8 @@
     "transliteration": {
      "lat": "drug",
      "ar": "دروك"
-    }
+    },
+    "audio": "audio/pre_a1/w_drug.mp3"
    },
    "ar": [
     {
@@ -77,7 +78,8 @@
     "transliteration": {
      "lat": "sad",
      "ar": "سات"
-    }
+    },
+    "audio": "audio/pre_a1/w_sad.mp3"
    },
    "ar": [
     {
@@ -111,7 +113,8 @@
     "transliteration": {
      "lat": "glaz",
      "ar": "غلاس"
-    }
+    },
+    "audio": "audio/pre_a1/w_glaz.mp3"
    },
    "ar": [
     {
@@ -145,7 +148,8 @@
     "transliteration": {
      "lat": "zub",
      "ar": "زوپ"
-    }
+    },
+    "audio": "audio/pre_a1/w_zub.mp3"
    },
    "ar": [
     {
@@ -179,7 +183,8 @@
     "transliteration": {
      "lat": "nozh",
      "ar": "نوش"
-    }
+    },
+    "audio": "audio/pre_a1/w_nozh.mp3"
    },
    "ar": [
     {
@@ -213,7 +218,8 @@
     "transliteration": {
      "lat": "muzh",
      "ar": "موش"
-    }
+    },
+    "audio": "audio/pre_a1/w_muzh.mp3"
    },
    "ar": [
     {
@@ -412,7 +418,8 @@
    "slug": "s9_drug",
    "ru": {
     "text": "Это мой друг.",
-    "stressed_text": "Э́то мой друг."
+    "stressed_text": "Э́то мой друг.",
+    "audio": "audio/pre_a1/s_62f4259b3c.mp3"
    },
    "ar": {
     "text": "هذا صديقي."
@@ -439,7 +446,8 @@
    "slug": "s9_sad",
    "ru": {
     "text": "Сад там, дом тут.",
-    "stressed_text": "Сад там, дом тут."
+    "stressed_text": "Сад там, дом тут.",
+    "audio": "audio/pre_a1/s_61d36e8e8c.mp3"
    },
    "ar": {
     "text": "الحديقة هناك، والبيت هنا."
@@ -466,7 +474,8 @@
    "slug": "s9_nozh",
    "ru": {
     "text": "Хлеб тут, нож там.",
-    "stressed_text": "Хлеб тут, нож там."
+    "stressed_text": "Хлеб тут, нож там.",
+    "audio": "audio/pre_a1/s_ff7b8929f0.mp3"
    },
    "ar": {
     "text": "الخبز هنا، والسكين هناك."
@@ -493,7 +502,8 @@
    "slug": "s9_muzh",
    "ru": {
     "text": "Это мой муж. Он тут.",
-    "stressed_text": "Э́то мой муж. Он тут."
+    "stressed_text": "Э́то мой муж. Он тут.",
+    "audio": "audio/pre_a1/s_5055eeff33.mp3"
    },
    "ar": {
     "text": "هذا زوجي. هو هنا."
@@ -520,7 +530,8 @@
    "slug": "s9_zub",
    "ru": {
     "text": "Это зуб? Нет, это нос.",
-    "stressed_text": "Э́то зуб? Нет, э́то нос."
+    "stressed_text": "Э́то зуб? Нет, э́то нос.",
+    "audio": "audio/pre_a1/s_6cd9a5f8b6.mp3"
    },
    "ar": {
     "text": "هل هذا سن؟ لا، هذا أنف."
@@ -551,7 +562,8 @@
    "slug": "s9_glaz",
    "ru": {
     "text": "Глаз, нос, голова.",
-    "stressed_text": "Глаз, нос, голова́."
+    "stressed_text": "Глаз, нос, голова́.",
+    "audio": "audio/pre_a1/s_ac26fe52ff.mp3"
    },
    "ar": {
     "text": "عين، أنف، رأس."
@@ -582,7 +594,8 @@
    "slug": "v_drug_1",
    "ru": {
     "text": "Амина, кто это?",
-    "stressed_text": "Ами́на, кто э́то?"
+    "stressed_text": "Ами́на, кто э́то?",
+    "audio": "audio/pre_a1/s_7e5e907de9.mp3"
    },
    "ar": {
     "text": "أمينة، مَن هذا؟"
@@ -599,7 +612,8 @@
    "slug": "v_drug_2",
    "ru": {
     "text": "Это мой муж.",
-    "stressed_text": "Э́то мой муж."
+    "stressed_text": "Э́то мой муж.",
+    "audio": "audio/pre_a1/s_2b0f2705a6.mp3"
    },
    "ar": {
     "text": "هذا زوجي."
@@ -616,7 +630,8 @@
    "slug": "v_drug_3",
    "ru": {
     "text": "Это сад?",
-    "stressed_text": "Э́то сад?"
+    "stressed_text": "Э́то сад?",
+    "audio": "audio/pre_a1/s_9e678e1e4b.mp3"
    },
    "ar": {
     "text": "هل هذه حديقة؟"
@@ -633,7 +648,8 @@
    "slug": "v_drug_4",
    "ru": {
     "text": "Да, сад. Там мой дом.",
-    "stressed_text": "Да, сад. Там мой дом."
+    "stressed_text": "Да, сад. Там мой дом.",
+    "audio": "audio/pre_a1/s_53865f7ab3.mp3"
    },
    "ar": {
     "text": "نعم، حديقة. وهناك بيتي."
@@ -650,7 +666,8 @@
    "slug": "v_drug_5",
    "ru": {
     "text": "Кто это? Друг?",
-    "stressed_text": "Кто э́то? Друг?"
+    "stressed_text": "Кто э́то? Друг?",
+    "audio": "audio/pre_a1/s_0b89133733.mp3"
    },
    "ar": {
     "text": "مَن هذا؟ صديق؟"
@@ -667,7 +684,8 @@
    "slug": "v_drug_6",
    "ru": {
     "text": "Да, мой друг.",
-    "stressed_text": "Да, мой друг."
+    "stressed_text": "Да, мой друг.",
+    "audio": "audio/pre_a1/s_7134121a55.mp3"
    },
    "ar": {
     "text": "نعم، صديقي."
