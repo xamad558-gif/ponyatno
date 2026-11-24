@@ -82,3 +82,46 @@ def test_nothing_outside_the_folder_or_missing_is_served(client, db, key):
 ])
 def test_an_unknown_or_malformed_id_is_404(client, asset_id):
     assert client.get(f"/media/{asset_id}").status_code == 404
+
+
+# --- recordings ----------------------------------------------------------------------
+
+def recording(db, key: str) -> str:
+    from server.core.storage import audio_asset_id
+    db.execute(text(
+        "INSERT INTO sentence (group_id, lang, text, status, audio_key) "
+        "VALUES (nextval('sentence_group_seq'), 'ru', :t, 'published', :k)"
+    ), {"t": f"Тест {key}.", "k": key})
+    return audio_asset_id(key)
+
+
+@pytest.fixture
+def folder(tmp_path, monkeypatch):
+    import server.content.media as module
+    monkeypatch.setattr(module, "MEDIA_ROOT", tmp_path)
+    (tmp_path / "audio").mkdir()
+    (tmp_path / "audio" / "s_test.mp3").write_bytes(b"ID3\x04fake mp3")
+    (tmp_path / "audio" / "stray.mp3").write_bytes(b"ID3\x04not in any lesson")
+    return tmp_path
+
+
+def test_a_recording_a_sentence_uses_is_served_as_audio(client, db, folder):
+    response = client.get(f"/media/{recording(db, 'audio/s_test.mp3')}")
+    assert response.status_code == 200
+    assert response.headers["content-type"] == "audio/mpeg"
+    assert response.content.startswith(b"ID3")
+
+
+def test_a_recording_no_lesson_uses_is_not_served(client, folder):
+    from server.core.storage import audio_asset_id
+    assert client.get(f"/media/{audio_asset_id('audio/stray.mp3')}").status_code == 404
+
+
+@pytest.mark.parametrize("key", ["audio/missing.mp3", "../media.py", "audio/../../secret.mp3"])
+def test_a_missing_or_outside_recording_is_404(client, db, folder, key):
+    assert client.get(f"/media/{recording(db, key)}").status_code == 404
+
+
+@pytest.mark.parametrize("asset_id", ["aud_", "aud_xyz", "aud_0123456789abcdeg", "aud_0123456789ABCDEF"])
+def test_a_malformed_recording_id_is_404(client, asset_id):
+    assert client.get(f"/media/{asset_id}").status_code == 404
