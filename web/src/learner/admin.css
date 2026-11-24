@@ -1,0 +1,15 @@
+.adm-stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.adm-stat { display: grid; gap: 2px; }
+.adm-stat strong { font-size: 24px; }
+.adm-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.adm-filters input, .adm-filters select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.adm-table-wrap { overflow-x: auto; max-width: 100%; }
+.adm-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.adm-table th, .adm-table td { text-align: start; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.adm-table th { color: var(--muted); font-weight: 500; font-size: 13px; }
+.adm-table tr.off td { color: var(--muted); }
+.adm-table .row-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.adm-table .row-actions input { font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 7px; width: 12em; }
+.adm-email { direction: ltr; unicode-bidi: isolate; }
+.adm-note { color: var(--ok, #2f7d4f); }
+.adm-err { color: var(--accent); }
