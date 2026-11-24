@@ -18,6 +18,10 @@
     alembic upgrade head                 # база приложения: только upgrade
     pytest -q                            # тесты идут в TEST_DATABASE_URL
 
+Сервер: `uvicorn server.main:app --reload`, или `docker compose up -d api`.
+Проверка: `GET /health` (процесс жив), `GET /ready` (база доступна).
+`JWT_SECRET` обязателен, не короче 32 символов, иначе сервер не запустится.
+
 `DATABASE_URL` указывает на базу приложения, `TEST_DATABASE_URL` — на тестовую.
 Тесты миграций выполняют `downgrade base`, поэтому читают только
 `TEST_DATABASE_URL`: без него или с именем базы не на `_test` они останавливаются

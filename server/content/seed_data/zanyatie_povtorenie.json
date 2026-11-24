@@ -1,0 +1,1113 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "zanyatie_povtorenie",
+  "level": "pre_a1",
+  "position": 5,
+  "topic": {
+   "slug": "na_zanyatii",
+   "title": {
+    "ru": "На заня́тии",
+    "ar": "في الصف",
+    "en": "In class",
+    "fr": "En cours"
+   }
+  },
+  "title": {
+   "ru": "На заня́тии",
+   "ar": "في الصف: مراجعة الوحدة 5",
+   "en": "In class: unit 5 review",
+   "fr": "En cours : révision de l’unité 5"
+  },
+  "objective": {
+   "ru": "Понима́ю зада́ния на уро́ке и называ́ю чи́сла и дни.",
+   "ar": "أستطيع أن أنفذ تعليمات متتالية، وأقول الأرقام والأيام.",
+   "en": "I can follow a series of instructions and say numbers and days.",
+   "fr": "Je sais suivre une série de consignes et dire les nombres et les jours."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "nomer",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "номер",
+    "pos": "noun",
+    "stressed_form": "но́мер",
+    "gender": "m",
+    "transliteration": {
+     "lat": "nomer",
+     "ar": "نومير"
+    }
+   },
+   "ar": [
+    {
+     "form": "رقم"
+    }
+   ],
+   "en": [
+    {
+     "form": "number"
+    }
+   ],
+   "fr": [
+    {
+     "form": "numéro"
+    }
+   ]
+  },
+  {
+   "slug": "vse",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "все",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "vse",
+     "ar": "ڤسيه"
+    }
+   },
+   "ar": [
+    {
+     "form": "الجميع، كلهم"
+    }
+   ],
+   "en": [
+    {
+     "form": "everybody, all"
+    }
+   ],
+   "fr": [
+    {
+     "form": "tous, tout le monde"
+    }
+   ]
+  },
+  {
+   "slug": "pravilno",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "правильно",
+    "pos": "adv",
+    "stressed_form": "пра́вильно",
+    "transliteration": {
+     "lat": "pravil'no",
+     "ar": "پراڤيلنا"
+    }
+   },
+   "ar": [
+    {
+     "form": "صحيح"
+    }
+   ],
+   "en": [
+    {
+     "form": "correct, right"
+    }
+   ],
+   "fr": [
+    {
+     "form": "c’est juste, correct"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s28_nomer",
+   "ru": {
+    "text": "Номер шесть: читайте.",
+    "stressed_text": "Но́мер шесть: чита́йте."
+   },
+   "ar": {
+    "text": "رقم ستة: اقرؤوا."
+   },
+   "en": {
+    "text": "Number six: read."
+   },
+   "fr": {
+    "text": "Numéro six : lisez."
+   },
+   "lexemes": [
+    {
+     "concept": "nomer",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s28_pravilno",
+   "ru": {
+    "text": "Правильно! Очень хорошо.",
+    "stressed_text": "Пра́вильно! О́чень хорошо́."
+   },
+   "ar": {
+    "text": "صحيح! جيد جدًا."
+   },
+   "en": {
+    "text": "Correct! Very good."
+   },
+   "fr": {
+    "text": "C’est juste ! Très bien."
+   },
+   "lexemes": [
+    {
+     "concept": "pravilno",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s28_vse",
+   "ru": {
+    "text": "Все вместе: один, два, три!",
+    "stressed_text": "Все вме́сте: оди́н, два, три!"
+   },
+   "ar": {
+    "text": "كلكم معًا: واحد، اثنان، ثلاثة!"
+   },
+   "en": {
+    "text": "Everybody together: one, two, three!"
+   },
+   "fr": {
+    "text": "Tous ensemble : un, deux, trois !"
+   },
+   "lexemes": [
+    {
+     "concept": "vse",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phr_classroom"
+  },
+  {
+   "slug": "s28_dni",
+   "ru": {
+    "text": "Сегодня четверг, завтра пятница.",
+    "stressed_text": "Сего́дня четве́рг, за́втра пя́тница."
+   },
+   "ar": {
+    "text": "اليوم الخميس، وغدًا الجمعة."
+   },
+   "en": {
+    "text": "Today is Thursday, tomorrow is Friday."
+   },
+   "fr": {
+    "text": "Aujourd’hui c’est jeudi, demain vendredi."
+   },
+   "lexemes": [],
+   "grammar_code": "phr_days"
+  },
+  {
+   "slug": "s28_pishite",
+   "ru": {
+    "text": "Пишите: двадцать, двенадцать.",
+    "stressed_text": "Пиши́те: два́дцать, двена́дцать."
+   },
+   "ar": {
+    "text": "اكتبوا: عشرون، اثنا عشر."
+   },
+   "en": {
+    "text": "Write: twenty, twelve."
+   },
+   "fr": {
+    "text": "Écrivez : vingt, douze."
+   },
+   "lexemes": [],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s28_komnata",
+   "ru": {
+    "text": "Урок здесь, комната семнадцать.",
+    "stressed_text": "Уро́к здесь, ко́мната семна́дцать."
+   },
+   "ar": {
+    "text": "الحصة هنا، في الغرفة سبعة عشر."
+   },
+   "en": {
+    "text": "The lesson is here, room seventeen."
+   },
+   "fr": {
+    "text": "Le cours est ici, salle dix-sept."
+   },
+   "lexemes": [],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "v_na_zanyatii_1",
+   "ru": {
+    "text": "Здравствуйте! Сегодня среда. Откройте тетради.",
+    "stressed_text": "Здра́вствуйте! Сего́дня среда́. Откро́йте тетра́ди."
+   },
+   "ar": {
+    "text": "مرحبًا! اليوم الأربعاء. افتحوا الدفاتر."
+   },
+   "en": {
+    "text": "Hello! Today is Wednesday. Open your notebooks."
+   },
+   "fr": {
+    "text": "Bonjour ! Aujourd’hui, c’est mercredi. Ouvrez vos cahiers."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_zanyatii_2",
+   "ru": {
+    "text": "Номер?",
+    "stressed_text": "Но́мер?"
+   },
+   "ar": {
+    "text": "أي رقم؟"
+   },
+   "en": {
+    "text": "Which number?"
+   },
+   "fr": {
+    "text": "Quel numéro ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_zanyatii_3",
+   "ru": {
+    "text": "Номер десять. Читайте, Том.",
+    "stressed_text": "Но́мер де́сять. Чита́йте, Том."
+   },
+   "ar": {
+    "text": "رقم عشرة. اقرأ يا توم."
+   },
+   "en": {
+    "text": "Number ten. Read, Tom."
+   },
+   "fr": {
+    "text": "Numéro dix. Lisez, Tom."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_zanyatii_4",
+   "ru": {
+    "text": "Пятнадцать, шестнадцать, семнадцать…",
+    "stressed_text": "Пятна́дцать, шестна́дцать, семна́дцать…"
+   },
+   "ar": {
+    "text": "خمسة عشر، ستة عشر، سبعة عشر…"
+   },
+   "en": {
+    "text": "Fifteen, sixteen, seventeen…"
+   },
+   "fr": {
+    "text": "Quinze, seize, dix-sept…"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_zanyatii_5",
+   "ru": {
+    "text": "Правильно! Амина, пишите.",
+    "stressed_text": "Пра́вильно! Ами́на, пиши́те."
+   },
+   "ar": {
+    "text": "صحيح! أمينة، اكتبي."
+   },
+   "en": {
+    "text": "Correct! Amina, write."
+   },
+   "fr": {
+    "text": "C’est juste ! Amina, écrivez."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_na_zanyatii_6",
+   "ru": {
+    "text": "Хорошо.",
+    "stressed_text": "Хорошо́."
+   },
+   "ar": {
+    "text": "حسنًا."
+   },
+   "en": {
+    "text": "OK."
+   },
+   "fr": {
+    "text": "D’accord."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phr_classroom",
+   "new": false,
+   "title": {
+    "ru": "Слова́ на заня́тии",
+    "ar": "تعليمات الصف",
+    "en": "Classroom instructions",
+    "fr": "Les consignes en classe"
+   },
+   "explanation": {
+    "ar": "**تذكير:** чита́йте، слу́шайте، пиши́те، смотри́те، отвеча́йте، откро́йте، закро́йте.",
+    "en": "**Reminder:** чита́йте, слу́шайте, пиши́те, смотри́те, отвеча́йте, откро́йте, закро́йте.",
+    "fr": "**Rappel :** чита́йте, слу́шайте, пиши́те, смотри́те, отвеча́йте, откро́йте, закро́йте."
+   },
+   "examples": []
+  },
+  {
+   "code": "num_cardinal",
+   "new": false,
+   "title": {
+    "ru": "Чи́сла 0–10",
+    "ar": "الأرقام 0–10",
+    "en": "Numbers 0–10",
+    "fr": "Les nombres de 0 à 10"
+   },
+   "explanation": {
+    "ar": "**تذكير:** ноль، оди́н، два، три، четы́ре، пять، шесть، семь، во́семь، де́вять، де́сять.",
+    "en": "**Reminder:** ноль, оди́н, два, три, четы́ре, пять, шесть, семь, во́семь, де́вять, де́сять.",
+    "fr": "**Rappel :** ноль, оди́н, два, три, четы́ре, пять, шесть, семь, во́семь, де́вять, де́сять."
+   },
+   "examples": []
+  },
+  {
+   "code": "num_teens",
+   "new": false,
+   "title": {
+    "ru": "Чи́сла 11–20",
+    "ar": "الأرقام 11–20: ‎-на́дцать",
+    "en": "Numbers 11–20: -на́дцать",
+    "fr": "Les nombres de 11 à 20 : -на́дцать"
+   },
+   "explanation": {
+    "ar": "**تذكير:** الرقم + ‎-на́дцать، وдвена́дцать بـдве، و20 = два́дцать.",
+    "en": "**Reminder:** digit + -на́дцать; двена́дцать with две; 20 = два́дцать.",
+    "fr": "**Rappel :** chiffre + -на́дцать ; двена́дцать avec две ; 20 = два́дцать."
+   },
+   "examples": []
+  },
+  {
+   "code": "phr_days",
+   "new": false,
+   "title": {
+    "ru": "Дни неде́ли",
+    "ar": "أيام الأسبوع",
+    "en": "The days of the week",
+    "fr": "Les jours de la semaine"
+   },
+   "explanation": {
+    "ar": "**تذكير:** الأسبوع من понеде́льник إلى воскресе́нье، والأيام بحرف صغير.",
+    "en": "**Reminder:** the week runs from понеде́льник to воскресе́нье; days take a small letter.",
+    "fr": "**Rappel :** la semaine va de понеде́льник à воскресе́нье ; les jours prennent une minuscule."
+   },
+   "examples": []
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_na_zanyatii",
+   "title": {
+    "ru": "На заня́тии",
+    "ar": "في الصف",
+    "en": "In class",
+    "fr": "En cours"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_zanyatii_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_na_zanyatii_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_zanyatii_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_na_zanyatii_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_na_zanyatii_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_na_zanyatii_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex28_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "المعلّمة لأمينة: «اكتبي».",
+    "en": "The teacher to Amina: “Write.”",
+    "fr": "Le professeur à Amina : « Écrivez. »"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пиши́те."
+     },
+     {
+      "id": "b",
+      "text": "Слу́шайте."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Слу́шайте = استمعوا.",
+     "en": "Слу́шайте = listen.",
+     "fr": "Слу́шайте = écoutez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex28_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٨ = ?",
+    "en": "18 = ?",
+    "fr": "18 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "восемна́дцать"
+     },
+     {
+      "id": "b",
+      "text": "во́семь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "во́семь = 8.",
+     "en": "во́семь = 8.",
+     "fr": "во́семь = 8.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex28_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "بعد вто́рник يأتي:",
+    "en": "After вто́рник comes:",
+    "fr": "Après вто́рник vient :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "среда́"
+     },
+     {
+      "id": "b",
+      "text": "четве́рг"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "четве́рг بعد среда́.",
+     "en": "четве́рг comes after среда́.",
+     "fr": "четве́рг vient après среда́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex28_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي يوم اليوم؟",
+    "en": "What day is it today?",
+    "fr": "Quel jour sommes-nous ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "среда́"
+     },
+     {
+      "id": "b",
+      "text": "четве́рг"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Сего́дня среда́.»",
+     "en": "Olga says «Сего́дня среда́.»",
+     "fr": "Olga dit « Сего́дня среда́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex28_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ما رقم التمرين؟",
+    "en": "What is the exercise number?",
+    "fr": "Quel est le numéro de l’exercice ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́сять"
+     },
+     {
+      "id": "b",
+      "text": "два"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Но́мер де́сять.»",
+     "en": "Olga says «Но́мер де́сять.»",
+     "fr": "Olga dit « Но́мер де́сять. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex28_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تقول أولغا بعد قراءة توم؟",
+    "en": "What does Olga say after Tom reads?",
+    "fr": "Que dit Olga après la lecture de Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пра́вильно!"
+     },
+     {
+      "id": "b",
+      "text": "Ещё раз!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Пра́вильно!»",
+     "en": "Olga says «Пра́вильно!»",
+     "fr": "Olga dit « Пра́вильно ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex28_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، м، й، ь، е.",
+    "en": "Missing letters: я, м, й, ь, е.",
+    "fr": "Lettres manquantes : я, м, й, ь, е."
+   },
+   "payload": {
+    "text": "Сего́дн{1} пя́тница. Но́мер се{2}на́дцать. Чита́{3}те! Пра́вил{4}но! Все вм{5}сте!",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "м"
+     ],
+     "3": [
+      "й"
+     ],
+     "4": [
+      "ь"
+     ],
+     "5": [
+      "е"
+     ]
+    }
+   },
+   "feedback": {
+    "4": {
+     "ar": "пра́вильно فيها ‎-ь: пра́виль-но.",
+     "en": "пра́вильно has a -ь: пра́виль-но.",
+     "fr": "пра́вильно contient un -ь : пра́виль-но.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q28_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«صحيح!» بالروسية:",
+    "en": "“Correct!” in Russian:",
+    "fr": "« C’est juste ! » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пра́вильно!"
+     },
+     {
+      "id": "b",
+      "text": "Повтори́те!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Повтори́те = كرّروا.",
+     "en": "Повтори́те = repeat.",
+     "fr": "Повтори́те = répétez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q28_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٠ = ?",
+    "en": "10 = ?",
+    "fr": "10 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́сять"
+     },
+     {
+      "id": "b",
+      "text": "два́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "два́дцать = 20.",
+     "en": "два́дцать = 20.",
+     "fr": "два́дцать = 20.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q28_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«أغلقوا النافذة»:",
+    "en": "“Close the window”:",
+    "fr": "« Fermez la fenêtre » :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Закро́йте окно́."
+     },
+     {
+      "id": "b",
+      "text": "Откро́йте окно́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Откро́йте = افتحوا.",
+     "en": "Откро́йте = open.",
+     "fr": "Откро́йте = ouvrez.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q28_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«الأربعاء» بالروسية:",
+    "en": "“Wednesday” in Russian:",
+    "fr": "« Mercredi » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "среда́"
+     },
+     {
+      "id": "b",
+      "text": "суббо́та"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "суббо́та = السبت.",
+     "en": "суббо́та = Saturday.",
+     "fr": "суббо́та = samedi.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q28_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Пра́вильно! О́чень хорошо́."
+     },
+     {
+      "id": "b",
+      "text": "Повтори́те, пожа́луйста."
+     }
+    ],
+    "sentence": "s28_pravilno"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "المعلّمة تمدح: «Пра́вильно!»",
+     "en": "The teacher praises: «Пра́вильно!»",
+     "fr": "Le professeur félicite : « Пра́вильно ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q28_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٢ + ٣ = ?",
+    "en": "2 + 3 = ?",
+    "fr": "2 + 3 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "пять"
+     },
+     {
+      "id": "b",
+      "text": "шесть"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "2 + 3 = 5 = пять.",
+     "en": "2 + 3 = 5 = пять.",
+     "fr": "2 + 3 = 5 = пять.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "nomer"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vse"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pravilno"
+  },
+  {
+   "position": 4,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_nomer"
+  },
+  {
+   "position": 5,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_pravilno"
+  },
+  {
+   "position": 6,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_vse"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_dni"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_pishite"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_komnata"
+  },
+  {
+   "position": 10,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_classroom"
+  },
+  {
+   "position": 11,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "num_cardinal"
+  },
+  {
+   "position": 12,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "num_teens"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_days"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex28_g1"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex28_g2"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex28_g3"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_na_zanyatii"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex28_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex28_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex28_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s28_pravilno"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s28_vse"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s28_dni"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex28_write"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_1"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_2"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_3"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_4"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_5"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_6"
+  }
+ ]
+}

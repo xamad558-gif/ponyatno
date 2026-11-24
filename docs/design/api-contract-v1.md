@@ -2,6 +2,8 @@
 
 العقد الملزم بين نظام المحتوى (Хамад) ونظام المتعلّم (Ахмед).
 
+> **منذ 07.11:** النوعان `scene` و`locate` يُعادان في `/api/v2/` فقط. انظر `api-contract-v2.md`.
+
 > **قاعدة الالتزام:** بعد اعتماد هذه الوثيقة، لا يكتب أحمد شكل JSON من عنده، ولا يغيّر Хамад الاستجابة من طرفه. أي تغيير = تغيير عقد موثَّق في §10، وتغيير كاسر = `/api/v2/`.
 
 ---
@@ -533,6 +535,7 @@ class DialogueItem(ItemBase):
 class ExerciseOption(BaseModel):
     id: str
     text_target: str | None = None
+    text_explain: str | None = None  # 10.11.2026, see api-contract-v2.md
     image: Image | None = None
 
 
@@ -651,5 +654,6 @@ class LessonResponse(BaseModel):
 | 7 | `target.marked_text` اختياري في كل نص جملة | لا | 2026-11-03 |
 | 8 | ترتيب `explanations` يتبع `lexeme.position` (كان العقد يعد به ولا عمود له) | لا | 2026-11-03 |
 | 9 | `app_user` → `user_account` في جدول المعاملات | لا | 2026-11-03 |
+| 12 | تصحيح السجل رقم 10: `scene` و`locate` كاسران للمستهلك القديم. ينتقلان إلى `/api/v2/` (ADR 0003)، و`/api/v1/` لا يعيدهما | نعم | 2026-11-07 |
 | 11 | `MissingExplanation.item_id` اختياري: `null` مع `field = "cover_image.alt_explain"` يعني غلاف الدرس (R7) | لا | 2026-11-07 |
 | 10 | الهجرة 003: كائن `Image` (`width`، `height`، `alt_explain`)، `cover_image`، صورة السطر و`speaker_point`، النوع `locate`، العنصر `scene`؛ وقاعدة «تجاهل `type` المجهول» | لا (حقول اختيارية ونوع جديد) | 2026-11-05 |

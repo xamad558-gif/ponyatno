@@ -1,0 +1,436 @@
+"""The seeded lessons, read back through the real endpoint."""
+
+from __future__ import annotations
+
+import os
+import subprocess
+from datetime import UTC, datetime, timedelta
+
+import jwt
+import pytest
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+from sqlalchemy import create_engine, text
+from sqlalchemy.orm import Session
+
+from _safety import safe_test_dsn
+from old_consumer import OldLesson
+from server.content.api import v1, v2
+from server.content.schemas import LessonResponse
+from server.content.seed import plain, seed, stressed
+from server.content.services.lesson_item import grade
+from server.core.db import get_session
+from server.core.errors import install_error_handlers
+from server.core.settings import Settings, get_settings
+from server.core.storage import get_media_urls
+
+DSN = safe_test_dsn()
+SECRET = "s" * 40
+UNIVERSITY = "v-universitete"
+
+
+class FakeMedia:
+    def url(self, key: str, asset_id: str) -> str:
+        return f"https://media.test/{asset_id}"
+
+
+@pytest.fixture(scope="module")
+def engine():
+    subprocess.run(
+        ["alembic", "upgrade", "head"],
+        check=True,
+        capture_output=True,
+        env={**os.environ, "DATABASE_URL": DSN},
+    )
+    eng = create_engine(DSN, future=True)
+    yield eng
+    eng.dispose()
+
+
+@pytest.fixture
+def db(engine):
+    with engine.connect() as conn:
+        trans = conn.begin()
+        yield conn
+        trans.rollback()
+
+
+@pytest.fixture
+def session(db):
+    with Session(bind=db, join_transaction_mode="create_savepoint") as s:
+        yield s
+
+
+@pytest.fixture
+def seeded(session):
+    result = seed(session)
+    session.flush()
+    return result
+
+
+@pytest.fixture
+def client(db):
+    app = FastAPI()
+    install_error_handlers(app)
+    app.include_router(v1)
+    app.include_router(v2)
+
+    def provide():
+        with Session(bind=db, join_transaction_mode="create_savepoint") as s:
+            yield s
+
+    app.dependency_overrides[get_session] = provide
+    app.dependency_overrides[get_media_urls] = FakeMedia
+    app.dependency_overrides[get_settings] = lambda: Settings(
+        _env_file=None, database_url=DSN, jwt_secret=SECRET
+    )
+    return TestClient(app, raise_server_exceptions=False)
+
+
+def student(db, explain: str) -> dict:
+    user = db.execute(
+        text(
+            "INSERT INTO user_account (email, password_hash, full_name, role, native_lang, "
+            "ui_lang, explain_lang) VALUES (:e, 'x', 'S', 'student', 'ar', :x, :x) RETURNING id"
+        ),
+        {"e": f"{explain}@x.org", "x": explain},
+    ).scalar_one()
+    value = jwt.encode(
+        {"sub": str(user), "exp": datetime.now(UTC) + timedelta(minutes=5)}, SECRET, "HS256"
+    )
+    return {"Authorization": f"Bearer {value}"}
+
+
+def lesson(client, db, seeded, explain: str, version: str = "v2", slug: str = UNIVERSITY) -> dict:
+    response = client.get(
+        f"/api/{version}/content/lessons/{seeded.lessons[slug]}", headers=student(db, explain)
+    )
+    assert response.status_code == 200, response.text
+    return response.json()
+
+
+def test_plain_and_stressed_forms_come_from_one_source():
+    assert plain("уч[у́сь]") == "учусь"
+    assert stressed("уч[у́сь]") == "учу́сь"
+    assert stressed("жить") is None
+
+
+def test_running_it_twice_changes_nothing(session, db):
+    first = seed(session)
+    session.flush()
+    before = db.execute(text("SELECT count(*) FROM lexeme")).scalar_one()
+    second = seed(session)
+    assert (first.created, second.created) == (True, False)
+    assert second.lessons == first.lessons
+    assert db.execute(text("SELECT count(*) FROM lexeme")).scalar_one() == before
+
+
+def test_the_author_cannot_log_in(seeded, db):
+    value = db.execute(text(
+        "SELECT password_hash FROM user_account WHERE email = 'content-seed@ponyatno.local'"
+    )).scalar_one()
+    assert value == "!"
+
+
+def test_it_passes_the_contract(client, db, seeded):
+    LessonResponse.model_validate(lesson(client, db, seeded, "ar"))
+
+
+def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
+    types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
+    assert types == (
+        ["vocabulary"] * 8 + ["sentence"] * 5 + ["verb"] * 2 + ["grammar", "dialogue"]
+        + ["sentence"] * 3 + ["exercise"] * 11
+    )
+
+
+def test_it_can_be_published_russian_and_english_are_complete(client, db, seeded):
+    """Д-32: every item has Russian text and an English translation."""
+    body = lesson(client, db, seeded, "en")
+    assert body["lang"]["missing_explanations"] == []
+
+
+def test_arabic_is_complete_too(client, db, seeded):
+    assert lesson(client, db, seeded, "ar")["lang"]["missing_explanations"] == []
+
+
+def test_french_falls_back_to_english_and_declares_it(client, db, seeded):
+    body = lesson(client, db, seeded, "fr")
+    assert body["title_explain"] == "At university"
+    entries = body["lang"]["missing_explanations"]
+    assert entries
+    assert {e["used_lang"] for e in entries} == {"en"}
+
+
+def test_marked_text_reaches_the_client(client, db, seeded):
+    items = lesson(client, db, seeded, "ar")["items"]
+    sentence = next(i for i in items if i["type"] == "sentence")
+    assert sentence["target"]["text"] == "Я учусь в университете."
+    assert sentence["target"]["marked_text"] == "Я учу́сь в университе́т[е]."
+
+
+def test_words_show_their_examples(client, db, seeded):
+    items = lesson(client, db, seeded, "ar")["items"]
+    word = next(i for i in items if i["lexeme"]["form"] == "университет")
+    assert word["lexeme"]["stressed_form"] == "университе́т"
+    assert word["examples"][0]["explain"]["text"] == "أدرس في الجامعة."
+
+
+def test_a_verb_shows_six_present_forms(client, db, seeded):
+    items = lesson(client, db, seeded, "ar")["items"]
+    verb = next(i for i in items if i["type"] == "verb")
+    assert [f["form"] for f in verb["forms"]] == [
+        "учусь", "учишься", "учится", "учимся", "учитесь", "учатся",
+    ]
+
+
+def test_the_dialogue_has_seven_lines(client, db, seeded):
+    items = lesson(client, db, seeded, "ar")["items"]
+    dialogue = next(i for i in items if i["type"] == "dialogue")
+    assert len(dialogue["lines"]) == 7
+    assert dialogue["lines"][1]["speaker"] == "Секретарь"
+
+
+def test_each_exercise_grades_its_own_answer(client, db, seeded, session):
+    items = lesson(client, db, seeded, "ar")["items"]
+    exercises = [i for i in items if i["type"] == "exercise"]
+    for exercise in exercises:
+        validation = exercise["validation"]
+        if "correct_option_id" in validation:
+            right = {"id": validation["correct_option_id"]}
+        else:
+            right = validation
+        assert grade(session, exercise_id=exercise["exercise_id"], answer=right)
+        assert not grade(session, exercise_id=exercise["exercise_id"], answer={"id": "z"})
+
+
+def test_an_old_client_reads_it_through_v1(client, db, seeded):
+    OldLesson.model_validate(lesson(client, db, seeded, "ar", "v1"))
+
+
+# --- the first lesson of the course -------------------------------------------
+
+FIRST = "bukvy_1"
+
+
+def first(client, db, seeded, explain: str = "ar", version: str = "v2") -> dict:
+    return lesson(client, db, seeded, explain, version, slug=FIRST)
+
+
+def test_the_course_starts_from_zero(seeded, db):
+    level, topic, slug = db.execute(text(
+        "SELECT l.code, t.slug, s.slug FROM level l "
+        "JOIN topic t ON t.level_code = l.code JOIN lesson s ON s.topic_id = t.id "
+        "ORDER BY l.position, t.position, s.position LIMIT 1"
+    )).one()
+    assert (level, topic, slug) == ("pre_a1", "bukvy_i_zvuki", FIRST)
+
+
+def test_a1_comes_after_pre_a1(seeded, db):
+    rows = dict(db.execute(text("SELECT code, position FROM level")).all())
+    assert rows["pre_a1"] < rows["a1"]
+
+
+def test_an_older_database_with_a1_first_is_reordered(session, db):
+    db.execute(text(
+        "INSERT INTO level (code, title, position) VALUES ('a1', '{\"ru\": \"A1\"}', 1)"
+    ))
+    seed(session)
+    session.flush()
+    rows = dict(db.execute(text("SELECT code, position FROM level")).all())
+    assert (rows["pre_a1"], rows["a1"]) == (1, 2)
+
+
+def test_the_first_lesson_passes_the_contract(client, db, seeded):
+    LessonResponse.model_validate(first(client, db, seeded))
+
+
+def test_the_first_lesson_is_complete_in_arabic_and_english(client, db, seeded):
+    for explain in ("ar", "en"):
+        assert first(client, db, seeded, explain)["lang"]["missing_explanations"] == []
+
+
+def test_the_first_lesson_follows_its_steps(client, db, seeded):
+    types = [i["type"] for i in first(client, db, seeded)["items"]]
+    assert types == (
+        ["vocabulary"] * 6 + ["sentence"] * 5 + ["grammar"] + ["exercise"] * 3
+        + ["dialogue"] + ["exercise"] * 3 + ["sentence"] * 3 + ["exercise"]
+    )
+
+
+def test_the_first_words_are_the_planned_ones(client, db, seeded):
+    items = first(client, db, seeded)["items"]
+    words = [i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"]
+    assert words == ["мама", "кот", "там", "тут", "кто", "так"]
+    mama = next(i for i in items if i["type"] == "vocabulary")
+    assert mama["lexeme"]["stressed_form"] == "ма́ма"
+
+
+def test_the_lesson_test_never_reaches_the_lesson_endpoint(client, db, seeded):
+    """Step 8 carries the answers, so it is kept for /me/quizzes."""
+    stored = set(db.execute(
+        text("SELECT id FROM exercise WHERE lesson_id = :l AND answer_mode = 'server'"),
+        {"l": seeded.lessons[FIRST]},
+    ).scalars())
+    assert len(stored) == 6
+    served = {i["exercise_id"] for i in first(client, db, seeded)["items"] if i["type"] == "exercise"}
+    assert served and not served & stored
+
+
+def test_every_first_lesson_exercise_grades_its_own_answer(db, seeded, session):
+    rows = db.execute(
+        text("SELECT id, correct FROM exercise WHERE lesson_id = :l"),
+        {"l": seeded.lessons[FIRST]},
+    ).all()
+    assert len(rows) == 13
+    for exercise_id, correct in rows:
+        assert grade(session, exercise_id=exercise_id, answer=correct)
+        assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})
+
+
+def test_the_listening_question_points_at_its_sentence(db, seeded):
+    sentence = db.execute(text(
+        "SELECT s.text FROM exercise e JOIN sentence s ON s.id = (e.payload->>'sentence_id')::bigint "
+        "WHERE e.lesson_id = :l AND e.kind = 'listen'"
+    ), {"l": seeded.lessons[FIRST]}).scalar_one()
+    assert sentence == "Кот там."
+
+
+def test_the_dialogue_is_the_knock_at_the_door(client, db, seeded):
+    dialogue = next(i for i in first(client, db, seeded)["items"] if i["type"] == "dialogue")
+    assert [line["speaker"] for line in dialogue["lines"]] == ["Том", "Ма́ма", "Том", "Ма́ма"]
+
+
+def test_an_old_client_reads_the_first_lesson(client, db, seeded):
+    OldLesson.model_validate(first(client, db, seeded, version="v1"))
+
+
+# --- the course map ---------------------------------------------------------------
+
+def get_json(client, db, path: str, explain: str = "ar", headers: dict | None = None):
+    r = client.get(path, headers=headers or student(db, explain))
+    assert r.status_code == 200, r.text
+    return r.json()
+
+
+def test_the_levels_start_with_pre_a1_and_its_letters(client, db, seeded):
+    body = get_json(client, db, "/api/v1/content/levels")
+    assert [lv["code"] for lv in body["levels"]] == ["pre_a1", "a1"]
+    first = body["levels"][0]["topics"][0]
+    assert first["slug"] == "bukvy_i_zvuki"
+    assert first["lessons_count"] == 7
+    assert first["title_explain"] == "الحروف والأصوات"
+
+
+def test_the_topic_map_lists_its_lessons_as_stations_in_order(client, db, seeded):
+    topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
+    body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", explain="en")
+    assert [s["slug"] for s in body["lessons"]] == [
+        "bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"]
+    assert [s["position"] for s in body["lessons"]] == [1, 2, 3, 4, 5, 6, 7]
+    assert body["lessons"][0]["objective_explain"].startswith("I can read")
+
+
+def test_pre_a1_has_six_units_in_course_order(client, db, seeded):
+    body = get_json(client, db, "/api/v1/content/levels")
+    topics = body["levels"][0]["topics"]
+    assert [t["slug"] for t in topics] == [
+        "bukvy_i_zvuki", "kak_zvuchit_slovo", "zdravstvuyte", "moi_veshchi", "na_zanyatii", "ya_chitayu"]
+    assert [t["lessons_count"] for t in topics] == [7, 5, 6, 5, 5, 5]
+    unit3 = db.execute(text("SELECT id FROM topic WHERE slug = 'zdravstvuyte'")).scalar_one()
+    stations = get_json(client, db, f"/api/v1/content/topics/{unit3}", explain="fr")["lessons"]
+    assert [s["slug"] for s in stations] == [
+        "privet", "kto_eto", "chto_eto", "otkuda", "vezhlivo", "znakomstvo_povtorenie"]
+    assert all(s["objective_explain"] for s in stations)
+
+
+def test_an_unpublished_lesson_is_not_a_station(client, db, seeded):
+    db.execute(text("UPDATE lesson SET status = 'draft', published_at = NULL WHERE slug = 'bukvy_3'"))
+    topic_id = db.execute(text("SELECT id FROM topic WHERE slug = 'bukvy_i_zvuki'")).scalar_one()
+    headers = student(db, "ar")
+    body = get_json(client, db, f"/api/v1/content/topics/{topic_id}", headers=headers)
+    assert [s["slug"] for s in body["lessons"]] == [
+        "bukvy_1", "bukvy_2", "bukvy_4", "bukvy_5", "bukvy_6", "bukvy_povtorenie"]
+    levels = get_json(client, db, "/api/v1/content/levels", headers=headers)
+    assert levels["levels"][0]["topics"][0]["lessons_count"] == 6
+
+
+def test_the_map_needs_a_token_a_known_topic_and_a_known_language(client, db, seeded):
+    assert client.get("/api/v1/content/levels").status_code == 401
+    headers = student(db, "ar")
+    assert client.get("/api/v1/content/topics/999999", headers=headers).status_code == 404
+    assert client.get("/api/v1/content/levels?explain_lang=xx", headers=headers).status_code == 400
+
+
+# --- grading typed and chosen answers -----------------------------------------------
+
+from server.content.services.grading import check, normalize  # noqa: E402
+
+
+def exercise_id(db, lesson: str, kind: str) -> int:
+    return db.execute(text(
+        "SELECT e.id FROM exercise e JOIN lesson l ON l.id = e.lesson_id "
+        "WHERE l.slug = :l AND e.kind = :k AND e.answer_mode = 'client' ORDER BY e.id LIMIT 1"
+    ), {"l": lesson, "k": kind}).scalar_one()
+
+
+def test_normalize_forgives_case_stress_yo_and_latin_lookalikes():
+    assert normalize("  Э́то ") == "это"
+    assert normalize("Ёлка") == normalize("елка")
+    assert normalize("Kakao") == normalize("какао")   # typed on a Latin layout
+
+
+def test_a_wrong_choice_brings_its_own_explanation(db, seeded, session):
+    ex = exercise_id(db, "bukvy_1", "mcq")
+    right = check(session, ex, {"id": "a"})
+    wrong = check(session, ex, {"id": "b"})
+    assert (right.is_correct, wrong.is_correct) == (True, False)
+    assert wrong.error_code == "wrong_letter"
+    assert "ت" in wrong.feedback["ar"]
+    assert wrong.grammar_code == "phon_letters"
+    assert "correct" not in str(wrong.snapshot)
+
+
+def test_typed_letters_accept_the_wrong_keyboard_layout(db, seeded, session):
+    ex = exercise_id(db, "bukvy_1", "fill_blank")
+    answer = {"blanks": {"1": "K", "2": "a", "3": "o", "4": "о", "5": "у"}}  # 1–3 typed in Latin
+    assert check(session, ex, answer).is_correct
+
+
+def test_a_wrong_blank_names_the_error_of_that_blank(db, seeded, session):
+    ex = exercise_id(db, "bukvy_2", "fill_blank")
+    answer = {"blanks": {"1": "о", "2": "а", "3": "и", "4": "и", "5": "О"}}  # и instead of ы
+    verdict = check(session, ex, answer)
+    assert not verdict.is_correct
+    assert verdict.error_code == "wrong_letter"
+    assert "Ы" in verdict.feedback["ar"]
+
+
+def test_a_sentence_carries_its_stress_marks(client, db, seeded):
+    items = first(client, db, seeded)["items"]
+    sentence = next(i for i in items if i["type"] == "sentence")
+    assert sentence["target"]["text"] == "Мама тут."
+    assert sentence["target"]["stressed_text"] == "Ма́ма тут."
+
+
+def test_unit_6_teaches_the_first_verb_with_its_six_forms(client, db, seeded):
+    unit6 = db.execute(text("SELECT id FROM topic WHERE slug = 'ya_chitayu'")).scalar_one()
+    stations = get_json(client, db, f"/api/v1/content/topics/{unit6}", explain="ar")["lessons"]
+    assert [s["slug"] for s in stations] == [
+        "ya_znayu", "on_chitaet", "my_vy_oni", "moy_den", "pre_a1_povtorenie"]
+    forms = db.execute(text(
+        "SELECT f.stressed_form FROM verb_form f JOIN lexeme x ON x.id = f.verb_lexeme_id "
+        "WHERE x.lang = 'ru' AND x.form = 'знать' ORDER BY f.number DESC, f.person"
+    )).scalars().all()
+    assert forms == ["зна́ю", "зна́ешь", "зна́ет", "зна́ем", "зна́ете", "зна́ют"]
+
+
+def test_every_new_unit_exercise_grades_its_own_answer(db, seeded, session):
+    rows = db.execute(text(
+        "SELECT e.id, e.correct FROM exercise e JOIN lesson s ON s.id = e.lesson_id "
+        "JOIN topic t ON t.id = s.topic_id WHERE t.slug IN ('moi_veshchi', 'na_zanyatii', 'ya_chitayu')"
+    )).all()
+    assert len(rows) == 5 * 13 + 5 * 13 + 4 * 15 + 13
+    for exercise_id, correct in rows:
+        assert grade(session, exercise_id=exercise_id, answer=correct)
+        assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})

@@ -1,0 +1,127 @@
+{
+  "level": {"code": "a1", "position": 2, "title": {"ru": "A1", "ar": "المستوى A1", "en": "Level A1"}},
+  "topic": {"slug": "university", "position": 1, "title": {"ru": "Университет", "ar": "الجامعة", "en": "University"}},
+  "lesson": {
+    "slug": "v-universitete",
+    "position": 1,
+    "title": {"ru": "В университете", "ar": "في الجامعة", "en": "At university"},
+    "objective": {
+      "ar": "الكلمات والعبارات الأساسية للدراسة في الجامعة",
+      "en": "Basic words and phrases for studying at university"
+    }
+  },
+  "words": [
+    {"slug": "university", "ru": "университе́т", "gender": "m", "ar": ["جامعة"], "en": ["university"]},
+    {"slug": "deans-office", "ru": "декана́т", "gender": "m", "ar": ["العمادة"], "en": ["dean's office"]},
+    {"slug": "student-card", "ru": "студе́нческий биле́т", "gender": "m", "ar": ["البطاقة الجامعية"], "en": ["student ID card"]},
+    {"slug": "lecture", "ru": "ле́кция", "gender": "f", "ar": ["محاضرة"], "en": ["lecture"]},
+    {"slug": "classroom", "ru": "аудито́рия", "gender": "f", "ar": ["قاعة دراسية"], "en": ["classroom"]},
+    {"slug": "library", "ru": "библиоте́ка", "gender": "f", "ar": ["مكتبة"], "en": ["library"]},
+    {"slug": "certificate", "ru": "спра́вка", "gender": "f", "ar": ["إفادة (وثيقة رسمية)"], "en": ["certificate (official document)"]},
+    {"slug": "dormitory", "ru": "общежи́тие", "gender": "n", "ar": ["سكن جامعي"], "en": ["dormitory"]}
+  ],
+  "sentences": [
+    {"key": "s1", "ru": "Я учу́сь в университе́т[е].", "ar": "أدرس في الجامعة.", "en": "I study at university.", "words": ["university"]},
+    {"key": "s2", "ru": "Где декана́т? — На второ́м этаж[е́].", "ar": "أين العمادة؟ — في الطابق الثاني.", "en": "Where is the dean's office? — On the second floor.", "words": ["deans-office"]},
+    {"key": "s3", "ru": "Ле́кция в аудито́ри[и] сто пять.", "ar": "المحاضرة في القاعة 105.", "en": "The lecture is in room 105.", "words": ["lecture", "classroom"]},
+    {"key": "s4", "ru": "Я живу́ в общежи́ти[и].", "ar": "أسكن في السكن الجامعي.", "en": "I live in a dormitory.", "words": ["dormitory"]},
+    {"key": "s5", "ru": "Мне нужна́ спра́вка.", "ar": "أحتاج إفادة.", "en": "I need a certificate.", "words": ["certificate"]}
+  ],
+  "verbs": [
+    {
+      "slug": "to-study", "ru": "учи́ться", "aspect": "нсв", "reflexive": true,
+      "government": "где? — предл. падеж", "ar": ["يدرس"], "en": ["to study"],
+      "present": ["учу́сь", "у́чишься", "у́чится", "у́чимся", "у́читесь", "у́чатся"]
+    },
+    {
+      "slug": "to-live", "ru": "жить", "aspect": "нсв", "reflexive": false,
+      "government": "где? — предл. падеж", "ar": ["يسكن، يعيش"], "en": ["to live"],
+      "present": ["живу́", "живёшь", "живёт", "живём", "живёте", "живу́т"]
+    }
+  ],
+  "grammar": [
+    {
+      "code": "prep_place", "position": 1, "in_lesson": true,
+      "title": {"ru": "Предложный падеж: место", "ar": "حالة الجر: المكان", "en": "Prepositional case: place"},
+      "explanation": {
+        "ar": "للدلالة على المكان نستخدم **в** أو **на**، وتتغيّر نهاية الكلمة:\n\n- ∅ → **е**: университе́т → в университе́т**е**\n- а → **е**: библиоте́ка → в библиоте́к**е**\n- ия → **ии**: аудито́рия → в аудито́ри**и**\n- ие → **ии**: общежи́тие → в общежи́ти**и**\n\nالمحاضرة حدث، فنقول **на** ле́кции.",
+        "en": "To say where something is, use **в** or **на**, and the ending of the word changes:\n\n- ∅ → **е**: университе́т → в университе́т**е**\n- а → **е**: библиоте́ка → в библиоте́к**е**\n- ия → **ии**: аудито́рия → в аудито́ри**и**\n- ие → **ии**: общежи́тие → в общежи́ти**и**\n\nA lecture is an event, so we say **на** ле́кции."
+      }
+    },
+    {
+      "code": "verb_present", "position": 2, "in_lesson": false,
+      "title": {"ru": "Настоящее время глагола", "ar": "زمن المضارع", "en": "Present tense"},
+      "explanation": {
+        "ar": "نهاية الفعل تتبع الفاعل: я, ты, он, мы, вы, они.",
+        "en": "The verb ending follows the subject: я, ты, он, мы, вы, они."
+      }
+    }
+  ],
+  "dialogue": {
+    "slug": "v-dekanate",
+    "title": {"ru": "В деканате", "ar": "في العمادة", "en": "At the dean's office"},
+    "lines": [
+      {"speaker": "Студент", "ru": "Здра́вствуйте! Я хочу́ взять спра́вку.", "ar": "مرحبًا! أريد أن آخذ إفادة.", "en": "Hello! I would like to get a certificate."},
+      {"speaker": "Секретарь", "ru": "Хорошо́. Ваш студе́нческий биле́т, пожа́луйста.", "ar": "حسنًا. بطاقتك الجامعية من فضلك.", "en": "All right. Your student ID card, please."},
+      {"speaker": "Студент", "ru": "Вот, пожа́луйста.", "ar": "تفضّلي.", "en": "Here you are."},
+      {"speaker": "Секретарь", "ru": "Вы у́читесь на пе́рвом ку́рсе?", "ar": "هل تدرس في السنة الأولى؟", "en": "Are you in your first year?"},
+      {"speaker": "Студент", "ru": "Нет, на второ́м.", "ar": "لا، في السنة الثانية.", "en": "No, in my second."},
+      {"speaker": "Секретарь", "ru": "Спра́вка бу́дет гото́ва за́втра.", "ar": "ستكون الإفادة جاهزة غدًا.", "en": "The certificate will be ready tomorrow."},
+      {"speaker": "Студент", "ru": "Спаси́бо! До свида́ния.", "ar": "شكرًا! إلى اللقاء.", "en": "Thank you! Goodbye."}
+    ]
+  },
+  "repetition": [
+    {"ru": "Здра́вствуйте! Я хочу́ взять спра́вку.", "ar": "مرحبًا! أريد أن آخذ إفادة.", "en": "Hello! I would like to get a certificate."},
+    {"ru": "Я учу́сь на второ́м ку́рсе.", "ar": "أدرس في السنة الثانية.", "en": "I am in my second year."},
+    {"ru": "Где декана́т?", "ar": "أين العمادة؟", "en": "Where is the dean's office?"}
+  ],
+  "exercises": [
+    {
+      "kind": "mcq", "grammar": "verb_present",
+      "prompt": "Ты ______ в университе́те?",
+      "explain": {"ar": "أكمل: هل تدرس في الجامعة؟", "en": "Complete: do you study at university?"},
+      "options": ["учу́сь", "у́чишься", "у́чится"], "correct": 1,
+      "feedback": {"ar": "مع ты تكون النهاية ‎-ишься، والنبر على الجذر.", "en": "With ты the ending is -ишься, and the stress falls on the stem."}
+    },
+    {
+      "kind": "mcq", "grammar": "verb_present",
+      "prompt": "Мы ______ в общежи́тии.",
+      "explain": {"ar": "أكمل: نحن نسكن في السكن الجامعي.", "en": "Complete: we live in a dormitory."},
+      "options": ["живём", "живу́т", "живёшь"], "correct": 0,
+      "feedback": {"ar": "مع мы تكون النهاية ‎-ём.", "en": "With мы the ending is -ём."}
+    },
+    {
+      "kind": "mcq", "grammar": "prep_place",
+      "prompt": "Я учу́сь ______ .",
+      "explain": {"ar": "أدرس في الجامعة", "en": "I study at university"},
+      "options": ["в университе́т", "в университе́те", "на университе́те"], "correct": 1,
+      "feedback": {"ar": "بعد в للمكان تأخذ الكلمة ‎-е.", "en": "After в for a place, the word takes -е."}
+    },
+    {
+      "kind": "listen",
+      "prompt": "Что хо́чет взять студе́нт?",
+      "explain": {"ar": "ماذا يريد الطالب؟", "en": "What does the student want?"},
+      "options": ["студе́нческий биле́т", "спра́вку", "расписа́ние"], "correct": 1,
+      "feedback": {"ar": "قال: Я хочу́ взять спра́вку.", "en": "He said: Я хочу́ взять спра́вку."}
+    },
+    {
+      "kind": "listen",
+      "prompt": "На како́м ку́рсе у́чится студе́нт?",
+      "explain": {"ar": "في أي سنة يدرس الطالب؟", "en": "Which year is the student in?"},
+      "options": ["на пе́рвом", "на второ́м", "на тре́тьем"], "correct": 1,
+      "feedback": {"ar": "قال: Нет, на второ́м.", "en": "He said: Нет, на второ́м."}
+    },
+    {
+      "kind": "listen",
+      "prompt": "Когда́ спра́вка бу́дет гото́ва?",
+      "explain": {"ar": "متى تكون الإفادة جاهزة؟", "en": "When will the certificate be ready?"},
+      "options": ["сего́дня", "за́втра", "в понеде́льник"], "correct": 1,
+      "feedback": {"ar": "قالت: Спра́вка бу́дет гото́ва за́втра.", "en": "She said: Спра́вка бу́дет гото́ва за́втра."}
+    },
+    {"kind": "fill_blank", "grammar": "prep_place", "prompt": "Я учу́сь в университе́т__.", "explain": {"ar": "أدرس في الجامعة.", "en": "I study at university."}, "answer": "е"},
+    {"kind": "fill_blank", "grammar": "prep_place", "prompt": "Мы на ле́кци__.", "explain": {"ar": "نحن في المحاضرة.", "en": "We are at the lecture."}, "answer": "и"},
+    {"kind": "fill_blank", "grammar": "prep_place", "prompt": "Я живу́ в общежи́ти__.", "explain": {"ar": "أسكن في السكن الجامعي.", "en": "I live in a dormitory."}, "answer": "и"},
+    {"kind": "fill_blank", "grammar": "prep_place", "prompt": "Кни́га в библиоте́к__.", "explain": {"ar": "الكتاب في المكتبة.", "en": "The book is in the library."}, "answer": "е"},
+    {"kind": "fill_blank", "grammar": "prep_place", "prompt": "Студе́нты в аудито́ри__.", "explain": {"ar": "الطلاب في القاعة.", "en": "The students are in the classroom."}, "answer": "и"}
+  ]
+}

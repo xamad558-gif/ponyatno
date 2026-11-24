@@ -1,0 +1,1482 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "kto_eto",
+  "level": "pre_a1",
+  "position": 2,
+  "topic": {
+   "slug": "zdravstvuyte",
+   "title": {
+    "ru": "Здра́вствуйте!",
+    "ar": "أول حديث",
+    "en": "First conversation",
+    "fr": "Première conversation"
+   }
+  },
+  "title": {
+   "ru": "Кто э́то?",
+   "ar": "مَن هذا؟",
+   "en": "Who is this?",
+   "fr": "Qui est-ce ?"
+  },
+  "objective": {
+   "ru": "Могу́ спроси́ть о челове́ке: Кто э́то?",
+   "ar": "أستطيع أن أسأل عن شخص وأجيب: Кто э́то? Э́то студе́нт.",
+   "en": "I can ask and answer about a person: Кто э́то? Э́то студе́нт.",
+   "fr": "Je sais demander et répondre sur une personne : Кто э́то ? Э́то студе́нт."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "student",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "студент",
+    "pos": "noun",
+    "stressed_form": "студе́нт",
+    "gender": "m",
+    "transliteration": {
+     "lat": "student",
+     "ar": "ستوديِنت"
+    }
+   },
+   "ar": [
+    {
+     "form": "طالب"
+    }
+   ],
+   "en": [
+    {
+     "form": "student (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "étudiant"
+    }
+   ]
+  },
+  {
+   "slug": "studentka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "студентка",
+    "pos": "noun",
+    "stressed_form": "студе́нтка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "studentka",
+     "ar": "ستوديِنتكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "طالبة"
+    }
+   ],
+   "en": [
+    {
+     "form": "student (female)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "étudiante"
+    }
+   ],
+   "note": {
+    "ar": "‎-ка في الآخر تجعل الكلمة مؤنثة: студе́нт ← студе́нтка.",
+    "en": "-ка makes the word feminine: студе́нт → студе́нтка.",
+    "fr": "-ка rend le mot féminin : студе́нт → студе́нтка."
+   }
+  },
+  {
+   "slug": "prepodavatel",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "преподаватель",
+    "pos": "noun",
+    "stressed_form": "преподава́тель",
+    "gender": "m",
+    "transliteration": {
+     "lat": "prepodavatel'",
+     "ar": "پريپادافاتيل"
+    }
+   },
+   "ar": [
+    {
+     "form": "أستاذ، مدرّس (في الجامعة)"
+    }
+   ],
+   "en": [
+    {
+     "form": "teacher, lecturer"
+    }
+   ],
+   "fr": [
+    {
+     "form": "enseignant, professeur"
+    }
+   ],
+   "note": {
+    "ar": "كلمة طويلة: пре-по-да-ВА́-тель. نقولها للأستاذ والأستاذة.",
+    "en": "A long word: пре-по-да-ВА́-тель. Used for men and women.",
+    "fr": "Un mot long : пре-по-да-ВА́-тель. Pour un homme ou une femme."
+   }
+  },
+  {
+   "slug": "podruga",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "подруга",
+    "pos": "noun",
+    "stressed_form": "подру́га",
+    "gender": "f",
+    "transliteration": {
+     "lat": "podruga",
+     "ar": "پادروغا"
+    }
+   },
+   "ar": [
+    {
+     "form": "صديقة"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend (female)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "amie"
+    }
+   ],
+   "note": {
+    "ar": "مؤنث друг.",
+    "en": "The feminine of друг.",
+    "fr": "Le féminin de друг."
+   }
+  },
+  {
+   "slug": "sosed",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сосед",
+    "pos": "noun",
+    "stressed_form": "сосе́д",
+    "gender": "m",
+    "transliteration": {
+     "lat": "sosed",
+     "ar": "ساسيِت"
+    }
+   },
+   "ar": [
+    {
+     "form": "جار"
+    }
+   ],
+   "en": [
+    {
+     "form": "neighbour (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "voisin"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [сас’э́т].",
+    "en": "Said [сас’э́т].",
+    "fr": "Se prononce [сас’э́т]."
+   }
+  },
+  {
+   "slug": "sosedka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "соседка",
+    "pos": "noun",
+    "stressed_form": "сосе́дка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "sosedka",
+     "ar": "ساسيِتكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "جارة"
+    }
+   ],
+   "en": [
+    {
+     "form": "neighbour (female)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "voisine"
+    }
+   ]
+  },
+  {
+   "slug": "vrach",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "врач",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "vrach",
+     "ar": "ڤراتش"
+    }
+   },
+   "ar": [
+    {
+     "form": "طبيب، طبيبة"
+    }
+   ],
+   "en": [
+    {
+     "form": "doctor"
+    }
+   ],
+   "fr": [
+    {
+     "form": "médecin"
+    }
+   ],
+   "note": {
+    "ar": "نقولها للرجل والمرأة.",
+    "en": "Used for a man or a woman.",
+    "fr": "Pour un homme ou une femme."
+   }
+  },
+  {
+   "slug": "malchik",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "мальчик",
+    "pos": "noun",
+    "stressed_form": "ма́льчик",
+    "gender": "m",
+    "transliteration": {
+     "lat": "mal'chik",
+     "ar": "مالتشيك"
+    }
+   },
+   "ar": [
+    {
+     "form": "ولد، صبي"
+    }
+   ],
+   "en": [
+    {
+     "form": "boy"
+    }
+   ],
+   "fr": [
+    {
+     "form": "garçon"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "drug",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "друг",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "صديق"
+    }
+   ],
+   "en": [
+    {
+     "form": "friend"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ami"
+    }
+   ]
+  },
+  {
+   "slug": "doma",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дома",
+    "pos": "adv",
+    "stressed_form": "до́ма"
+   },
+   "ar": [
+    {
+     "form": "في البيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "at home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "à la maison"
+    }
+   ]
+  },
+  {
+   "slug": "kot",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "кот",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "قط"
+    }
+   ],
+   "en": [
+    {
+     "form": "cat (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chat"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s13_sosed",
+   "ru": {
+    "text": "Кто это? Это мой сосед.",
+    "stressed_text": "Кто э́то? Э́то мой сосе́д."
+   },
+   "ar": {
+    "text": "مَن هذا؟ هذا جاري."
+   },
+   "en": {
+    "text": "Who is this? This is my neighbour."
+   },
+   "fr": {
+    "text": "Qui est-ce ? C’est mon voisin."
+   },
+   "lexemes": [
+    {
+     "concept": "sosed",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "s13_student",
+   "ru": {
+    "text": "Это преподаватель? Нет, это студент, мой друг.",
+    "stressed_text": "Э́то преподава́тель? Нет, э́то студе́нт, мой друг."
+   },
+   "ar": {
+    "text": "هل هذا أستاذ؟ لا، هذا طالب، صديقي."
+   },
+   "en": {
+    "text": "Is this a teacher? No, a student, my friend."
+   },
+   "fr": {
+    "text": "C’est un enseignant ? Non, un étudiant, mon ami."
+   },
+   "lexemes": [
+    {
+     "concept": "prepodavatel",
+     "role": "target"
+    },
+    {
+     "concept": "student",
+     "role": "target"
+    },
+    {
+     "concept": "drug",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "s13_sosedka",
+   "ru": {
+    "text": "Кто там? Соседка. Она дома.",
+    "stressed_text": "Кто там? Сосе́дка. Она́ до́ма."
+   },
+   "ar": {
+    "text": "مَن هناك؟ الجارة. هي في البيت."
+   },
+   "en": {
+    "text": "Who is there? The neighbour. She is at home."
+   },
+   "fr": {
+    "text": "Qui est là ? La voisine. Elle est à la maison."
+   },
+   "lexemes": [
+    {
+     "concept": "sosedka",
+     "role": "target"
+    },
+    {
+     "concept": "doma",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "s13_podruga",
+   "ru": {
+    "text": "Это студентка. Это подруга.",
+    "stressed_text": "Э́то студе́нтка. Э́то подру́га."
+   },
+   "ar": {
+    "text": "هذه طالبة. هذه صديقة."
+   },
+   "en": {
+    "text": "This is a student. This is a friend."
+   },
+   "fr": {
+    "text": "C’est une étudiante. C’est une amie."
+   },
+   "lexemes": [
+    {
+     "concept": "studentka",
+     "role": "target"
+    },
+    {
+     "concept": "podruga",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "s13_vrach",
+   "ru": {
+    "text": "Кто это? Врач? Да, врач, мой сосед.",
+    "stressed_text": "Кто э́то? Врач? Да, врач, мой сосе́д."
+   },
+   "ar": {
+    "text": "مَن هذا؟ طبيب؟ نعم، طبيب، جاري."
+   },
+   "en": {
+    "text": "Who is this? A doctor? Yes, a doctor, my neighbour."
+   },
+   "fr": {
+    "text": "Qui est-ce ? Un médecin ? Oui, un médecin, mon voisin."
+   },
+   "lexemes": [
+    {
+     "concept": "vrach",
+     "role": "target"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "s13_malchik",
+   "ru": {
+    "text": "Кто это? Мальчик? Нет, это кот!",
+    "stressed_text": "Кто э́то? Ма́льчик? Нет, э́то кот!"
+   },
+   "ar": {
+    "text": "مَن هذا؟ ولد؟ لا، هذا قط!"
+   },
+   "en": {
+    "text": "Who is this? A boy? No, it’s a cat!"
+   },
+   "fr": {
+    "text": "Qui est-ce ? Un garçon ? Non, c’est un chat !"
+   },
+   "lexemes": [
+    {
+     "concept": "malchik",
+     "role": "target"
+    },
+    {
+     "concept": "kot",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "q_kto_eto"
+  },
+  {
+   "slug": "v_kto_eto_1",
+   "ru": {
+    "text": "Амина, кто это?",
+    "stressed_text": "Ами́на, кто э́то?"
+   },
+   "ar": {
+    "text": "أمينة، مَن هذا؟"
+   },
+   "en": {
+    "text": "Amina, who is this?"
+   },
+   "fr": {
+    "text": "Amina, qui est-ce ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_kto_eto_2",
+   "ru": {
+    "text": "Это мой сосед. Он врач.",
+    "stressed_text": "Э́то мой сосе́д. Он врач."
+   },
+   "ar": {
+    "text": "هذا جاري. هو طبيب."
+   },
+   "en": {
+    "text": "This is my neighbour. He is a doctor."
+   },
+   "fr": {
+    "text": "C’est mon voisin. Il est médecin."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_kto_eto_3",
+   "ru": {
+    "text": "Врач? Хорошо! Кто это?",
+    "stressed_text": "Врач? Хорошо́! Кто э́то?"
+   },
+   "ar": {
+    "text": "طبيب؟ جيد! ومَن هذه؟"
+   },
+   "en": {
+    "text": "A doctor? Good! Who is this?"
+   },
+   "fr": {
+    "text": "Médecin ? Bien ! Qui est-ce ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_kto_eto_4",
+   "ru": {
+    "text": "Соседка. Студентка.",
+    "stressed_text": "Сосе́дка. Студе́нтка."
+   },
+   "ar": {
+    "text": "الجارة. طالبة."
+   },
+   "en": {
+    "text": "The neighbour. A student."
+   },
+   "fr": {
+    "text": "La voisine. Une étudiante."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_kto_eto_5",
+   "ru": {
+    "text": "Это мальчик?",
+    "stressed_text": "Э́то ма́льчик?"
+   },
+   "ar": {
+    "text": "هل هذا ولد؟"
+   },
+   "en": {
+    "text": "Is this a boy?"
+   },
+   "fr": {
+    "text": "C’est un garçon ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_kto_eto_6",
+   "ru": {
+    "text": "Да, мальчик. Это мой сын.",
+    "stressed_text": "Да, ма́льчик. Э́то мой сын."
+   },
+   "ar": {
+    "text": "نعم، ولد. هذا ابني."
+   },
+   "en": {
+    "text": "Yes, a boy. This is my son."
+   },
+   "fr": {
+    "text": "Oui, un garçon. C’est mon fils."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "q_kto_eto",
+   "new": true,
+   "title": {
+    "ru": "Кто э́то?",
+    "ar": "السؤال Кто э́то؟",
+    "en": "The question Кто э́то?",
+    "fr": "La question Кто э́то ?"
+   },
+   "explanation": {
+    "ar": "**Кто э́то?** = مَن هذا؟ نسأل به عن **شخص**، وعن **حيوان** أيضًا:\n\n- Кто э́то? — Э́то студе́нт.\n- Кто э́то? — Э́то кот.\n\n**لا فعل «يكون» في المضارع.** في العربية نقول «هذا طالب» بلا فعل، والروسية مثلها: Э́то студе́нт. لا نضيف أي كلمة.\n\n**э́то لا تتغير:** Э́то студе́нт، Э́то студе́нтка.\n\n**المؤنث:** كثير من الكلمات تأخذ ‎-ка: студе́нт ← студе́нтка، сосе́д ← сосе́дка. أما врач وпреподава́тель فللرجل والمرأة.\n\nالنطق: Кто э́то? سؤال بأداة (ИК-2)، والنبر القوي على **кто**.",
+    "en": "**Кто э́то?** = Who is this? We ask it about a **person**, and also about an **animal**:\n\n- Кто э́то? — Э́то студе́нт.\n- Кто э́то? — Э́то кот.\n\n**There is no “to be” in the present.** Э́то студе́нт = This is a student. Add nothing.\n\n**э́то does not change:** Э́то студе́нт, Э́то студе́нтка.\n\n**Feminine:** many words add -ка: студе́нт → студе́нтка, сосе́д → сосе́дка. But врач and преподава́тель are used for men and women.\n\nIntonation: Кто э́то? is a question with a question word (ИК-2): strong stress on **кто**.",
+    "fr": "**Кто э́то ?** = Qui est-ce ? On le demande pour une **personne**, et aussi pour un **animal** :\n\n- Кто э́то ? — Э́то студе́нт.\n- Кто э́то ? — Э́то кот.\n\n**Pas de verbe « être » au présent.** Э́то студе́нт = C’est un étudiant. On n’ajoute rien.\n\n**э́то ne change pas :** Э́то студе́нт, Э́то студе́нтка.\n\n**Le féminin :** beaucoup de mots ajoutent -ка : студе́нт → студе́нтка, сосе́д → сосе́дка. Mais врач et преподава́тель servent pour un homme comme pour une femme.\n\nIntonation : Кто э́то ? est une question avec mot interrogatif (ИК-2) : accent fort sur **кто**."
+   },
+   "examples": [
+    "s13_sosed",
+    "s13_student",
+    "s13_malchik"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_kto_eto",
+   "title": {
+    "ru": "Кто э́то?",
+    "ar": "مَن هذا؟",
+    "en": "Who is this?",
+    "fr": "Qui est-ce ?"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_kto_eto_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_kto_eto_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_kto_eto_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_kto_eto_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_kto_eto_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_kto_eto_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex13_g_animal",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "نسأل عن قط أو كلب:",
+    "en": "We ask about a cat or a dog:",
+    "fr": "On demande pour un chat ou un chien :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Кто э́то?"
+     },
+     {
+      "id": "b",
+      "text": "Где э́то?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Где = أين. عن الحيوان نسأل: Кто э́то?",
+     "en": "Где = where. For an animal we ask Кто э́то?",
+     "fr": "Где = où. Pour un animal, on demande Кто э́то ?",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex13_g_eto",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«هذا طالب» بالروسية:",
+    "en": "“This is a student” in Russian:",
+    "fr": "« C’est un étudiant » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то студе́нт."
+     },
+     {
+      "id": "b",
+      "text": "Он э́то студе́нт."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "لا نضيف شيئًا: Э́то студе́нт.",
+     "en": "Add nothing: Э́то студе́нт.",
+     "fr": "On n’ajoute rien : Э́то студе́нт.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex13_g_fem",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«طالبة»:",
+    "en": "A female student:",
+    "fr": "Une étudiante :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "студе́нтка"
+     },
+     {
+      "id": "b",
+      "text": "студе́нт"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "студе́нт للمذكر. المؤنث: студе́нтка.",
+     "en": "студе́нт is masculine. Feminine: студе́нтка.",
+     "fr": "студе́нт est masculin. Féminin : студе́нтка.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex13_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ما عمل الجار؟",
+    "en": "What does the neighbour do?",
+    "fr": "Que fait le voisin ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "врач"
+     },
+     {
+      "id": "b",
+      "text": "студе́нт"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Он врач.»",
+     "en": "Amina says «Он врач.»",
+     "fr": "Amina dit « Он врач. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex13_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مَن الجارة؟",
+    "en": "Who is the woman neighbour?",
+    "fr": "Qui est la voisine ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "студе́нтка"
+     },
+     {
+      "id": "b",
+      "text": "врач"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الطبيب هو الجار. الجارة: «Студе́нтка.»",
+     "en": "The doctor is the man. The woman: «Студе́нтка.»",
+     "fr": "Le médecin, c’est le voisin. La voisine : « Студе́нтка. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex13_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": "Э́то ма́льчик?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да, ма́льчик."
+     },
+     {
+      "id": "b",
+      "text": "Нет, э́то кот."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أمينة تقول: «Да, ма́льчик. Э́то мой сын.»",
+     "en": "Amina says «Да, ма́льчик. Э́то мой сын.»",
+     "fr": "Amina dit « Да, ма́льчик. Э́то мой сын. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex13_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: о، ка، е، ч، ч.",
+    "en": "Missing letters: о, ка, е, ч, ч.",
+    "fr": "Lettres manquantes : о, ка, е, ч, ч."
+   },
+   "payload": {
+    "text": "Кт{1} э́то? Э́то мой друг. Э́то студе́нт{2}. Э́то сос{3}д, он до́ма. Э́то вра{4}. Э́то ма́ль{5}ик, мой сын.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "о"
+     ],
+     "2": [
+      "ка"
+     ],
+     "3": [
+      "е"
+     ],
+     "4": [
+      "ч"
+     ],
+     "5": [
+      "ч"
+     ]
+    }
+   },
+   "feedback": {
+    "2": {
+     "ar": "للمؤنث نضيف ‎-ка: студе́нтка.",
+     "en": "For the feminine add -ка: студе́нтка.",
+     "fr": "Pour le féminin, ajoutez -ка : студе́нтка.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q13_1_animal",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عن كلب نسأل:",
+    "en": "About a dog we ask:",
+    "fr": "Pour un chien, on demande :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Кто э́то?"
+     },
+     {
+      "id": "b",
+      "text": "Где э́то?"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "Где = أين. عن الحيوان: Кто э́то?",
+     "en": "Где = where. For an animal: Кто э́то?",
+     "fr": "Где = où. Pour un animal : Кто э́то ?",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q13_2_prep",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": "преподава́тель",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "prepodavatel",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "أستاذ",
+       "en": "teacher",
+       "fr": "enseignant"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "طالب",
+       "en": "student",
+       "fr": "étudiant"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "طبيب",
+       "en": "doctor",
+       "fr": "médecin"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "طالب = студе́нт.",
+     "en": "student = студе́нт.",
+     "fr": "étudiant = студе́нт.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "طبيب = врач.",
+     "en": "doctor = врач.",
+     "fr": "médecin = врач.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q13_3_vrach",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": "врач",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "vrach",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "جار",
+       "en": "neighbour",
+       "fr": "voisin"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "طبيب",
+       "en": "doctor",
+       "fr": "médecin"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "ولد",
+       "en": "boy",
+       "fr": "garçon"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "جار = сосе́д.",
+     "en": "neighbour = сосе́д.",
+     "fr": "voisin = сосе́д.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "ولد = ма́льчик.",
+     "en": "boy = ма́льчик.",
+     "fr": "garçon = ма́льчик.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q13_4_fem",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«هذه طالبة»:",
+    "en": "“This is a (female) student”:",
+    "fr": "« C’est une étudiante » :"
+   },
+   "concept": "studentka",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Э́то студе́нтка."
+     },
+     {
+      "id": "b",
+      "text": "Э́то студе́нт."
+     },
+     {
+      "id": "c",
+      "text": "Он студе́нтка."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "студе́нт للمذكر.",
+     "en": "студе́нт is masculine.",
+     "fr": "студе́нт est masculin.",
+     "error_code": "gender"
+    },
+    "c": {
+     "ar": "он = هو. نقول: Э́то студе́нтка.",
+     "en": "он = he. Say Э́то студе́нтка.",
+     "fr": "он = il. On dit Э́то студе́нтка.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q13_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Кто там? Сосе́дка."
+     },
+     {
+      "id": "b",
+      "text": "Кто там? Сосе́д."
+     }
+    ],
+    "sentence": "s13_sosedka"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى آخر الكلمة: сосе́д**ка**.",
+     "en": "Listen to the end of the word: сосе́д**ка**.",
+     "fr": "Écoutez la fin du mot : сосе́д**ка**.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q13_6_podruga",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "q_kto_eto",
+   "prompt_target": "подру́га",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "podruga",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "صديقة",
+       "en": "friend (female)",
+       "fr": "amie"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "جارة",
+       "en": "neighbour (female)",
+       "fr": "voisine"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "طالبة",
+       "en": "student (female)",
+       "fr": "étudiante"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "جارة = сосе́дка.",
+     "en": "neighbour = сосе́дка.",
+     "fr": "voisine = сосе́дка.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "طالبة = студе́нтка.",
+     "en": "student = студе́нтка.",
+     "fr": "étudiante = студе́нтка.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "student"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "studentka"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "prepodavatel"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "podruga"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sosed"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sosedka"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vrach"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "malchik"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_sosed"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_student"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_sosedka"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_podruga"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_vrach"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_malchik"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "q_kto_eto"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex13_g_animal"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex13_g_eto"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex13_g_fem"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_kto_eto"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex13_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex13_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex13_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s13_sosed"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s13_student"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s13_vrach"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex13_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_1_animal"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_2_prep"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_3_vrach"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_4_fem"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_5_listen"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_6_podruga"
+  }
+ ]
+}

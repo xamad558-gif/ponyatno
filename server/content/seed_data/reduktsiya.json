@@ -1,0 +1,1542 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "reduktsiya",
+  "level": "pre_a1",
+  "position": 2,
+  "topic": {
+   "slug": "kak_zvuchit_slovo",
+   "title": {
+    "ru": "Как звучи́т сло́во",
+    "ar": "كيف تُنطق الكلمة",
+    "en": "How a word sounds",
+    "fr": "Comment sonne un mot"
+   }
+  },
+  "title": {
+   "ru": "Молоко́",
+   "ar": "О غير المنبورة",
+   "en": "Unstressed О",
+   "fr": "Le О inaccentué"
+  },
+  "objective": {
+   "ru": "Могу́ сказа́ть: молоко́, хорошо́, Москва́.",
+   "ar": "أستطيع أن أنطق О غير المنبورة مثل [а]: молоко́ = [малако́].",
+   "en": "I can say unstressed О as [а]: молоко́ = [малако́].",
+   "fr": "Je sais prononcer le О inaccentué comme [а] : молоко́ = [малако́]."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "moloko",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "молоко",
+    "pos": "noun",
+    "stressed_form": "молоко́",
+    "gender": "n",
+    "transliteration": {
+     "lat": "moloko",
+     "ar": "مالاكو"
+    }
+   },
+   "ar": [
+    {
+     "form": "حليب"
+    }
+   ],
+   "en": [
+    {
+     "form": "milk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lait"
+    }
+   ],
+   "note": {
+    "ar": "ثلاث О، والمنبورة الأخيرة فقط: [малако́].",
+    "en": "Three О; only the last one is stressed: [малако́].",
+    "fr": "Trois О ; seul le dernier est accentué : [малако́]."
+   }
+  },
+  {
+   "slug": "khorosho",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "хорошо",
+    "pos": "adv",
+    "stressed_form": "хорошо́",
+    "transliteration": {
+     "lat": "khorosho",
+     "ar": "خاراشو"
+    }
+   },
+   "ar": [
+    {
+     "form": "جيد، حسنًا"
+    }
+   ],
+   "en": [
+    {
+     "form": "good, fine, OK"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bien, d’accord"
+    }
+   ],
+   "note": {
+    "ar": "نقولها للموافقة: Хорошо́! = حسنًا! وتُنطق [харашо́].",
+    "en": "Used to agree: Хорошо́! = OK! Said [харашо́].",
+    "fr": "Pour dire d’accord : Хорошо́ ! Se prononce [харашо́]."
+   }
+  },
+  {
+   "slug": "moskva",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "Москва",
+    "pos": "noun",
+    "stressed_form": "Москва́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "Moskva",
+     "ar": "ماسكفا"
+    }
+   },
+   "ar": [
+    {
+     "form": "موسكو"
+    }
+   ],
+   "en": [
+    {
+     "form": "Moscow"
+    }
+   ],
+   "fr": [
+    {
+     "form": "Moscou"
+    }
+   ],
+   "note": {
+    "ar": "اسم مدينة، فيُكتب بحرف كبير. يُنطق [масква́].",
+    "en": "A city name, so it has a capital letter. Said [масква́].",
+    "fr": "Nom de ville, avec une majuscule. Se prononce [масква́]."
+   }
+  },
+  {
+   "slug": "sobaka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "собака",
+    "pos": "noun",
+    "stressed_form": "соба́ка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "sobaka",
+     "ar": "ساباكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "كلب"
+    }
+   ],
+   "en": [
+    {
+     "form": "dog"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chien"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [саба́ка].",
+    "en": "Said [саба́ка].",
+    "fr": "Se prononce [саба́ка]."
+   }
+  },
+  {
+   "slug": "golova",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "голова",
+    "pos": "noun",
+    "stressed_form": "голова́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "golova",
+     "ar": "غالافا"
+    }
+   },
+   "ar": [
+    {
+     "form": "رأس"
+    }
+   ],
+   "en": [
+    {
+     "form": "head"
+    }
+   ],
+   "fr": [
+    {
+     "form": "tête"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [галава́].",
+    "en": "Said [галава́].",
+    "fr": "Se prononce [галава́]."
+   }
+  },
+  {
+   "slug": "doroga",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "дорога",
+    "pos": "noun",
+    "stressed_form": "доро́га",
+    "gender": "f",
+    "transliteration": {
+     "lat": "doroga",
+     "ar": "داروغا"
+    }
+   },
+   "ar": [
+    {
+     "form": "طريق"
+    }
+   ],
+   "en": [
+    {
+     "form": "road, way"
+    }
+   ],
+   "fr": [
+    {
+     "form": "route, chemin"
+    }
+   ],
+   "note": {
+    "ar": "يُنطق [даро́га].",
+    "en": "Said [даро́га].",
+    "fr": "Se prononce [даро́га]."
+   }
+  },
+  {
+   "slug": "da",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "да",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "نعم"
+    }
+   ],
+   "en": [
+    {
+     "form": "yes"
+    }
+   ],
+   "fr": [
+    {
+     "form": "oui"
+    }
+   ]
+  },
+  {
+   "slug": "gorod",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "город",
+    "pos": "noun",
+    "stressed_form": "го́род"
+   },
+   "ar": [
+    {
+     "form": "مدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "city, town"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ville"
+    }
+   ]
+  },
+  {
+   "slug": "kot",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "кот",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "قط"
+    }
+   ],
+   "en": [
+    {
+     "form": "cat (male)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chat"
+    }
+   ]
+  },
+  {
+   "slug": "tut",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "тут",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هنا"
+    }
+   ],
+   "en": [
+    {
+     "form": "here"
+    }
+   ],
+   "fr": [
+    {
+     "form": "ici"
+    }
+   ]
+  },
+  {
+   "slug": "tam",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "там",
+    "pos": "adv"
+   },
+   "ar": [
+    {
+     "form": "هناك"
+    }
+   ],
+   "en": [
+    {
+     "form": "there"
+    }
+   ],
+   "fr": [
+    {
+     "form": "là-bas"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
+   ]
+  },
+  {
+   "slug": "tsentr",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "центр",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "مركز، وسط المدينة"
+    }
+   ],
+   "en": [
+    {
+     "form": "centre, city centre"
+    }
+   ],
+   "fr": [
+    {
+     "form": "centre, centre-ville"
+    }
+   ]
+  },
+  {
+   "slug": "nos",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "нос",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "أنف"
+    }
+   ],
+   "en": [
+    {
+     "form": "nose"
+    }
+   ],
+   "fr": [
+    {
+     "form": "nez"
+    }
+   ]
+  },
+  {
+   "slug": "ruka",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "рука",
+    "pos": "noun",
+    "stressed_form": "рука́"
+   },
+   "ar": [
+    {
+     "form": "يد"
+    }
+   ],
+   "en": [
+    {
+     "form": "hand, arm"
+    }
+   ],
+   "fr": [
+    {
+     "form": "main, bras"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s8_moloko",
+   "ru": {
+    "text": "Это молоко? Да, молоко.",
+    "stressed_text": "Э́то молоко́? Да, молоко́."
+   },
+   "ar": {
+    "text": "هل هذا حليب؟ نعم، حليب."
+   },
+   "en": {
+    "text": "Is this milk? Yes, milk."
+   },
+   "fr": {
+    "text": "C’est du lait ? Oui, du lait."
+   },
+   "lexemes": [
+    {
+     "concept": "moloko",
+     "role": "target"
+    },
+    {
+     "concept": "da",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s8_moskva",
+   "ru": {
+    "text": "Москва — город.",
+    "stressed_text": "Москва́ — го́род."
+   },
+   "ar": {
+    "text": "موسكو مدينة."
+   },
+   "en": {
+    "text": "Moscow is a city."
+   },
+   "fr": {
+    "text": "Moscou est une ville."
+   },
+   "lexemes": [
+    {
+     "concept": "moskva",
+     "role": "target"
+    },
+    {
+     "concept": "gorod",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s8_sobaka",
+   "ru": {
+    "text": "Тут собака, там кот.",
+    "stressed_text": "Тут соба́ка, там кот."
+   },
+   "ar": {
+    "text": "هنا كلب، وهناك قط."
+   },
+   "en": {
+    "text": "Here is a dog, there is a cat."
+   },
+   "fr": {
+    "text": "Ici un chien, là-bas un chat."
+   },
+   "lexemes": [
+    {
+     "concept": "sobaka",
+     "role": "target"
+    },
+    {
+     "concept": "kot",
+     "role": "example"
+    },
+    {
+     "concept": "tut",
+     "role": "example"
+    },
+    {
+     "concept": "tam",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s8_khorosho",
+   "ru": {
+    "text": "Мама тут? Хорошо!",
+    "stressed_text": "Ма́ма тут? Хорошо́!"
+   },
+   "ar": {
+    "text": "ماما هنا؟ جيد!"
+   },
+   "en": {
+    "text": "Mum is here? Good!"
+   },
+   "fr": {
+    "text": "Maman est ici ? Bien !"
+   },
+   "lexemes": [
+    {
+     "concept": "khorosho",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s8_doroga",
+   "ru": {
+    "text": "Дорога там. Там центр.",
+    "stressed_text": "Доро́га там. Там центр."
+   },
+   "ar": {
+    "text": "الطريق هناك. هناك المركز."
+   },
+   "en": {
+    "text": "The road is there. The centre is there."
+   },
+   "fr": {
+    "text": "La route est là-bas. Le centre est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "doroga",
+     "role": "target"
+    },
+    {
+     "concept": "tsentr",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "s8_golova",
+   "ru": {
+    "text": "Голова, нос, рука.",
+    "stressed_text": "Голова́, нос, рука́."
+   },
+   "ar": {
+    "text": "رأس، أنف، يد."
+   },
+   "en": {
+    "text": "Head, nose, hand."
+   },
+   "fr": {
+    "text": "Tête, nez, main."
+   },
+   "lexemes": [
+    {
+     "concept": "golova",
+     "role": "target"
+    },
+    {
+     "concept": "nos",
+     "role": "example"
+    },
+    {
+     "concept": "ruka",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_reduction"
+  },
+  {
+   "slug": "v_moloko_1",
+   "ru": {
+    "text": "Мама, это молоко?",
+    "stressed_text": "Ма́ма, э́то молоко́?"
+   },
+   "ar": {
+    "text": "ماما، هل هذا حليب؟"
+   },
+   "en": {
+    "text": "Mum, is this milk?"
+   },
+   "fr": {
+    "text": "Maman, c’est du lait ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moloko_2",
+   "ru": {
+    "text": "Да, молоко. Тут хлеб.",
+    "stressed_text": "Да, молоко́. Тут хлеб."
+   },
+   "ar": {
+    "text": "نعم، حليب. وهنا خبز."
+   },
+   "en": {
+    "text": "Yes, milk. Here is bread."
+   },
+   "fr": {
+    "text": "Oui, du lait. Ici, du pain."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moloko_3",
+   "ru": {
+    "text": "Хорошо! Собака тут?",
+    "stressed_text": "Хорошо́! Соба́ка тут?"
+   },
+   "ar": {
+    "text": "حسنًا! هل الكلب هنا؟"
+   },
+   "en": {
+    "text": "Good! Is the dog here?"
+   },
+   "fr": {
+    "text": "Bien ! Le chien est ici ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moloko_4",
+   "ru": {
+    "text": "Нет, собака там. Кот тут.",
+    "stressed_text": "Нет, соба́ка там. Кот тут."
+   },
+   "ar": {
+    "text": "لا، الكلب هناك. القط هنا."
+   },
+   "en": {
+    "text": "No, the dog is there. The cat is here."
+   },
+   "fr": {
+    "text": "Non, le chien est là-bas. Le chat est ici."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_reduction",
+   "new": true,
+   "title": {
+    "ru": "Безуда́рный О",
+    "ar": "О غير المنبورة تُنطق [а]",
+    "en": "Unstressed О sounds like [а]",
+    "fr": "Le О inaccentué se prononce [а]"
+   },
+   "explanation": {
+    "ar": "الحرف **О** يُنطق [о] **فقط إذا كان منبورًا**. إذا لم يكن منبورًا نُنطقه قريبًا من **[а]**:\n\n- молоко́ = [малако́]\n- хорошо́ = [харашо́]\n- соба́ка = [саба́ка]\n- вода́ = [вада́]\n\n**لكننا نكتب О دائمًا.** النطق وحده يتغير. لذلك اسأل نفسك عند الكتابة: هل هي О أم А؟ وتعلّمها مع الكلمة.\n\n**مع النبر:** дом = [дом]، لأن О منبورة.\n\nللاطلاع: **Е** و**Я** غير المنبورتين تقتربان من [и]: сейча́с = [сич’а́с].\n\nهذه القاعدة سبب مهم لحفظ النبر: إذا عرفت النبر عرفت كيف تنطق كل О في الكلمة.\n\n**عبارة اليوم:** **Пожа́луйста** = من فضلك، وأيضًا «عفوًا» ردًّا على الشكر. О الأولى غير منبورة فتُسمع [а]: [пажа́лста]. تستطيع قراءتها الآن، وتتعلمها في الوحدة 3.",
+    "en": "The letter **О** is read [о] **only when stressed**. Unstressed, it sounds close to **[а]**:\n\n- молоко́ = [малако́]\n- хорошо́ = [харашо́]\n- соба́ка = [саба́ка]\n- вода́ = [вада́]\n\n**But we always write О.** Only the sound changes, so when writing, learn each word’s spelling.\n\n**Stressed:** дом = [дом], because the О is stressed.\n\nFor reference: unstressed **Е** and **Я** come close to [и]: сейча́с = [сич’а́с].\n\nThis is one more reason to learn the stress: once you know it, you know how to say every О in the word.\n\n**Phrase of the day:** **Пожа́луйста** = please, and also “you’re welcome”. The first О is unstressed and sounds [а]: [пажа́лста]. You can already read it; you will learn it in unit 3.",
+    "fr": "La lettre **О** se lit [о] **seulement quand elle est accentuée**. Sans accent, elle se rapproche de **[а]** :\n\n- молоко́ = [малако́]\n- хорошо́ = [харашо́]\n- соба́ка = [саба́ка]\n- вода́ = [вада́]\n\n**Mais on écrit toujours О.** Seul le son change : apprenez l’orthographe de chaque mot.\n\n**Accentuée :** дом = [дом], car le О est accentué.\n\nPour information : **Е** et **Я** inaccentués se rapprochent de [и] : сейча́с = [сич’а́с].\n\nC’est une raison de plus d’apprendre l’accent : avec lui, vous savez prononcer chaque О du mot.\n\n**Phrase du jour :** **Пожа́луйста** = s’il vous plaît, et aussi « de rien ». Le premier О n’est pas accentué et sonne [а] : [пажа́лста]. Vous savez déjà la lire ; vous l’apprendrez à l’unité 3."
+   },
+   "examples": [
+    "s8_moloko",
+    "s8_moskva",
+    "s8_sobaka"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_moloko",
+   "title": {
+    "ru": "Э́то молоко́?",
+    "ar": "هل هذا حليب؟",
+    "en": "Is this milk?",
+    "fr": "C’est du lait ?"
+   },
+   "lines": [
+    {
+     "speaker": "Сын",
+     "sentence": "v_moloko_1"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "v_moloko_2"
+    },
+    {
+     "speaker": "Сын",
+     "sentence": "v_moloko_3"
+    },
+    {
+     "speaker": "Ма́ма",
+     "sentence": "v_moloko_4"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex8_g_moloko",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق молоко́؟",
+    "en": "How do you say молоко́?",
+    "fr": "Comment se prononce молоко́ ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[малако́]"
+     },
+     {
+      "id": "b",
+      "text": "[молоко́]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "О المنبورة الأخيرة فقط تبقى [о]، والباقي [а].",
+     "en": "Only the stressed last О stays [о]; the others are [а].",
+     "fr": "Seul le dernier О, accentué, reste [о] ; les autres font [а].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex8_g_voda",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في كلمة вода́، الحرف О يُنطق:",
+    "en": "In вода́, the О sounds like:",
+    "fr": "Dans вода́, le О se prononce :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[а]"
+     },
+     {
+      "id": "b",
+      "text": "[о]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "О هنا غير منبورة، فتُنطق [а]: [вада́].",
+     "en": "This О is unstressed, so it sounds [а]: [вада́].",
+     "fr": "Ce О n’est pas accentué, il sonne [а] : [вада́].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex8_g_dom",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "في أي كلمة تُنطق О مثل [о]؟",
+    "en": "In which word does О sound like [о]?",
+    "fr": "Dans quel mot О se prononce-t-il [о] ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "дом"
+     },
+     {
+      "id": "b",
+      "text": "вода́"
+     },
+     {
+      "id": "c",
+      "text": "соба́ка"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "в**о**да́: О غير منبورة، [вада́].",
+     "en": "в**о**да́: the О is unstressed, [вада́].",
+     "fr": "в**о**да́ : О inaccentué, [вада́].",
+     "error_code": "wrong_sound"
+    },
+    "c": {
+     "ar": "с**о**ба́ка: О غير منبورة، [саба́ка].",
+     "en": "с**о**ба́ка: the О is unstressed, [саба́ка].",
+     "fr": "с**о**ба́ка : О inaccentué, [саба́ка].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "ex8_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": "Ма́ма, э́то молоко́?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да, молоко́."
+     },
+     {
+      "id": "b",
+      "text": "Нет, э́то вода́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ماما تقول: «Да, молоко́.»",
+     "en": "Mum says «Да, молоко́.»",
+     "fr": "Maman dit « Да, молоко́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex8_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين الكلب؟",
+    "en": "Where is the dog?",
+    "fr": "Où est le chien ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Соба́ка там."
+     },
+     {
+      "id": "b",
+      "text": "Соба́ка тут."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ماما تقول: «Нет, соба́ка там.» والقط هو الذي هنا.",
+     "en": "Mum says «Нет, соба́ка там.» It is the cat that is here.",
+     "fr": "Maman dit « Нет, соба́ка там. » C’est le chat qui est ici.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex8_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يوجد هنا مع الحليب؟",
+    "en": "What else is here with the milk?",
+    "fr": "Qu’y a-t-il ici avec le lait ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "хлеб"
+     },
+     {
+      "id": "b",
+      "text": "мёд"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ماما تقول: «Тут хлеб.»",
+     "en": "Mum says «Тут хлеб.»",
+     "fr": "Maman dit « Тут хлеб. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex8_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "تسمع [а] في هذه الأماكن، لكن كل الحروف الناقصة О.",
+    "en": "You hear [а] in these places, but every missing letter is О.",
+    "fr": "Vous entendez [а], mais toutes les lettres manquantes sont О."
+   },
+   "payload": {
+    "text": "Э́то мол{1}ко́. Х{2}рошо́! Тут с{3}ба́ка. Э́то г{4}лова́. М{5}сква́ — го́род. Д{6}ро́га там.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "о"
+     ],
+     "2": [
+      "о"
+     ],
+     "3": [
+      "о"
+     ],
+     "4": [
+      "о"
+     ],
+     "5": [
+      "о"
+     ],
+     "6": [
+      "о"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "تسمع [а] لكننا نكتب о: المقطع غير منبور.",
+     "en": "You hear [а] but we write о: the syllable is unstressed.",
+     "fr": "On entend [а] mais on écrit о : la syllabe n’est pas accentuée.",
+     "error_code": "wrong_spelling"
+    },
+    "2": {
+     "ar": "تسمع [а] لكننا نكتب о: المقطع غير منبور.",
+     "en": "You hear [а] but we write о: the syllable is unstressed.",
+     "fr": "On entend [а] mais on écrit о : la syllabe n’est pas accentuée.",
+     "error_code": "wrong_spelling"
+    },
+    "3": {
+     "ar": "تسمع [а] لكننا نكتب о: المقطع غير منبور.",
+     "en": "You hear [а] but we write о: the syllable is unstressed.",
+     "fr": "On entend [а] mais on écrit о : la syllabe n’est pas accentuée.",
+     "error_code": "wrong_spelling"
+    },
+    "4": {
+     "ar": "تسمع [а] لكننا نكتب о: المقطع غير منبور.",
+     "en": "You hear [а] but we write о: the syllable is unstressed.",
+     "fr": "On entend [а] mais on écrit о : la syllabe n’est pas accentuée.",
+     "error_code": "wrong_spelling"
+    },
+    "5": {
+     "ar": "تسمع [а] لكننا نكتب о: المقطع غير منبور.",
+     "en": "You hear [а] but we write о: the syllable is unstressed.",
+     "fr": "On entend [а] mais on écrit о : la syllabe n’est pas accentuée.",
+     "error_code": "wrong_spelling"
+    },
+    "6": {
+     "ar": "تسمع [а] لكننا نكتب о: المقطع غير منبور.",
+     "en": "You hear [а] but we write о: the syllable is unstressed.",
+     "fr": "On entend [а] mais on écrit о : la syllabe n’est pas accentuée.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q8_1_spell",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "[харашо́] يُكتب:",
+    "en": "[харашо́] is spelt:",
+    "fr": "[харашо́] s’écrit :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "хорошо́"
+     },
+     {
+      "id": "b",
+      "text": "харашо́"
+     },
+     {
+      "id": "c",
+      "text": "хорашо́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "نسمع [а] لكن نكتب О: хорошо́.",
+     "en": "We hear [а] but write О: хорошо́.",
+     "fr": "On entend [а] mais on écrit О : хорошо́.",
+     "error_code": "wrong_spelling"
+    },
+    "c": {
+     "ar": "كل حروف الكلمة О: хорошо́.",
+     "en": "All the vowels are О: хорошо́.",
+     "fr": "Toutes les voyelles sont О : хорошо́.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q8_2_moloko",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": "молоко́",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "moloko",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "حليب",
+       "en": "milk",
+       "fr": "lait"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "عسل",
+       "en": "honey",
+       "fr": "miel"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ماء = вода́.",
+     "en": "water = вода́.",
+     "fr": "eau = вода́.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "عسل = мёд.",
+     "en": "honey = мёд.",
+     "fr": "miel = мёд.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q8_3_sobaka",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": "соба́ка",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "sobaka",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "قط",
+       "en": "cat",
+       "fr": "chat"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "كلب",
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "طريق",
+       "en": "road",
+       "fr": "route"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "قط = кот.",
+     "en": "cat = кот.",
+     "fr": "chat = кот.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "طريق = доро́га.",
+     "en": "road = доро́га.",
+     "fr": "route = доро́га.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q8_4_golova",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «رأس»؟",
+    "en": "Where is the stress in the word for “head”?",
+    "fr": "Où est l’accent dans le mot « tête » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "го́лова"
+     },
+     {
+      "id": "b",
+      "text": "голова́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "النبر على الآخر: [галава́].",
+     "en": "The stress is at the end: [галава́].",
+     "fr": "L’accent est à la fin : [галава́].",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "q8_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Тут соба́ка, там кот."
+     },
+     {
+      "id": "b",
+      "text": "Тут кот, там соба́ка."
+     }
+    ],
+    "sentence": "s8_sobaka"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الكلمة بعد тут: соба́ка.",
+     "en": "Listen to the word after тут: соба́ка.",
+     "fr": "Écoutez le mot après тут : соба́ка.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q8_6_doroga",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_reduction",
+   "prompt_target": "доро́га",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "doroga",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "رأس",
+       "en": "head",
+       "fr": "tête"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "طريق",
+       "en": "road",
+       "fr": "route"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "c"
+   },
+   "feedback": {
+    "a": {
+     "ar": "رأس = голова́.",
+     "en": "head = голова́.",
+     "fr": "tête = голова́.",
+     "error_code": "wrong_word"
+    },
+    "b": {
+     "ar": "مدينة = го́род.",
+     "en": "city = го́род.",
+     "fr": "ville = го́род.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "moloko"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "khorosho"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "moskva"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sobaka"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "golova"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "doroga"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_moloko"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_moskva"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_sobaka"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_khorosho"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_doroga"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_golova"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_reduction"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex8_g_moloko"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex8_g_voda"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex8_g_dom"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_moloko"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex8_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex8_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex8_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s8_moloko"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s8_moskva"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s8_khorosho"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex8_write"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_1_spell"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_2_moloko"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_3_sobaka"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_4_golova"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_6_doroga"
+  }
+ ]
+}

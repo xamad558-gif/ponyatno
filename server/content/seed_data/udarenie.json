@@ -1,0 +1,1555 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "udarenie",
+  "level": "pre_a1",
+  "position": 1,
+  "topic": {
+   "slug": "kak_zvuchit_slovo",
+   "title": {
+    "ru": "Как звучи́т сло́во",
+    "ar": "كيف تُنطق الكلمة",
+    "en": "How a word sounds",
+    "fr": "Comment sonne un mot"
+   }
+  },
+  "title": {
+   "ru": "Где уда́рение?",
+   "ar": "النبر",
+   "en": "Word stress",
+   "fr": "L’accent tonique"
+  },
+  "objective": {
+   "ru": "Могу́ прочита́ть сло́во с уда́рением: окно́, ко́мната.",
+   "ar": "أستطيع أن أضع النبر في مكانه عند القراءة.",
+   "en": "I can put the stress in the right place when I read.",
+   "fr": "Je sais placer l’accent au bon endroit quand je lis."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "okno",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "окно",
+    "pos": "noun",
+    "stressed_form": "окно́",
+    "gender": "n",
+    "transliteration": {
+     "lat": "okno",
+     "ar": "أكنو"
+    }
+   },
+   "ar": [
+    {
+     "form": "نافذة، شبّاك"
+    }
+   ],
+   "en": [
+    {
+     "form": "window"
+    }
+   ],
+   "fr": [
+    {
+     "form": "fenêtre"
+    }
+   ],
+   "note": {
+    "ar": "النبر على المقطع الأخير: ок-НО́.",
+    "en": "Stress on the last syllable: ок-НО́.",
+    "fr": "Accent sur la dernière syllabe : ок-НО́."
+   }
+  },
+  {
+   "slug": "slovo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "слово",
+    "pos": "noun",
+    "stressed_form": "сло́во",
+    "gender": "n",
+    "transliteration": {
+     "lat": "slovo",
+     "ar": "سلوفا"
+    }
+   },
+   "ar": [
+    {
+     "form": "كلمة"
+    }
+   ],
+   "en": [
+    {
+     "form": "word"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mot"
+    }
+   ],
+   "note": {
+    "ar": "النبر على الأول: СЛО́-во.",
+    "en": "Stress on the first syllable: СЛО́-во.",
+    "fr": "Accent sur la première syllabe : СЛО́-во."
+   }
+  },
+  {
+   "slug": "ruka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "рука",
+    "pos": "noun",
+    "stressed_form": "рука́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "ruka",
+     "ar": "روكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "يد"
+    }
+   ],
+   "en": [
+    {
+     "form": "hand, arm"
+    }
+   ],
+   "fr": [
+    {
+     "form": "main, bras"
+    }
+   ],
+   "note": {
+    "ar": "النبر على الآخر: ру-КА́.",
+    "en": "Stress on the end: ру-КА́.",
+    "fr": "Accent à la fin : ру-КА́."
+   }
+  },
+  {
+   "slug": "noga",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "нога",
+    "pos": "noun",
+    "stressed_form": "нога́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "noga",
+     "ar": "ناغا"
+    }
+   },
+   "ar": [
+    {
+     "form": "رِجل، قدم"
+    }
+   ],
+   "en": [
+    {
+     "form": "leg, foot"
+    }
+   ],
+   "fr": [
+    {
+     "form": "jambe, pied"
+    }
+   ],
+   "note": {
+    "ar": "النبر على الآخر: но-ГА́.",
+    "en": "Stress on the end: но-ГА́.",
+    "fr": "Accent à la fin : но-ГА́."
+   }
+  },
+  {
+   "slug": "komnata",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "комната",
+    "pos": "noun",
+    "stressed_form": "ко́мната",
+    "gender": "f",
+    "transliteration": {
+     "lat": "komnata",
+     "ar": "كومناتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "غرفة"
+    }
+   ],
+   "en": [
+    {
+     "form": "room"
+    }
+   ],
+   "fr": [
+    {
+     "form": "pièce, chambre"
+    }
+   ],
+   "note": {
+    "ar": "ثلاثة مقاطع، والنبر على الأول: КО́М-на-та.",
+    "en": "Three syllables, stress on the first: КО́М-на-та.",
+    "fr": "Trois syllabes, accent sur la première : КО́М-на-та."
+   }
+  },
+  {
+   "slug": "more",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "море",
+    "pos": "noun",
+    "stressed_form": "мо́ре",
+    "gender": "n",
+    "transliteration": {
+     "lat": "more",
+     "ar": "موريه"
+    }
+   },
+   "ar": [
+    {
+     "form": "بحر"
+    }
+   ],
+   "en": [
+    {
+     "form": "sea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mer"
+    }
+   ],
+   "note": {
+    "ar": "النبر على الأول: МО́-ре.",
+    "en": "Stress on the first: МО́-ре.",
+    "fr": "Accent sur la première : МО́-ре."
+   }
+  },
+  {
+   "slug": "stol",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "стол",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "طاولة"
+    }
+   ],
+   "en": [
+    {
+     "form": "table, desk"
+    }
+   ],
+   "fr": [
+    {
+     "form": "table, bureau"
+    }
+   ]
+  },
+  {
+   "slug": "moy",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мой",
+    "pos": "pronoun"
+   },
+   "ar": [
+    {
+     "form": "لي، ـي (بيتي)"
+    }
+   ],
+   "en": [
+    {
+     "form": "my, mine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "mon, le mien"
+    }
+   ]
+  },
+  {
+   "slug": "shkaf",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "шкаф",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "خزانة، دولاب"
+    }
+   ],
+   "en": [
+    {
+     "form": "wardrobe, cupboard"
+    }
+   ],
+   "fr": [
+    {
+     "form": "armoire, placard"
+    }
+   ]
+  },
+  {
+   "slug": "yug",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "юг",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "الجنوب"
+    }
+   ],
+   "en": [
+    {
+     "form": "south"
+    }
+   ],
+   "fr": [
+    {
+     "form": "sud"
+    }
+   ]
+  },
+  {
+   "slug": "dom",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "дом",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "بيت"
+    }
+   ],
+   "en": [
+    {
+     "form": "house, home"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maison"
+    }
+   ]
+  },
+  {
+   "slug": "mama",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "мама",
+    "pos": "noun",
+    "stressed_form": "ма́ма"
+   },
+   "ar": [
+    {
+     "form": "أم"
+    }
+   ],
+   "en": [
+    {
+     "form": "mum, mother"
+    }
+   ],
+   "fr": [
+    {
+     "form": "maman, mère"
+    }
+   ]
+  },
+  {
+   "slug": "chay",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "чай",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "شاي"
+    }
+   ],
+   "en": [
+    {
+     "form": "tea"
+    }
+   ],
+   "fr": [
+    {
+     "form": "thé"
+    }
+   ]
+  },
+  {
+   "slug": "net",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "нет",
+    "pos": "phrase"
+   },
+   "ar": [
+    {
+     "form": "لا"
+    }
+   ],
+   "en": [
+    {
+     "form": "no"
+    }
+   ],
+   "fr": [
+    {
+     "form": "non"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s7_okno",
+   "ru": {
+    "text": "Мой стол тут, окно там.",
+    "stressed_text": "Мой стол тут, окно́ там."
+   },
+   "ar": {
+    "text": "طاولتي هنا، والنافذة هناك."
+   },
+   "en": {
+    "text": "My table is here, the window is there."
+   },
+   "fr": {
+    "text": "Ma table est ici, la fenêtre là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "okno",
+     "role": "target"
+    },
+    {
+     "concept": "stol",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "s7_ruka_noga",
+   "ru": {
+    "text": "Тут рука, там нога.",
+    "stressed_text": "Тут рука́, там нога́."
+   },
+   "ar": {
+    "text": "هنا يد، وهناك رِجل."
+   },
+   "en": {
+    "text": "Here is a hand, there is a leg."
+   },
+   "fr": {
+    "text": "Ici une main, là un pied."
+   },
+   "lexemes": [
+    {
+     "concept": "ruka",
+     "role": "target"
+    },
+    {
+     "concept": "noga",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "s7_komnata",
+   "ru": {
+    "text": "Это комната. Тут стол, там шкаф.",
+    "stressed_text": "Э́то ко́мната. Тут стол, там шкаф."
+   },
+   "ar": {
+    "text": "هذه غرفة. هنا طاولة، وهناك خزانة."
+   },
+   "en": {
+    "text": "This is a room. Here is a table, there is a wardrobe."
+   },
+   "fr": {
+    "text": "C’est une chambre. Ici une table, là une armoire."
+   },
+   "lexemes": [
+    {
+     "concept": "komnata",
+     "role": "target"
+    },
+    {
+     "concept": "stol",
+     "role": "example"
+    },
+    {
+     "concept": "shkaf",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "s7_more",
+   "ru": {
+    "text": "Это юг. Море там, мой дом тут.",
+    "stressed_text": "Э́то юг. Мо́ре там, мой дом тут."
+   },
+   "ar": {
+    "text": "هذا الجنوب. البحر هناك، وبيتي هنا."
+   },
+   "en": {
+    "text": "This is the south. The sea is there, my house is here."
+   },
+   "fr": {
+    "text": "C’est le sud. La mer est là-bas, ma maison ici."
+   },
+   "lexemes": [
+    {
+     "concept": "more",
+     "role": "target"
+    },
+    {
+     "concept": "yug",
+     "role": "example"
+    },
+    {
+     "concept": "dom",
+     "role": "example"
+    },
+    {
+     "concept": "moy",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "s7_slovo",
+   "ru": {
+    "text": "«Мама» — это слово. «Чай» — слово.",
+    "stressed_text": "«Ма́ма» — э́то сло́во. «Чай» — сло́во."
+   },
+   "ar": {
+    "text": "«ماما» كلمة. «شاي» كلمة."
+   },
+   "en": {
+    "text": "“Mama” is a word. “Chai” is a word."
+   },
+   "fr": {
+    "text": "« Mama » est un mot. « Tchaï » est un mot."
+   },
+   "lexemes": [
+    {
+     "concept": "slovo",
+     "role": "target"
+    },
+    {
+     "concept": "mama",
+     "role": "example"
+    },
+    {
+     "concept": "chay",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "s7_noga_net",
+   "ru": {
+    "text": "Нога? Нет, рука.",
+    "stressed_text": "Нога́? Нет, рука́."
+   },
+   "ar": {
+    "text": "رِجل؟ لا، يد."
+   },
+   "en": {
+    "text": "A leg? No, a hand."
+   },
+   "fr": {
+    "text": "Un pied ? Non, une main."
+   },
+   "lexemes": [
+    {
+     "concept": "noga",
+     "role": "target"
+    },
+    {
+     "concept": "ruka",
+     "role": "target"
+    },
+    {
+     "concept": "net",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "phon_stress"
+  },
+  {
+   "slug": "v_slovo_1",
+   "ru": {
+    "text": "Это окно.",
+    "stressed_text": "Э́то окно́."
+   },
+   "ar": {
+    "text": "هذه نافذة."
+   },
+   "en": {
+    "text": "This is a window."
+   },
+   "fr": {
+    "text": "Voici une fenêtre."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_slovo_2",
+   "ru": {
+    "text": "Окно?",
+    "stressed_text": "Окно́?"
+   },
+   "ar": {
+    "text": "نافذة؟"
+   },
+   "en": {
+    "text": "A window?"
+   },
+   "fr": {
+    "text": "Une fenêtre ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_slovo_3",
+   "ru": {
+    "text": "Да, окно. Тут стол, там шкаф.",
+    "stressed_text": "Да, окно́. Тут стол, там шкаф."
+   },
+   "ar": {
+    "text": "نعم، نافذة. هنا طاولة، وهناك خزانة."
+   },
+   "en": {
+    "text": "Yes, a window. Here is a table, there is a wardrobe."
+   },
+   "fr": {
+    "text": "Oui, une fenêtre. Ici une table, là une armoire."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_slovo_4",
+   "ru": {
+    "text": "Это комната?",
+    "stressed_text": "Э́то ко́мната?"
+   },
+   "ar": {
+    "text": "هل هذه غرفة؟"
+   },
+   "en": {
+    "text": "Is this a room?"
+   },
+   "fr": {
+    "text": "C’est une chambre ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_slovo_5",
+   "ru": {
+    "text": "Да, комната. Там море!",
+    "stressed_text": "Да, ко́мната. Там мо́ре!"
+   },
+   "ar": {
+    "text": "نعم، غرفة. وهناك البحر!"
+   },
+   "en": {
+    "text": "Yes, a room. The sea is over there!"
+   },
+   "fr": {
+    "text": "Oui, une chambre. La mer est là-bas !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_slovo_6",
+   "ru": {
+    "text": "Море? Так!",
+    "stressed_text": "Мо́ре? Так!"
+   },
+   "ar": {
+    "text": "البحر؟ رائع!"
+   },
+   "en": {
+    "text": "The sea? Great!"
+   },
+   "fr": {
+    "text": "La mer ? Super !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "phon_stress",
+   "new": true,
+   "title": {
+    "ru": "Уда́рение",
+    "ar": "النبر",
+    "en": "Word stress",
+    "fr": "L’accent tonique"
+   },
+   "explanation": {
+    "ar": "في كل كلمة روسية من مقطعين أو أكثر **مقطع واحد منبور**: ننطقه أطول وأقوى وأوضح.\n\n- окно́ = ок-**НО́**\n- ко́мната = **КО́М**-на-та\n- рука́ = ру-**КА́**\n\n**موضع النبر غير ثابت:** قد يكون في الأول أو الوسط أو الآخر، ولا قاعدة تحدده. لذلك نحفظ كل كلمة مع نبرها.\n\n**النبر يغيّر المعنى أحيانًا:** за́мок قلعة، وзамо́к قفل.\n\n**علامة النبر** ( ́ ) نكتبها في دروسنا فقط. في الكتب والجرائد والشارع لا تُكتب، فتعوّد أن تسمع الكلمة وتحفظ نبرها.\n\nانتبه: في العربية نضغط كثيرًا على المقطع الطويل. في الروسية نضغط على المقطع المنبور فقط، ونمرّ على الباقي بسرعة.\n\n**عبارة اليوم:** **Извини́те!** = عفوًا، آسف. النبر على المقطع الثالث. تستطيع قراءتها الآن، وتتعلمها في الوحدة 3.",
+    "en": "Every Russian word of two or more syllables has **one stressed syllable**: longer, stronger, clearer.\n\n- окно́ = ок-**НО́**\n- ко́мната = **КО́М**-на-та\n- рука́ = ру-**КА́**\n\n**Stress moves:** it can fall on the first, middle or last syllable, and no rule tells you where. Learn each word with its stress.\n\n**Stress can change the meaning:** за́мок is a castle, замо́к is a lock.\n\n**The stress mark** ( ́ ) appears only in our lessons. Books, newspapers and signs do not print it, so listen and remember.\n\nCareful: say the stressed syllable strongly and pass quickly over the others.\n\n**Phrase of the day:** **Извини́те!** = Excuse me, sorry. The stress is on the third syllable. You can already read it; you will learn it in unit 3.",
+    "fr": "Chaque mot russe de deux syllabes ou plus a **une syllabe accentuée** : plus longue, plus forte, plus nette.\n\n- окно́ = ок-**НО́**\n- ко́мната = **КО́М**-на-та\n- рука́ = ру-**КА́**\n\n**L’accent est mobile :** il peut tomber au début, au milieu ou à la fin, sans règle. On apprend chaque mot avec son accent.\n\n**L’accent peut changer le sens :** за́мок est un château, замо́к une serrure.\n\n**Le signe d’accent** ( ́ ) n’apparaît que dans nos leçons. Les livres, les journaux et les panneaux ne l’impriment pas : écoutez et retenez.\n\nAttention : en français l’accent tombe toujours à la fin. En russe, il faut le chercher dans chaque mot.\n\n**Phrase du jour :** **Извини́те !** = Excusez-moi, pardon. L’accent tombe sur la troisième syllabe. Vous savez déjà la lire ; vous l’apprendrez à l’unité 3."
+   },
+   "examples": [
+    "s7_okno",
+    "s7_komnata",
+    "s7_more"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_slovo",
+   "title": {
+    "ru": "Э́то ко́мната?",
+    "ar": "هل هذه غرفة؟",
+    "en": "Is this a room?",
+    "fr": "C’est une chambre ?"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_slovo_1"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_slovo_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_slovo_3"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_slovo_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_slovo_5"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_slovo_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex7_g_zhurnal",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «مجلة»؟",
+    "en": "Where is the stress in the word for “magazine”?",
+    "fr": "Où est l’accent dans le mot « magazine » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "жу́рнал"
+     },
+     {
+      "id": "b",
+      "text": "журна́л"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "النبر على الآخر: жур-НА́Л.",
+     "en": "The stress is at the end: жур-НА́Л.",
+     "fr": "L’accent est à la fin : жур-НА́Л.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "ex7_g_komnata",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «غرفة»؟",
+    "en": "Where is the stress in the word for “room”?",
+    "fr": "Où est l’accent dans le mot « chambre » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ко́мната"
+     },
+     {
+      "id": "b",
+      "text": "комна́та"
+     },
+     {
+      "id": "c",
+      "text": "комната́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "النبر على الأول: КО́М-на-та.",
+     "en": "The stress is on the first syllable: КО́М-на-та.",
+     "fr": "L’accent est sur la première : КО́М-на-та.",
+     "error_code": "wrong_stress"
+    },
+    "c": {
+     "ar": "النبر على الأول: КО́М-на-та.",
+     "en": "The stress is on the first syllable: КО́М-на-та.",
+     "fr": "L’accent est sur la première : КО́М-на-та.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "ex7_g_one",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كم مقطعًا منبورًا في الكلمة الروسية؟",
+    "en": "How many stressed syllables does a Russian word have?",
+    "fr": "Combien de syllabes accentuées a un mot russe ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "واحد",
+       "en": "one",
+       "fr": "une"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "اثنان",
+       "en": "two",
+       "fr": "deux"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "كل المقاطع",
+       "en": "all of them",
+       "fr": "toutes"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مقطع واحد فقط منبور، والباقي أضعف.",
+     "en": "Only one syllable is stressed; the rest are weaker.",
+     "fr": "Une seule syllabe est accentuée ; les autres sont plus faibles.",
+     "error_code": "rule"
+    },
+    "c": {
+     "ar": "مقطع واحد فقط منبور.",
+     "en": "Only one syllable is stressed.",
+     "fr": "Une seule syllabe est accentuée.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex7_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا أرت أولغا أولًا؟",
+    "en": "What does Olga show first?",
+    "fr": "Que montre Olga d’abord ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "окно́"
+     },
+     {
+      "id": "b",
+      "text": "стол"
+     },
+     {
+      "id": "c",
+      "text": "мо́ре"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الطاولة بعد النافذة. أولًا: «Э́то окно́.»",
+     "en": "The table comes after. First: «Э́то окно́.»",
+     "fr": "La table vient après. D’abord : « Э́то окно́. »",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "البحر في الآخر. أولًا: «Э́то окно́.»",
+     "en": "The sea comes last. First: «Э́то окно́.»",
+     "fr": "La mer vient à la fin. D’abord : « Э́то окно́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex7_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": "Э́то ко́мната?",
+   "prompt_explain": {
+    "ar": "أجب حسب الحوار.",
+    "en": "Answer from the dialogue.",
+    "fr": "Répondez d’après le dialogue."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Да, ко́мната."
+     },
+     {
+      "id": "b",
+      "text": "Нет, окно́."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Да, ко́мната.»",
+     "en": "Olga says «Да, ко́мната.»",
+     "fr": "Olga dit « Да, ко́мната. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex7_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يوجد هناك؟",
+    "en": "What is over there?",
+    "fr": "Qu’est-ce qu’il y a là-bas ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "мо́ре"
+     },
+     {
+      "id": "b",
+      "text": "стол"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "الطاولة هنا: «Тут стол.» وهناك: «Там мо́ре!»",
+     "en": "The table is here: «Тут стол.» Over there: «Там мо́ре!»",
+     "fr": "La table est ici : « Тут стол. » Là-bas : « Там мо́ре ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex7_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: н، у، о، о، е، о.",
+    "en": "Missing letters: н, у, о, о, е, о.",
+    "fr": "Lettres manquantes : н, у, о, о, е, о."
+   },
+   "payload": {
+    "text": "Мой стол тут, ок{1}о́ там. Тут р{2}ка́, там н{3}га́. Э́то к{4}мната, тут мой шкаф. Мо́р{5} там, мой дом тут. «Хлеб» — э́то сл{6}во.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "н"
+     ],
+     "2": [
+      "у"
+     ],
+     "3": [
+      "о"
+     ],
+     "4": [
+      "о"
+     ],
+     "5": [
+      "е"
+     ],
+     "6": [
+      "о"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "q7_1_ruka",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «يد»؟",
+    "en": "Where is the stress in the word for “hand”?",
+    "fr": "Où est l’accent dans le mot « main » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ру́ка"
+     },
+     {
+      "id": "b",
+      "text": "рука́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "النبر على الآخر: ру-КА́.",
+     "en": "The stress is at the end: ру-КА́.",
+     "fr": "L’accent est à la fin : ру-КА́.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "q7_2_okno",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": "окно́",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "okno",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "نافذة",
+       "en": "window",
+       "fr": "fenêtre"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "غرفة",
+       "en": "room",
+       "fr": "chambre"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "بحر",
+       "en": "sea",
+       "fr": "mer"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "غرفة = ко́мната.",
+     "en": "room = ко́мната.",
+     "fr": "chambre = ко́мната.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "بحر = мо́ре.",
+     "en": "sea = мо́ре.",
+     "fr": "mer = мо́ре.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q7_3_komnata",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": "ко́мната",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "komnata",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "كلمة",
+       "en": "word",
+       "fr": "mot"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "غرفة",
+       "en": "room",
+       "fr": "chambre"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "رِجل",
+       "en": "leg",
+       "fr": "jambe"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "كلمة = сло́во.",
+     "en": "word = сло́во.",
+     "fr": "mot = сло́во.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "رِجل = нога́.",
+     "en": "leg = нога́.",
+     "fr": "jambe = нога́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q7_4_gorod",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في كلمة «مدينة»؟",
+    "en": "Where is the stress in the word for “city”?",
+    "fr": "Où est l’accent dans le mot « ville » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "го́род"
+     },
+     {
+      "id": "b",
+      "text": "горо́д"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "النبر على الأول: ГО́-род.",
+     "en": "The stress is on the first syllable: ГО́-род.",
+     "fr": "L’accent est sur la première : ГО́-род.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "q7_5_listen",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Тут рука́, там нога́."
+     },
+     {
+      "id": "b",
+      "text": "Тут нога́, там рука́."
+     }
+    ],
+    "sentence": "s7_ruka_noga"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الكلمة بعد тут: рука́.",
+     "en": "Listen to the word after тут: рука́.",
+     "fr": "Écoutez le mot après тут : рука́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q7_6_slovo",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "phon_stress",
+   "prompt_target": "сло́во",
+   "prompt_explain": {
+    "ar": "ما معنى الكلمة؟",
+    "en": "What does the word mean?",
+    "fr": "Que veut dire ce mot ?"
+   },
+   "concept": "slovo",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text_explain": {
+       "ar": "يد",
+       "en": "hand",
+       "fr": "main"
+      }
+     },
+     {
+      "id": "b",
+      "text_explain": {
+       "ar": "كلمة",
+       "en": "word",
+       "fr": "mot"
+      }
+     },
+     {
+      "id": "c",
+      "text_explain": {
+       "ar": "نافذة",
+       "en": "window",
+       "fr": "fenêtre"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "b"
+   },
+   "feedback": {
+    "a": {
+     "ar": "يد = рука́.",
+     "en": "hand = рука́.",
+     "fr": "main = рука́.",
+     "error_code": "wrong_word"
+    },
+    "c": {
+     "ar": "نافذة = окно́.",
+     "en": "window = окно́.",
+     "fr": "fenêtre = окно́.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "okno"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "slovo"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ruka"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "noga"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "komnata"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "more"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_okno"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_ruka_noga"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_komnata"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_more"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_slovo"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_noga_net"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phon_stress"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex7_g_zhurnal"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex7_g_komnata"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex7_g_one"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_slovo"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex7_d1"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex7_d2"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex7_d3"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s7_okno"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s7_komnata"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s7_ruka_noga"
+  },
+  {
+   "position": 24,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex7_write"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_1_ruka"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_2_okno"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_3_komnata"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_4_gorod"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_5_listen"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_6_slovo"
+  }
+ ]
+}

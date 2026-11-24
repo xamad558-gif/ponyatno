@@ -1,0 +1,1356 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "chisla_2",
+  "level": "pre_a1",
+  "position": 3,
+  "topic": {
+   "slug": "na_zanyatii",
+   "title": {
+    "ru": "На заня́тии",
+    "ar": "في الصف",
+    "en": "In class",
+    "fr": "En cours"
+   }
+  },
+  "title": {
+   "ru": "Оди́ннадцать, двена́дцать",
+   "ar": "الأرقام 11–20",
+   "en": "Numbers 11–20",
+   "fr": "Les nombres de 11 à 20"
+  },
+  "objective": {
+   "ru": "Могу́ назва́ть числа́ от оди́ннадцати до двадцати́.",
+   "ar": "أستطيع أن أقرأ الأرقام من 11 إلى 20، وأفهم رقم هاتف أو غرفة.",
+   "en": "I can read the numbers from 11 to 20 and understand a phone or room number.",
+   "fr": "Je sais lire les nombres de 11 à 20 et comprendre un numéro de téléphone ou de chambre."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "odinnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "одиннадцать",
+    "pos": "numeral",
+    "stressed_form": "оди́ннадцать",
+    "transliteration": {
+     "lat": "odinnadtsat'",
+     "ar": "اذينادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "أحد عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "eleven"
+    }
+   ],
+   "fr": [
+    {
+     "form": "onze"
+    }
+   ]
+  },
+  {
+   "slug": "dvenadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "двенадцать",
+    "pos": "numeral",
+    "stressed_form": "двена́дцать",
+    "transliteration": {
+     "lat": "dvenadtsat'",
+     "ar": "دڤينادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "اثنا عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "twelve"
+    }
+   ],
+   "fr": [
+    {
+     "form": "douze"
+    }
+   ],
+   "note": {
+    "ar": "две، لا два.",
+    "en": "две, not два.",
+    "fr": "две, pas два."
+   }
+  },
+  {
+   "slug": "trinadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "тринадцать",
+    "pos": "numeral",
+    "stressed_form": "трина́дцать",
+    "transliteration": {
+     "lat": "trinadtsat'",
+     "ar": "تريـنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "ثلاثة عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "thirteen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "treize"
+    }
+   ]
+  },
+  {
+   "slug": "chetyrnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "четырнадцать",
+    "pos": "numeral",
+    "stressed_form": "четы́рнадцать",
+    "transliteration": {
+     "lat": "chetyrnadtsat'",
+     "ar": "تشيتيرنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "أربعة عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "fourteen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "quatorze"
+    }
+   ]
+  },
+  {
+   "slug": "pyatnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "пятнадцать",
+    "pos": "numeral",
+    "stressed_form": "пятна́дцать",
+    "transliteration": {
+     "lat": "pyatnadtsat'",
+     "ar": "پيتنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "خمسة عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "fifteen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "quinze"
+    }
+   ],
+   "note": {
+    "ar": "пять تفقد ‎-ь: пятна́дцать.",
+    "en": "пять loses its -ь: пятна́дцать.",
+    "fr": "пять perd son -ь : пятна́дцать."
+   }
+  },
+  {
+   "slug": "shestnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "шестнадцать",
+    "pos": "numeral",
+    "stressed_form": "шестна́дцать",
+    "transliteration": {
+     "lat": "shestnadtsat'",
+     "ar": "شيسنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "ستة عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "sixteen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "seize"
+    }
+   ]
+  },
+  {
+   "slug": "semnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "семнадцать",
+    "pos": "numeral",
+    "stressed_form": "семна́дцать",
+    "transliteration": {
+     "lat": "semnadtsat'",
+     "ar": "سيمنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "سبعة عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "seventeen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dix-sept"
+    }
+   ]
+  },
+  {
+   "slug": "vosemnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "восемнадцать",
+    "pos": "numeral",
+    "stressed_form": "восемна́дцать",
+    "transliteration": {
+     "lat": "vosemnadtsat'",
+     "ar": "ڤاسيمنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "ثمانية عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "eighteen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dix-huit"
+    }
+   ]
+  },
+  {
+   "slug": "devyatnadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "девятнадцать",
+    "pos": "numeral",
+    "stressed_form": "девятна́дцать",
+    "transliteration": {
+     "lat": "devyatnadtsat'",
+     "ar": "ديڤيتنادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "تسعة عشر"
+    }
+   ],
+   "en": [
+    {
+     "form": "nineteen"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dix-neuf"
+    }
+   ]
+  },
+  {
+   "slug": "dvadtsat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "двадцать",
+    "pos": "numeral",
+    "stressed_form": "два́дцать",
+    "transliteration": {
+     "lat": "dvadtsat'",
+     "ar": "دڤادتسات"
+    }
+   },
+   "ar": [
+    {
+     "form": "عشرون"
+    }
+   ],
+   "en": [
+    {
+     "form": "twenty"
+    }
+   ],
+   "fr": [
+    {
+     "form": "vingt"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s26_komnata",
+   "ru": {
+    "text": "Комната двенадцать.",
+    "stressed_text": "Ко́мната двена́дцать."
+   },
+   "ar": {
+    "text": "الغرفة رقم اثني عشر."
+   },
+   "en": {
+    "text": "Room twelve."
+   },
+   "fr": {
+    "text": "Chambre douze."
+   },
+   "lexemes": [
+    {
+     "concept": "dvenadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s26_telefon",
+   "ru": {
+    "text": "Мой телефон: пятнадцать, двадцать, семь.",
+    "stressed_text": "Мой телефо́н: пятна́дцать, два́дцать, семь."
+   },
+   "ar": {
+    "text": "هاتفي: خمسة عشر، عشرون، سبعة."
+   },
+   "en": {
+    "text": "My phone: fifteen, twenty, seven."
+   },
+   "fr": {
+    "text": "Mon téléphone : quinze, vingt, sept."
+   },
+   "lexemes": [
+    {
+     "concept": "pyatnadtsat",
+     "role": "target"
+    },
+    {
+     "concept": "dvadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s26_dom",
+   "ru": {
+    "text": "Дом девятнадцать, а это дом двадцать.",
+    "stressed_text": "Дом девятна́дцать, а э́то дом два́дцать."
+   },
+   "ar": {
+    "text": "البيت رقم تسعة عشر، وهذا البيت رقم عشرين."
+   },
+   "en": {
+    "text": "House nineteen, and this is house twenty."
+   },
+   "fr": {
+    "text": "La maison dix-neuf, et voici la maison vingt."
+   },
+   "lexemes": [
+    {
+     "concept": "devyatnadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s26_klyuch",
+   "ru": {
+    "text": "Ключ одиннадцать? Нет, семнадцать.",
+    "stressed_text": "Ключ оди́ннадцать? Нет, семна́дцать."
+   },
+   "ar": {
+    "text": "المفتاح أحد عشر؟ لا، سبعة عشر."
+   },
+   "en": {
+    "text": "Key eleven? No, seventeen."
+   },
+   "fr": {
+    "text": "La clé onze ? Non, dix-sept."
+   },
+   "lexemes": [
+    {
+     "concept": "odinnadtsat",
+     "role": "target"
+    },
+    {
+     "concept": "semnadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s26_shkola",
+   "ru": {
+    "text": "Школа четырнадцать здесь.",
+    "stressed_text": "Шко́ла четы́рнадцать здесь."
+   },
+   "ar": {
+    "text": "المدرسة رقم أربعة عشر هنا."
+   },
+   "en": {
+    "text": "School fourteen is here."
+   },
+   "fr": {
+    "text": "L’école quatorze est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "chetyrnadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s26_eshche",
+   "ru": {
+    "text": "Ещё раз, пожалуйста: тринадцать?",
+    "stressed_text": "Ещё раз, пожа́луйста: трина́дцать?"
+   },
+   "ar": {
+    "text": "مرة أخرى من فضلك: ثلاثة عشر؟"
+   },
+   "en": {
+    "text": "Once more, please: thirteen?"
+   },
+   "fr": {
+    "text": "Encore une fois, s’il vous plaît : treize ?"
+   },
+   "lexemes": [
+    {
+     "concept": "trinadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s26_shestnadtsat",
+   "ru": {
+    "text": "Шестнадцать и восемнадцать.",
+    "stressed_text": "Шестна́дцать и восемна́дцать."
+   },
+   "ar": {
+    "text": "ستة عشر وثمانية عشر."
+   },
+   "en": {
+    "text": "Sixteen and eighteen."
+   },
+   "fr": {
+    "text": "Seize et dix-huit."
+   },
+   "lexemes": [
+    {
+     "concept": "shestnadtsat",
+     "role": "target"
+    },
+    {
+     "concept": "vosemnadtsat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "v_moy_telefon_1",
+   "ru": {
+    "text": "Том, вот мой телефон: двадцать, пятнадцать, одиннадцать.",
+    "stressed_text": "Том, вот мой телефо́н: два́дцать, пятна́дцать, оди́ннадцать."
+   },
+   "ar": {
+    "text": "توم، هذا رقمي: عشرون، خمسة عشر، أحد عشر."
+   },
+   "en": {
+    "text": "Tom, here is my number: twenty, fifteen, eleven."
+   },
+   "fr": {
+    "text": "Tom, voici mon numéro : vingt, quinze, onze."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moy_telefon_2",
+   "ru": {
+    "text": "Медленно, пожалуйста.",
+    "stressed_text": "Ме́дленно, пожа́луйста."
+   },
+   "ar": {
+    "text": "ببطء من فضلك."
+   },
+   "en": {
+    "text": "Slowly, please."
+   },
+   "fr": {
+    "text": "Lentement, s’il te plaît."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moy_telefon_3",
+   "ru": {
+    "text": "Двадцать… пятнадцать… одиннадцать.",
+    "stressed_text": "Два́дцать… пятна́дцать… оди́ннадцать."
+   },
+   "ar": {
+    "text": "عشرون… خمسة عشر… أحد عشر."
+   },
+   "en": {
+    "text": "Twenty… fifteen… eleven."
+   },
+   "fr": {
+    "text": "Vingt… quinze… onze."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moy_telefon_4",
+   "ru": {
+    "text": "Спасибо! А комната?",
+    "stressed_text": "Спаси́бо! А ко́мната?"
+   },
+   "ar": {
+    "text": "شكرًا! والغرفة؟"
+   },
+   "en": {
+    "text": "Thanks! And your room?"
+   },
+   "fr": {
+    "text": "Merci ! Et la chambre ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moy_telefon_5",
+   "ru": {
+    "text": "Комната восемнадцать.",
+    "stressed_text": "Ко́мната восемна́дцать."
+   },
+   "ar": {
+    "text": "الغرفة ثمانية عشر."
+   },
+   "en": {
+    "text": "Room eighteen."
+   },
+   "fr": {
+    "text": "Chambre dix-huit."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moy_telefon_6",
+   "ru": {
+    "text": "Восемнадцать. Хорошо!",
+    "stressed_text": "Восемна́дцать. Хорошо́!"
+   },
+   "ar": {
+    "text": "ثمانية عشر. حسنًا!"
+   },
+   "en": {
+    "text": "Eighteen. Fine!"
+   },
+   "fr": {
+    "text": "Dix-huit. D’accord !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "num_teens",
+   "new": true,
+   "title": {
+    "ru": "Чи́сла 11–20",
+    "ar": "الأرقام 11–20: ‎-на́дцать",
+    "en": "Numbers 11–20: -на́дцать",
+    "fr": "Les nombres de 11 à 20 : -на́дцать"
+   },
+   "explanation": {
+    "ar": "الأرقام 11–19 تُبنى كما في العربية: **الرقم أولًا ثم العشرة**. «أحد عشر» = واحد + عشرة.\n\nفي الروسية نضيف **‎-на́дцать** (أصلها «на + де́сять»، أي «على العشرة»):\n\n- оди́н + надцать ← **оди́ннадцать** (11)\n- две + надцать ← **двена́дцать** (12): **две** لا два\n- три ← **трина́дцать** (13)، четы́ре ← **четы́рнадцать** (14)\n- пять ← **пятна́дцать** (15): يسقط ‎-ь، وكذلك шестна́дцать، семна́дцать، восемна́дцать، девятна́дцать\n\n**النبر:** على **‎-на́д-** دائمًا، إلا **оди́ннадцать** و**четы́рнадцать**.\n\n**20 = два́дцать:** «اثنان + عشرة»، والنبر على **два́**.\n\nلا تخلط بين **двена́дцать** (12) و**два́дцать** (20).",
+    "en": "11–19 are built from **the digit + “on ten”**: Russian adds **-на́дцать** (from на + де́сять):\n\n- оди́н + надцать → **оди́ннадцать** (11)\n- две + надцать → **двена́дцать** (12): **две**, not два\n- три → **трина́дцать** (13), четы́ре → **четы́рнадцать** (14)\n- пять → **пятна́дцать** (15): the -ь drops, as in шестна́дцать, семна́дцать, восемна́дцать, девятна́дцать\n\n**Stress:** always on **-на́д-**, except **оди́ннадцать** and **четы́рнадцать**.\n\n**20 = два́дцать:** “two tens”, stressed on **два́**.\n\nDo not mix up **двена́дцать** (12) and **два́дцать** (20).",
+    "fr": "De 11 à 19, on dit **le chiffre + « sur dix »** : le russe ajoute **-на́дцать** (de на + де́сять) :\n\n- оди́н + надцать → **оди́ннадцать** (11)\n- две + надцать → **двена́дцать** (12) : **две**, pas два\n- три → **трина́дцать** (13), четы́ре → **четы́рнадцать** (14)\n- пять → **пятна́дцать** (15) : le -ь tombe, comme dans шестна́дцать, семна́дцать, восемна́дцать, девятна́дцать\n\n**L’accent :** toujours sur **-на́д-**, sauf **оди́ннадцать** et **четы́рнадцать**.\n\n**20 = два́дцать :** « deux dizaines », accent sur **два́**.\n\nNe confondez pas **двена́дцать** (12) et **два́дцать** (20)."
+   },
+   "examples": [
+    "s26_komnata",
+    "s26_klyuch",
+    "s26_shestnadtsat"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_moy_telefon",
+   "title": {
+    "ru": "Мой телефо́н",
+    "ar": "هاتفي",
+    "en": "My phone number",
+    "fr": "Mon numéro"
+   },
+   "lines": [
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_moy_telefon_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moy_telefon_2"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_moy_telefon_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moy_telefon_4"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_moy_telefon_5"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moy_telefon_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex26_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٥ = ?",
+    "en": "15 = ?",
+    "fr": "15 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "пятна́дцать"
+     },
+     {
+      "id": "b",
+      "text": "пятьна́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "пять تفقد ‎-ь: пятна́дцать.",
+     "en": "пять loses its -ь: пятна́дцать.",
+     "fr": "пять perd son -ь : пятна́дцать.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "ex26_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٢ = ?",
+    "en": "12 = ?",
+    "fr": "12 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "двена́дцать"
+     },
+     {
+      "id": "b",
+      "text": "двана́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في 12 نقول две: двена́дцать.",
+     "en": "12 uses две: двена́дцать.",
+     "fr": "12 se dit avec две : двена́дцать.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "ex26_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين النبر في 14؟",
+    "en": "Where is the stress in 14?",
+    "fr": "Où est l’accent dans 14 ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "четы́рнадцать"
+     },
+     {
+      "id": "b",
+      "text": "четырна́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "14 و11 استثناء: четы́рнадцать، оди́ннадцать.",
+     "en": "14 and 11 are the exceptions: четы́рнадцать, оди́ннадцать.",
+     "fr": "14 et 11 sont les exceptions : четы́рнадцать, оди́ннадцать.",
+     "error_code": "wrong_stress"
+    }
+   }
+  },
+  {
+   "slug": "ex26_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يطلب توم؟",
+    "en": "What does Tom ask?",
+    "fr": "Que demande Tom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ме́дленно, пожа́луйста."
+     },
+     {
+      "id": "b",
+      "text": "Ещё раз, пожа́луйста."
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Ме́дленно, пожа́луйста.»",
+     "en": "Tom says «Ме́дленно, пожа́луйста.»",
+     "fr": "Tom dit « Ме́дленно, пожа́луйста. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex26_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ما رقم غرفة أمينة؟",
+    "en": "What is Amina’s room number?",
+    "fr": "Quel est le numéro de la chambre d’Amina ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "восемна́дцать"
+     },
+     {
+      "id": "b",
+      "text": "во́семь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "во́семь = 8. أمينة تقول восемна́дцать = 18.",
+     "en": "во́семь = 8; Amina says восемна́дцать = 18.",
+     "fr": "во́семь = 8 ; Amina dit восемна́дцать = 18.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex26_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أول رقم في هاتف أمينة:",
+    "en": "The first number in Amina’s phone:",
+    "fr": "Le premier nombre du numéro d’Amina :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "два́дцать"
+     },
+     {
+      "id": "b",
+      "text": "двена́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "двена́дцать = 12. أمينة تقول два́дцать = 20.",
+     "en": "двена́дцать = 12; Amina says два́дцать = 20.",
+     "fr": "двена́дцать = 12 ; Amina dit два́дцать = 20.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex26_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: ц، а، а، а، н.",
+    "en": "Missing letters: ц, а, а, а, н.",
+    "fr": "Lettres manquantes : ц, а, а, а, н."
+   },
+   "payload": {
+    "text": "оди́ннад{1}ать (11), двен{2}дцать (12), пятн{3}дцать (15), дв{4}дцать (20), сем{5}а́дцать (17)",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "ц"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "а"
+     ],
+     "4": [
+      "а"
+     ],
+     "5": [
+      "н"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "‎-надцать تُكتب بـ дц: оди́ннадцать.",
+     "en": "-надцать is spelled with дц.",
+     "fr": "-надцать s’écrit avec дц.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q26_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١١ = ?",
+    "en": "11 = ?",
+    "fr": "11 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "оди́ннадцать"
+     },
+     {
+      "id": "b",
+      "text": "оди́надцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في 11 حرفا нн: оди́н + надцать.",
+     "en": "11 has нн: оди́н + надцать.",
+     "fr": "11 s’écrit avec нн : оди́н + надцать.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q26_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٩ = ?",
+    "en": "19 = ?",
+    "fr": "19 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "девятна́дцать"
+     },
+     {
+      "id": "b",
+      "text": "де́вять"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "де́вять = 9.",
+     "en": "де́вять = 9.",
+     "fr": "де́вять = 9.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q26_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٢٠ = ?",
+    "en": "20 = ?",
+    "fr": "20 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "два́дцать"
+     },
+     {
+      "id": "b",
+      "text": "двена́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "двена́дцать = 12.",
+     "en": "двена́дцать = 12.",
+     "fr": "двена́дцать = 12.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q26_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٣ = ?",
+    "en": "13 = ?",
+    "fr": "13 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "трина́дцать"
+     },
+     {
+      "id": "b",
+      "text": "три"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "три = 3.",
+     "en": "три = 3.",
+     "fr": "три = 3.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q26_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ключ оди́ннадцать? Нет, семна́дцать."
+     },
+     {
+      "id": "b",
+      "text": "Ключ оди́ннадцать? Нет, шестна́дцать."
+     }
+    ],
+    "sentence": "s26_klyuch"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: сем-на́дцать = 17.",
+     "en": "Listen: сем-на́дцать = 17.",
+     "fr": "Écoutez : сем-на́дцать = 17.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q26_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_teens",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "١٦ = ?",
+    "en": "16 = ?",
+    "fr": "16 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "шестна́дцать"
+     },
+     {
+      "id": "b",
+      "text": "семна́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "семна́дцать = 17.",
+     "en": "семна́дцать = 17.",
+     "fr": "семна́дцать = 17.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "odinnadtsat"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "dvenadtsat"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "trinadtsat"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chetyrnadtsat"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pyatnadtsat"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "shestnadtsat"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "semnadtsat"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vosemnadtsat"
+  },
+  {
+   "position": 9,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "devyatnadtsat"
+  },
+  {
+   "position": 10,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "dvadtsat"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_komnata"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_telefon"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_dom"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_klyuch"
+  },
+  {
+   "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_shkola"
+  },
+  {
+   "position": 16,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_eshche"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "num_teens"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex26_g1"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex26_g2"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex26_g3"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_moy_telefon"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex26_d1"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex26_d2"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex26_d3"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s26_komnata"
+  },
+  {
+   "position": 26,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s26_telefon"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s26_klyuch"
+  },
+  {
+   "position": 28,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex26_write"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_1"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_2"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_3"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_5"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_6"
+  }
+ ]
+}

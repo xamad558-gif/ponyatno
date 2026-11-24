@@ -1,0 +1,1265 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "pre_a1_povtorenie",
+  "level": "pre_a1",
+  "position": 5,
+  "topic": {
+   "slug": "ya_chitayu",
+   "title": {
+    "ru": "Я чита́ю",
+    "ar": "أول فعل",
+    "en": "My first verb",
+    "fr": "Mon premier verbe"
+   }
+  },
+  "title": {
+   "ru": "Всё поня́тно!",
+   "ar": "مراجعة ما قبل A1 واختبارها",
+   "en": "Pre-A1 review and test",
+   "fr": "Révision et test du niveau Pré-A1"
+  },
+  "objective": {
+   "ru": "Могу́ чита́ть и понима́ть коро́ткие фра́зы о себе́, семье́ и дне.",
+   "ar": "أستطيع أن أقرأ وأفهم جملًا قصيرة عن نفسي وأسرتي وأغراضي ويومي.",
+   "en": "I can read and understand short sentences about myself, my family, my things and my day.",
+   "fr": "Je sais lire et comprendre des phrases courtes sur moi, ma famille, mes affaires et ma journée."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "test",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "тест",
+    "pos": "noun",
+    "gender": "m",
+    "transliteration": {
+     "lat": "test",
+     "ar": "تيست"
+    }
+   },
+   "ar": [
+    {
+     "form": "اختبار"
+    }
+   ],
+   "en": [
+    {
+     "form": "test"
+    }
+   ],
+   "fr": [
+    {
+     "form": "test"
+    }
+   ]
+  },
+  {
+   "slug": "vsyo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "всё",
+    "pos": "pronoun",
+    "transliteration": {
+     "lat": "vsyo",
+     "ar": "ڤسيو"
+    }
+   },
+   "ar": [
+    {
+     "form": "كل شيء"
+    }
+   ],
+   "en": [
+    {
+     "form": "everything"
+    }
+   ],
+   "fr": [
+    {
+     "form": "tout"
+    }
+   ]
+  },
+  {
+   "slug": "molodets",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "молодец",
+    "pos": "phrase",
+    "stressed_form": "молоде́ц",
+    "transliteration": {
+     "lat": "molodets",
+     "ar": "مالاديتس"
+    }
+   },
+   "ar": [
+    {
+     "form": "أحسنت!"
+    }
+   ],
+   "en": [
+    {
+     "form": "well done!"
+    }
+   ],
+   "fr": [
+    {
+     "form": "bravo !"
+    }
+   ]
+  },
+  {
+   "slug": "chitat",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "читать",
+    "pos": "verb",
+    "stressed_form": "чита́ть"
+   },
+   "ar": [
+    {
+     "form": "يقرأ"
+    }
+   ],
+   "en": [
+    {
+     "form": "to read"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lire"
+    }
+   ]
+  }
+ ],
+ "verbs": [
+  {
+   "concept": "chitat",
+   "profile": {
+    "aspect": "нсв",
+    "reflexive": false,
+    "conjugation_pattern": "I",
+    "is_irregular": false
+   },
+   "forms": [
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "sg",
+     "form": "читаю",
+     "stressed_form": "чита́ю"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "sg",
+     "form": "читаешь",
+     "stressed_form": "чита́ешь"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "sg",
+     "form": "читает",
+     "stressed_form": "чита́ет"
+    },
+    {
+     "tense": "present",
+     "person": 1,
+     "number": "pl",
+     "form": "читаем",
+     "stressed_form": "чита́ем"
+    },
+    {
+     "tense": "present",
+     "person": 2,
+     "number": "pl",
+     "form": "читаете",
+     "stressed_form": "чита́ете"
+    },
+    {
+     "tense": "present",
+     "person": 3,
+     "number": "pl",
+     "form": "читают",
+     "stressed_form": "чита́ют"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "slug": "s33_test",
+   "ru": {
+    "text": "Сегодня тест.",
+    "stressed_text": "Сего́дня тест."
+   },
+   "ar": {
+    "text": "اليوم اختبار."
+   },
+   "en": {
+    "text": "Today there is a test."
+   },
+   "fr": {
+    "text": "Aujourd’hui, il y a un test."
+   },
+   "lexemes": [
+    {
+     "concept": "test",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "s33_vsyo",
+   "ru": {
+    "text": "Всё правильно. Молодец!",
+    "stressed_text": "Всё пра́вильно. Молоде́ц!"
+   },
+   "ar": {
+    "text": "كل شيء صحيح. أحسنت!"
+   },
+   "en": {
+    "text": "Everything is correct. Well done!"
+   },
+   "fr": {
+    "text": "Tout est juste. Bravo !"
+   },
+   "lexemes": [
+    {
+     "concept": "vsyo",
+     "role": "target"
+    },
+    {
+     "concept": "molodets",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "s33_semya",
+   "ru": {
+    "text": "Это моя семья: папа, мама и брат.",
+    "stressed_text": "Э́то моя́ семья́: па́па, ма́ма и брат."
+   },
+   "ar": {
+    "text": "هذه أسرتي: بابا وماما وأخي."
+   },
+   "en": {
+    "text": "This is my family: Dad, Mum and my brother."
+   },
+   "fr": {
+    "text": "Voici ma famille : papa, maman et mon frère."
+   },
+   "lexemes": [],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s33_my",
+   "ru": {
+    "text": "Мы читаем и понимаем по-русски.",
+    "stressed_text": "Мы чита́ем и понима́ем по-ру́сски."
+   },
+   "ar": {
+    "text": "نحن نقرأ ونفهم الروسية."
+   },
+   "en": {
+    "text": "We read and understand Russian."
+   },
+   "fr": {
+    "text": "Nous lisons et comprenons le russe."
+   },
+   "lexemes": [],
+   "grammar_code": "verb_present_pl"
+  },
+  {
+   "slug": "s33_komnata",
+   "ru": {
+    "text": "Моя комната — шестнадцать.",
+    "stressed_text": "Моя́ ко́мната — шестна́дцать."
+   },
+   "ar": {
+    "text": "غرفتي رقم ستة عشر."
+   },
+   "en": {
+    "text": "My room is number sixteen."
+   },
+   "fr": {
+    "text": "Ma chambre, c’est le seize."
+   },
+   "lexemes": [],
+   "grammar_code": "num_teens"
+  },
+  {
+   "slug": "s33_veshchi",
+   "ru": {
+    "text": "Где мои вещи? Вот они.",
+    "stressed_text": "Где мои́ ве́щи? Вот они́."
+   },
+   "ar": {
+    "text": "أين أغراضي؟ ها هي."
+   },
+   "en": {
+    "text": "Where are my things? Here they are."
+   },
+   "fr": {
+    "text": "Où sont mes affaires ? Les voici."
+   },
+   "lexemes": [],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "v_test_1",
+   "ru": {
+    "text": "Ахмед, сегодня тест. Вы знаете?",
+    "stressed_text": "Ахме́д, сего́дня тест. Вы зна́ете?"
+   },
+   "ar": {
+    "text": "أحمد، اليوم اختبار. هل تعرف؟"
+   },
+   "en": {
+    "text": "Ahmed, there is a test today. Do you know?"
+   },
+   "fr": {
+    "text": "Ahmed, il y a un test aujourd’hui. Vous le savez ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_test_2",
+   "ru": {
+    "text": "Да, знаю. Сегодня пятница.",
+    "stressed_text": "Да, зна́ю. Сего́дня пя́тница."
+   },
+   "ar": {
+    "text": "نعم، أعرف. اليوم الجمعة."
+   },
+   "en": {
+    "text": "Yes, I know. Today is Friday."
+   },
+   "fr": {
+    "text": "Oui, je sais. Aujourd’hui, c’est vendredi."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_test_3",
+   "ru": {
+    "text": "Хорошо. Читайте: вопрос один.",
+    "stressed_text": "Хорошо́. Чита́йте: вопро́с оди́н."
+   },
+   "ar": {
+    "text": "حسنًا. اقرأ: السؤال الأول."
+   },
+   "en": {
+    "text": "Good. Read: question one."
+   },
+   "fr": {
+    "text": "Bien. Lisez : question un."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_test_4",
+   "ru": {
+    "text": "«Где ваш дом?» Мой дом там.",
+    "stressed_text": "«Где ваш дом?» Мой дом там."
+   },
+   "ar": {
+    "text": "«أين بيتك؟» بيتي هناك."
+   },
+   "en": {
+    "text": "“Where is your house?” My house is over there."
+   },
+   "fr": {
+    "text": "« Où est votre maison ? » Ma maison est là-bas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_test_5",
+   "ru": {
+    "text": "Правильно! Всё правильно. Молодец!",
+    "stressed_text": "Пра́вильно! Всё пра́вильно. Молоде́ц!"
+   },
+   "ar": {
+    "text": "صحيح! كل شيء صحيح. أحسنت!"
+   },
+   "en": {
+    "text": "Correct! Everything is correct. Well done!"
+   },
+   "fr": {
+    "text": "C’est juste ! Tout est juste. Bravo !"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_test_6",
+   "ru": {
+    "text": "Спасибо!",
+    "stressed_text": "Спаси́бо!"
+   },
+   "ar": {
+    "text": "شكرًا!"
+   },
+   "en": {
+    "text": "Thank you!"
+   },
+   "fr": {
+    "text": "Merci !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "noun_gender",
+   "new": false,
+   "title": {
+    "ru": "Род существи́тельных",
+    "ar": "جنس الاسم: он، она́، оно́",
+    "en": "Noun gender: он, она́, оно́",
+    "fr": "Le genre du nom : он, она́, оно́"
+   },
+   "explanation": {
+    "ar": "**تذكير:** он، она́، оно́ من آخر الكلمة.",
+    "en": "**Reminder:** он, она́, оно́ from the ending.",
+    "fr": "**Rappel :** он, она́, оно́ d’après la fin du mot."
+   },
+   "examples": []
+  },
+  {
+   "code": "poss_nom",
+   "new": false,
+   "title": {
+    "ru": "Мой, моя́, моё",
+    "ar": "«لي»: мой، моя́، моё",
+    "en": "My, your: мой, моя́, моё",
+    "fr": "Mon, ma : мой, моя́, моё"
+   },
+   "explanation": {
+    "ar": "**تذكير:** мой / моя́ / моё / мои́ حسب الشيء.",
+    "en": "**Reminder:** мой / моя́ / моё / мои́ follow the thing.",
+    "fr": "**Rappel :** мой / моя́ / моё / мои́ suivent la chose."
+   },
+   "examples": []
+  },
+  {
+   "code": "noun_plural_nom",
+   "new": false,
+   "title": {
+    "ru": "Мно́жественное число́",
+    "ar": "الجمع",
+    "en": "The plural",
+    "fr": "Le pluriel"
+   },
+   "explanation": {
+    "ar": "**تذكير:** ‎-ы / ‎-и / ‎-а.",
+    "en": "**Reminder:** -ы / -и / -а.",
+    "fr": "**Rappel :** -ы / -и / -а."
+   },
+   "examples": []
+  },
+  {
+   "code": "num_cardinal",
+   "new": false,
+   "title": {
+    "ru": "Чи́сла 0–10",
+    "ar": "الأرقام 0–10",
+    "en": "Numbers 0–10",
+    "fr": "Les nombres de 0 à 10"
+   },
+   "explanation": {
+    "ar": "**تذكير:** الأرقام 0–10.",
+    "en": "**Reminder:** numbers 0–10.",
+    "fr": "**Rappel :** les nombres de 0 à 10."
+   },
+   "examples": []
+  },
+  {
+   "code": "phr_days",
+   "new": false,
+   "title": {
+    "ru": "Дни неде́ли",
+    "ar": "أيام الأسبوع",
+    "en": "The days of the week",
+    "fr": "Les jours de la semaine"
+   },
+   "explanation": {
+    "ar": "**تذكير:** من понеде́льник إلى воскресе́нье.",
+    "en": "**Reminder:** from понеде́льник to воскресе́нье.",
+    "fr": "**Rappel :** de понеде́льник à воскресе́нье."
+   },
+   "examples": []
+  },
+  {
+   "code": "verb_present_conj1",
+   "new": false,
+   "title": {
+    "ru": "Я зна́ю, ты зна́ешь",
+    "ar": "المضارع: я зна́ю، ты зна́ешь",
+    "en": "Present tense: я зна́ю, ты зна́ешь",
+    "fr": "Le présent : я зна́ю, ты зна́ешь"
+   },
+   "explanation": {
+    "ar": "**تذكير:** ‎-ю، ‎-ешь، ‎-ет، ‎-ем، ‎-ете، ‎-ют.",
+    "en": "**Reminder:** -ю, -ешь, -ет, -ем, -ете, -ют.",
+    "fr": "**Rappel :** -ю, -ешь, -ет, -ем, -ете, -ют."
+   },
+   "examples": []
+  },
+  {
+   "code": "verb_present_pl",
+   "new": false,
+   "title": {
+    "ru": "Мы чита́ем, они́ чита́ют",
+    "ar": "المضارع مع мы، вы، они́",
+    "en": "Present with мы, вы, они́",
+    "fr": "Le présent avec мы, вы, они́"
+   },
+   "explanation": {
+    "ar": "**تذكير:** мы ‎-ем، вы ‎-ете، они́ ‎-ют.",
+    "en": "**Reminder:** мы -ем, вы -ете, они́ -ют.",
+    "fr": "**Rappel :** мы -ем, вы -ете, они́ -ют."
+   },
+   "examples": []
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_test",
+   "title": {
+    "ru": "Тест",
+    "ar": "الاختبار",
+    "en": "The test",
+    "fr": "Le test"
+   },
+   "lines": [
+    {
+     "speaker": "О́льга",
+     "sentence": "v_test_1"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_test_2"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_test_3"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_test_4"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_test_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_test_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex33_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع кни́га:",
+    "en": "The plural of кни́га:",
+    "fr": "Le pluriel de кни́га :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кни́ги"
+     },
+     {
+      "id": "b",
+      "text": "кни́гы"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "بعد г نكتب ‎-и.",
+     "en": "After г write -и.",
+     "fr": "Après г on écrit -и.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "ex33_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Вы ___?",
+   "prompt_explain": {
+    "ar": "اختر صيغة الفعل.",
+    "en": "Choose the verb form.",
+    "fr": "Choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "зна́ете"
+     },
+     {
+      "id": "b",
+      "text": "зна́ешь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "مع вы: ‎-ете.",
+     "en": "With вы: -ете.",
+     "fr": "Avec вы : -ете.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex33_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": "___ сестра́",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "моя́"
+     },
+     {
+      "id": "b",
+      "text": "мой"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "сестра́ مؤنثة: моя́.",
+     "en": "сестра́ is feminine: моя́.",
+     "fr": "сестра́ est féminin : моя́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex33_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا عندهم اليوم؟",
+    "en": "What do they have today?",
+    "fr": "Qu’ont-ils aujourd’hui ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "тест"
+     },
+     {
+      "id": "b",
+      "text": "уро́к"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «сего́дня тест».",
+     "en": "Olga says «сего́дня тест».",
+     "fr": "Olga dit « сего́дня тест ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex33_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_days",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أي يوم اليوم؟",
+    "en": "What day is it today?",
+    "fr": "Quel jour sommes-nous ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "пя́тница"
+     },
+     {
+      "id": "b",
+      "text": "понеде́льник"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Сего́дня пя́тница.»",
+     "en": "Ahmed says «Сего́дня пя́тница.»",
+     "fr": "Ahmed dit « Сего́дня пя́тница. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex33_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا تقول أولغا في الآخر؟",
+    "en": "What does Olga say at the end?",
+    "fr": "Que dit Olga à la fin ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Молоде́ц!"
+     },
+     {
+      "id": "b",
+      "text": "Ещё раз!"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أولغا تقول: «Всё пра́вильно. Молоде́ц!»",
+     "en": "Olga says «Всё пра́вильно. Молоде́ц!»",
+     "fr": "Olga dit « Всё пра́вильно. Молоде́ц ! »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex33_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "verb_present_conj1",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، и، ем، ет، о.",
+    "en": "Missing letters: я, и, ем, ет, о.",
+    "fr": "Lettres manquantes : я, и, ем, ет, о."
+   },
+   "payload": {
+    "text": "Сего́дн{1} тест. Э́то мо{2} кни́ги. Мы чита́{3}. Он понима́{4}. Всё пра́вильн{5}!",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "и"
+     ],
+     "3": [
+      "ем"
+     ],
+     "4": [
+      "ет"
+     ],
+     "5": [
+      "о"
+     ]
+    }
+   },
+   "feedback": {
+    "3": {
+     "ar": "مع мы: ‎-ем.",
+     "en": "With мы: -ем.",
+     "fr": "Avec мы : -ем.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q33_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "مفردات: ١٠ = ?",
+    "en": "Vocabulary: 10 = ?",
+    "fr": "Vocabulaire : 10 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́сять"
+     },
+     {
+      "id": "b",
+      "text": "два́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "два́дцать = 20.",
+     "en": "два́дцать = 20.",
+     "fr": "два́дцать = 20.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q33_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_pl",
+   "prompt_target": "Они́ ___ по-ру́сски.",
+   "prompt_explain": {
+    "ar": "قواعد: اختر صيغة الفعل.",
+    "en": "Grammar: choose the verb form.",
+    "fr": "Grammaire : choisissez la forme du verbe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "понима́ют"
+     },
+     {
+      "id": "b",
+      "text": "понима́ет"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "они́ جمع: ‎-ют.",
+     "en": "они́ is plural: -ют.",
+     "fr": "они́ est au pluriel : -ют.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q33_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "моё ___",
+   "prompt_explain": {
+    "ar": "قواعد: أي كلمة تأتي بعد моё؟",
+    "en": "Grammar: which word goes after моё?",
+    "fr": "Grammaire : quel mot va après моё ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "окно́"
+     },
+     {
+      "id": "b",
+      "text": "ко́мната"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ко́мната مؤنثة: моя́ ко́мната.",
+     "en": "ко́мната is feminine: моя́ ко́мната.",
+     "fr": "ко́мната est féminin : моя́ ко́мната.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q33_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "verb_present_3sg",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "قراءة: «Сего́дня суббо́та. Том отдыха́ет.» هل يعمل توم؟",
+    "en": "Reading: «Сего́дня суббо́та. Том отдыха́ет.» Is Tom working?",
+    "fr": "Lecture : « Сего́дня суббо́та. Том отдыха́ет. » Tom travaille-t-il ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Нет"
+     },
+     {
+      "id": "b",
+      "text": "Да"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "отдыха́ет = يستريح، لا يعمل.",
+     "en": "отдыха́ет = he is resting, not working.",
+     "fr": "отдыха́ет = il se repose, il ne travaille pas.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q33_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "phr_classroom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Всё пра́вильно. Молоде́ц!"
+     },
+     {
+      "id": "b",
+      "text": "Всё пра́вильно. Спаси́бо!"
+     }
+    ],
+    "sentence": "s33_vsyo"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى آخر كلمة: Молоде́ц.",
+     "en": "Listen to the last word: Молоде́ц.",
+     "fr": "Écoutez le dernier mot : Молоде́ц.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q33_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع тетра́дь:",
+    "en": "The plural of тетра́дь:",
+    "fr": "Le pluriel de тетра́дь :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "тетра́ди"
+     },
+     {
+      "id": "b",
+      "text": "тетра́ды"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ь يصير ‎-и: тетра́ди.",
+     "en": "-ь becomes -и: тетра́ди.",
+     "fr": "-ь devient -и : тетра́ди.",
+     "error_code": "wrong_form"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "test"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vsyo"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "molodets"
+  },
+  {
+   "position": 4,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_test"
+  },
+  {
+   "position": 5,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_vsyo"
+  },
+  {
+   "position": 6,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_semya"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_my"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_komnata"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_veshchi"
+  },
+  {
+   "position": 10,
+   "step": 3,
+   "item_type": "verb",
+   "ref": "chitat",
+   "options": {
+    "tenses": [
+     "present"
+    ]
+   }
+  },
+  {
+   "position": 11,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "noun_gender"
+  },
+  {
+   "position": 12,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "poss_nom"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "noun_plural_nom"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "num_cardinal"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "phr_days"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "verb_present_conj1"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "verb_present_pl"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex33_g1"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex33_g2"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex33_g3"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_test"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex33_d1"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex33_d2"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex33_d3"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s33_vsyo"
+  },
+  {
+   "position": 26,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s33_semya"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s33_my"
+  },
+  {
+   "position": 28,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex33_write"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_1"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_2"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_3"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_5"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_6"
+  }
+ ]
+}

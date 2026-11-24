@@ -1,0 +1,1370 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "chisla_1",
+  "level": "pre_a1",
+  "position": 2,
+  "topic": {
+   "slug": "na_zanyatii",
+   "title": {
+    "ru": "На заня́тии",
+    "ar": "في الصف",
+    "en": "In class",
+    "fr": "En cours"
+   }
+  },
+  "title": {
+   "ru": "Оди́н, два, три",
+   "ar": "الأرقام 0–10",
+   "en": "Numbers 0–10",
+   "fr": "Les nombres de 0 à 10"
+  },
+  "objective": {
+   "ru": "Могу́ назва́ть числа́ от нуля́ до десяти́.",
+   "ar": "أستطيع أن أقرأ الأرقام من 0 إلى 10 وأقولها.",
+   "en": "I can read and say the numbers from 0 to 10.",
+   "fr": "Je sais lire et dire les nombres de 0 à 10."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "nol",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "ноль",
+    "pos": "numeral",
+    "transliteration": {
+     "lat": "nol'",
+     "ar": "نول"
+    }
+   },
+   "ar": [
+    {
+     "form": "صفر"
+    }
+   ],
+   "en": [
+    {
+     "form": "zero"
+    }
+   ],
+   "fr": [
+    {
+     "form": "zéro"
+    }
+   ]
+  },
+  {
+   "slug": "odin",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "один",
+    "pos": "numeral",
+    "stressed_form": "оди́н",
+    "transliteration": {
+     "lat": "odin",
+     "ar": "اذين"
+    }
+   },
+   "ar": [
+    {
+     "form": "واحد"
+    }
+   ],
+   "en": [
+    {
+     "form": "one"
+    }
+   ],
+   "fr": [
+    {
+     "form": "un"
+    }
+   ],
+   "note": {
+    "ar": "تُنطق [ади́н].",
+    "en": "Said [ади́н].",
+    "fr": "Se prononce [ади́н]."
+   }
+  },
+  {
+   "slug": "dva",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "два",
+    "pos": "numeral",
+    "transliteration": {
+     "lat": "dva",
+     "ar": "دڤا"
+    }
+   },
+   "ar": [
+    {
+     "form": "اثنان"
+    }
+   ],
+   "en": [
+    {
+     "form": "two"
+    }
+   ],
+   "fr": [
+    {
+     "form": "deux"
+    }
+   ]
+  },
+  {
+   "slug": "tri",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "три",
+    "pos": "numeral",
+    "transliteration": {
+     "lat": "tri",
+     "ar": "تري"
+    }
+   },
+   "ar": [
+    {
+     "form": "ثلاثة"
+    }
+   ],
+   "en": [
+    {
+     "form": "three"
+    }
+   ],
+   "fr": [
+    {
+     "form": "trois"
+    }
+   ]
+  },
+  {
+   "slug": "chetyre",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "четыре",
+    "pos": "numeral",
+    "stressed_form": "четы́ре",
+    "transliteration": {
+     "lat": "chetyre",
+     "ar": "تشيتيريه"
+    }
+   },
+   "ar": [
+    {
+     "form": "أربعة"
+    }
+   ],
+   "en": [
+    {
+     "form": "four"
+    }
+   ],
+   "fr": [
+    {
+     "form": "quatre"
+    }
+   ]
+  },
+  {
+   "slug": "pyat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "пять",
+    "pos": "numeral",
+    "transliteration": {
+     "lat": "pyat'",
+     "ar": "پيات"
+    }
+   },
+   "ar": [
+    {
+     "form": "خمسة"
+    }
+   ],
+   "en": [
+    {
+     "form": "five"
+    }
+   ],
+   "fr": [
+    {
+     "form": "cinq"
+    }
+   ]
+  },
+  {
+   "slug": "shest",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "шесть",
+    "pos": "numeral",
+    "transliteration": {
+     "lat": "shest'",
+     "ar": "شيست"
+    }
+   },
+   "ar": [
+    {
+     "form": "ستة"
+    }
+   ],
+   "en": [
+    {
+     "form": "six"
+    }
+   ],
+   "fr": [
+    {
+     "form": "six"
+    }
+   ]
+  },
+  {
+   "slug": "sem",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "семь",
+    "pos": "numeral",
+    "transliteration": {
+     "lat": "sem'",
+     "ar": "سيم"
+    }
+   },
+   "ar": [
+    {
+     "form": "سبعة"
+    }
+   ],
+   "en": [
+    {
+     "form": "seven"
+    }
+   ],
+   "fr": [
+    {
+     "form": "sept"
+    }
+   ]
+  },
+  {
+   "slug": "vosem",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "восемь",
+    "pos": "numeral",
+    "stressed_form": "во́семь",
+    "transliteration": {
+     "lat": "vosem'",
+     "ar": "ڤوسيم"
+    }
+   },
+   "ar": [
+    {
+     "form": "ثمانية"
+    }
+   ],
+   "en": [
+    {
+     "form": "eight"
+    }
+   ],
+   "fr": [
+    {
+     "form": "huit"
+    }
+   ],
+   "note": {
+    "ar": "во́семь = семь + во.",
+    "en": "во́семь looks like семь with во in front.",
+    "fr": "во́семь ressemble à семь avec во devant."
+   }
+  },
+  {
+   "slug": "devyat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "девять",
+    "pos": "numeral",
+    "stressed_form": "де́вять",
+    "transliteration": {
+     "lat": "devyat'",
+     "ar": "ديڤيت"
+    }
+   },
+   "ar": [
+    {
+     "form": "تسعة"
+    }
+   ],
+   "en": [
+    {
+     "form": "nine"
+    }
+   ],
+   "fr": [
+    {
+     "form": "neuf"
+    }
+   ]
+  },
+  {
+   "slug": "desyat",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "десять",
+    "pos": "numeral",
+    "stressed_form": "де́сять",
+    "transliteration": {
+     "lat": "desyat'",
+     "ar": "ديسيت"
+    }
+   },
+   "ar": [
+    {
+     "form": "عشرة"
+    }
+   ],
+   "en": [
+    {
+     "form": "ten"
+    }
+   ],
+   "fr": [
+    {
+     "form": "dix"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s25_komnata",
+   "ru": {
+    "text": "Комната пять.",
+    "stressed_text": "Ко́мната пять."
+   },
+   "ar": {
+    "text": "الغرفة رقم خمسة."
+   },
+   "en": {
+    "text": "Room five."
+   },
+   "fr": {
+    "text": "Chambre cinq."
+   },
+   "lexemes": [
+    {
+     "concept": "pyat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_cardinal"
+  },
+  {
+   "slug": "s25_dom",
+   "ru": {
+    "text": "Мой дом — девять.",
+    "stressed_text": "Мой дом — де́вять."
+   },
+   "ar": {
+    "text": "بيتي رقم تسعة."
+   },
+   "en": {
+    "text": "My house is number nine."
+   },
+   "fr": {
+    "text": "Ma maison, c’est le numéro neuf."
+   },
+   "lexemes": [
+    {
+     "concept": "devyat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_cardinal"
+  },
+  {
+   "slug": "s25_telefon",
+   "ru": {
+    "text": "Телефон: два, три, ноль, семь.",
+    "stressed_text": "Телефо́н: два, три, ноль, семь."
+   },
+   "ar": {
+    "text": "الهاتف: اثنان، ثلاثة، صفر، سبعة."
+   },
+   "en": {
+    "text": "Phone: two, three, zero, seven."
+   },
+   "fr": {
+    "text": "Téléphone : deux, trois, zéro, sept."
+   },
+   "lexemes": [
+    {
+     "concept": "dva",
+     "role": "target"
+    },
+    {
+     "concept": "tri",
+     "role": "target"
+    },
+    {
+     "concept": "nol",
+     "role": "target"
+    },
+    {
+     "concept": "sem",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_cardinal"
+  },
+  {
+   "slug": "s25_vmeste",
+   "ru": {
+    "text": "Один, два, три — вместе!",
+    "stressed_text": "Оди́н, два, три — вме́сте!"
+   },
+   "ar": {
+    "text": "واحد، اثنان، ثلاثة — معًا!"
+   },
+   "en": {
+    "text": "One, two, three — together!"
+   },
+   "fr": {
+    "text": "Un, deux, trois — ensemble !"
+   },
+   "lexemes": [
+    {
+     "concept": "odin",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_cardinal"
+  },
+  {
+   "slug": "s25_klyuch",
+   "ru": {
+    "text": "Ключ шесть? Нет, ключ восемь.",
+    "stressed_text": "Ключ шесть? Нет, ключ во́семь."
+   },
+   "ar": {
+    "text": "المفتاح رقم ستة؟ لا، المفتاح رقم ثمانية."
+   },
+   "en": {
+    "text": "Key six? No, key eight."
+   },
+   "fr": {
+    "text": "La clé six ? Non, la clé huit."
+   },
+   "lexemes": [
+    {
+     "concept": "shest",
+     "role": "target"
+    },
+    {
+     "concept": "vosem",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_cardinal"
+  },
+  {
+   "slug": "s25_desyat",
+   "ru": {
+    "text": "Четыре? Нет, десять.",
+    "stressed_text": "Четы́ре? Нет, де́сять."
+   },
+   "ar": {
+    "text": "أربعة؟ لا، عشرة."
+   },
+   "en": {
+    "text": "Four? No, ten."
+   },
+   "fr": {
+    "text": "Quatre ? Non, dix."
+   },
+   "lexemes": [
+    {
+     "concept": "chetyre",
+     "role": "target"
+    },
+    {
+     "concept": "desyat",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "num_cardinal"
+  },
+  {
+   "slug": "v_klyuch_1",
+   "ru": {
+    "text": "Здравствуйте! Мой ключ, пожалуйста.",
+    "stressed_text": "Здра́вствуйте! Мой ключ, пожа́луйста."
+   },
+   "ar": {
+    "text": "مرحبًا! مفتاحي من فضلك."
+   },
+   "en": {
+    "text": "Hello! My key, please."
+   },
+   "fr": {
+    "text": "Bonjour ! Ma clé, s’il vous plaît."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_klyuch_2",
+   "ru": {
+    "text": "Комната пять?",
+    "stressed_text": "Ко́мната пять?"
+   },
+   "ar": {
+    "text": "الغرفة خمسة؟"
+   },
+   "en": {
+    "text": "Room five?"
+   },
+   "fr": {
+    "text": "Chambre cinq ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_klyuch_3",
+   "ru": {
+    "text": "Нет, комната девять.",
+    "stressed_text": "Нет, ко́мната де́вять."
+   },
+   "ar": {
+    "text": "لا، الغرفة تسعة."
+   },
+   "en": {
+    "text": "No, room nine."
+   },
+   "fr": {
+    "text": "Non, chambre neuf."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_klyuch_4",
+   "ru": {
+    "text": "Девять. Вот ключ. А ваш телефон?",
+    "stressed_text": "Де́вять. Вот ключ. А ваш телефо́н?"
+   },
+   "ar": {
+    "text": "تسعة. هذا المفتاح. وهاتفك؟"
+   },
+   "en": {
+    "text": "Nine. Here is the key. And your phone number?"
+   },
+   "fr": {
+    "text": "Neuf. Voici la clé. Et votre téléphone ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_klyuch_5",
+   "ru": {
+    "text": "Семь, три, ноль, два.",
+    "stressed_text": "Семь, три, ноль, два."
+   },
+   "ar": {
+    "text": "سبعة، ثلاثة، صفر، اثنان."
+   },
+   "en": {
+    "text": "Seven, three, zero, two."
+   },
+   "fr": {
+    "text": "Sept, trois, zéro, deux."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_klyuch_6",
+   "ru": {
+    "text": "Спасибо!",
+    "stressed_text": "Спаси́бо!"
+   },
+   "ar": {
+    "text": "شكرًا!"
+   },
+   "en": {
+    "text": "Thank you!"
+   },
+   "fr": {
+    "text": "Merci !"
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "num_cardinal",
+   "new": true,
+   "title": {
+    "ru": "Чи́сла 0–10",
+    "ar": "الأرقام 0–10",
+    "en": "Numbers 0–10",
+    "fr": "Les nombres de 0 à 10"
+   },
+   "explanation": {
+    "ar": "**الأرقام في الروسية تُكتب كما نكتبها في المغرب العربي وأوروبا:** 0 1 2 3 4 5 6 7 8 9.\n\n- 0 **ноль** · 1 **оди́н** · 2 **два** · 3 **три** · 4 **четы́ре** · 5 **пять**\n- 6 **шесть** · 7 **семь** · 8 **во́семь** · 9 **де́вять** · 10 **де́сять**\n\n**النطق:**\n- оди́н تُنطق [ади́н]، لأن о بلا نبر تصير [а].\n- ‎-ь في آخر пять وшесть وсемь وво́семь وде́вять وде́сять يليّن الحرف قبله.\n- لا تخلط بين **семь** (7) و**во́семь** (8)، ولا بين **шесть** (6) و**семь** (7).\n\n**الآن نقرأ الرقم وحده** بعد الاسم، كاسم أو رقم غرفة: Ко́мната пять. Ключ во́семь. ورقم الهاتف يُقرأ رقمًا رقمًا.\n\nأما «خمسة كتب» فتحتاج تغييرًا في الاسم، وتأتي في A1.",
+    "en": "**Russian uses the same digits:** 0 1 2 3 4 5 6 7 8 9.\n\n- 0 **ноль** · 1 **оди́н** · 2 **два** · 3 **три** · 4 **четы́ре** · 5 **пять**\n- 6 **шесть** · 7 **семь** · 8 **во́семь** · 9 **де́вять** · 10 **де́сять**\n\n**Pronunciation:**\n- оди́н is said [ади́н]: unstressed о sounds like [а].\n- The -ь at the end of пять, шесть, семь, во́семь, де́вять, де́сять softens the consonant before it.\n- Do not mix up **семь** (7) and **во́семь** (8), or **шесть** (6) and **семь** (7).\n\n**For now we say the number alone**, after the noun, like a room number: Ко́мната пять. Ключ во́семь. A phone number is read digit by digit.\n\n“Five books” needs a change in the noun; that comes in A1.",
+    "fr": "**Le russe utilise les mêmes chiffres :** 0 1 2 3 4 5 6 7 8 9.\n\n- 0 **ноль** · 1 **оди́н** · 2 **два** · 3 **три** · 4 **четы́ре** · 5 **пять**\n- 6 **шесть** · 7 **семь** · 8 **во́семь** · 9 **де́вять** · 10 **де́сять**\n\n**Prononciation :**\n- оди́н se dit [ади́н] : le о non accentué sonne [а].\n- Le -ь final de пять, шесть, семь, во́семь, де́вять, де́сять mouille la consonne d’avant.\n- Ne confondez pas **семь** (7) et **во́семь** (8), ni **шесть** (6) et **семь** (7).\n\n**Pour l’instant, le nombre se dit seul**, après le nom, comme un numéro de chambre : Ко́мната пять. Ключ во́семь. Un numéro de téléphone se lit chiffre par chiffre.\n\n« Cinq livres » demande de changer le nom : ce sera en A1."
+   },
+   "examples": [
+    "s25_komnata",
+    "s25_telefon",
+    "s25_klyuch"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_klyuch",
+   "title": {
+    "ru": "Мой ключ",
+    "ar": "مفتاحي",
+    "en": "My key",
+    "fr": "Ma clé"
+   },
+   "lines": [
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_klyuch_1"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_klyuch_2"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_klyuch_3"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_klyuch_4"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_klyuch_5"
+    },
+    {
+     "speaker": "О́льга",
+     "sentence": "v_klyuch_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex25_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٣ = ?",
+    "en": "3 = ?",
+    "fr": "3 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "три"
+     },
+     {
+      "id": "b",
+      "text": "два"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "два = 2.",
+     "en": "два = 2.",
+     "fr": "два = 2.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex25_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٧ = ?",
+    "en": "7 = ?",
+    "fr": "7 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "семь"
+     },
+     {
+      "id": "b",
+      "text": "шесть"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "шесть = 6.",
+     "en": "шесть = 6.",
+     "fr": "шесть = 6.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex25_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٨ = ?",
+    "en": "8 = ?",
+    "fr": "8 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "во́семь"
+     },
+     {
+      "id": "b",
+      "text": "де́вять"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "де́вять = 9.",
+     "en": "де́вять = 9.",
+     "fr": "де́вять = 9.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex25_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ما رقم غرفة أحمد؟",
+    "en": "What is Ahmed’s room number?",
+    "fr": "Quel est le numéro de la chambre d’Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́вять"
+     },
+     {
+      "id": "b",
+      "text": "пять"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Нет, ко́мната де́вять.»",
+     "en": "Ahmed says «Нет, ко́мната де́вять.»",
+     "fr": "Ahmed dit « Нет, ко́мната де́вять. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex25_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "بأي رقم يبدأ هاتف أحمد؟",
+    "en": "What is the first digit of Ahmed’s phone?",
+    "fr": "Par quel chiffre commence son téléphone ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "семь"
+     },
+     {
+      "id": "b",
+      "text": "шесть"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Семь, три…»",
+     "en": "Ahmed says «Семь, три…»",
+     "fr": "Ahmed dit « Семь, три… »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex25_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا يطلب أحمد؟",
+    "en": "What does Ahmed ask for?",
+    "fr": "Que demande Ahmed ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ключ"
+     },
+     {
+      "id": "b",
+      "text": "телефо́н"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Мой ключ, пожа́луйста.»",
+     "en": "Ahmed says «Мой ключ, пожа́луйста.»",
+     "fr": "Ahmed dit « Мой ключ, пожа́луйста. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex25_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: и، а، и، т، т.",
+    "en": "Missing letters: и, а, и, т, т.",
+    "fr": "Lettres manquantes : и, а, и, т, т."
+   },
+   "payload": {
+    "text": "од{1}н, дв{2}, тр{3}, пя{4}ь, де́ся{5}ь",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "и"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "и"
+     ],
+     "4": [
+      "т"
+     ],
+     "5": [
+      "т"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "نسمع [ади́н] ونكتب оди́н.",
+     "en": "We hear [ади́н] and write оди́н.",
+     "fr": "On entend [ади́н] et on écrit оди́н.",
+     "error_code": "wrong_spelling"
+    }
+   }
+  },
+  {
+   "slug": "q25_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٤ = ?",
+    "en": "4 = ?",
+    "fr": "4 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "четы́ре"
+     },
+     {
+      "id": "b",
+      "text": "пять"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "пять = 5.",
+     "en": "пять = 5.",
+     "fr": "пять = 5.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q25_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٠ = ?",
+    "en": "0 = ?",
+    "fr": "0 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "ноль"
+     },
+     {
+      "id": "b",
+      "text": "оди́н"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "оди́н = 1.",
+     "en": "оди́н = 1.",
+     "fr": "оди́н = 1.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q25_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٩ = ?",
+    "en": "9 = ?",
+    "fr": "9 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "де́вять"
+     },
+     {
+      "id": "b",
+      "text": "де́сять"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "де́сять = 10.",
+     "en": "де́сять = 10.",
+     "fr": "де́сять = 10.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q25_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كيف تُنطق оди́н؟",
+    "en": "How is оди́н pronounced?",
+    "fr": "Comment se prononce оди́н ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "[ади́н]"
+     },
+     {
+      "id": "b",
+      "text": "[оди́н]"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "о بلا نبر تُنطق [а]: [ади́н].",
+     "en": "Unstressed о sounds like [а]: [ади́н].",
+     "fr": "Le о non accentué se dit [а] : [ади́н].",
+     "error_code": "wrong_sound"
+    }
+   }
+  },
+  {
+   "slug": "q25_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ключ шесть? Нет, ключ во́семь."
+     },
+     {
+      "id": "b",
+      "text": "Ключ шесть? Нет, ключ семь."
+     }
+    ],
+    "sentence": "s25_klyuch"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع: во́-семь، لا семь.",
+     "en": "Listen: во́-семь, not семь.",
+     "fr": "Écoutez : во́-семь, pas семь.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q25_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "num_cardinal",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "٦ = ?",
+    "en": "6 = ?",
+    "fr": "6 = ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "шесть"
+     },
+     {
+      "id": "b",
+      "text": "семь"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "семь = 7.",
+     "en": "семь = 7.",
+     "fr": "семь = 7.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "nol"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "odin"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "dva"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "tri"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "chetyre"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pyat"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "shest"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sem"
+  },
+  {
+   "position": 9,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "vosem"
+  },
+  {
+   "position": 10,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "devyat"
+  },
+  {
+   "position": 11,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "desyat"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s25_komnata"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s25_dom"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s25_telefon"
+  },
+  {
+   "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s25_vmeste"
+  },
+  {
+   "position": 16,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s25_klyuch"
+  },
+  {
+   "position": 17,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s25_desyat"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "num_cardinal"
+  },
+  {
+   "position": 19,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex25_g1"
+  },
+  {
+   "position": 20,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex25_g2"
+  },
+  {
+   "position": 21,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex25_g3"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_klyuch"
+  },
+  {
+   "position": 23,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex25_d1"
+  },
+  {
+   "position": 24,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex25_d2"
+  },
+  {
+   "position": 25,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex25_d3"
+  },
+  {
+   "position": 26,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s25_komnata"
+  },
+  {
+   "position": 27,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s25_telefon"
+  },
+  {
+   "position": 28,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s25_klyuch"
+  },
+  {
+   "position": 29,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex25_write"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q25_1"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q25_2"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q25_3"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q25_4"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q25_5"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q25_6"
+  }
+ ]
+}

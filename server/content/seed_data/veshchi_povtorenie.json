@@ -1,0 +1,1108 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "veshchi_povtorenie",
+  "level": "pre_a1",
+  "position": 5,
+  "topic": {
+   "slug": "moi_veshchi",
+   "title": {
+    "ru": "Мои́ ве́щи",
+    "ar": "أشيائي",
+    "en": "My things",
+    "fr": "Mes affaires"
+   }
+  },
+  "title": {
+   "ru": "Мои́ ве́щи",
+   "ar": "أغراضي: مراجعة الوحدة 4",
+   "en": "My things: unit 4 review",
+   "fr": "Mes affaires : révision de l’unité 4"
+  },
+  "objective": {
+   "ru": "Могу́ рассказа́ть о свое́й ко́мнате и веща́х.",
+   "ar": "أستطيع أن أصف غرفتي وأغراضي.",
+   "en": "I can describe my room and my things.",
+   "fr": "Je sais décrire ma chambre et mes affaires."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "veshch",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "вещь",
+    "pos": "noun",
+    "gender": "f",
+    "transliteration": {
+     "lat": "veshch'",
+     "ar": "ڤيشّ"
+    }
+   },
+   "ar": [
+    {
+     "form": "شيء؛ (في الجمع) أغراض"
+    }
+   ],
+   "en": [
+    {
+     "form": "thing; (plural) belongings"
+    }
+   ],
+   "fr": [
+    {
+     "form": "chose ; (au pluriel) affaires"
+    }
+   ],
+   "note": {
+    "ar": "آخرها ‎-ь وهي مؤنثة: моя́ вещь، мои́ ве́щи.",
+    "en": "Ends in -ь and is feminine: моя́ вещь, мои́ ве́щи.",
+    "fr": "Finit par -ь et est féminin : моя́ вещь, мои́ ве́щи."
+   }
+  },
+  {
+   "slug": "radio",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "радио",
+    "pos": "noun",
+    "stressed_form": "ра́дио",
+    "gender": "n",
+    "transliteration": {
+     "lat": "radio",
+     "ar": "راديا"
+    }
+   },
+   "ar": [
+    {
+     "form": "راديو"
+    }
+   ],
+   "en": [
+    {
+     "form": "radio"
+    }
+   ],
+   "fr": [
+    {
+     "form": "radio"
+    }
+   ],
+   "note": {
+    "ar": "لا تتغير أبدًا، وهي محايدة: оно́.",
+    "en": "It never changes and is neuter: оно́.",
+    "fr": "Ne change jamais ; neutre : оно́."
+   }
+  },
+  {
+   "slug": "foto",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "фото",
+    "pos": "noun",
+    "stressed_form": "фо́то",
+    "gender": "n",
+    "transliteration": {
+     "lat": "foto",
+     "ar": "فوتا"
+    }
+   },
+   "ar": [
+    {
+     "form": "صورة فوتوغرافية"
+    }
+   ],
+   "en": [
+    {
+     "form": "photo"
+    }
+   ],
+   "fr": [
+    {
+     "form": "photo"
+    }
+   ],
+   "note": {
+    "ar": "لا تتغير أبدًا، وهي محايدة: оно́.",
+    "en": "It never changes and is neuter: оно́.",
+    "fr": "Ne change jamais ; neutre : оно́."
+   }
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s23_veshchi",
+   "ru": {
+    "text": "Это мои вещи.",
+    "stressed_text": "Э́то мои́ ве́щи."
+   },
+   "ar": {
+    "text": "هذه أغراضي."
+   },
+   "en": {
+    "text": "These are my things."
+   },
+   "fr": {
+    "text": "Ce sont mes affaires."
+   },
+   "lexemes": [
+    {
+     "concept": "veshch",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s23_foto",
+   "ru": {
+    "text": "Вот фото. Это моя семья.",
+    "stressed_text": "Вот фо́то. Э́то моя́ семья́."
+   },
+   "ar": {
+    "text": "هذه صورة. هذه أسرتي."
+   },
+   "en": {
+    "text": "Here is a photo. This is my family."
+   },
+   "fr": {
+    "text": "Voici une photo. C’est ma famille."
+   },
+   "lexemes": [
+    {
+     "concept": "foto",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s23_radio",
+   "ru": {
+    "text": "Где радио? Вот оно.",
+    "stressed_text": "Где ра́дио? Вот оно́."
+   },
+   "ar": {
+    "text": "أين الراديو؟ ها هو."
+   },
+   "en": {
+    "text": "Where is the radio? Here it is."
+   },
+   "fr": {
+    "text": "Où est la radio ? La voici."
+   },
+   "lexemes": [
+    {
+     "concept": "radio",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "s23_shkaf",
+   "ru": {
+    "text": "Шкаф тут, а книги там.",
+    "stressed_text": "Шкаф тут, а кни́ги там."
+   },
+   "ar": {
+    "text": "الخزانة هنا، والكتب هناك."
+   },
+   "en": {
+    "text": "The wardrobe is here, and the books are over there."
+   },
+   "fr": {
+    "text": "L’armoire est ici, et les livres sont là-bas."
+   },
+   "lexemes": [],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "s23_komnata",
+   "ru": {
+    "text": "Это твоя комната? Да, моя.",
+    "stressed_text": "Э́то твоя́ ко́мната? Да, моя́."
+   },
+   "ar": {
+    "text": "هل هذه غرفتك؟ نعم، غرفتي."
+   },
+   "en": {
+    "text": "Is this your room? Yes, it’s mine."
+   },
+   "fr": {
+    "text": "C’est ta chambre ? Oui, c’est la mienne."
+   },
+   "lexemes": [],
+   "grammar_code": "poss_nom"
+  },
+  {
+   "slug": "s23_kresla",
+   "ru": {
+    "text": "Лампы и кресла здесь.",
+    "stressed_text": "Ла́мпы и кре́сла здесь."
+   },
+   "ar": {
+    "text": "المصابيح والكراسي هنا."
+   },
+   "en": {
+    "text": "The lamps and the armchairs are here."
+   },
+   "fr": {
+    "text": "Les lampes et les fauteuils sont ici."
+   },
+   "lexemes": [],
+   "grammar_code": "noun_plural_nom"
+  },
+  {
+   "slug": "v_moya_komnata_1",
+   "ru": {
+    "text": "Привет! Это твоя комната?",
+    "stressed_text": "Приве́т! Э́то твоя́ ко́мната?"
+   },
+   "ar": {
+    "text": "أهلًا! هل هذه غرفتك؟"
+   },
+   "en": {
+    "text": "Hi! Is this your room?"
+   },
+   "fr": {
+    "text": "Salut ! C’est ta chambre ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_komnata_2",
+   "ru": {
+    "text": "Да, моя. Вот мои вещи.",
+    "stressed_text": "Да, моя́. Вот мои́ ве́щи."
+   },
+   "ar": {
+    "text": "نعم، غرفتي. هذه أغراضي."
+   },
+   "en": {
+    "text": "Yes, it’s mine. Here are my things."
+   },
+   "fr": {
+    "text": "Oui, c’est la mienne. Voici mes affaires."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_komnata_3",
+   "ru": {
+    "text": "А это кто? Твоя семья?",
+    "stressed_text": "А э́то кто? Твоя́ семья́?"
+   },
+   "ar": {
+    "text": "ومَن هؤلاء؟ أسرتك؟"
+   },
+   "en": {
+    "text": "And who is this? Your family?"
+   },
+   "fr": {
+    "text": "Et qui est-ce ? Ta famille ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_komnata_4",
+   "ru": {
+    "text": "Да, это фото. Мой брат и моя сестра.",
+    "stressed_text": "Да, э́то фо́то. Мой брат и моя́ сестра́."
+   },
+   "ar": {
+    "text": "نعم، هذه صورة. أخي وأختي."
+   },
+   "en": {
+    "text": "Yes, it’s a photo. My brother and my sister."
+   },
+   "fr": {
+    "text": "Oui, c’est une photo. Mon frère et ma sœur."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_komnata_5",
+   "ru": {
+    "text": "А где книги?",
+    "stressed_text": "А где кни́ги?"
+   },
+   "ar": {
+    "text": "وأين الكتب؟"
+   },
+   "en": {
+    "text": "And where are the books?"
+   },
+   "fr": {
+    "text": "Et où sont les livres ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_moya_komnata_6",
+   "ru": {
+    "text": "Книги там. И радио там.",
+    "stressed_text": "Кни́ги там. И ра́дио там."
+   },
+   "ar": {
+    "text": "الكتب هناك. والراديو هناك."
+   },
+   "en": {
+    "text": "The books are over there. And the radio too."
+   },
+   "fr": {
+    "text": "Les livres sont là-bas. Et la radio aussi."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "noun_gender",
+   "new": false,
+   "title": {
+    "ru": "Род существи́тельных",
+    "ar": "جنس الاسم: он، она́، оно́",
+    "en": "Noun gender: он, она́, оно́",
+    "fr": "Le genre du nom : он, она́, оно́"
+   },
+   "explanation": {
+    "ar": "**تذكير:** он (حرف ساكن)، она́ (‎-а / ‎-я)، оно́ (‎-о / ‎-е). وكلمات ‎-ь نحفظها مع الضمير.",
+    "en": "**Reminder:** он (consonant), она́ (-а / -я), оно́ (-о / -е). Learn -ь words with the pronoun.",
+    "fr": "**Rappel :** он (consonne), она́ (-а / -я), оно́ (-о / -е). Les mots en -ь s’apprennent avec le pronom."
+   },
+   "examples": []
+  },
+  {
+   "code": "poss_nom",
+   "new": false,
+   "title": {
+    "ru": "Мой, моя́, моё",
+    "ar": "«لي»: мой، моя́، моё",
+    "en": "My, your: мой, моя́, моё",
+    "fr": "Mon, ma : мой, моя́, моё"
+   },
+   "explanation": {
+    "ar": "**تذكير:** мой / моя́ / моё حسب جنس الشيء، وмои́ للجمع.",
+    "en": "**Reminder:** мой / моя́ / моё follow the thing’s gender; мои́ for the plural.",
+    "fr": "**Rappel :** мой / моя́ / моё suivent le genre de la chose ; мои́ au pluriel."
+   },
+   "examples": []
+  },
+  {
+   "code": "noun_plural_nom",
+   "new": false,
+   "title": {
+    "ru": "Мно́жественное число́",
+    "ar": "الجمع",
+    "en": "The plural",
+    "fr": "Le pluriel"
+   },
+   "explanation": {
+    "ar": "**تذكير:** ‎-ы / ‎-и / ‎-а، و‎-и بعد г к х ж ш ч щ.",
+    "en": "**Reminder:** -ы / -и / -а, and -и after г к х ж ш ч щ.",
+    "fr": "**Rappel :** -ы / -и / -а, et -и après г к х ж ш ч щ."
+   },
+   "examples": []
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_moya_komnata",
+   "title": {
+    "ru": "Моя́ ко́мната",
+    "ar": "غرفتي",
+    "en": "My room",
+    "fr": "Ma chambre"
+   },
+   "lines": [
+    {
+     "speaker": "Том",
+     "sentence": "v_moya_komnata_1"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_moya_komnata_2"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moya_komnata_3"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_moya_komnata_4"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_moya_komnata_5"
+    },
+    {
+     "speaker": "Ахме́д",
+     "sentence": "v_moya_komnata_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex23_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ра́дио — ?",
+    "en": "ра́дио — which pronoun?",
+    "fr": "ра́дио — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "оно́"
+     },
+     {
+      "id": "b",
+      "text": "он"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "آخرها ‎-о: оно́.",
+     "en": "It ends in -о: оно́.",
+     "fr": "Il finit par -о : оно́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex23_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "вещь — ?",
+    "en": "вещь — which pronoun?",
+    "fr": "вещь — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "она́"
+     },
+     {
+      "id": "b",
+      "text": "он"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "вещь مؤنثة: моя́ вещь.",
+     "en": "вещь is feminine: моя́ вещь.",
+     "fr": "вещь est féminin : моя́ вещь.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex23_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع кре́сло:",
+    "en": "The plural of кре́сло:",
+    "fr": "Le pluriel de кре́сло :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кре́сла"
+     },
+     {
+      "id": "b",
+      "text": "кре́слы"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-о في المحايد تصير ‎-а: кре́сла.",
+     "en": "Neuter -о becomes -а: кре́сла.",
+     "fr": "Le -о neutre devient -а : кре́сла.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "ex23_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "غرفة مَن هذه؟",
+    "en": "Whose room is it?",
+    "fr": "À qui est la chambre ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ахме́д"
+     },
+     {
+      "id": "b",
+      "text": "Том"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «Да, моя́.»",
+     "en": "Ahmed says «Да, моя́.»",
+     "fr": "Ahmed dit « Да, моя́. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex23_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ماذا في الصورة؟",
+    "en": "What is in the photo?",
+    "fr": "Qu’y a-t-il sur la photo ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "семья́"
+     },
+     {
+      "id": "b",
+      "text": "ко́мната"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "في الصورة «Мой брат и моя́ сестра́».",
+     "en": "The photo shows «Мой брат и моя́ сестра́».",
+     "fr": "Sur la photo : « Мой брат и моя́ сестра́ ».",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex23_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين الراديو؟",
+    "en": "Where is the radio?",
+    "fr": "Où est la radio ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "там"
+     },
+     {
+      "id": "b",
+      "text": "тут"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "أحمد يقول: «И ра́дио там.»",
+     "en": "Ahmed says «И ра́дио там.»",
+     "fr": "Ahmed dit « И ра́дио там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex23_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "poss_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: я، и، й، о، и.",
+    "en": "Missing letters: я, и, й, о, и.",
+    "fr": "Lettres manquantes : я, и, й, о, и."
+   },
+   "payload": {
+    "text": "Э́то мо{1} ко́мната. Тут мо{2} ве́щи. Э́то мо{3} брат. Где ра́дио? Вот он{4}. Кни́г{5} там.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "я"
+     ],
+     "2": [
+      "и"
+     ],
+     "3": [
+      "й"
+     ],
+     "4": [
+      "о"
+     ],
+     "5": [
+      "и"
+     ]
+    }
+   },
+   "feedback": {
+    "2": {
+     "ar": "ве́щи جمع: мои́.",
+     "en": "ве́щи is plural: мои́.",
+     "fr": "ве́щи est au pluriel : мои́.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q23_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "фо́то — ?",
+    "en": "фо́то — which pronoun?",
+    "fr": "фо́то — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "оно́"
+     },
+     {
+      "id": "b",
+      "text": "она́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "آخرها ‎-о: оно́.",
+     "en": "It ends in -о: оно́.",
+     "fr": "Il finit par -о : оно́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q23_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "___ ве́щи",
+   "prompt_explain": {
+    "ar": "اختر الكلمة.",
+    "en": "Choose the word.",
+    "fr": "Choisissez le mot."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "мои́"
+     },
+     {
+      "id": "b",
+      "text": "моя́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ве́щи جمع: мои́.",
+     "en": "ве́щи is plural: мои́.",
+     "fr": "ве́щи est au pluriel : мои́.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "q23_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_plural_nom",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "جمع тетра́дь:",
+    "en": "The plural of тетра́дь:",
+    "fr": "Le pluriel de тетра́дь :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "тетра́ди"
+     },
+     {
+      "id": "b",
+      "text": "тетра́ды"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "‎-ь يصير ‎-и: тетра́ди.",
+     "en": "-ь becomes -и: тетра́ди.",
+     "fr": "-ь devient -и : тетра́ди.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "q23_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "poss_nom",
+   "prompt_target": "Э́то твой телефо́н? — Да, ___.",
+   "prompt_explain": {
+    "ar": "اختر الجواب.",
+    "en": "Choose the answer.",
+    "fr": "Choisissez la réponse."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "мой"
+     },
+     {
+      "id": "b",
+      "text": "моя́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "телефо́н مذكر: мой.",
+     "en": "телефо́н is masculine: мой.",
+     "fr": "телефо́н est masculin : мой.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q23_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Где ра́дио? Вот оно́."
+     },
+     {
+      "id": "b",
+      "text": "Где ра́дио? Вот он."
+     }
+    ],
+    "sentence": "s23_radio"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الضمير: оно́.",
+     "en": "Listen to the pronoun: оно́.",
+     "fr": "Écoutez le pronom : оно́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q23_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "«شيء» بالروسية:",
+    "en": "“A thing” in Russian:",
+    "fr": "« Une chose » en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "вещь"
+     },
+     {
+      "id": "b",
+      "text": "фо́то"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "фо́то = صورة.",
+     "en": "фо́то = photo.",
+     "fr": "фо́то = photo.",
+     "error_code": "wrong_word"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "veshch"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "radio"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "foto"
+  },
+  {
+   "position": 4,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_veshchi"
+  },
+  {
+   "position": 5,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_foto"
+  },
+  {
+   "position": 6,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_radio"
+  },
+  {
+   "position": 7,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_shkaf"
+  },
+  {
+   "position": 8,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_komnata"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_kresla"
+  },
+  {
+   "position": 10,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "noun_gender"
+  },
+  {
+   "position": 11,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "poss_nom"
+  },
+  {
+   "position": 12,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "noun_plural_nom"
+  },
+  {
+   "position": 13,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex23_g1"
+  },
+  {
+   "position": 14,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex23_g2"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex23_g3"
+  },
+  {
+   "position": 16,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_moya_komnata"
+  },
+  {
+   "position": 17,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex23_d1"
+  },
+  {
+   "position": 18,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex23_d2"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex23_d3"
+  },
+  {
+   "position": 20,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s23_veshchi"
+  },
+  {
+   "position": 21,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s23_foto"
+  },
+  {
+   "position": 22,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s23_komnata"
+  },
+  {
+   "position": 23,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex23_write"
+  },
+  {
+   "position": 24,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_1"
+  },
+  {
+   "position": 25,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_2"
+  },
+  {
+   "position": 26,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_3"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_4"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_5"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_6"
+  }
+ ]
+}

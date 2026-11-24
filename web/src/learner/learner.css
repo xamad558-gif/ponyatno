@@ -1,0 +1,61 @@
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.pct { font-size: 24px; font-weight: 700; color: var(--blue); }
+.map { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.st { min-width: 34px; height: 34px; padding: 0 8px; border-radius: 17px; display: grid; place-items: center; border: 2px solid var(--line); background: #fff; font-size: 14px; }
+.st.done { background: var(--ok); border-color: var(--ok); color: #fff; }
+.st.cur { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.st.lock { color: #b9b1a3; }
+.err { margin: 12px 0; display: grid; gap: 6px; justify-items: start; }
+.err .row { width: 100%; }
+.bar { width: 100%; height: 8px; background: #ebe5d9; border-radius: 5px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.form.inline { grid-template-columns: 1fr auto; align-items: end; max-width: 520px; }
+.ok-text { color: var(--ok); }
+.teacher { display: grid; grid-template-columns: 260px 1fr; gap: 16px; align-items: start; }
+.group-list { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 4px; }
+.group-list button { width: 100%; text-align: start; border: 0; background: none; padding: 7px 10px; border-radius: 8px; }
+.group-list button.active { background: #e7eef7; }
+.code-box { background: #eef3f9; border-radius: 9px; padding: 10px 12px; }
+.code-box strong { font-size: 22px; letter-spacing: 2px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+.stats div { border: 1px solid var(--line); border-radius: 9px; padding: 10px; display: grid; }
+.stats b { font-size: 24px; color: var(--blue); }
+.stats span { font-size: 13px; color: var(--muted); }
+.table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.table th, .table td { text-align: start; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.table th { color: var(--muted); font-weight: 500; font-size: 13px; }
+@media (max-width: 760px) { .teacher { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr 1fr 1fr; } }
+.link-btn { background: none; border: 0; padding: 2px 4px; font: inherit; cursor: pointer; text-decoration: underline; color: var(--accent, #1f3a5f); }
+.link-btn.danger { color: #a33; }
+.my-groups { list-style: none; padding: 0; margin: 0 0 12px; }
+.my-groups li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line, #e5e2da); }
+/* A wide table scrolls inside its card instead of widening the page. */
+.table-wrap { overflow-x: auto; max-width: 100%; }
+.teacher > * { min-width: 0; }
+/* Homework and review. */
+.hw { display: grid; gap: 6px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.hw:last-child { border-bottom: 0; }
+.hw .row { align-items: baseline; }
+.tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 10px; background: #ebe5d9; color: var(--muted); }
+.tag.completed { background: #e9f3ec; color: var(--ok); }
+.tag.started { background: #e3ebf5; color: var(--blue); }
+.tag.late { background: #fbefe7; color: var(--accent); }
+.flash { text-align: center; padding: 28px 16px; }
+.flash .word { font-size: 34px; }
+.flash .meaning { font-size: 22px; margin: 12px 0 0; }
+.grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 16px; }
+.grades .btn { padding: 10px 6px; }
+@media (max-width: 420px) { .grades { grid-template-columns: 1fr 1fr; } }
+.result-list { list-style: none; padding: 0; margin: 0; }
+.result-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.hw-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; align-items: end; }
+.hw-form .wide { grid-column: 1 / -1; }
+details.hw-detail summary { cursor: pointer; }
+.hw-form select, .hw-form input { width: 100%; min-width: 0; box-sizing: border-box; }
+
+/* Account settings */
+.account-who { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }
+.account-who dt { color: var(--muted); }
+.account-who dd { margin: 0; }
+.account-ok { color: var(--ok); }
+.account-bad { color: var(--danger); }

@@ -1,0 +1,1410 @@
+{
+ "format": "rki-lesson/1",
+ "lesson": {
+  "slug": "on_ona_ono",
+  "level": "pre_a1",
+  "position": 1,
+  "topic": {
+   "slug": "moi_veshchi",
+   "title": {
+    "ru": "Мои́ ве́щи",
+    "ar": "أشيائي",
+    "en": "My things",
+    "fr": "Mes affaires"
+   }
+  },
+  "title": {
+   "ru": "Он, она́, оно́",
+   "ar": "هو، هي، والمحايد",
+   "en": "He, she, it",
+   "fr": "Il, elle et le neutre"
+  },
+  "objective": {
+   "ru": "Могу́ узна́ть род существи́тельного.",
+   "ar": "أستطيع أن أعرف جنس الاسم من آخره.",
+   "en": "I can tell a noun’s gender from its ending.",
+   "fr": "Je sais trouver le genre d’un nom d’après sa fin."
+  },
+  "explain_langs": [
+   "ar",
+   "en",
+   "fr"
+  ]
+ },
+ "concepts": [
+  {
+   "slug": "ona",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "она",
+    "pos": "pronoun",
+    "stressed_form": "она́",
+    "gender": "f",
+    "transliteration": {
+     "lat": "ona",
+     "ar": "آنا"
+    }
+   },
+   "ar": [
+    {
+     "form": "هي"
+    }
+   ],
+   "en": [
+    {
+     "form": "she, it"
+    }
+   ],
+   "fr": [
+    {
+     "form": "elle"
+    }
+   ]
+  },
+  {
+   "slug": "ono",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "оно",
+    "pos": "pronoun",
+    "stressed_form": "оно́",
+    "gender": "n",
+    "transliteration": {
+     "lat": "ono",
+     "ar": "آنو"
+    }
+   },
+   "ar": [
+    {
+     "form": "هو، هي (للمحايد)"
+    }
+   ],
+   "en": [
+    {
+     "form": "it (neuter)"
+    }
+   ],
+   "fr": [
+    {
+     "form": "il, elle (neutre)"
+    }
+   ],
+   "note": {
+    "ar": "للكلمات التي آخرها ‎-о أو ‎-е: окно́ — оно́.",
+    "en": "For words ending in -о or -е: окно́ — оно́.",
+    "fr": "Pour les mots en -о ou -е : окно́ — оно́."
+   }
+  },
+  {
+   "slug": "sumka",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "сумка",
+    "pos": "noun",
+    "stressed_form": "су́мка",
+    "gender": "f",
+    "transliteration": {
+     "lat": "sumka",
+     "ar": "سومكا"
+    }
+   },
+   "ar": [
+    {
+     "form": "حقيبة"
+    }
+   ],
+   "en": [
+    {
+     "form": "bag"
+    }
+   ],
+   "fr": [
+    {
+     "form": "sac"
+    }
+   ]
+  },
+  {
+   "slug": "lampa",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "лампа",
+    "pos": "noun",
+    "stressed_form": "ла́мпа",
+    "gender": "f",
+    "transliteration": {
+     "lat": "lampa",
+     "ar": "لامپا"
+    }
+   },
+   "ar": [
+    {
+     "form": "مصباح"
+    }
+   ],
+   "en": [
+    {
+     "form": "lamp"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lampe"
+    }
+   ]
+  },
+  {
+   "slug": "kreslo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "кресло",
+    "pos": "noun",
+    "stressed_form": "кре́сло",
+    "gender": "n",
+    "transliteration": {
+     "lat": "kreslo",
+     "ar": "كريسلا"
+    }
+   },
+   "ar": [
+    {
+     "form": "كرسي بذراعين"
+    }
+   ],
+   "en": [
+    {
+     "form": "armchair"
+    }
+   ],
+   "fr": [
+    {
+     "form": "fauteuil"
+    }
+   ]
+  },
+  {
+   "slug": "pismo",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "письмо",
+    "pos": "noun",
+    "stressed_form": "письмо́",
+    "gender": "n",
+    "transliteration": {
+     "lat": "pis'mo",
+     "ar": "پيسمو"
+    }
+   },
+   "ar": [
+    {
+     "form": "رسالة"
+    }
+   ],
+   "en": [
+    {
+     "form": "letter"
+    }
+   ],
+   "fr": [
+    {
+     "form": "lettre"
+    }
+   ],
+   "note": {
+    "ar": "«رسالة» مؤنثة في العربية، لكن письмо́ محايد: оно́.",
+    "en": "The ending -о makes it neuter: оно́.",
+    "fr": "La fin -о le rend neutre : оно́."
+   }
+  },
+  {
+   "slug": "mesto",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "место",
+    "pos": "noun",
+    "stressed_form": "ме́сто",
+    "gender": "n",
+    "transliteration": {
+     "lat": "mesto",
+     "ar": "ميستا"
+    }
+   },
+   "ar": [
+    {
+     "form": "مكان، مقعد"
+    }
+   ],
+   "en": [
+    {
+     "form": "place, seat"
+    }
+   ],
+   "fr": [
+    {
+     "form": "place"
+    }
+   ]
+  },
+  {
+   "slug": "i",
+   "new": true,
+   "passive": false,
+   "ru": {
+    "form": "и",
+    "pos": "phrase",
+    "transliteration": {
+     "lat": "i",
+     "ar": "إي"
+    }
+   },
+   "ar": [
+    {
+     "form": "و"
+    }
+   ],
+   "en": [
+    {
+     "form": "and"
+    }
+   ],
+   "fr": [
+    {
+     "form": "et"
+    }
+   ]
+  },
+  {
+   "slug": "stol",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "стол",
+    "pos": "noun"
+   },
+   "ar": [
+    {
+     "form": "طاولة"
+    }
+   ],
+   "en": [
+    {
+     "form": "table"
+    }
+   ],
+   "fr": [
+    {
+     "form": "table"
+    }
+   ]
+  },
+  {
+   "slug": "tetrad",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "тетрадь",
+    "pos": "noun",
+    "stressed_form": "тетра́дь"
+   },
+   "ar": [
+    {
+     "form": "دفتر"
+    }
+   ],
+   "en": [
+    {
+     "form": "notebook"
+    }
+   ],
+   "fr": [
+    {
+     "form": "cahier"
+    }
+   ]
+  },
+  {
+   "slug": "kofe",
+   "new": false,
+   "passive": false,
+   "ru": {
+    "form": "кофе",
+    "pos": "noun",
+    "stressed_form": "ко́фе"
+   },
+   "ar": [
+    {
+     "form": "قهوة"
+    }
+   ],
+   "en": [
+    {
+     "form": "coffee"
+    }
+   ],
+   "fr": [
+    {
+     "form": "café"
+    }
+   ]
+  }
+ ],
+ "verbs": [],
+ "sentences": [
+  {
+   "slug": "s19_sumka",
+   "ru": {
+    "text": "Это сумка. Она тут.",
+    "stressed_text": "Э́то су́мка. Она́ тут."
+   },
+   "ar": {
+    "text": "هذه حقيبة. هي هنا."
+   },
+   "en": {
+    "text": "This is a bag. It is here."
+   },
+   "fr": {
+    "text": "C’est un sac. Il est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "sumka",
+     "role": "target"
+    },
+    {
+     "concept": "ona",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "s19_pismo",
+   "ru": {
+    "text": "Где письмо? Вот оно.",
+    "stressed_text": "Где письмо́? Вот оно́."
+   },
+   "ar": {
+    "text": "أين الرسالة؟ ها هي."
+   },
+   "en": {
+    "text": "Where is the letter? Here it is."
+   },
+   "fr": {
+    "text": "Où est la lettre ? La voici."
+   },
+   "lexemes": [
+    {
+     "concept": "pismo",
+     "role": "target"
+    },
+    {
+     "concept": "ono",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "s19_stol",
+   "ru": {
+    "text": "Где стол? Он там.",
+    "stressed_text": "Где стол? Он там."
+   },
+   "ar": {
+    "text": "أين الطاولة؟ هي هناك."
+   },
+   "en": {
+    "text": "Where is the table? It is over there."
+   },
+   "fr": {
+    "text": "Où est la table ? Elle est là-bas."
+   },
+   "lexemes": [
+    {
+     "concept": "stol",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "s19_lampa",
+   "ru": {
+    "text": "Лампа и кресло здесь.",
+    "stressed_text": "Ла́мпа и кре́сло здесь."
+   },
+   "ar": {
+    "text": "المصباح والكرسي هنا."
+   },
+   "en": {
+    "text": "The lamp and the armchair are here."
+   },
+   "fr": {
+    "text": "La lampe et le fauteuil sont ici."
+   },
+   "lexemes": [
+    {
+     "concept": "lampa",
+     "role": "target"
+    },
+    {
+     "concept": "kreslo",
+     "role": "target"
+    },
+    {
+     "concept": "i",
+     "role": "target"
+    }
+   ]
+  },
+  {
+   "slug": "s19_tetrad",
+   "ru": {
+    "text": "Где тетрадь? Она тут.",
+    "stressed_text": "Где тетра́дь? Она́ тут."
+   },
+   "ar": {
+    "text": "أين الدفتر؟ هو هنا."
+   },
+   "en": {
+    "text": "Where is the notebook? It is here."
+   },
+   "fr": {
+    "text": "Où est le cahier ? Il est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "tetrad",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "s19_mesto",
+   "ru": {
+    "text": "Это моё место. Оно тут.",
+    "stressed_text": "Э́то моё ме́сто. Оно́ тут."
+   },
+   "ar": {
+    "text": "هذا مكاني. هو هنا."
+   },
+   "en": {
+    "text": "This is my seat. It is here."
+   },
+   "fr": {
+    "text": "C’est ma place. Elle est ici."
+   },
+   "lexemes": [
+    {
+     "concept": "mesto",
+     "role": "target"
+    },
+    {
+     "concept": "ono",
+     "role": "target"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "s19_kofe",
+   "ru": {
+    "text": "Где кофе? Вот он.",
+    "stressed_text": "Где ко́фе? Вот он."
+   },
+   "ar": {
+    "text": "أين القهوة؟ ها هي."
+   },
+   "en": {
+    "text": "Where is the coffee? Here it is."
+   },
+   "fr": {
+    "text": "Où est le café ? Le voici."
+   },
+   "lexemes": [
+    {
+     "concept": "kofe",
+     "role": "example"
+    }
+   ],
+   "grammar_code": "noun_gender"
+  },
+  {
+   "slug": "v_gde_ona_1",
+   "ru": {
+    "text": "Том, где сумка?",
+    "stressed_text": "Том, где су́мка?"
+   },
+   "ar": {
+    "text": "توم، أين الحقيبة؟"
+   },
+   "en": {
+    "text": "Tom, where is the bag?"
+   },
+   "fr": {
+    "text": "Tom, où est le sac ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ona_2",
+   "ru": {
+    "text": "Сумка? Она там.",
+    "stressed_text": "Су́мка? Она́ там."
+   },
+   "ar": {
+    "text": "الحقيبة؟ هي هناك."
+   },
+   "en": {
+    "text": "The bag? It’s over there."
+   },
+   "fr": {
+    "text": "Le sac ? Il est là-bas."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ona_3",
+   "ru": {
+    "text": "Спасибо. А где письмо?",
+    "stressed_text": "Спаси́бо. А где письмо́?"
+   },
+   "ar": {
+    "text": "شكرًا. وأين الرسالة؟"
+   },
+   "en": {
+    "text": "Thanks. And where is the letter?"
+   },
+   "fr": {
+    "text": "Merci. Et où est la lettre ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ona_4",
+   "ru": {
+    "text": "Вот оно. И ключ тут.",
+    "stressed_text": "Вот оно́. И ключ тут."
+   },
+   "ar": {
+    "text": "ها هي. والمفتاح هنا."
+   },
+   "en": {
+    "text": "Here it is. And the key is here."
+   },
+   "fr": {
+    "text": "La voici. Et la clé est ici."
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ona_5",
+   "ru": {
+    "text": "А телефон?",
+    "stressed_text": "А телефо́н?"
+   },
+   "ar": {
+    "text": "والهاتف؟"
+   },
+   "en": {
+    "text": "And the phone?"
+   },
+   "fr": {
+    "text": "Et le téléphone ?"
+   },
+   "lexemes": []
+  },
+  {
+   "slug": "v_gde_ona_6",
+   "ru": {
+    "text": "Телефон? Вот он, здесь.",
+    "stressed_text": "Телефо́н? Вот он, здесь."
+   },
+   "ar": {
+    "text": "الهاتف؟ ها هو، هنا."
+   },
+   "en": {
+    "text": "The phone? Here it is."
+   },
+   "fr": {
+    "text": "Le téléphone ? Le voici, ici."
+   },
+   "lexemes": []
+  }
+ ],
+ "grammar_rules": [
+  {
+   "code": "noun_gender",
+   "new": true,
+   "title": {
+    "ru": "Род существи́тельных",
+    "ar": "جنس الاسم: он، она́، оно́",
+    "en": "Noun gender: он, она́, оно́",
+    "fr": "Le genre du nom : он, она́, оно́"
+   },
+   "explanation": {
+    "ar": "**كل اسم روسي له جنس:** مذكر أو مؤنث أو **محايد**. والمحايد لا يوجد في العربية.\n\nنعرف الجنس من **آخر الكلمة**، ونشير إليه بالضمير:\n\n- **он** (مذكر): آخره حرف ساكن أو ‎-й: стол، дом، телефо́н، чай.\n- **она́** (مؤنث): آخره ‎-а أو ‎-я: кни́га، ко́мната، су́мка.\n- **оно́** (محايد): آخره ‎-о أو ‎-е: окно́، письмо́، мо́ре.\n\n**الجنس لا يتبع العربية:** стол مذكر و«طاولة» مؤنثة، وписьмо́ محايد و«رسالة» مؤنثة. انظر إلى آخر الكلمة الروسية، لا إلى ترجمتها.\n\n**‎-ь في الآخر:** قد تكون الكلمة مذكرة أو مؤنثة، فنحفظها مع ضميرها: день — он، слова́рь — он، дверь — она́، тетра́дь — она́.\n\n**استثناءان مشهوران:** па́па آخره ‎-а لكنه رجل، فهو **он**. وко́фе آخره ‎-е لكنه مذكر: **он**.",
+    "en": "**Every Russian noun has a gender:** masculine, feminine or **neuter**.\n\nThe **ending** tells you the gender, and the pronoun shows it:\n\n- **он** (masculine): ends in a consonant or -й: стол, дом, телефо́н, чай.\n- **она́** (feminine): ends in -а or -я: кни́га, ко́мната, су́мка.\n- **оно́** (neuter): ends in -о or -е: окно́, письмо́, мо́ре.\n\n**Gender belongs to the Russian word**, not to its translation: a table is стол — он, a letter is письмо́ — оно́.\n\n**Words in -ь** can be masculine or feminine, so learn them with the pronoun: день — он, слова́рь — он, дверь — она́, тетра́дь — она́.\n\n**Two well-known exceptions:** па́па ends in -а but is a man, so **он**. ко́фе ends in -е but is masculine: **он**.",
+    "fr": "**Chaque nom russe a un genre :** masculin, féminin ou **neutre**.\n\nLa **fin du mot** donne le genre, et le pronom le montre :\n\n- **он** (masculin) : finit par une consonne ou -й : стол, дом, телефо́н, чай.\n- **она́** (féminin) : finit par -а ou -я : кни́га, ко́мната, су́мка.\n- **оно́** (neutre) : finit par -о ou -е : окно́, письмо́, мо́ре.\n\n**Le genre suit le mot russe**, pas sa traduction : la table, c’est стол — он ; la lettre, c’est письмо́ — оно́.\n\n**Les mots en -ь** peuvent être masculins ou féminins : on les apprend avec le pronom : день — он, слова́рь — он, дверь — она́, тетра́дь — она́.\n\n**Deux exceptions connues :** па́па finit par -а mais c’est un homme : **он**. ко́фе finit par -е mais il est masculin : **он**."
+   },
+   "examples": [
+    "s19_sumka",
+    "s19_pismo",
+    "s19_stol",
+    "s19_kofe"
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "slug": "v_gde_ona",
+   "title": {
+    "ru": "Где она́?",
+    "ar": "أين هي؟",
+    "en": "Where is it?",
+    "fr": "Où est-il ?"
+   },
+   "lines": [
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_ona_1"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_ona_2"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_ona_3"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_ona_4"
+    },
+    {
+     "speaker": "Ами́на",
+     "sentence": "v_gde_ona_5"
+    },
+    {
+     "speaker": "Том",
+     "sentence": "v_gde_ona_6"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "ex19_g1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كتاب: кни́га — ?",
+    "en": "кни́га — which pronoun?",
+    "fr": "кни́га — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "она́"
+     },
+     {
+      "id": "b",
+      "text": "он"
+     },
+     {
+      "id": "c",
+      "text": "оно́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "آخرها ‎-а، فهي она́.",
+     "en": "It ends in -а, so она́.",
+     "fr": "Il finit par -а, donc она́.",
+     "error_code": "gender"
+    },
+    "c": {
+     "ar": "آخرها ‎-а، فهي она́.",
+     "en": "It ends in -а, so она́.",
+     "fr": "Il finit par -а, donc она́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex19_g2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "письмо́ — ?",
+    "en": "письмо́ — which pronoun?",
+    "fr": "письмо́ — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "оно́"
+     },
+     {
+      "id": "b",
+      "text": "она́"
+     },
+     {
+      "id": "c",
+      "text": "он"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«رسالة» مؤنثة في العربية، لكن آخر письмо́ ‎-о، فهي оно́.",
+     "en": "Look at the Russian ending -о: оно́.",
+     "fr": "Regardez la fin russe -о : оно́.",
+     "error_code": "gender"
+    },
+    "c": {
+     "ar": "آخرها ‎-о، فهي оно́.",
+     "en": "It ends in -о, so оно́.",
+     "fr": "Il finit par -о, donc оно́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex19_g3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "стол — ?",
+    "en": "стол — which pronoun?",
+    "fr": "стол — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "он"
+     },
+     {
+      "id": "b",
+      "text": "она́"
+     },
+     {
+      "id": "c",
+      "text": "оно́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "«طاولة» مؤنثة في العربية، لكن стол آخره حرف ساكن: он.",
+     "en": "стол ends in a consonant: он.",
+     "fr": "стол finit par une consonne : он.",
+     "error_code": "gender"
+    },
+    "c": {
+     "ar": "آخره حرف ساكن: он.",
+     "en": "A consonant at the end: он.",
+     "fr": "Une consonne à la fin : он.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "ex19_d1",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "أين الحقيبة؟",
+    "en": "Where is the bag?",
+    "fr": "Où est le sac ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "там"
+     },
+     {
+      "id": "b",
+      "text": "тут"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم يقول: «Она́ там.»",
+     "en": "Tom says «Она́ там.»",
+     "fr": "Tom dit « Она́ там. »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex19_d2",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عن ماذا يقول توم «Вот оно́»؟",
+    "en": "What is «Вот оно́» about?",
+    "fr": "De quoi parle « Вот оно́ » ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "письмо́"
+     },
+     {
+      "id": "b",
+      "text": "су́мка"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "су́мка مؤنثة: она́. أما «Вот оно́» فعن письмо́.",
+     "en": "су́мка is feminine: она́. «Вот оно́» is about письмо́.",
+     "fr": "су́мка est féminin : она́. « Вот оно́ » parle de письмо́.",
+     "error_code": "rule"
+    }
+   }
+  },
+  {
+   "slug": "ex19_d3",
+   "kind": "mcq",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "عن أي شيء تسأل أمينة في الآخر؟",
+    "en": "What does Amina ask about last?",
+    "fr": "Que demande Amina à la fin ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "телефо́н"
+     },
+     {
+      "id": "b",
+      "text": "ключ"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "توم ذكر المفتاح، لكن أمينة سألت: «А телефо́н?»",
+     "en": "Tom mentions the key, but Amina asks «А телефо́н?»",
+     "fr": "Tom parle de la clé, mais Amina demande « А телефо́н ? »",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "ex19_write",
+   "kind": "fill_blank",
+   "answer_mode": "client",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.",
+    "en": "Type the missing letters on a Russian keyboard.",
+    "fr": "Tapez les lettres manquantes sur un clavier russe."
+   },
+   "hint_explain": {
+    "ar": "الحروف الناقصة: а، а، о، о، он.",
+    "en": "Missing letters: а, а, о, о, он.",
+    "fr": "Lettres manquantes : а, а, о, о, он."
+   },
+   "payload": {
+    "text": "Где ла́мп{1}? Вот он{2}. Где письм{3}? Вот он{4}. Где стол? Вот {5}.",
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "а"
+     ],
+     "2": [
+      "а"
+     ],
+     "3": [
+      "о"
+     ],
+     "4": [
+      "о"
+     ],
+     "5": [
+      "он"
+     ]
+    }
+   },
+   "feedback": {
+    "2": {
+     "ar": "ла́мпа مؤنث: она́.",
+     "en": "ла́мпа is feminine: она́.",
+     "fr": "ла́мпа est féminin : она́.",
+     "error_code": "gender"
+    },
+    "4": {
+     "ar": "письмо́ محايد: оно́.",
+     "en": "письмо́ is neuter: оно́.",
+     "fr": "письмо́ est neutre : оно́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q19_1",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "тетра́дь — ?",
+    "en": "тетра́дь — which pronoun?",
+    "fr": "тетра́дь — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "она́"
+     },
+     {
+      "id": "b",
+      "text": "он"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "كلمات ‎-ь نحفظها مع الضمير: тетра́дь — она́.",
+     "en": "Learn -ь words with the pronoun: тетра́дь — она́.",
+     "fr": "Les mots en -ь s’apprennent avec le pronom : тетра́дь — она́.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q19_2",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "ко́фе — ?",
+    "en": "ко́фе — which pronoun?",
+    "fr": "ко́фе — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "он"
+     },
+     {
+      "id": "b",
+      "text": "оно́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "آخرها ‎-е، لكن ко́фе استثناء: он.",
+     "en": "It ends in -е, but ко́фе is an exception: он.",
+     "fr": "Il finit par -е, mais ко́фе est une exception : он.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q19_3",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "па́па — ?",
+    "en": "па́па — which pronoun?",
+    "fr": "па́па — quel pronom ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "он"
+     },
+     {
+      "id": "b",
+      "text": "она́"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "آخرها ‎-а، لكن па́па رجل: он.",
+     "en": "It ends in -а, but па́па is a man: он.",
+     "fr": "Il finit par -а, mais па́па est un homme : он.",
+     "error_code": "gender"
+    }
+   }
+  },
+  {
+   "slug": "q19_4",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "كرسي بذراعين بالروسية:",
+    "en": "An armchair in Russian:",
+    "fr": "Un fauteuil en russe :"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "кре́сло"
+     },
+     {
+      "id": "b",
+      "text": "ла́мпа"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ла́мпа = مصباح.",
+     "en": "ла́мпа = lamp.",
+     "fr": "ла́мпа = lampe.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q19_5",
+   "kind": "listen",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "استمع واختر ما سمعت.",
+    "en": "Listen and choose what you heard.",
+    "fr": "Écoutez et choisissez ce que vous avez entendu."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Где письмо́? Вот оно́."
+     },
+     {
+      "id": "b",
+      "text": "Где письмо́? Вот она́."
+     }
+    ],
+    "sentence": "s19_pismo"
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "استمع إلى الضمير: оно́.",
+     "en": "Listen to the pronoun: оно́.",
+     "fr": "Écoutez le pronom : оно́.",
+     "error_code": "wrong_word"
+    }
+   }
+  },
+  {
+   "slug": "q19_6",
+   "kind": "mcq",
+   "answer_mode": "server",
+   "grammar_code": "noun_gender",
+   "prompt_target": "Где ла́мпа? — Вот ___.",
+   "prompt_explain": {
+    "ar": "اختر الضمير.",
+    "en": "Choose the pronoun.",
+    "fr": "Choisissez le pronom."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "она́"
+     },
+     {
+      "id": "b",
+      "text": "он"
+     }
+    ]
+   },
+   "correct": {
+    "option_id": "a"
+   },
+   "feedback": {
+    "b": {
+     "ar": "ла́мпа آخرها ‎-а: она́.",
+     "en": "ла́мпа ends in -а: она́.",
+     "fr": "ла́мпа finit par -а : она́.",
+     "error_code": "gender"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "position": 1,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ona"
+  },
+  {
+   "position": 2,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "ono"
+  },
+  {
+   "position": 3,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "sumka"
+  },
+  {
+   "position": 4,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "lampa"
+  },
+  {
+   "position": 5,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "kreslo"
+  },
+  {
+   "position": 6,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "pismo"
+  },
+  {
+   "position": 7,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "mesto"
+  },
+  {
+   "position": 8,
+   "step": 1,
+   "item_type": "vocabulary",
+   "ref": "i"
+  },
+  {
+   "position": 9,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_sumka"
+  },
+  {
+   "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_pismo"
+  },
+  {
+   "position": 11,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_stol"
+  },
+  {
+   "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_lampa"
+  },
+  {
+   "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_tetrad"
+  },
+  {
+   "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_mesto"
+  },
+  {
+   "position": 15,
+   "step": 4,
+   "item_type": "grammar",
+   "ref": "noun_gender"
+  },
+  {
+   "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex19_g1"
+  },
+  {
+   "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex19_g2"
+  },
+  {
+   "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex19_g3"
+  },
+  {
+   "position": 19,
+   "step": 5,
+   "item_type": "dialogue",
+   "ref": "v_gde_ona"
+  },
+  {
+   "position": 20,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex19_d1"
+  },
+  {
+   "position": 21,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex19_d2"
+  },
+  {
+   "position": 22,
+   "step": 5,
+   "item_type": "exercise",
+   "ref": "ex19_d3"
+  },
+  {
+   "position": 23,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s19_sumka"
+  },
+  {
+   "position": 24,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s19_pismo"
+  },
+  {
+   "position": 25,
+   "step": 6,
+   "item_type": "sentence",
+   "ref": "s19_stol"
+  },
+  {
+   "position": 26,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "ex19_write"
+  },
+  {
+   "position": 27,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_1"
+  },
+  {
+   "position": 28,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_2"
+  },
+  {
+   "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_3"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_4"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_5"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_6"
+  }
+ ]
+}
