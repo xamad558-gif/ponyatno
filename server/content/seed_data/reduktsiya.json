@@ -65,6 +65,18 @@
     "ar": "ثلاث О، والمنبورة الأخيرة فقط: [малако́].",
     "en": "Three О; only the last one is stressed: [малако́].",
     "fr": "Trois О ; seul le dernier est accentué : [малако́]."
+   },
+   "image": {
+    "file": "unit2/l9_moloko.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "حليب",
+     "en": "milk",
+     "fr": "lait"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -169,6 +181,18 @@
     "ar": "يُنطق [саба́ка].",
     "en": "Said [саба́ка].",
     "fr": "Se prononce [саба́ка]."
+   },
+   "image": {
+    "file": "unit2/l9_sobaka.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "كلب",
+     "en": "dog",
+     "fr": "chien"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -204,6 +228,18 @@
     "ar": "يُنطق [галава́].",
     "en": "Said [галава́].",
     "fr": "Se prononce [галава́]."
+   },
+   "image": {
+    "file": "unit2/l9_golova.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "رأس",
+     "en": "head",
+     "fr": "tête"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -239,6 +275,18 @@
     "ar": "يُنطق [даро́га].",
     "en": "Said [даро́га].",
     "fr": "Se prononce [даро́га]."
+   },
+   "image": {
+    "file": "unit2/l9_doroga.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "طريق",
+     "en": "road, way",
+     "fr": "route, chemin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -754,7 +802,19 @@
      "speaker": "Ма́ма",
      "sentence": "v_moloko_4"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l9_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
