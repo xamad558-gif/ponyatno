@@ -436,6 +436,52 @@ def test_every_new_unit_exercise_grades_its_own_answer(db, seeded, session):
         assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})
 
 
+# --- wrong-answer explanations in v2 (Д-35) ------------------------------------
+
+def _exercises(body: dict) -> list[dict]:
+    return [i for i in body["items"] if i["type"] == "exercise"]
+
+
+def test_v2_explains_a_wrong_choice_in_the_students_language(client, db, seeded):
+    arabic = _exercises(lesson(client, db, seeded, "ar", slug="kto_eto"))
+    english = _exercises(lesson(client, db, seeded, "en", slug="kto_eto"))
+    first = next(e for e in arabic if e["exercise_type"] == "mcq" and any(o["feedback_explain"] for o in e["options"]))
+    wrong = next(o for o in first["options"] if o["feedback_explain"])
+    assert wrong["id"] != first["validation"]["correct_option_id"]
+    assert "Кто" in wrong["feedback_explain"] and any("؀" <= c <= "ۿ" for c in wrong["feedback_explain"])
+    same = next(e for e in english if e["exercise_id"] == first["exercise_id"])
+    text = next(o for o in same["options"] if o["id"] == wrong["id"])["feedback_explain"]
+    assert text and not any("؀" <= c <= "ۿ" for c in text)
+    right = next(o for o in first["options"] if o["id"] == first["validation"]["correct_option_id"])
+    assert right["feedback_explain"] is None
+
+
+def test_v2_explains_a_wrong_gap_in_a_fill_in(client, db, seeded):
+    fill = next(e for e in _exercises(lesson(client, db, seeded, "fr", slug="kto_eto")) if e["exercise_type"] == "fill_blank")
+    assert fill["blank_feedback_explain"]
+    assert set(fill["blank_feedback_explain"]) <= set(fill["validation"]["blanks"])
+
+
+def test_v1_never_carries_the_explanations(client, db, seeded):
+    for exercise in _exercises(lesson(client, db, seeded, "ar", "v1", slug="kto_eto")):
+        assert exercise["blank_feedback_explain"] == {}
+        assert all(o["feedback_explain"] is None for o in exercise["options"])
+    OldLesson.model_validate(lesson(client, db, seeded, "en", "v1", slug="kto_eto"))
+
+
+def _missing_fields(body: dict) -> list[str]:
+    return [m["field"] for m in body["lang"]["missing_explanations"]]
+
+
+def test_v2_reports_a_missing_explanation_of_a_wrong_answer(client, db, seeded):
+    """The A1 lesson has no French explanations of wrong answers."""
+    assert any(f.endswith(".feedback") for f in _missing_fields(lesson(client, db, seeded, "fr", slug=UNIVERSITY)))
+
+
+def test_v1_does_not_report_gaps_in_explanations_it_never_carries(client, db, seeded):
+    assert not any(f.endswith(".feedback") for f in _missing_fields(lesson(client, db, seeded, "fr", "v1", slug=UNIVERSITY)))
+
+
 # --- unit 1 pictures --------------------------------------------------------------------
 
 def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):

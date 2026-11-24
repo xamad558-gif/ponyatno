@@ -11,7 +11,7 @@ interface Target { text: string; stressed_text?: string | null; marked_text?: st
 interface Explain { text: string }
 interface Picture { url: string; width?: number | null; height?: number | null; alt_explain?: string | null }
 interface Example { target: Target; explain: Explain | null }
-interface Option { id: string; text_target: string | null; text_explain?: string | null }
+interface Option { id: string; text_target: string | null; text_explain?: string | null; feedback_explain?: string | null }
 // An option is Russian text, or a choice in the student's language.
 const optionLabel = (o?: Option) => (o ? o.text_target ?? o.text_explain ?? null : null);
 type Item =
@@ -19,7 +19,7 @@ type Item =
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
   | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
   | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null; image?: Picture | null }[] }
-  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null }
+  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string> }
   | { type: "verb"; item_id: number; lexeme: { form: string; stressed_form: string | null }; explanations: { form: string }[]; forms: { form: string; stressed_form: string | null; person: number | null; number: string; tense: string }[] }
   | { type: "scene"; item_id: number };
 interface Lesson { lesson_id: number; title_target: string; title_explain: string | null; objective_explain: string | null; topic: { id: number }; items: Item[] }
@@ -56,13 +56,19 @@ function localCheck(item: Extract<Item, { type: "exercise" }>, answer: Record<st
   const v = item.validation ?? {};
   const norm = (s: unknown) => String(Array.isArray(s) ? s[0] : s ?? "").trim().toLowerCase().replace(/ё/g, "е").replace(/́/g, "");
   let ok = false;
-  if ("correct_option_id" in v) ok = answer.id === v.correct_option_id;
-  else if ("blanks" in v) {
+  // Why the answer is wrong, as the server would say it (Д-35, v2 only).
+  let feedback: string | null = null;
+  if ("correct_option_id" in v) {
+    ok = answer.id === v.correct_option_id;
+    if (!ok) feedback = item.options.find((o) => o.id === answer.id)?.feedback_explain ?? null;
+  } else if ("blanks" in v) {
     const blanks = v.blanks as Record<string, string[]>;
     const given = (answer.blanks ?? {}) as Record<string, string>;
-    ok = Object.entries(blanks).every(([k, variants]) => variants.map(norm).includes(norm(given[k])));
+    const wrong = Object.entries(blanks).find(([k, variants]) => !variants.map(norm).includes(norm(given[k])));
+    ok = !wrong;
+    if (wrong) feedback = item.blank_feedback_explain?.[wrong[0]] ?? null;
   }
-  return { is_correct: ok, error_code: null, feedback: null, expected: v, saved: false };
+  return { is_correct: ok, error_code: null, feedback, expected: v, saved: false };
 }
 
 function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, { type: "exercise" }>; attemptId: number | null; ready: boolean; onAnswered: (r: Result) => void }) {

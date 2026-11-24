@@ -428,10 +428,23 @@ class LessonAssembler:
             return {"correct_option_id": correct["id"]}
         return correct
 
+    def _feedback(self, entry: dict | None, item_id: int, name: str) -> str | None:
+        """One wrong-answer explanation in the student's language (Д-35).
+
+        Only the ``{lang: text, error_code}`` form is served: a bare string has
+        no language, so it could reach a student in the wrong one.
+        """
+        if not isinstance(entry, dict):
+            return None
+        texts = {k: v for k, v in entry.items() if k != "error_code" and isinstance(v, str)}
+        return self.langs.pick(texts, item_id, name)
+
     def _exercise(self, item: LessonItem) -> schemas.ExerciseItem:
         exercise = self.exercises[item.exercise_id]
         payload = exercise.payload
         offered = set(payload.get("spots", []))
+        # Explanations go with the answer key: only where the key is sent too.
+        client = exercise.answer_mode == "client"
         return schemas.ExerciseItem(
             item_id=item.id,
             position=item.position,
@@ -448,11 +461,18 @@ class LessonAssembler:
                     id=option["id"],
                     text_target=option.get("text"),
                     text_explain=self.langs.pick(option.get("text_explain"), item.id, f"option.{option['id']}"),
+                    feedback_explain=self._feedback(option.get("feedback"), item.id, f"option.{option['id']}.feedback")
+                    if client else None,
                 )
                 for option in payload.get("options", [])
             ],
             grammar_code=exercise.grammar_code,
             validation=self._validation(exercise),
+            blank_feedback_explain={
+                key: text
+                for key, entry in (payload.get("feedback") or {}).items()
+                if (text := self._feedback(entry, item.id, f"blank.{key}.feedback"))
+            } if client and exercise.kind == "fill_blank" else {},
             image=self._image(exercise.image_id, item.id, "image"),
             spots=[
                 schemas.ImageSpot(position=spot.position, x=float(spot.x), y=float(spot.y))
