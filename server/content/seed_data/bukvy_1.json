@@ -914,7 +914,22 @@
       }
      },
      {
-      "text": "К{4}т т{5}т",
+      "text": "К{4}т",
+      "image": {
+       "file": "unit1/l1_kot.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "قط",
+        "en": "cat (male)",
+        "fr": "chat"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "т{5}т",
       "image": {
        "file": "unit1/q_l1_kot_tut.jpg",
        "width": 800,

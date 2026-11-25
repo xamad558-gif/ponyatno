@@ -571,10 +571,11 @@ def _fill(body: dict) -> dict:
 
 
 def test_a_fill_in_comes_one_word_per_line_with_a_picture_of_it(client, db, seeded):
-    fill = _fill(first(client, db, seeded, "ar"))
-    assert [row["text"] for row in fill["rows"]] == ["{1}то там?", "Ма́м{2}", "К{3}т там?", "К{4}т т{5}т"]
+    body = first(client, db, seeded, "ar")
+    fill = _fill(body)
+    assert [row["text"] for row in fill["rows"]] == ["{1}то там?", "Ма́м{2}", "К{3}т там?", "К{4}т", "т{5}т"]
     assert all(row["image"]["url"] and row["image"]["alt_explain"] for row in fill["rows"])
-    words = {i["lexeme"]["form"]: i for i in first(client, db, seeded, "ar")["items"] if i["type"] == "vocabulary"}
+    words = {i["lexeme"]["form"]: i for i in body["items"] if i["type"] == "vocabulary"}
     assert fill["rows"][1]["image"]["asset_id"] == words["мама"]["image"]["asset_id"]   # the word's own picture
     # the rows hold the same gaps as the sentence, so grading is unchanged
     assert sorted(g for row in fill["rows"] for g in __import__("re").findall(r"\{(\d+)\}", row["text"]))         == sorted(fill["validation"]["blanks"])
