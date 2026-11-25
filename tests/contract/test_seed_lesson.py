@@ -564,6 +564,50 @@ def test_seeding_again_puts_a_lost_question_picture_back(session, db):
     assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
 
 
+# --- fill-ins one word per line ---------------------------------------------------------
+
+def _fill(body: dict) -> dict:
+    return next(i for i in body["items"] if i["type"] == "exercise" and i["exercise_type"] == "fill_blank")
+
+
+def test_a_fill_in_comes_one_word_per_line_with_a_picture_of_it(client, db, seeded):
+    fill = _fill(first(client, db, seeded, "ar"))
+    assert [row["text"] for row in fill["rows"]] == ["{1}то там?", "Ма́м{2}", "К{3}т там?", "К{4}т т{5}т"]
+    assert all(row["image"]["url"] and row["image"]["alt_explain"] for row in fill["rows"])
+    words = {i["lexeme"]["form"]: i for i in first(client, db, seeded, "ar")["items"] if i["type"] == "vocabulary"}
+    assert fill["rows"][1]["image"]["asset_id"] == words["мама"]["image"]["asset_id"]   # the word's own picture
+    # the rows hold the same gaps as the sentence, so grading is unchanged
+    assert sorted(g for row in fill["rows"] for g in __import__("re").findall(r"\{(\d+)\}", row["text"]))         == sorted(fill["validation"]["blanks"])
+
+
+def test_every_fill_in_of_units_1_and_2_is_split_into_lines(db, seeded):
+    rows = db.execute(text(
+        "SELECT jsonb_array_length(e.payload->'rows') FROM exercise e"
+        " WHERE e.kind = 'fill_blank' AND e.payload ? 'rows'"
+    )).scalars().all()
+    assert len(rows) == 12 and sum(rows) == 65
+
+
+def test_v1_does_not_carry_the_lines(client, db, seeded):
+    assert _fill(first(client, db, seeded, "ar", "v1"))["rows"] == []
+
+
+def test_a_fill_in_whose_lines_lose_a_gap_is_refused():
+    from server.content.importers.rki_lesson import LessonFileError, RkiLessonImporter
+    entry = {"slug": "x", "payload": {"text": "{1}о{2}", "blanks": ["1", "2"], "rows": [{"text": "{1}о"}]}}
+    with pytest.raises(LessonFileError):
+        RkiLessonImporter._rows(object(), entry)
+
+
+def test_seeding_again_gives_an_old_fill_in_its_lines(session, db):
+    seed(session)
+    session.flush()
+    db.execute(text("UPDATE exercise SET payload = payload - 'rows' WHERE kind = 'fill_blank'"))
+    seed(session)
+    session.flush()
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE payload ? 'rows'")).scalar_one() == 12
+
+
 def test_seeding_again_adds_no_picture_twice(session, db):
     seed(session)
     session.flush()

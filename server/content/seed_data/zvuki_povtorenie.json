@@ -1068,6 +1068,72 @@
      "3",
      "4",
      "5"
+    ],
+    "rows": [
+     {
+      "text": "дру{1}",
+      "image": {
+       "file": "unit2/l10_drug.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "صديق",
+        "en": "friend",
+        "fr": "ami"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "М{2}локо́",
+      "image": {
+       "file": "unit2/l9_moloko.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "حليب",
+        "en": "milk",
+        "fr": "lait"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Соба́ка д{3}ма",
+      "image": {
+       "file": "unit2/l9_scene.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+        "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+        "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Хле{4}",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Хор{5}шо́!",
+      "image": null
+     }
     ]
    },
    "correct": {

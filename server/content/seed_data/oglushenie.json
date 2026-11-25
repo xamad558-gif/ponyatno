@@ -1096,6 +1096,98 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "дру{1}",
+      "image": {
+       "file": "unit2/l10_drug.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "صديق",
+        "en": "friend",
+        "fr": "ami"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Са{2}",
+      "image": {
+       "file": "unit2/l10_sad.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "حديقة",
+        "en": "garden",
+        "fr": "jardin"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Хле{3}",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "но{4}",
+      "image": {
+       "file": "unit2/l10_nozh.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "سكين",
+        "en": "knife",
+        "fr": "couteau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "зу{5}",
+      "image": {
+       "file": "unit2/l10_zub.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "سن، ضرس",
+        "en": "tooth",
+        "fr": "dent"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "му{6}",
+      "image": {
+       "file": "unit2/l10_muzh.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "زوج",
+        "en": "husband",
+        "fr": "mari"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
