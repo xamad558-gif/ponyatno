@@ -1100,6 +1100,68 @@
      "2",
      "3",
      "4"
+    ],
+    "rows": [
+     {
+      "text": "А Б {1} Г",
+      "image": {
+       "file": "unit1/l3_voda.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "ماء",
+        "en": "water",
+        "fr": "eau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Ё {2} З",
+      "image": {
+       "file": "unit1/l5_zhurnal.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مجلة",
+        "en": "magazine",
+        "fr": "magazine, revue"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Ф {3} Ц",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Э Ю {4}",
+      "image": {
+       "file": "unit1/q_l5_eto_ya.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "أمينة تفتح الباب، وتوم يشير إلى نفسه",
+        "en": "Amina opens the door; Tom points at himself",
+        "fr": "Amina ouvre la porte ; Tom se montre du doigt"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

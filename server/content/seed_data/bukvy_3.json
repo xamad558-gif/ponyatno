@@ -1227,6 +1227,83 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "{1}а",
+      "image": {
+       "file": "unit1/l3_scene.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+        "en": "A boy and his father in a city street by a bank, a house behind them",
+        "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}анк",
+      "image": {
+       "file": "unit1/l3_bank.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بنك",
+        "en": "bank",
+        "fr": "banque"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{3}ода́",
+      "image": {
+       "file": "unit1/l3_voda.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "ماء",
+        "en": "water",
+        "fr": "eau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{4}о́ро{5}",
+      "image": {
+       "file": "unit1/l3_gorod.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدينة",
+        "en": "city, town",
+        "fr": "ville"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "сто{6}",
+      "image": {
+       "file": "unit1/l3_stol.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "طاولة",
+        "en": "table, desk",
+        "fr": "table, bureau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

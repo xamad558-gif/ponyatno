@@ -11,6 +11,7 @@ the lesson but gets no lesson item: quiz questions are served by
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from datetime import UTC, datetime
 
@@ -266,6 +267,8 @@ class RkiLessonImporter:
             correct = {"id": entry["correct"]["option_id"]}
         elif kind in COPIED_KINDS:
             payload, correct = dict(source), dict(entry["correct"])
+            if "rows" in payload:
+                payload["rows"] = self._rows(entry)
             if entry.get("feedback"):
                 payload["feedback"] = entry["feedback"]
         else:
@@ -337,6 +340,17 @@ class RkiLessonImporter:
             )
         )
 
+    def _rows(self, entry: dict) -> list[dict]:
+        """A fill-in's words, each with its gaps and the id of its picture."""
+        rows = entry["payload"]["rows"]
+        found = [gap for row in rows for gap in re.findall(r"\{(\w+)\}", row["text"])]
+        if sorted(found) != sorted(entry["payload"]["blanks"]):
+            raise LessonFileError(f"exercise {entry['slug']!r}: the rows must hold each gap exactly once")
+        return [
+            {"text": row["text"], "image_id": self._picture(row["image"]).id if row.get("image") else None}
+            for row in rows
+        ]
+
     def _attach_pictures(self, lesson: Lesson) -> None:
         for entry in self.doc.get("concepts", []):
             if not entry.get("image"):
@@ -366,6 +380,14 @@ class RkiLessonImporter:
             exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
             if exercise is not None and exercise.image_id is None:
                 exercise.image_id = self._picture(entry["image"]).id
+        # A fill-in imported before it was split into rows gets its rows.
+        for entry in self.doc.get("exercises", []):
+            if "rows" not in entry.get("payload", {}) or entry["slug"] not in positions:
+                continue
+            item = self._one(LessonItem, lesson_id=lesson.id, position=positions[entry["slug"]])
+            exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
+            if exercise is not None and "rows" not in exercise.payload:
+                exercise.payload = {**exercise.payload, "rows": self._rows(entry)}
         self.session.flush()
 
     # Recordings: ``ru.audio`` on a concept or a sentence names a file under

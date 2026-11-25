@@ -168,6 +168,12 @@ class ExerciseOption(BaseModel):
     feedback_explain: str | None = None
 
 
+class FillRow(BaseModel):
+    """One word of a fill-in, shown on its own line with a picture of its meaning."""
+    text: str
+    image: Image | None = None
+
+
 class ExerciseItem(ItemBase):
     type: Literal["exercise"] = "exercise"
     exercise_id: int
@@ -186,6 +192,9 @@ class ExerciseItem(ItemBase):
     blank_feedback_explain: dict[str, str] = Field(default_factory=dict)
     image: Image | None = None
     spots: list[ImageSpot] = Field(default_factory=list)
+    # v2 only: a fill-in split into words, each with its own gaps and picture.
+    # The gaps are the same as in `prompt_target`, so grading does not change.
+    rows: list[FillRow] = Field(default_factory=list)
 
 
 class SceneSpot(ImageSpot):
@@ -300,6 +309,7 @@ def to_v1(lesson: LessonResponse) -> LessonResponseV1:
     for entry in data["items"]:
         if entry["type"] == "exercise":
             entry["blank_feedback_explain"] = {}
+            entry["rows"] = []
             for option in entry["options"]:
                 option["feedback_explain"] = None
     data["lang"]["missing_explanations"] = [entry.model_dump() for entry in missing]

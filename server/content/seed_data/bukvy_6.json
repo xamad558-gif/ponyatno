@@ -1231,6 +1231,98 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "шка{1}",
+      "image": {
+       "file": "unit1/l6_shkaf.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خزانة، دولاب",
+        "en": "wardrobe, cupboard",
+        "fr": "armoire, placard"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}леб",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "ко́{3}е",
+      "image": {
+       "file": "unit1/l6_kofe.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "قهوة",
+        "en": "coffee",
+        "fr": "café"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "под{4}е́зд",
+      "image": {
+       "file": "unit1/l6_podyezd.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدخل العمارة",
+        "en": "entrance (of a block of flats)",
+        "fr": "entrée d’immeuble"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Двер{5}",
+      "image": {
+       "file": "unit1/l6_dver.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "باب",
+        "en": "door",
+        "fr": "porte"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "мой ден{6}",
+      "image": {
+       "file": "unit1/l6_scene.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مطبخ السكن في الصباح: أين القهوة؟",
+        "en": "The dormitory kitchen in the morning: where is the coffee?",
+        "fr": "La cuisine du foyer le matin : où est le café ?"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

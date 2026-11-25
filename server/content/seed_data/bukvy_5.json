@@ -1280,6 +1280,98 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "{1}ко́ла",
+      "image": {
+       "file": "unit1/l5_shkola.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدرسة",
+        "en": "school",
+        "fr": "école"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}ентр",
+      "image": {
+       "file": "unit1/l5_tsentr.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مركز، وسط المدينة",
+        "en": "centre, city centre",
+        "fr": "centre, centre-ville"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{3}ай",
+      "image": {
+       "file": "unit1/l5_chay.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "شاي",
+        "en": "tea",
+        "fr": "thé"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "бор{4}",
+      "image": {
+       "file": "unit1/l5_borshch.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بورش (حساء الشمندر)",
+        "en": "borsch (beetroot soup)",
+        "fr": "bortsch (soupe de betterave)"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{5}урна́л",
+      "image": {
+       "file": "unit1/l5_zhurnal.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مجلة",
+        "en": "magazine",
+        "fr": "magazine, revue"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "ма{6}и́на",
+      "image": {
+       "file": "unit1/l5_mashina.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "سيارة",
+        "en": "car",
+        "fr": "voiture"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

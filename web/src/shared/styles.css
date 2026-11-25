@@ -82,6 +82,10 @@ button { font: inherit; cursor: pointer; }
 .option.right { border-color: var(--ok); background: #e9f3ec; }
 .prompt { font-size: 22px; margin: 6px 0; }
 .fill { font-size: 22px; line-height: 2.2; }
+.fill-rows { list-style: none; padding: 0; margin: 8px 0 12px; display: flex; flex-direction: column; gap: 8px; }
+.fill-row { display: flex; align-items: center; gap: 14px; padding: 6px; border: 1px solid #e6dfd2; border-radius: 10px; background: #fffdf8; }
+.fill-row .fill { margin: 0; }
+.row-pic { width: 76px; height: 76px; flex: none; object-fit: cover; border-radius: 8px; background: #efe9dd; }
 .blank { width: 2.4em; font: inherit; text-align: center; border: 0; border-bottom: 2px solid var(--blue); background: #f3f6fb; margin: 0 2px; }
 .verdict { margin-top: 12px; padding: 10px 14px; border-radius: 9px; }
 .verdict.ok { background: #e9f3ec; color: var(--ok); }
