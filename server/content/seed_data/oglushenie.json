@@ -963,6 +963,18 @@
      "fr": "L’ami vient à la fin. D’abord : « Э́то мой муж. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l10_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم وأمينة عند سور حديقة: زوج أمينة في الحديقة، وصديق يلوّح عند البيت",
+     "en": "Tom and Amina at a garden fence: Amina's husband in the garden, a friend waving by the house",
+     "fr": "Tom et Amina devant la clôture d’un jardin : le mari d’Amina dans le jardin, un ami qui fait signe près de la maison"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -998,6 +1010,18 @@
      "fr": "Amina dit « Да, сад. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l10_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم وأمينة عند سور حديقة: زوج أمينة في الحديقة، وصديق يلوّح عند البيت",
+     "en": "Tom and Amina at a garden fence: Amina's husband in the garden, a friend waving by the house",
+     "fr": "Tom et Amina devant la clôture d’un jardin : le mari d’Amina dans le jardin, un ami qui fait signe près de la maison"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1033,6 +1057,18 @@
      "fr": "Amina dit « Там мой дом. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l10_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم وأمينة عند سور حديقة: زوج أمينة في الحديقة، وصديق يلوّح عند البيت",
+     "en": "Tom and Amina at a garden fence: Amina's husband in the garden, a friend waving by the house",
+     "fr": "Tom et Amina devant la clôture d’un jardin : le mari d’Amina dans le jardin, un ami qui fait signe près de la maison"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

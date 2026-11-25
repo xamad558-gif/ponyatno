@@ -1065,6 +1065,18 @@
      "error_code": "wrong_word",
      "fr": "Cela répond à une autre question. Pour la banque, Papa dit « Да, э́то банк. »"
     }
+   },
+   "image": {
+    "file": "unit1/l3_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+     "en": "A boy and his father in a city street by a bank, a house behind them",
+     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1110,6 +1122,18 @@
      "error_code": "wrong_word",
      "fr": "Papa dit « Там ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/l3_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+     "en": "A boy and his father in a city street by a bank, a house behind them",
+     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1145,6 +1169,18 @@
      "error_code": "wrong_word",
      "fr": "Le fils dit « Па́па, э́то банк? » ; Maman est seulement là-bas."
     }
+   },
+   "image": {
+    "file": "unit1/l3_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+     "en": "A boy and his father in a city street by a bank, a house behind them",
+     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

@@ -526,6 +526,42 @@ def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
 
 
+# --- pictures on questions -------------------------------------------------------------
+
+def _exercises(body: dict) -> dict[str, dict]:
+    return {i["prompt_explain"]: i for i in body["items"] if i["type"] == "exercise"}
+
+
+def test_a_question_about_the_dialogue_shows_its_scene_as_a_hint(client, db, seeded):
+    body = first(client, db, seeded, "ar")
+    scene = next(i for i in body["items"] if i["type"] == "dialogue")["lines"][0]["image"]
+    questions = _exercises(body)
+    assert questions["أين القط؟"]["image"]["asset_id"] == scene["asset_id"]
+    assert questions["أين القط؟"]["image"]["alt_explain"] == scene["alt_explain"]
+    assert questions["أي حرف يُقرأ مثل «م»؟"]["image"] is None    # a letter question has nothing to look at
+
+
+def test_units_1_and_2_have_a_picture_on_every_question_about_their_dialogue(db, seeded):
+    with_picture = db.execute(text(
+        "SELECT count(*) FROM exercise e JOIN media_asset m ON m.id = e.image_id"
+        " WHERE m.storage_key ~ '^unit[12]/l[0-9]+_scene[.]jpg$'"
+    )).scalar_one()
+    assert with_picture == 34
+    # the scene added to a question is the one already in the lesson, not a new file
+    assert db.execute(text("SELECT count(*) FROM media_asset WHERE storage_key LIKE '%scene%'")).scalar_one() == 12
+
+
+def test_seeding_again_puts_a_lost_question_picture_back(session, db):
+    seed(session)
+    session.flush()
+    before = db.execute(text("SELECT count(*) FROM media_asset")).scalar_one()
+    db.execute(text("UPDATE exercise SET image_id = NULL WHERE image_id IS NOT NULL"))
+    seed(session)
+    session.flush()
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE image_id IS NOT NULL")).scalar_one() == 34
+    assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
+
+
 def test_seeding_again_adds_no_picture_twice(session, db):
     seed(session)
     session.flush()

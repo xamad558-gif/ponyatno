@@ -1119,6 +1119,18 @@
      "fr": "« Кто там ? » porte sur une personne. Tom dit « Э́то я, Том. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l5_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
+     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
+     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1154,6 +1166,18 @@
      "fr": "Amina dit « Да, борщ тут. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l5_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
+     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
+     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1199,6 +1223,18 @@
      "fr": "Le miel est là-bas. D’abord : « Том, э́то чай. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l5_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
+     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
+     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

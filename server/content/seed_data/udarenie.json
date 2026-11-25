@@ -1039,6 +1039,18 @@
      "fr": "La mer vient à la fin. D’abord : « Э́то окно́. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l8_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
+     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
+     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1074,6 +1086,18 @@
      "fr": "Olga dit « Да, ко́мната. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l8_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
+     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
+     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1109,6 +1133,18 @@
      "fr": "La table est ici : « Тут стол. » Là-bas : « Там мо́ре ! »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l8_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
+     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
+     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

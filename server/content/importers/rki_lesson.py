@@ -17,7 +17,7 @@ from datetime import UTC, datetime
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from ..models.curriculum import Lesson, Level, Topic
+from ..models.curriculum import Lesson, LessonItem, Level, Topic
 from ..models.lexical import (
     Concept,
     Lexeme,
@@ -337,7 +337,7 @@ class RkiLessonImporter:
             )
         )
 
-    def _attach_pictures(self) -> None:
+    def _attach_pictures(self, lesson: Lesson) -> None:
         for entry in self.doc.get("concepts", []):
             if not entry.get("image"):
                 continue
@@ -353,6 +353,19 @@ class RkiLessonImporter:
             first = self._one(DialogueLine, dialogue_id=dialogue.id, position=1)
             if first is not None and first.image_id is None:
                 first.image_id = self._picture(entry["image"]).id
+        # An exercise is found through its lesson item: exercises have no slug of their own.
+        positions = {
+            item["ref"]: item["position"]
+            for item in self.doc["items"]
+            if item["item_type"] == "exercise" and item["step"] != TEST_STEP
+        }
+        for entry in self.doc.get("exercises", []):
+            if not entry.get("image") or entry["slug"] not in positions:
+                continue
+            item = self._one(LessonItem, lesson_id=lesson.id, position=positions[entry["slug"]])
+            exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
+            if exercise is not None and exercise.image_id is None:
+                exercise.image_id = self._picture(entry["image"]).id
         self.session.flush()
 
     def run(self) -> ImportResult:
@@ -363,7 +376,7 @@ class RkiLessonImporter:
 
         found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
         if found:
-            self._attach_pictures()
+            self._attach_pictures(found)
             return ImportResult(lesson_id=found.id, created=False)
 
         self.lesson = self._add(
@@ -399,7 +412,7 @@ class RkiLessonImporter:
                 options={**(item.get("options") or {}), "step": item["step"]},
                 **self._item_refs(item),
             )
-        self._attach_pictures()
+        self._attach_pictures(self.lesson)
         return ImportResult(lesson_id=self.lesson.id, created=True)
 
 
