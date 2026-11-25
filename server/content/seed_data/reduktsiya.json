@@ -984,13 +984,13 @@
     }
    },
    "image": {
-    "file": "unit2/l9_scene.jpg",
+    "file": "unit2/l9_moloko.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
-     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
-     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+     "ar": "حليب",
+     "en": "milk",
+     "fr": "lait"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1031,13 +1031,13 @@
     }
    },
    "image": {
-    "file": "unit2/l9_scene.jpg",
+    "file": "unit2/q_l9_sobaka_tam.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
-     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
-     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+     "ar": "إشارة إلى كلب بعيد عند الباب",
+     "en": "Pointing at a dog far away by the door",
+     "fr": "On montre un chien loin, près de la porte"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1078,13 +1078,13 @@
     }
    },
    "image": {
-    "file": "unit2/l9_scene.jpg",
+    "file": "unit2/q_l9_moloko_khleb.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
-     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
-     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+     "ar": "زجاجة حليب ورغيف خبز معًا على الطاولة",
+     "en": "A bottle of milk and a loaf of bread together on the table",
+     "fr": "Une bouteille de lait et un pain côte à côte sur la table"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

@@ -1139,13 +1139,13 @@
     }
    },
    "image": {
-    "file": "unit1/l5_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l5_eto_ya.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
-     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
-     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+     "ar": "أمينة تفتح الباب، وتوم يشير إلى نفسه",
+     "en": "Amina opens the door; Tom points at himself",
+     "fr": "Amina ouvre la porte ; Tom se montre du doigt"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1186,13 +1186,13 @@
     }
    },
    "image": {
-    "file": "unit1/l5_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l5_borshch_tut.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
-     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
-     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+     "ar": "أمينة تشير إلى صحن البورش أمام توم",
+     "en": "Amina points at the bowl of borscht in front of Tom",
+     "fr": "Amina montre le bol de bortsch devant Tom"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1243,13 +1243,13 @@
     }
    },
    "image": {
-    "file": "unit1/l5_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l5_chay.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "أمينة في مطبخ السكن تفتح الباب لتوم، وعلى الطاولة شاي وصحن بورش",
-     "en": "Amina in the dormitory kitchen opens the door to Tom; tea and a bowl of borscht on the table",
-     "fr": "Amina, dans la cuisine du foyer, ouvre la porte à Tom ; du thé et un bol de bortsch sur la table"
+     "ar": "أمينة تناول توم كوب شاي",
+     "en": "Amina hands Tom a cup of tea",
+     "fr": "Amina tend une tasse de thé à Tom"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

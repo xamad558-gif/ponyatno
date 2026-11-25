@@ -1059,13 +1059,13 @@
     }
    },
    "image": {
-    "file": "unit2/l8_scene.jpg",
+    "file": "unit2/q_l8_okno.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
-     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
-     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+     "ar": "المدرّسة تشير إلى النافذة، وأمينة تنظر",
+     "en": "The teacher points at the window; Amina looks",
+     "fr": "La professeure montre la fenêtre ; Amina regarde"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1106,13 +1106,13 @@
     }
    },
    "image": {
-    "file": "unit2/l8_scene.jpg",
+    "file": "unit2/l8_komnata.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
-     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
-     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+     "ar": "غرفة",
+     "en": "room",
+     "fr": "pièce, chambre"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1153,13 +1153,13 @@
     }
    },
    "image": {
-    "file": "unit2/l8_scene.jpg",
+    "file": "unit2/q_l8_more_tam.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
-     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
-     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+     "ar": "المدرّسة تشير إلى البحر بعيدًا من النافذة",
+     "en": "The teacher points at the sea far away through the window",
+     "fr": "La professeure montre la mer au loin par la fenêtre"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

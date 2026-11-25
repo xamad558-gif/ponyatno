@@ -125,20 +125,20 @@
    "feedback": {
     "a": {"ar": "في мёд الحرف Ё، لا Й.", "en": "мёд has Ё, not Й.", "fr": "мёд contient Ё, pas Й.", "error_code": "wrong_letter"},
     "b": {"ar": "في нет الحرف Е، لا Й.", "en": "нет has Е, not Й.", "fr": "нет contient Е, pas Й.", "error_code": "wrong_letter"}}},
-  {"slug": "ex_d1", "image": {"file": "unit1/l4_scene.jpg", "width": 741, "height": 702, "alt": {"ar": "الابن وأمه في دكان: كيس أرز قريب، وجرة عسل على رف بعيد", "en": "A boy and his mother in a shop: rice nearby, a jar of honey on a far shelf", "fr": "Un garçon et sa mère dans une épicerie : du riz tout près, un pot de miel au loin"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": "Ма́ма, э́то мёд?",
+  {"slug": "ex_d1", "image": {"file": "unit1/l2_ris.jpg", "width": 741, "height": 702, "alt": {"ar": "أرز", "en": "rice", "fr": "riz"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": "Ма́ма, э́то мёд?",
    "prompt_explain": {"ar": "أجب حسب الحوار.", "en": "Answer from the dialogue.", "fr": "Répondez d’après le dialogue."},
    "payload": {"options": [{"id": "a", "text": "Нет, э́то рис."}, {"id": "b", "text": "Да, э́то мёд."}, {"id": "c", "text": "Да, мой сын."}]},
    "correct": {"option_id": "a"},
    "feedback": {
     "b": {"ar": "ماما تقول: «Нет, э́то рис.»", "en": "Mum says «Нет, э́то рис.»", "fr": "Maman dit « Нет, э́то рис. »", "error_code": "wrong_word"},
     "c": {"ar": "هذا آخر الحوار. عن العسل تقول ماما: «Нет, э́то рис.»", "en": "That is the end of the dialogue. About the honey Mum says «Нет, э́то рис.»", "fr": "C’est la fin du dialogue. Pour le miel, Maman dit « Нет, э́то рис. »", "error_code": "wrong_word"}}},
-  {"slug": "ex_d2", "image": {"file": "unit1/l4_scene.jpg", "width": 741, "height": 702, "alt": {"ar": "الابن وأمه في دكان: كيس أرز قريب، وجرة عسل على رف بعيد", "en": "A boy and his mother in a shop: rice nearby, a jar of honey on a far shelf", "fr": "Un garçon et sa mère dans une épicerie : du riz tout près, un pot de miel au loin"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
+  {"slug": "ex_d2", "image": {"file": "unit1/q_l4_myod_tam.jpg", "width": 800, "height": 800, "alt": {"ar": "الأم تشير إلى العسل على رف بعيد في المتجر", "en": "Mum points at the honey on a far shelf in the shop", "fr": "Maman montre le miel sur une étagère au fond du magasin"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
    "prompt_explain": {"ar": "أين العسل؟", "en": "Where is the honey?", "fr": "Où est le miel ?"},
    "payload": {"options": [{"id": "a", "text": "Мёд тут."}, {"id": "b", "text": "Мёд там."}]},
    "correct": {"option_id": "b"},
    "feedback": {
     "a": {"ar": "ماما تقول: «Да, мёд там.» — هناك.", "en": "Mum says «Да, мёд там.» — over there.", "fr": "Maman dit « Да, мёд там. » — là-bas.", "error_code": "wrong_word"}}},
-  {"slug": "ex_d3", "image": {"file": "unit1/l4_scene.jpg", "width": 741, "height": 702, "alt": {"ar": "الابن وأمه في دكان: كيس أرز قريب، وجرة عسل على رف بعيد", "en": "A boy and his mother in a shop: rice nearby, a jar of honey on a far shelf", "fr": "Un garçon et sa mère dans une épicerie : du riz tout près, un pot de miel au loin"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
+  {"slug": "ex_d3", "image": {"file": "unit1/l1_mama.jpg", "width": 800, "height": 800, "alt": {"ar": "أم", "en": "mum, mother", "fr": "maman, mère"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
    "prompt_explain": {"ar": "مع مَن يتكلم الابن؟", "en": "Who is the son talking to?", "fr": "À qui parle le fils ?"},
    "payload": {"options": [{"id": "a", "text": "Па́па"}, {"id": "b", "text": "Ма́ма"}]},
    "correct": {"option_id": "b"},

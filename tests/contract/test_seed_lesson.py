@@ -499,7 +499,7 @@ def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, license, alt FROM media_asset WHERE storage_key LIKE 'unit1/%'")).all()
-    assert len(rows) == 31                           # 24 words and 7 dialogue scenes
+    assert len(rows) == 43                           # 24 words, 7 dialogue scenes and 12 pictures for questions
     for key, status, source, license_, alt in rows:
         assert status == "published" and source == "ai_generated" and license_.strip()
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -520,7 +520,7 @@ def test_unit_2_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, alt FROM media_asset WHERE storage_key LIKE 'unit2/%'")).all()
-    assert len(rows) == 20                           # 15 words and 5 dialogue scenes
+    assert len(rows) == 27                           # 15 words, 5 dialogue scenes and 7 pictures for questions
     for key, status, source, alt in rows:
         assert status == "published" and source == "ai_generated"
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -546,27 +546,29 @@ def test_every_recording_of_units_1_and_2_has_its_file(db, seeded):
 
 # --- pictures on questions -------------------------------------------------------------
 
-def _exercises(body: dict) -> dict[str, dict]:
+def _questions(body: dict) -> dict[str, dict]:
     return {i["prompt_explain"]: i for i in body["items"] if i["type"] == "exercise"}
 
 
-def test_a_question_about_the_dialogue_shows_its_scene_as_a_hint(client, db, seeded):
+def test_a_question_about_the_dialogue_shows_a_picture_that_hints_at_its_answer(client, db, seeded):
     body = first(client, db, seeded, "ar")
     scene = next(i for i in body["items"] if i["type"] == "dialogue")["lines"][0]["image"]
-    questions = _exercises(body)
-    assert questions["أين القط؟"]["image"]["asset_id"] == scene["asset_id"]
-    assert questions["أين القط؟"]["image"]["alt_explain"] == scene["alt_explain"]
+    questions = _questions(body)
+    assert questions["مَن يسأل: «Кто там?»"]["image"]["asset_id"] == scene["asset_id"]   # Tom asking at the door
+    cat = questions["أين القط؟"]["image"]                                                 # the cat is «тут»
+    assert cat["asset_id"] != scene["asset_id"] and "عند قدميه" in cat["alt_explain"]
     assert questions["أي حرف يُقرأ مثل «م»؟"]["image"] is None    # a letter question has nothing to look at
 
 
 def test_units_1_and_2_have_a_picture_on_every_question_about_their_dialogue(db, seeded):
-    with_picture = db.execute(text(
-        "SELECT count(*) FROM exercise e JOIN media_asset m ON m.id = e.image_id"
-        " WHERE m.storage_key ~ '^unit[12]/l[0-9]+_scene[.]jpg$'"
-    )).scalar_one()
-    assert with_picture == 34
-    # the scene added to a question is the one already in the lesson, not a new file
-    assert db.execute(text("SELECT count(*) FROM media_asset WHERE storage_key LIKE '%scene%'")).scalar_one() == 12
+    keys = db.execute(text(
+        "SELECT m.storage_key FROM exercise e JOIN media_asset m ON m.id = e.image_id"
+        " WHERE m.storage_key ~ '^unit[12]/'"
+    )).scalars().all()
+    assert len(keys) == 34
+    assert sum(k.split("/")[1].startswith("q_") for k in keys) == 19      # made for one question each
+    # a picture reused from a word or a dialogue stays one file, not a copy
+    assert db.execute(text("SELECT count(*) FROM media_asset WHERE storage_key LIKE '%l1_mama%'")).scalar_one() == 1
 
 
 def test_seeding_again_puts_a_lost_question_picture_back(session, db):
