@@ -982,6 +982,18 @@
      "fr": "Maman dit « Да, молоко́. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l9_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1017,6 +1029,18 @@
      "fr": "Maman dit « Нет, соба́ка там. » C’est le chat qui est ici.",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l9_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1052,6 +1076,18 @@
      "fr": "Maman dit « Тут хлеб. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l9_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

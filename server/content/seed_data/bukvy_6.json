@@ -1088,6 +1088,18 @@
      "fr": "Amina dit « Нет, тут чай. Ко́фе там. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l6_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
+     "en": "The dormitory kitchen in the morning: where is the coffee?",
+     "fr": "La cuisine du foyer le matin : où est le café ?"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1123,6 +1135,18 @@
      "fr": "Amina dit « Да, хлеб там. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l6_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
+     "en": "The dormitory kitchen in the morning: where is the coffee?",
+     "fr": "La cuisine du foyer le matin : où est le café ?"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1168,6 +1192,18 @@
      "fr": "Le café est là-bas. Amina dit « Мёд тут. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l6_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
+     "en": "The dormitory kitchen in the morning: where is the coffee?",
+     "fr": "La cuisine du foyer le matin : où est le café ?"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

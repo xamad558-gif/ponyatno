@@ -740,6 +740,18 @@
      "error_code": "wrong_word",
      "fr": "Tom demande « Кто там? », Maman répond « Ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/l1_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
+     "en": "Tom at home by a closed door, with the cat beside him",
+     "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -785,6 +797,18 @@
      "error_code": "wrong_word",
      "fr": "C’est Tom qui demande. La réponse est « Ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/l1_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
+     "en": "Tom at home by a closed door, with the cat beside him",
+     "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -820,6 +844,18 @@
      "error_code": "wrong_word",
      "fr": "Maman dit : « Кот тут. »"
     }
+   },
+   "image": {
+    "file": "unit1/l1_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
+     "en": "Tom at home by a closed door, with the cat beside him",
+     "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {

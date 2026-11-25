@@ -19,7 +19,7 @@ type Item =
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
   | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
   | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null; image?: Picture | null }[] }
-  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string> }
+  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string>; image?: Picture | null }
   | { type: "verb"; item_id: number; lexeme: { form: string; stressed_form: string | null }; explanations: { form: string }[]; forms: { form: string; stressed_form: string | null; person: number | null; number: string; tense: string }[] }
   | { type: "scene"; item_id: number };
 interface Lesson { lesson_id: number; title_target: string; title_explain: string | null; objective_explain: string | null; topic: { id: number }; items: Item[] }
@@ -103,6 +103,8 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
 
   return (
     <div className="exercise">
+      {/* The scene the question is about: a hint, not the answer itself. */}
+      {item.image && <LessonPicture picture={item.image} className="scene-pic" />}
       {item.prompt_explain && <p className="muted">{item.prompt_explain}</p>}
       {isFill ? (
         <p className="ru fill" dir="ltr">

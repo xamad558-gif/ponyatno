@@ -899,6 +899,18 @@
      "error_code": "wrong_word",
      "fr": "Maman répond « Э́то па́па. »"
     }
+   },
+   "image": {
+    "file": "unit1/l2_scene.jpg",
+    "width": 702,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
+     "en": "A boy and his mother look at a family photo with his father",
+     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -944,6 +956,18 @@
      "error_code": "wrong_word",
      "fr": "Maman dit « Там кот. »"
     }
+   },
+   "image": {
+    "file": "unit1/l2_scene.jpg",
+    "width": 702,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
+     "en": "A boy and his mother look at a family photo with his father",
+     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -979,6 +1003,18 @@
      "error_code": "wrong_word",
      "fr": "Le fils demande et Maman répond. Papa est seulement sur la photo."
     }
+   },
+   "image": {
+    "file": "unit1/l2_scene.jpg",
+    "width": 702,
+    "height": 702,
+    "alt": {
+     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
+     "en": "A boy and his mother look at a family photo with his father",
+     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
