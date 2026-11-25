@@ -1073,13 +1073,13 @@
     }
    },
    "image": {
-    "file": "unit1/l6_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l6_kofe_tam.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
-     "en": "The dormitory kitchen in the morning: where is the coffee?",
-     "fr": "La cuisine du foyer le matin : où est le café ?"
+     "ar": "أمينة تشير إلى القهوة على رف بعيد، والشاي أمام توم",
+     "en": "Amina points at the coffee on a far shelf; the tea is in front of Tom",
+     "fr": "Amina montre le café sur une étagère au loin ; le thé est devant Tom"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1120,13 +1120,13 @@
     }
    },
    "image": {
-    "file": "unit1/l6_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l6_khleb_tam.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
-     "en": "The dormitory kitchen in the morning: where is the coffee?",
-     "fr": "La cuisine du foyer le matin : où est le café ?"
+     "ar": "توم يشير إلى الخبز بعيدًا في المطبخ، والعسل بجانبه",
+     "en": "Tom points at the bread far away in the kitchen; the honey is next to him",
+     "fr": "Tom montre le pain au loin dans la cuisine ; le miel est à côté de lui"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1177,13 +1177,13 @@
     }
    },
    "image": {
-    "file": "unit1/l6_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l6_chay_myod.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "مطبخ السكن في الصباح: أين القهوة؟",
-     "en": "The dormitory kitchen in the morning: where is the coffee?",
-     "fr": "La cuisine du foyer le matin : où est le café ?"
+     "ar": "كوب شاي وبرطمان عسل معًا",
+     "en": "A cup of tea and a jar of honey together",
+     "fr": "Une tasse de thé et un pot de miel côte à côte"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

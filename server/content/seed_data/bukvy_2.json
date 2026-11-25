@@ -885,13 +885,13 @@
     }
    },
    "image": {
-    "file": "unit1/l2_scene.jpg",
-    "width": 702,
-    "height": 702,
+    "file": "unit1/l2_papa.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
-     "en": "A boy and his mother look at a family photo with his father",
-     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+     "ar": "أب",
+     "en": "dad, father",
+     "fr": "papa, père"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -942,13 +942,13 @@
     }
    },
    "image": {
-    "file": "unit1/l2_scene.jpg",
-    "width": 702,
-    "height": 702,
+    "file": "unit1/q_l2_tam_kot.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
-     "en": "A boy and his mother look at a family photo with his father",
-     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+     "ar": "الأم تشير إلى قط بعيد عند النافذة، والابن ينظر",
+     "en": "Mum points at a cat far away by the window; her son looks",
+     "fr": "Maman montre un chat loin, près de la fenêtre ; son fils regarde"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -989,13 +989,13 @@
     }
    },
    "image": {
-    "file": "unit1/l2_scene.jpg",
-    "width": 702,
-    "height": 702,
+    "file": "unit1/l2_syn.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأمه ينظران إلى صورة عائلية فيها الأب",
-     "en": "A boy and his mother look at a family photo with his father",
-     "fr": "Un garçon et sa mère regardent une photo de famille avec le père"
+     "ar": "ابن",
+     "en": "son",
+     "fr": "fils"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

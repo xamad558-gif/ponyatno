@@ -950,13 +950,13 @@
     }
    },
    "image": {
-    "file": "unit2/l12_scene.jpg",
+    "file": "unit2/q_l12_sobaka_zdes.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "توم وأمينة في ساحة السكن، وكلب قريب منهما",
-     "en": "Tom and Amina in the dormitory courtyard, a dog close to them",
-     "fr": "Tom et Amina dans la cour de la résidence, un chien tout près"
+     "ar": "كلب قريب جدًا، بجانب الشابين",
+     "en": "A dog very close, right next to the two young people",
+     "fr": "Un chien tout près, juste à côté des deux jeunes"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -997,13 +997,13 @@
     }
    },
    "image": {
-    "file": "unit2/l12_scene.jpg",
+    "file": "unit2/l9_scene.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "توم وأمينة في ساحة السكن، وكلب قريب منهما",
-     "en": "Tom and Amina in the dormitory courtyard, a dog close to them",
-     "fr": "Tom et Amina dans la cour de la résidence, un chien tout près"
+     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

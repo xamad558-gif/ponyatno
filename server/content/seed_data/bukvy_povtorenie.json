@@ -950,13 +950,13 @@
     }
    },
    "image": {
-    "file": "unit1/l7_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l7_bank_tam.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأمه في الشارع: مخبز بلافتة «ХЛЕБ» قريب، وبنك بلافتة «БАНК» بعيد",
-     "en": "A boy and his mother in the street: a bakery with a «ХЛЕБ» sign nearby, a bank with a «БАНК» sign far away",
-     "fr": "Un garçon et sa mère dans la rue : une boulangerie « ХЛЕБ » tout près, une banque « БАНК » au loin"
+     "ar": "إشارة إلى بنك بعيد في آخر الشارع",
+     "en": "Pointing at a bank far down the street",
+     "fr": "On montre une banque au bout de la rue"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1054,13 +1054,13 @@
     }
    },
    "image": {
-    "file": "unit1/l7_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/l1_mama.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأمه في الشارع: مخبز بلافتة «ХЛЕБ» قريب، وبنك بلافتة «БАНК» بعيد",
-     "en": "A boy and his mother in the street: a bakery with a «ХЛЕБ» sign nearby, a bank with a «БАНК» sign far away",
-     "fr": "Un garçon et sa mère dans la rue : une boulangerie « ХЛЕБ » tout près, une banque « БАНК » au loin"
+     "ar": "أم",
+     "en": "mum, mother",
+     "fr": "maman, mère"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

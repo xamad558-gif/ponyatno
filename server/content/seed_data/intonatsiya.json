@@ -1014,13 +1014,13 @@
     }
    },
    "image": {
-    "file": "unit2/l11_scene.jpg",
+    "file": "unit2/q_l11_kot_zdes.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "الابن وأبوه في الشارع أمام بيتهما، والقط بجانب الابن",
-     "en": "The son and his father in the street in front of their house, the cat next to the son",
-     "fr": "Le fils et son père dans la rue devant leur maison, le chat à côté du fils"
+     "ar": "الأب يشير إلى القط بجانب ابنه مباشرة",
+     "en": "Dad points at the cat right next to his son",
+     "fr": "Papa montre le chat juste à côté de son fils"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

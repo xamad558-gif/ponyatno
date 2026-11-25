@@ -965,13 +965,13 @@
     }
    },
    "image": {
-    "file": "unit2/l10_scene.jpg",
+    "file": "unit2/l10_muzh.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "توم وأمينة عند سور حديقة: زوج أمينة في الحديقة، وصديق يلوّح عند البيت",
-     "en": "Tom and Amina at a garden fence: Amina's husband in the garden, a friend waving by the house",
-     "fr": "Tom et Amina devant la clôture d’un jardin : le mari d’Amina dans le jardin, un ami qui fait signe près de la maison"
+     "ar": "زوج",
+     "en": "husband",
+     "fr": "mari"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1012,13 +1012,13 @@
     }
    },
    "image": {
-    "file": "unit2/l10_scene.jpg",
+    "file": "unit2/l10_sad.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "توم وأمينة عند سور حديقة: زوج أمينة في الحديقة، وصديق يلوّح عند البيت",
-     "en": "Tom and Amina at a garden fence: Amina's husband in the garden, a friend waving by the house",
-     "fr": "Tom et Amina devant la clôture d’un jardin : le mari d’Amina dans le jardin, un ami qui fait signe près de la maison"
+     "ar": "حديقة",
+     "en": "garden",
+     "fr": "jardin"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1059,13 +1059,13 @@
     }
    },
    "image": {
-    "file": "unit2/l10_scene.jpg",
+    "file": "unit2/q_l10_dom_tam.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "توم وأمينة عند سور حديقة: زوج أمينة في الحديقة، وصديق يلوّح عند البيت",
-     "en": "Tom and Amina at a garden fence: Amina's husband in the garden, a friend waving by the house",
-     "fr": "Tom et Amina devant la clôture d’un jardin : le mari d’Amina dans le jardin, un ami qui fait signe près de la maison"
+     "ar": "أمينة تشير إلى بيت بعيد خلف الحديقة",
+     "en": "Amina points at a house far away behind the garden",
+     "fr": "Amina montre une maison au loin derrière le jardin"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

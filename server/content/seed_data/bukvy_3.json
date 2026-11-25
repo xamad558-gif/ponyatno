@@ -1067,13 +1067,13 @@
     }
    },
    "image": {
-    "file": "unit1/l3_scene.jpg",
+    "file": "unit1/l3_bank.jpg",
     "width": 741,
     "height": 702,
     "alt": {
-     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
-     "en": "A boy and his father in a city street by a bank, a house behind them",
-     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+     "ar": "بنك",
+     "en": "bank",
+     "fr": "banque"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1124,13 +1124,13 @@
     }
    },
    "image": {
-    "file": "unit1/l3_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l3_tam_mama.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
-     "en": "A boy and his father in a city street by a bank, a house behind them",
-     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+     "ar": "الأب يشير إلى الأم بعيدًا في الشارع",
+     "en": "Dad points at Mum far down the street",
+     "fr": "Papa montre Maman loin dans la rue"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1171,13 +1171,13 @@
     }
    },
    "image": {
-    "file": "unit1/l3_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l3_syn_papa.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
-     "en": "A boy and his father in a city street by a bank, a house behind them",
-     "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+     "ar": "الابن يتكلم مع أبيه في الشارع",
+     "en": "The son talks to his dad in the street",
+     "fr": "Le fils parle à son papa dans la rue"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

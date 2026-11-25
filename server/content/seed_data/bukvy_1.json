@@ -783,13 +783,13 @@
     }
    },
    "image": {
-    "file": "unit1/l1_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/l1_mama.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
-     "en": "Tom at home by a closed door, with the cat beside him",
-     "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+     "ar": "أم",
+     "en": "mum, mother",
+     "fr": "maman, mère"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -830,13 +830,13 @@
     }
    },
    "image": {
-    "file": "unit1/l1_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l1_kot_tut.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
-     "en": "Tom at home by a closed door, with the cat beside him",
-     "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+     "ar": "توم يشير إلى القط عند قدميه",
+     "en": "Tom points at the cat right at his feet",
+     "fr": "Tom montre le chat juste à ses pieds"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
