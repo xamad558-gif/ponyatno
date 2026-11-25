@@ -69,6 +69,8 @@ button { font: inherit; cursor: pointer; }
 .item .kind { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
 .word-pic { display: block; width: 100%; max-width: 280px; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; margin: 4px 0 10px; background: #efe9dd; }
 .scene-pic { display: block; width: 100%; max-width: 560px; height: auto; border-radius: 10px; margin: 6px 0 12px; background: #efe9dd; }
+/* On a question the scene is a hint: small enough that the question and its options stay in view. */
+.exercise .scene-pic { max-width: 280px; }
 .big { font-size: 30px; margin: 4px 0; }
 .meaning { font-size: 18px; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
