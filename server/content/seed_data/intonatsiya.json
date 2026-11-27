@@ -985,13 +985,13 @@
     }
    },
    "image": {
-    "file": "unit2/l11_scene.jpg",
+    "file": "unit2/q_l11_mama_doma.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "الابن وأبوه في الشارع أمام بيتهما، والقط بجانب الابن",
-     "en": "The son and his father in the street in front of their house, the cat next to the son",
-     "fr": "Le fils et son père dans la rue devant leur maison, le chat à côté du fils"
+     "ar": "الأم في البيت تقرأ كتابًا",
+     "en": "Mum at home, reading a book",
+     "fr": "Maman à la maison, en train de lire un livre"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1120,9 +1120,9 @@
        "width": 800,
        "height": 800,
        "alt": {
-        "ar": "إشارة إلى بنك بعيد في آخر الشارع",
-        "en": "Pointing at a bank far down the street",
-        "fr": "On montre une banque au bout de la rue"
+        "ar": "الأم تشير إلى بنك بعيد في آخر الشارع، والابن ينظر",
+        "en": "Mum points at a bank far down the street; her son looks",
+        "fr": "Maman montre une banque au bout de la rue ; son fils regarde"
        },
        "source": "ai_generated",
        "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1175,7 +1175,18 @@
      },
      {
       "text": "Сей{5}а́с",
-      "image": null
+      "image": {
+       "file": "unit2/w_seychas.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "ساعة حائط: الوقت الآن",
+        "en": "A wall clock: the time now",
+        "fr": "Une horloge murale : l’heure maintenant"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
      }
     ]
    },

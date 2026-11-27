@@ -1035,9 +1035,9 @@
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "إشارة إلى كلب بعيد عند الباب",
-     "en": "Pointing at a dog far away by the door",
-     "fr": "On montre un chien loin, près de la porte"
+     "ar": "الأم تشير إلى كلب بعيد عند الباب، والابن ينظر",
+     "en": "Mum points at a dog far away by the door; her son looks",
+     "fr": "Maman montre un chien loin, près de la porte ; son fils regarde"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1134,7 +1134,18 @@
      },
      {
       "text": "Х{2}рошо́!",
-      "image": null
+      "image": {
+       "file": "unit2/w_khorosho.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "توم يرفع إبهامه مبتسمًا: جيد",
+        "en": "Tom smiles and gives a thumbs up: good",
+        "fr": "Tom sourit et lève le pouce : bien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
      },
      {
       "text": "с{3}ба́ка",
