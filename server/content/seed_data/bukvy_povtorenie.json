@@ -954,9 +954,9 @@
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "إشارة إلى بنك بعيد في آخر الشارع",
-     "en": "Pointing at a bank far down the street",
-     "fr": "On montre une banque au bout de la rue"
+     "ar": "الأم تشير إلى بنك بعيد في آخر الشارع، والابن ينظر",
+     "en": "Mum points at a bank far down the street; her son looks",
+     "fr": "Maman montre une banque au bout de la rue ; son fils regarde"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1007,13 +1007,13 @@
     }
    },
    "image": {
-    "file": "unit1/l7_scene.jpg",
-    "width": 741,
-    "height": 702,
+    "file": "unit1/q_l7_khleb_tut.jpg",
+    "width": 800,
+    "height": 800,
     "alt": {
-     "ar": "الابن وأمه في الشارع: مخبز بلافتة «ХЛЕБ» قريب، وبنك بلافتة «БАНК» بعيد",
-     "en": "A boy and his mother in the street: a bakery with a «ХЛЕБ» sign nearby, a bank with a «БАНК» sign far away",
-     "fr": "Un garçon et sa mère dans la rue : une boulangerie « ХЛЕБ » tout près, une banque « БАНК » au loin"
+     "ar": "الأم وابنها أمام واجهة مخبز مليئة بالخبز",
+     "en": "Mum and her son right in front of a bakery window full of bread",
+     "fr": "Maman et son fils juste devant la vitrine d’une boulangerie pleine de pain"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."

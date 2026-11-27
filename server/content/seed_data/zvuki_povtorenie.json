@@ -954,9 +954,9 @@
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "كلب قريب جدًا، بجانب الشابين",
-     "en": "A dog very close, right next to the two young people",
-     "fr": "Un chien tout près, juste à côté des deux jeunes"
+     "ar": "أمينة تشير إلى كلب بجانبها وبجانب توم",
+     "en": "Amina points at a dog right next to her and Tom",
+     "fr": "Amina montre un chien juste à côté d’elle et de Tom"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -997,13 +997,13 @@
     }
    },
    "image": {
-    "file": "unit2/l9_scene.jpg",
+    "file": "unit2/q_l12_moloko_doma.jpg",
     "width": 800,
     "height": 800,
     "alt": {
-     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
-     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
-     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+     "ar": "زجاجة حليب في ثلاجة البيت",
+     "en": "A bottle of milk in the fridge at home",
+     "fr": "Une bouteille de lait dans le frigo, à la maison"
     },
     "source": "ai_generated",
     "license": "Generated for the Понятно project; for use in its lessons only."
@@ -1132,7 +1132,18 @@
      },
      {
       "text": "Хор{5}шо́!",
-      "image": null
+      "image": {
+       "file": "unit2/w_khorosho.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "توم يرفع إبهامه مبتسمًا: جيد",
+        "en": "Tom smiles and gives a thumbs up: good",
+        "fr": "Tom sourit et lève le pouce : bien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
      }
     ]
    },

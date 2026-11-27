@@ -499,7 +499,7 @@ def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, license, alt FROM media_asset WHERE storage_key LIKE 'unit1/%'")).all()
-    assert len(rows) == 43                           # 24 words, 7 dialogue scenes and 12 pictures for questions
+    assert len(rows) == 44                           # 24 words, 7 dialogue scenes and 13 pictures for questions
     for key, status, source, license_, alt in rows:
         assert status == "published" and source == "ai_generated" and license_.strip()
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -520,7 +520,7 @@ def test_unit_2_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, alt FROM media_asset WHERE storage_key LIKE 'unit2/%'")).all()
-    assert len(rows) == 27                           # 15 words, 5 dialogue scenes and 7 pictures for questions
+    assert len(rows) == 31                           # 15 words, 5 dialogue scenes, 9 for questions, 2 for words
     for key, status, source, alt in rows:
         assert status == "published" and source == "ai_generated"
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -548,7 +548,7 @@ def test_units_1_and_2_have_a_picture_on_every_question_about_their_dialogue(db,
         " WHERE m.storage_key ~ '^unit[12]/'"
     )).scalars().all()
     assert len(keys) == 34
-    assert sum(k.split("/")[1].startswith("q_") for k in keys) == 19      # made for one question each
+    assert sum(k.split("/")[1].startswith("q_") for k in keys) == 22      # made for one question each
     # a picture reused from a word or a dialogue stays one file, not a copy
     assert db.execute(text("SELECT count(*) FROM media_asset WHERE storage_key LIKE '%l1_mama%'")).scalar_one() == 1
 
