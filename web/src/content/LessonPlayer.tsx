@@ -118,7 +118,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
     <div className="exercise">
       {/* The scene the question is about: a hint, not the answer itself. */}
       {item.image && <LessonPicture picture={item.image} className="scene-pic" />}
-      {item.prompt_explain && <p className="muted">{item.prompt_explain}</p>}
+      {item.prompt_explain && <p className="muted"><Mixed text={item.prompt_explain} /></p>}
       {isFill && item.rows?.length ? (
         // One word per line, with a picture of its meaning beside it.
         <ol className="fill-rows">
@@ -137,25 +137,33 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
               <button key={o.id} type="button" disabled={!!result}
                 className={`option ${choice === o.id ? "chosen" : ""} ${result && result.expected?.id === o.id ? "right" : ""}`}
                 onClick={() => setChoice(o.id)}>
-                {o.text_target ? <Ru>{o.text_target}</Ru> : <bdi>{o.text_explain}</bdi>}
+                {o.text_target ? <Ru>{o.text_target}</Ru> : <bdi><Mixed text={o.text_explain ?? ""} /></bdi>}
               </button>
             ))}
           </div>
         </>
       )}
-      {item.hint_explain && !result && <p className="small muted">{item.hint_explain}</p>}
+      {item.hint_explain && !result && <p className="small muted"><Mixed text={item.hint_explain} /></p>}
+      {!isFill && !choice && !result && <p className="small muted">{t("choose_first")}</p>}
       {/* Until the attempt exists an answer could only be checked locally and would be lost. */}
       {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : !choice)} onClick={submit}>{t("check")}</button>}
       {result && (
         <div className={`verdict ${result.is_correct ? "ok" : "bad"}`} role="status">
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
-          {result.feedback && <p>{result.feedback}</p>}
+          {result.feedback && <p><Mixed text={result.feedback} /></p>}
           {expectedOption && <p>{t("expected")}: <bdi className="ru">{expectedOption}</bdi></p>}
           {!result.saved && <p className="small muted">{t("offline_check")}</p>}
         </div>
       )}
     </div>
   );
+}
+
+// Text in the student's language with Russian words in it. Each Russian run is
+// isolated left to right, so «До́ма? Сейча́с?» keeps its order in an Arabic line.
+const RUSSIAN_RUN = /([Ѐ-ӿ][Ѐ-ӿ̀-ͯ\s.,!?—–-]*[Ѐ-ӿ̀-ͯ.!?]|[Ѐ-ӿ])/;
+function Mixed({ text }: { text: string }) {
+  return <>{text.split(RUSSIAN_RUN).map((part, i) => (i % 2 ? <bdi key={i} dir="ltr">{part}</bdi> : part))}</>;
 }
 
 // A lesson picture: the alt text is in the student's language; the size, when
@@ -307,7 +315,7 @@ export function LessonPlayer() {
     <div className="stack player">
       <div>
         <h1><Ru>{lesson.title_target}</Ru></h1>
-        {lesson.objective_explain && <p className="muted">{lesson.objective_explain}</p>}
+        {lesson.objective_explain && <p className="muted"><Mixed text={lesson.objective_explain} /></p>}
         <div className="progress" aria-hidden="true"><i style={{ width: `${(100 * index) / items.length}%` }} /></div>
       </div>
       <section className="card">
