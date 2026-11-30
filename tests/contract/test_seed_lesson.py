@@ -210,6 +210,24 @@ def test_an_old_client_reads_it_through_v1(client, db, seeded):
     OldLesson.model_validate(lesson(client, db, seeded, "ar", "v1"))
 
 
+def test_every_word_and_the_dialogue_have_a_picture(client, db, seeded):
+    items = lesson(client, db, seeded, "fr")["items"]
+    words = [i for i in items if i["type"] == "vocabulary"]
+    assert len(words) == 8 and all(w["image"] and w["image"]["alt_explain"] for w in words)
+    dialogue = next(i for i in items if i["type"] == "dialogue")
+    assert dialogue["lines"][0]["image"]["alt_explain"].startswith("Tom au décanat")
+
+
+def test_every_word_and_sentence_has_a_recording(db, seeded):
+    from server.content.media import media_path
+    keys = db.execute(text(
+        "SELECT x.audio_key FROM lexeme x JOIN concept k ON k.id = x.concept_id "
+        "JOIN topic t ON t.id = k.topic_id WHERE t.slug = 'university' AND x.lang = 'ru' "
+        "UNION ALL SELECT s.audio_key FROM sentence s WHERE s.lang = 'ru' AND s.level_code = 'a1'"
+    )).scalars().all()
+    assert len(keys) == 24 and all(k and k.startswith("audio/a1/") and media_path(k) for k in keys)
+
+
 # --- the first lesson of the course -------------------------------------------
 
 FIRST = "bukvy_1"
