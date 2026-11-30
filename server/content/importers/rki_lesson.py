@@ -199,6 +199,8 @@ class RkiLessonImporter:
                     lang="ru",
                     text=ru["text"],
                     stressed_text=ru.get("stressed_text"),
+                    # «[..]» around the part that changes, as in «университе́т[е]»
+                    **present(marked_text=ru.get("marked_text")),
                     level_code=self.level.code,
                     status="published",
                 )
