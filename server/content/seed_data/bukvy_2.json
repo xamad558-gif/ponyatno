@@ -45,7 +45,8 @@
     "transliteration": {
      "lat": "papa",
      "ar": "پاپا"
-    }
+    },
+    "audio": "audio/pre_a1/w_papa.mp3"
    },
    "ar": [
     {
@@ -95,7 +96,8 @@
     "transliteration": {
      "lat": "syn",
      "ar": "سِن"
-    }
+    },
+    "audio": "audio/pre_a1/w_syn.mp3"
    },
    "ar": [
     {
@@ -142,7 +144,8 @@
     "transliteration": {
      "lat": "nos",
      "ar": "نوس"
-    }
+    },
+    "audio": "audio/pre_a1/w_nos.mp3"
    },
    "ar": [
     {
@@ -183,7 +186,8 @@
     "transliteration": {
      "lat": "ris",
      "ar": "ريس"
-    }
+    },
+    "audio": "audio/pre_a1/w_ris.mp3"
    },
    "ar": [
     {
@@ -227,7 +231,8 @@
     "transliteration": {
      "lat": "eto",
      "ar": "إيتا"
-    }
+    },
+    "audio": "audio/pre_a1/w_eto.mp3"
    },
    "ar": [
     {
@@ -264,7 +269,8 @@
     "transliteration": {
      "lat": "on",
      "ar": "أون"
-    }
+    },
+    "audio": "audio/pre_a1/w_on.mp3"
    },
    "ar": [
     {
@@ -418,7 +424,8 @@
    "slug": "s_eto_papa",
    "ru": {
     "text": "Это папа.",
-    "stressed_text": "Э́то па́па."
+    "stressed_text": "Э́то па́па.",
+    "audio": "audio/pre_a1/s_95b2274397.mp3"
    },
    "ar": {
     "text": "هذا بابا."
@@ -445,7 +452,8 @@
    "slug": "s_kto_eto_syn",
    "ru": {
     "text": "Кто это? Это сын.",
-    "stressed_text": "Кто э́то? Э́то сын."
+    "stressed_text": "Кто э́то? Э́то сын.",
+    "audio": "audio/pre_a1/s_bd9ed4cd50.mp3"
    },
    "ar": {
     "text": "مَن هذا؟ هذا الابن."
@@ -472,7 +480,8 @@
    "slug": "s_on_tut",
    "ru": {
     "text": "Он тут, мама там.",
-    "stressed_text": "Он тут, ма́ма там."
+    "stressed_text": "Он тут, ма́ма там.",
+    "audio": "audio/pre_a1/s_f9f6b26062.mp3"
    },
    "ar": {
     "text": "هو هنا، وماما هناك."
@@ -499,7 +508,8 @@
    "slug": "s_ris_tut",
    "ru": {
     "text": "Рис тут, кот там.",
-    "stressed_text": "Рис тут, кот там."
+    "stressed_text": "Рис тут, кот там.",
+    "audio": "audio/pre_a1/s_c9642b5c4c.mp3"
    },
    "ar": {
     "text": "الأرز هنا، والقط هناك."
@@ -526,7 +536,8 @@
    "slug": "s_eto_nos",
    "ru": {
     "text": "Это нос. Это кот.",
-    "stressed_text": "Э́то нос. Э́то кот."
+    "stressed_text": "Э́то нос. Э́то кот.",
+    "audio": "audio/pre_a1/s_08561e0bda.mp3"
    },
    "ar": {
     "text": "هذا أنف. هذا قط."
@@ -553,7 +564,8 @@
    "slug": "s_mama_papa",
    "ru": {
     "text": "Мама тут, папа там.",
-    "stressed_text": "Ма́ма тут, па́па там."
+    "stressed_text": "Ма́ма тут, па́па там.",
+    "audio": "audio/pre_a1/s_98bad0fa60.mp3"
    },
    "ar": {
     "text": "ماما هنا، وبابا هناك."
@@ -580,7 +592,8 @@
    "slug": "s_dlg1",
    "ru": {
     "text": "Кто это?",
-    "stressed_text": "Кто э́то?"
+    "stressed_text": "Кто э́то?",
+    "audio": "audio/pre_a1/s_8f19743eb7.mp3"
    },
    "ar": {
     "text": "مَن هذا؟"
@@ -597,7 +610,8 @@
    "slug": "s_dlg2",
    "ru": {
     "text": "Это папа.",
-    "stressed_text": "Э́то па́па."
+    "stressed_text": "Э́то па́па.",
+    "audio": "audio/pre_a1/s_95b2274397.mp3"
    },
    "ar": {
     "text": "هذا بابا."
@@ -614,7 +628,8 @@
    "slug": "s_dlg3",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "ومَن هناك؟"
@@ -631,7 +646,8 @@
    "slug": "s_dlg4",
    "ru": {
     "text": "Там кот.",
-    "stressed_text": "Там кот."
+    "stressed_text": "Там кот.",
+    "audio": "audio/pre_a1/s_414cc47540.mp3"
    },
    "ar": {
     "text": "هناك القط."

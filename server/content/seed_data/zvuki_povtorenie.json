@@ -457,7 +457,8 @@
    "slug": "s11_drug",
    "ru": {
     "text": "Где мой друг? Вот он.",
-    "stressed_text": "Где мой друг? Вот он."
+    "stressed_text": "Где мой друг? Вот он.",
+    "audio": "audio/pre_a1/s_0b4b86f1c7.mp3"
    },
    "ar": {
     "text": "أين صديقي؟ ها هو."
@@ -492,7 +493,8 @@
    "slug": "s11_moloko",
    "ru": {
     "text": "Молоко здесь, хлеб там.",
-    "stressed_text": "Молоко́ здесь, хлеб там."
+    "stressed_text": "Молоко́ здесь, хлеб там.",
+    "audio": "audio/pre_a1/s_0cd9e73152.mp3"
    },
    "ar": {
     "text": "الحليب هنا، والخبز هناك."
@@ -523,7 +525,8 @@
    "slug": "s11_sobaka",
    "ru": {
     "text": "Собака дома? Да, дома.",
-    "stressed_text": "Соба́ка до́ма? Да, до́ма."
+    "stressed_text": "Соба́ка до́ма? Да, до́ма.",
+    "audio": "audio/pre_a1/s_ac011fb1fe.mp3"
    },
    "ar": {
     "text": "هل الكلب في البيت؟ نعم، في البيت."
@@ -550,7 +553,8 @@
    "slug": "s11_moskva",
    "ru": {
     "text": "Хорошо! Это Москва.",
-    "stressed_text": "Хорошо́! Э́то Москва́."
+    "stressed_text": "Хорошо́! Э́то Москва́.",
+    "audio": "audio/pre_a1/s_736d2853e2.mp3"
    },
    "ar": {
     "text": "جميل! هذه موسكو."
@@ -577,7 +581,8 @@
    "slug": "s11_sad",
    "ru": {
     "text": "Это мой сад. Там море.",
-    "stressed_text": "Э́то мой сад. Там мо́ре."
+    "stressed_text": "Э́то мой сад. Там мо́ре.",
+    "audio": "audio/pre_a1/s_fdfc72805a.mp3"
    },
    "ar": {
     "text": "هذه حديقتي. وهناك البحر."
@@ -604,7 +609,8 @@
    "slug": "s11_komnata",
    "ru": {
     "text": "Где комната? Вот окно.",
-    "stressed_text": "Где ко́мната? Вот окно́."
+    "stressed_text": "Где ко́мната? Вот окно́.",
+    "audio": "audio/pre_a1/s_a4eee1b799.mp3"
    },
    "ar": {
     "text": "أين الغرفة؟ ها هي النافذة."
@@ -631,7 +637,8 @@
    "slug": "v_gde_sobaka_1",
    "ru": {
     "text": "Где собака?",
-    "stressed_text": "Где соба́ка?"
+    "stressed_text": "Где соба́ка?",
+    "audio": "audio/pre_a1/s_66f9229d81.mp3"
    },
    "ar": {
     "text": "أين الكلب؟"
@@ -648,7 +655,8 @@
    "slug": "v_gde_sobaka_2",
    "ru": {
     "text": "Собака здесь. Вот собака!",
-    "stressed_text": "Соба́ка здесь. Вот соба́ка!"
+    "stressed_text": "Соба́ка здесь. Вот соба́ка!",
+    "audio": "audio/pre_a1/s_a28e05c982.mp3"
    },
    "ar": {
     "text": "الكلب هنا. ها هو الكلب!"
@@ -665,7 +673,8 @@
    "slug": "v_gde_sobaka_3",
    "ru": {
     "text": "Хорошо. Где молоко?",
-    "stressed_text": "Хорошо́. Где молоко́?"
+    "stressed_text": "Хорошо́. Где молоко́?",
+    "audio": "audio/pre_a1/s_8c4e1f8153.mp3"
    },
    "ar": {
     "text": "حسنًا. أين الحليب؟"
@@ -682,7 +691,8 @@
    "slug": "v_gde_sobaka_4",
    "ru": {
     "text": "Молоко дома.",
-    "stressed_text": "Молоко́ до́ма."
+    "stressed_text": "Молоко́ до́ма.",
+    "audio": "audio/pre_a1/s_37aff50930.mp3"
    },
    "ar": {
     "text": "الحليب في البيت."

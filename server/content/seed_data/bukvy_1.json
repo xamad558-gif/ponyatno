@@ -45,7 +45,8 @@
     "transliteration": {
      "lat": "mama",
      "ar": "ماما"
-    }
+    },
+    "audio": "audio/pre_a1/w_mama.mp3"
    },
    "ar": [
     {
@@ -95,7 +96,8 @@
     "transliteration": {
      "lat": "kot",
      "ar": "كوت"
-    }
+    },
+    "audio": "audio/pre_a1/w_kot.mp3"
    },
    "ar": [
     {
@@ -138,7 +140,8 @@
     "transliteration": {
      "lat": "tam",
      "ar": "تام"
-    }
+    },
+    "audio": "audio/pre_a1/w_tam.mp3"
    },
    "ar": [
     {
@@ -166,7 +169,8 @@
     "transliteration": {
      "lat": "tut",
      "ar": "توت"
-    }
+    },
+    "audio": "audio/pre_a1/w_tut.mp3"
    },
    "ar": [
     {
@@ -194,7 +198,8 @@
     "transliteration": {
      "lat": "kto",
      "ar": "كتو"
-    }
+    },
+    "audio": "audio/pre_a1/w_kto.mp3"
    },
    "ar": [
     {
@@ -227,7 +232,8 @@
     "transliteration": {
      "lat": "tak",
      "ar": "تاك"
-    }
+    },
+    "audio": "audio/pre_a1/w_tak.mp3"
    },
    "ar": [
     {
@@ -255,7 +261,8 @@
    "ru": {
     "form": "Том",
     "pos": "noun",
-    "gender": "m"
+    "gender": "m",
+    "audio": "audio/pre_a1/w_tom.mp3"
    },
    "ar": [
     {
@@ -280,7 +287,8 @@
    "slug": "s_mama_tut",
    "ru": {
     "text": "Мама тут.",
-    "stressed_text": "Ма́ма тут."
+    "stressed_text": "Ма́ма тут.",
+    "audio": "audio/pre_a1/s_04cc3ee980.mp3"
    },
    "ar": {
     "text": "ماما هنا."
@@ -307,7 +315,8 @@
    "slug": "s_kot_tam",
    "ru": {
     "text": "Кот там.",
-    "stressed_text": "Кот там."
+    "stressed_text": "Кот там.",
+    "audio": "audio/pre_a1/s_9c00a1e2c6.mp3"
    },
    "ar": {
     "text": "القط هناك."
@@ -334,7 +343,8 @@
    "slug": "s_kto_tam",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -361,7 +371,8 @@
    "slug": "s_kto_tut",
    "ru": {
     "text": "Кто тут?",
-    "stressed_text": "Кто тут?"
+    "stressed_text": "Кто тут?",
+    "audio": "audio/pre_a1/s_41bc79ed19.mp3"
    },
    "ar": {
     "text": "مَن هنا؟"
@@ -388,7 +399,8 @@
    "slug": "s_tak_kot_tut",
    "ru": {
     "text": "Так, кот тут.",
-    "stressed_text": "Так, кот тут."
+    "stressed_text": "Так, кот тут.",
+    "audio": "audio/pre_a1/s_54da9d607c.mp3"
    },
    "ar": {
     "text": "إذن، القط هنا."
@@ -415,7 +427,8 @@
    "slug": "s_dlg1",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -432,7 +445,8 @@
    "slug": "s_dlg2",
    "ru": {
     "text": "Мама.",
-    "stressed_text": "Ма́ма."
+    "stressed_text": "Ма́ма.",
+    "audio": "audio/pre_a1/s_b61fb33ceb.mp3"
    },
    "ar": {
     "text": "أنا ماما."
@@ -449,7 +463,8 @@
    "slug": "s_dlg3",
    "ru": {
     "text": "Кот там?",
-    "stressed_text": "Кот там?"
+    "stressed_text": "Кот там?",
+    "audio": "audio/pre_a1/s_a551c66c19.mp3"
    },
    "ar": {
     "text": "هل القط هناك؟"
@@ -466,7 +481,8 @@
    "slug": "s_dlg4",
    "ru": {
     "text": "Кот тут.",
-    "stressed_text": "Кот тут."
+    "stressed_text": "Кот тут.",
+    "audio": "audio/pre_a1/s_4bcdf7f193.mp3"
    },
    "ar": {
     "text": "القط هنا."

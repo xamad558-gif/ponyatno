@@ -392,6 +392,26 @@ class RkiLessonImporter:
                 exercise.payload = {**exercise.payload, "rows": self._rows(entry)}
         self.session.flush()
 
+    # Recordings: ``ru.audio`` on a concept or a sentence names a file under
+    # server/content/media/ (``audio/unit1/w_mama.mp3``). The path is the
+    # ``audio_key`` the lesson contract turns into a URL. Like pictures, a
+    # recording is attached also to a lesson already in the database and never
+    # replaces one already set.
+
+    def _attach_audio(self) -> None:
+        for entry in self.doc.get("concepts", []):
+            key = entry["ru"].get("audio")
+            concept = self._one(Concept, slug=entry["slug"]) if key else None
+            russian = self._one(Lexeme, concept_id=concept.id, lang="ru") if concept else None
+            if russian is not None and russian.audio_key is None:
+                russian.audio_key = key
+        for entry in self.doc.get("sentences", []):
+            key = entry["ru"].get("audio")
+            russian = self._one(Sentence, lang="ru", text=entry["ru"]["text"]) if key else None
+            if russian is not None and russian.audio_key is None:
+                russian.audio_key = key
+        self.session.flush()
+
     def run(self) -> ImportResult:
         self.level = self._one(Level, code=self.meta["level"])
         if self.level is None:
@@ -401,6 +421,7 @@ class RkiLessonImporter:
         found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
         if found:
             self._attach_pictures(found)
+            self._attach_audio()
             return ImportResult(lesson_id=found.id, created=False)
 
         self.lesson = self._add(
@@ -437,6 +458,7 @@ class RkiLessonImporter:
                 **self._item_refs(item),
             )
         self._attach_pictures(self.lesson)
+        self._attach_audio()
         return ImportResult(lesson_id=self.lesson.id, created=True)
 
 
