@@ -40,7 +40,8 @@
     "form": "университет",
     "pos": "noun",
     "stressed_form": "университе́т",
-    "gender": "m"
+    "gender": "m",
+    "audio": "audio/a1/w_university.mp3"
    },
    "ar": [
     {
@@ -56,7 +57,19 @@
     {
      "form": "université"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/universitet.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "المبنى الرئيسي لجامعة روسية، وطلاب أمامه",
+     "en": "The main building of a Russian university, students in front",
+     "fr": "Le bâtiment principal d’une université russe, des étudiants devant"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "deans-office",
@@ -66,7 +79,8 @@
     "form": "деканат",
     "pos": "noun",
     "stressed_form": "декана́т",
-    "gender": "m"
+    "gender": "m",
+    "audio": "audio/a1/w_deans-office.mp3"
    },
    "ar": [
     {
@@ -82,7 +96,19 @@
     {
      "form": "décanat"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/dekanat.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "مكتب العمادة: السكرتيرة خلف مكتبها",
+     "en": "The dean’s office: the secretary at her desk",
+     "fr": "Le décanat : la secrétaire à son bureau"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "student-card",
@@ -92,7 +118,8 @@
     "form": "студенческий билет",
     "pos": "noun",
     "stressed_form": "студе́нческий биле́т",
-    "gender": "m"
+    "gender": "m",
+    "audio": "audio/a1/w_student-card.mp3"
    },
    "ar": [
     {
@@ -108,7 +135,19 @@
     {
      "form": "carte d’étudiant"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/studencheskiy_bilet.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "بطاقة طالب روسية مفتوحة في اليد",
+     "en": "An open Russian student card in a hand",
+     "fr": "Une carte d’étudiant russe ouverte dans une main"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "lecture",
@@ -118,7 +157,8 @@
     "form": "лекция",
     "pos": "noun",
     "stressed_form": "ле́кция",
-    "gender": "f"
+    "gender": "f",
+    "audio": "audio/a1/w_lecture.mp3"
    },
    "ar": [
     {
@@ -134,7 +174,19 @@
     {
      "form": "cours magistral"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/lektsiya.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "محاضرة في قاعة مدرّجة، وتوم بين الطلاب",
+     "en": "A lecture in a tiered hall, Tom among the students",
+     "fr": "Un cours en amphithéâtre, Tom parmi les étudiants"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "classroom",
@@ -144,7 +196,8 @@
     "form": "аудитория",
     "pos": "noun",
     "stressed_form": "аудито́рия",
-    "gender": "f"
+    "gender": "f",
+    "audio": "audio/a1/w_classroom.mp3"
    },
    "ar": [
     {
@@ -160,7 +213,19 @@
     {
      "form": "salle de cours"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/auditoriya.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "قاعة دراسية فارغة بمقاعد وسبّورة",
+     "en": "An empty classroom with desks and a whiteboard",
+     "fr": "Une salle de cours vide avec des tables et un tableau"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "library",
@@ -170,7 +235,8 @@
     "form": "библиотека",
     "pos": "noun",
     "stressed_form": "библиоте́ка",
-    "gender": "f"
+    "gender": "f",
+    "audio": "audio/a1/w_library.mp3"
    },
    "ar": [
     {
@@ -186,7 +252,19 @@
     {
      "form": "bibliothèque"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/biblioteka.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "قاعة المطالعة في مكتبة الجامعة",
+     "en": "The reading room of the university library",
+     "fr": "La salle de lecture de la bibliothèque universitaire"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "certificate",
@@ -196,7 +274,8 @@
     "form": "справка",
     "pos": "noun",
     "stressed_form": "спра́вка",
-    "gender": "f"
+    "gender": "f",
+    "audio": "audio/a1/w_certificate.mp3"
    },
    "ar": [
     {
@@ -212,7 +291,19 @@
     {
      "form": "attestation (document officiel)"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/spravka.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "السكرتيرة تسلّم ورقة رسمية مختومة",
+     "en": "The secretary hands over an official stamped paper",
+     "fr": "La secrétaire remet un document officiel tamponné"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "dormitory",
@@ -222,7 +313,8 @@
     "form": "общежитие",
     "pos": "noun",
     "stressed_form": "общежи́тие",
-    "gender": "n"
+    "gender": "n",
+    "audio": "audio/a1/w_dormitory.mp3"
    },
    "ar": [
     {
@@ -238,7 +330,19 @@
     {
      "form": "résidence universitaire"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/obshchezhitie.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "مبنى السكن الجامعي، وطلاب عند المدخل",
+     "en": "The student dormitory, students at the entrance",
+     "fr": "La résidence universitaire, des étudiants à l’entrée"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   },
   {
    "slug": "to-study",
@@ -247,7 +351,8 @@
    "ru": {
     "form": "учиться",
     "stressed_form": "учи́ться",
-    "pos": "verb"
+    "pos": "verb",
+    "audio": "audio/a1/w_to-study.mp3"
    },
    "ar": [
     {
@@ -272,7 +377,8 @@
    "ru": {
     "form": "жить",
     "stressed_form": "жить",
-    "pos": "verb"
+    "pos": "verb",
+    "audio": "audio/a1/w_to-live.mp3"
    },
    "ar": [
     {
@@ -410,7 +516,8 @@
    "ru": {
     "text": "Я учусь в университете.",
     "stressed_text": "Я учу́сь в университе́те.",
-    "marked_text": "Я учу́сь в университе́т[е]."
+    "marked_text": "Я учу́сь в университе́т[е].",
+    "audio": "audio/a1/s_s1.mp3"
    },
    "ar": {
     "text": "أدرس في الجامعة."
@@ -433,7 +540,8 @@
    "ru": {
     "text": "Где деканат? — На втором этаже.",
     "stressed_text": "Где декана́т? — На второ́м этаже́.",
-    "marked_text": "Где декана́т? — На второ́м этаж[е́]."
+    "marked_text": "Где декана́т? — На второ́м этаж[е́].",
+    "audio": "audio/a1/s_s2.mp3"
    },
    "ar": {
     "text": "أين العمادة؟ — في الطابق الثاني."
@@ -456,7 +564,8 @@
    "ru": {
     "text": "Лекция в аудитории сто пять.",
     "stressed_text": "Ле́кция в аудито́рии сто пять.",
-    "marked_text": "Ле́кция в аудито́ри[и] сто пять."
+    "marked_text": "Ле́кция в аудито́ри[и] сто пять.",
+    "audio": "audio/a1/s_s3.mp3"
    },
    "ar": {
     "text": "المحاضرة في القاعة 105."
@@ -483,7 +592,8 @@
    "ru": {
     "text": "Я живу в общежитии.",
     "stressed_text": "Я живу́ в общежи́тии.",
-    "marked_text": "Я живу́ в общежи́ти[и]."
+    "marked_text": "Я живу́ в общежи́ти[и].",
+    "audio": "audio/a1/s_s4.mp3"
    },
    "ar": {
     "text": "أسكن في السكن الجامعي."
@@ -505,7 +615,8 @@
    "slug": "s5",
    "ru": {
     "text": "Мне нужна справка.",
-    "stressed_text": "Мне нужна́ спра́вка."
+    "stressed_text": "Мне нужна́ спра́вка.",
+    "audio": "audio/a1/s_s5.mp3"
    },
    "ar": {
     "text": "أحتاج إفادة."
@@ -527,7 +638,8 @@
    "slug": "dl1",
    "ru": {
     "text": "Здравствуйте! Я хочу взять справку.",
-    "stressed_text": "Здра́вствуйте! Я хочу́ взять спра́вку."
+    "stressed_text": "Здра́вствуйте! Я хочу́ взять спра́вку.",
+    "audio": "audio/a1/s_dl1.mp3"
    },
    "ar": {
     "text": "مرحبًا! أريد أن آخذ إفادة."
@@ -544,7 +656,8 @@
    "slug": "dl2",
    "ru": {
     "text": "Хорошо. Ваш студенческий билет, пожалуйста.",
-    "stressed_text": "Хорошо́. Ваш студе́нческий биле́т, пожа́луйста."
+    "stressed_text": "Хорошо́. Ваш студе́нческий биле́т, пожа́луйста.",
+    "audio": "audio/a1/s_dl2.mp3"
    },
    "ar": {
     "text": "حسنًا. بطاقتك الجامعية من فضلك."
@@ -561,7 +674,8 @@
    "slug": "dl3",
    "ru": {
     "text": "Вот, пожалуйста.",
-    "stressed_text": "Вот, пожа́луйста."
+    "stressed_text": "Вот, пожа́луйста.",
+    "audio": "audio/a1/s_dl3.mp3"
    },
    "ar": {
     "text": "تفضّلي."
@@ -578,7 +692,8 @@
    "slug": "dl4",
    "ru": {
     "text": "Вы учитесь на первом курсе?",
-    "stressed_text": "Вы у́читесь на пе́рвом ку́рсе?"
+    "stressed_text": "Вы у́читесь на пе́рвом ку́рсе?",
+    "audio": "audio/a1/s_dl4.mp3"
    },
    "ar": {
     "text": "هل تدرس في السنة الأولى؟"
@@ -595,7 +710,8 @@
    "slug": "dl5",
    "ru": {
     "text": "Нет, на втором.",
-    "stressed_text": "Нет, на второ́м."
+    "stressed_text": "Нет, на второ́м.",
+    "audio": "audio/a1/s_dl5.mp3"
    },
    "ar": {
     "text": "لا، في السنة الثانية."
@@ -612,7 +728,8 @@
    "slug": "dl6",
    "ru": {
     "text": "Справка будет готова завтра.",
-    "stressed_text": "Спра́вка бу́дет гото́ва за́втра."
+    "stressed_text": "Спра́вка бу́дет гото́ва за́втра.",
+    "audio": "audio/a1/s_dl6.mp3"
    },
    "ar": {
     "text": "ستكون الإفادة جاهزة غدًا."
@@ -629,7 +746,8 @@
    "slug": "dl7",
    "ru": {
     "text": "Спасибо! До свидания.",
-    "stressed_text": "Спаси́бо! До свида́ния."
+    "stressed_text": "Спаси́бо! До свида́ния.",
+    "audio": "audio/a1/s_dl7.mp3"
    },
    "ar": {
     "text": "شكرًا! إلى اللقاء."
@@ -646,7 +764,8 @@
    "slug": "rep2",
    "ru": {
     "text": "Я учусь на втором курсе.",
-    "stressed_text": "Я учу́сь на второ́м ку́рсе."
+    "stressed_text": "Я учу́сь на второ́м ку́рсе.",
+    "audio": "audio/a1/s_rep2.mp3"
    },
    "ar": {
     "text": "أدرس في السنة الثانية."
@@ -663,7 +782,8 @@
    "slug": "rep3",
    "ru": {
     "text": "Где деканат?",
-    "stressed_text": "Где декана́т?"
+    "stressed_text": "Где декана́т?",
+    "audio": "audio/a1/s_rep3.mp3"
    },
    "ar": {
     "text": "أين العمادة؟"
@@ -749,7 +869,19 @@
      "speaker": "Студент",
      "sentence": "dl7"
     }
-   ]
+   ],
+   "image": {
+    "file": "a1/scene_dekanat.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم في العمادة يسلّم السكرتيرة بطاقته الجامعية",
+     "en": "Tom at the dean’s office hands the secretary his student card",
+     "fr": "Tom au décanat tend sa carte d’étudiant à la secrétaire"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
