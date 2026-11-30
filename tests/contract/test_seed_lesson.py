@@ -139,8 +139,12 @@ def test_it_passes_the_contract(client, db, seeded):
 def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
     types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
     assert types == (
-        ["vocabulary"] * 8 + ["sentence"] * 5 + ["verb"] * 2 + ["grammar", "dialogue"]
-        + ["sentence"] * 3 + ["exercise"] * 11
+        ["vocabulary"] * 8 + ["sentence"] * 5                # 1 words, 2 sentences
+        + ["verb"] * 2 + ["exercise"] * 2                    # 3 the verbs
+        + ["grammar", "exercise"]                             # 4 the rule
+        + ["dialogue"] + ["exercise"] * 3                     # 5 listening
+        + ["sentence"] * 3                                    # 6 repeat after
+        + ["exercise"] * 5                                    # 7 writing
     )
 
 
@@ -154,12 +158,10 @@ def test_arabic_is_complete_too(client, db, seeded):
     assert lesson(client, db, seeded, "ar")["lang"]["missing_explanations"] == []
 
 
-def test_french_falls_back_to_english_and_declares_it(client, db, seeded):
+def test_french_is_complete_too(client, db, seeded):
     body = lesson(client, db, seeded, "fr")
-    assert body["title_explain"] == "At university"
-    entries = body["lang"]["missing_explanations"]
-    assert entries
-    assert {e["used_lang"] for e in entries} == {"en"}
+    assert body["title_explain"] == "À l’université"
+    assert body["lang"]["missing_explanations"] == []
 
 
 def test_marked_text_reaches_the_client(client, db, seeded):
@@ -473,12 +475,23 @@ def _missing_fields(body: dict) -> list[str]:
     return [m["field"] for m in body["lang"]["missing_explanations"]]
 
 
+def _drop_french_feedback(db, lesson_id: int) -> None:
+    """Every lesson is complete in French now: take one explanation away."""
+    db.execute(text(
+        "UPDATE exercise SET payload = jsonb_set(payload, '{options}', ("
+        "  SELECT jsonb_agg(CASE WHEN o ? 'feedback' THEN jsonb_set(o, '{feedback}', (o->'feedback') - 'fr') ELSE o END)"
+        "  FROM jsonb_array_elements(payload->'options') o))"
+        " WHERE id = (SELECT min(id) FROM exercise WHERE lesson_id = :l AND kind = 'mcq')"
+    ), {"l": lesson_id})
+
+
 def test_v2_reports_a_missing_explanation_of_a_wrong_answer(client, db, seeded):
-    """The A1 lesson has no French explanations of wrong answers."""
+    _drop_french_feedback(db, seeded.lessons[UNIVERSITY])
     assert any(f.endswith(".feedback") for f in _missing_fields(lesson(client, db, seeded, "fr", slug=UNIVERSITY)))
 
 
 def test_v1_does_not_report_gaps_in_explanations_it_never_carries(client, db, seeded):
+    _drop_french_feedback(db, seeded.lessons[UNIVERSITY])
     assert not any(f.endswith(".feedback") for f in _missing_fields(lesson(client, db, seeded, "fr", "v1", slug=UNIVERSITY)))
 
 
