@@ -166,3 +166,18 @@ button { font: inherit; cursor: pointer; }
 .unit-head { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: 18px; align-items: center; }
 .unit-head h1 { margin: 0 0 4px; }
 @media (max-width: 640px) { .unit-head { grid-template-columns: 1fr; } .unit-head .cover { max-height: 220px; } }
+
+/* Match: two columns of tiles; a joined pair shares a number. */
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0; }
+.match-col { display: grid; gap: 8px; align-content: start; }
+.option.tile { width: 100%; display: flex; align-items: center; gap: 8px; }
+.option.paired { background: #f2f5fa; }
+.option.wrong { border-color: #d9822b; background: #fdf1e5; }
+.pair-num { flex: none; display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #1f3a5f; color: #fff; font: 700 13px/1 system-ui, sans-serif; }
+
+/* Order: the sentence being built above the words left to place. */
+.order-line, .order-bank { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.order-line { min-height: 52px; padding: 6px; border-bottom: 2px solid var(--line); align-items: center; }
+.order-line.right { border-color: var(--ok); }
+.order-line.wrong { border-color: #d9822b; }
+.order-line .option.tile, .order-bank .option.tile { width: auto; }

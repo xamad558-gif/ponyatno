@@ -91,6 +91,19 @@ def _text(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None,
     return ok, None if ok else "wrong_form", None
 
 
+def _pairs(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None, dict | None]:
+    """Match: every Russian word joined to its meaning, in any order of tapping."""
+    ok = (answer.get("pairs") or {}) == correct["pairs"]
+    return ok, None if ok else "wrong_pair", None
+
+
+def _order(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None, dict | None]:
+    """Order: the words of a sentence put in place; `also` lists other good orders."""
+    given = answer.get("order") or []
+    ok = given == correct["order"] or given in correct.get("also", [])
+    return ok, None if ok else "wrong_order", None
+
+
 def _snapshot(exercise: Exercise) -> dict[str, Any]:
     payload = exercise.payload or {}
     return {
@@ -116,6 +129,10 @@ def grade(correct: dict, payload: dict, answer: dict) -> tuple[bool, str | None,
         return _choice(correct, payload, answer)
     if "text" in correct:
         return _text(correct, payload, answer)
+    if "pairs" in correct:
+        return _pairs(correct, payload, answer)
+    if "order" in correct:
+        return _order(correct, payload, answer)
     ok = correct == answer
     return ok, None if ok else DEFAULT_ERROR, None
 

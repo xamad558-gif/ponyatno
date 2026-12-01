@@ -61,7 +61,14 @@ function localCheck(item: Extract<Item, { type: "exercise" }>, answer: Record<st
   let ok = false;
   // Why the answer is wrong, as the server would say it (Д-35, v2 only).
   let feedback: string | null = null;
-  if ("correct_spot" in v) {
+  if ("pairs" in v) {
+    const want = v.pairs as Record<string, string>;
+    const given = (answer.pairs ?? {}) as Record<string, string>;
+    ok = Object.keys(want).length === Object.keys(given).length && Object.entries(want).every(([k, m]) => given[k] === m);
+  } else if ("order" in v) {
+    const given = JSON.stringify(answer.order ?? []);
+    ok = [v.order, ...((v.also ?? []) as unknown[])].some((o) => JSON.stringify(o) === given);
+  } else if ("correct_spot" in v) {
     ok = answer.spot === v.correct_spot;
   } else if ("correct_option_id" in v) {
     ok = answer.id === v.correct_option_id;
@@ -89,9 +96,20 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   // Locate: the answer is a numbered point on the picture.
   const isLocate = item.exercise_type === "locate";
   const [spot, setSpot] = useState<number | null>(null);
+  // Match: tap a Russian word, then its meaning. Order: tap the words in turn.
+  const isMatch = item.exercise_type === "match";
+  const isOrder = item.exercise_type === "order";
+  const [pairs, setPairs] = useState<Record<string, string>>({});
+  const [picked, setPicked] = useState<string | null>(null);
+  const [order, setOrder] = useState<string[]>([]);
+  const words = item.options.filter((o) => o.text_target);
+  const meanings = useMemo(() => mixed(item.options.filter((o) => !o.text_target), item.exercise_id + 1), [item]);
+  const answered = isFill ? Object.keys(blanks).length > 0 : isLocate ? spot !== null
+    : isMatch ? words.length > 0 && Object.keys(pairs).length === words.length
+    : isOrder ? order.length === item.options.length : !!choice;
 
   async function submit() {
-    const answer = isFill ? { blanks } : isLocate ? { spot } : { id: choice };
+    const answer = isFill ? { blanks } : isLocate ? { spot } : isMatch ? { pairs } : isOrder ? { order } : { id: choice };
     let r: Result;
     if (attemptId === null) r = localCheck(item, answer);
     else {
@@ -111,6 +129,27 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const rightSpot = (result?.expected?.spot ?? result?.expected?.correct_spot ?? null) as number | null;
   const expectedOption = result && !result.is_correct && typeof result.expected?.id === "string"
     ? optionLabel(item.options.find((o) => o.id === result.expected!.id)) : null;
+
+  const wantPairs = (result?.expected?.pairs ?? null) as Record<string, string> | null;
+  const wantOrder = (result?.expected?.order ?? null) as string[] | null;
+  const label = (id: string) => optionLabel(item.options.find((o) => o.id === id)) ?? "";
+
+  // Tapping a word picks it; tapping a meaning then joins the two. A pair
+  // already made comes apart when either side is tapped again.
+  function tapWord(id: string) {
+    if (pairs[id]) {
+      const { [id]: _, ...rest } = pairs;
+      setPairs(rest);
+    }
+    setPicked(picked === id ? null : id);
+  }
+  function tapMeaning(id: string) {
+    const owner = Object.keys(pairs).find((w) => pairs[w] === id);
+    const rest = Object.fromEntries(Object.entries(pairs).filter(([w]) => w !== owner && w !== picked));
+    setPairs(picked ? { ...rest, [picked]: id } : rest);
+    setPicked(null);
+  }
+  const pairNumber = (wordId: string) => words.findIndex((w) => w.id === wordId) + 1;
 
   const norm = (s: unknown) => String(s ?? "").trim().toLowerCase().replace(/ё/g, "е").replace(/́/g, "");
   const expectedBlanks = (result?.expected?.blanks ?? null) as Record<string, string[]> | null;
@@ -176,6 +215,58 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
             </li>
           ))}
         </ol>
+      ) : isMatch ? (
+        // Russian words on the left, meanings in the student's language on the right.
+        <div className="match">
+          <div className="match-col" dir="ltr">
+            {words.map((w) => {
+              const ok = wantPairs ? wantPairs[w.id] === pairs[w.id] : null;
+              return (
+                <div key={w.id}>
+                  <button type="button" disabled={!!result} onClick={() => tapWord(w.id)}
+                    className={`option tile ${picked === w.id ? "chosen" : ""} ${pairs[w.id] ? "paired" : ""} ${ok === true ? "right" : ok === false ? "wrong" : ""}`}>
+                    {pairs[w.id] && <span className="pair-num">{pairNumber(w.id)}</span>}
+                    <Ru>{w.text_target!}</Ru>
+                  </button>
+                  {ok === false && <p className="small blank-expected">→ <Mixed text={label(wantPairs![w.id])} /></p>}
+                </div>
+              );
+            })}
+          </div>
+          <div className="match-col">
+            {meanings.map((m) => {
+              const owner = Object.keys(pairs).find((w) => pairs[w] === m.id);
+              return (
+                <button key={m.id} type="button" disabled={!!result || (!picked && !owner)} onClick={() => tapMeaning(m.id)}
+                  className={`option tile ${owner ? "paired" : ""}`}>
+                  {owner && <span className="pair-num">{pairNumber(owner)}</span>}
+                  <bdi><Mixed text={m.text_explain ?? ""} /></bdi>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      ) : isOrder ? (
+        // The sentence being built, then the words still left to place.
+        <>
+          {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
+          <div className={`order-line ${result ? (result.is_correct ? "right" : "wrong") : ""}`} dir="ltr">
+            {order.length === 0 && <span className="small muted">{t("tap_words")}</span>}
+            {order.map((id) => (
+              <button key={id} type="button" className="option tile" disabled={!!result}
+                onClick={() => setOrder(order.filter((o) => o !== id))}><Ru>{label(id)}</Ru></button>
+            ))}
+          </div>
+          <div className="order-bank" dir="ltr">
+            {options.filter((o) => !order.includes(o.id)).map((o) => (
+              <button key={o.id} type="button" className="option tile" disabled={!!result}
+                onClick={() => setOrder([...order, o.id])}><Ru>{o.text_target ?? ""}</Ru></button>
+            ))}
+          </div>
+          {result && !result.is_correct && wantOrder && (
+            <p>{t("expected")}: <Ru>{wantOrder.map(label).join(" ")}</Ru></p>
+          )}
+        </>
       ) : isFill ? gaps(item.prompt_target ?? "") : (
         <>
           {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
@@ -191,9 +282,9 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
         </>
       )}
       {item.hint_explain && !result && <p className="small muted"><Mixed text={item.hint_explain} /></p>}
-      {!isFill && !(isLocate ? spot : choice) && !result && <p className="small muted">{t("choose_first")}</p>}
+      {!isFill && !isOrder && !answered && !result && <p className="small muted">{t(isMatch ? "match_first" : "choose_first")}</p>}
       {/* Until the attempt exists an answer could only be checked locally and would be lost. */}
-      {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : isLocate ? spot === null : !choice)} onClick={submit}>{t("check")}</button>}
+      {!result && <button className="btn" disabled={!ready || !answered} onClick={submit}>{t("check")}</button>}
       {result && (
         <div className={`verdict ${result.is_correct ? "ok" : "bad"}`} role="status">
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
