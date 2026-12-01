@@ -18,6 +18,7 @@ from old_consumer import OldLesson
 from server.content.api import v1, v2
 from server.content.schemas import LessonResponse
 from server.content.seed import plain, seed, stressed
+from server.content.services.grading import check
 from server.content.services.lesson_item import grade
 from server.core.db import get_session
 from server.core.errors import install_error_handlers
@@ -140,7 +141,7 @@ def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
     types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
     assert types == (
         ["vocabulary"] * 8 + ["sentence"] * 5                # 1 words, 2 sentences
-        + ["verb"] * 2 + ["exercise"] * 2                    # 3 the verbs
+        + ["verb", "exercise"] * 2 + ["exercise"] * 2        # 3 each verb, its table, then choices
         + ["grammar", "exercise"]                             # 4 the rule
         + ["dialogue"] + ["exercise"] * 3                     # 5 listening
         + ["sentence"] * 3                                    # 6 repeat after
@@ -184,6 +185,34 @@ def test_a_verb_shows_six_present_forms(client, db, seeded):
     assert [f["form"] for f in verb["forms"]] == [
         "учусь", "учишься", "учится", "учимся", "учитесь", "учатся",
     ]
+
+
+def test_each_verb_is_followed_by_its_conjugation_table(client, db, seeded):
+    items = lesson(client, db, seeded, "ar")["items"]
+    tables = [i for i in items if i.get("exercise_type") == "conjugation"]
+    assert [t["prompt_target"] for t in tables] == ["учи́ться", "жить"]
+    for table in tables:
+        before = items[items.index(table) - 1]
+        assert before["type"] == "verb" and before["lexeme"]["stressed_form"] == table["prompt_target"]
+        assert table["grammar_code"] == "verb_present"
+        # one row per person, each with one gap after the stem
+        assert [r["text"].split()[0] for r in table["rows"]] == ["я", "ты", "он", "мы", "вы", "они́"]
+        assert sorted(table["validation"]["blanks"]) == [str(n) for n in range(1, 7)]
+        assert set(table["blank_feedback_explain"]) == set(table["validation"]["blanks"])
+    assert tables[1]["rows"][0]["text"] == "я жив{1}"
+
+
+def test_a_conjugation_takes_the_ending_or_the_whole_form(db, seeded, session):
+    exercise_id = session.execute(text(
+        "SELECT id FROM exercise WHERE kind = 'conjugation' AND prompt_target = 'жить'"
+    )).scalar_one()
+    ending = {"blanks": {"1": "у", "2": "ешь", "3": "ёт", "4": "ём", "5": "ёте", "6": "ут"}}
+    whole = {"blanks": {**ending["blanks"], "1": "живу́"}}
+    assert grade(session, exercise_id=exercise_id, answer=ending)
+    assert grade(session, exercise_id=exercise_id, answer=whole)
+    wrong = check(session, exercise_id, {"blanks": {**ending["blanks"], "6": "ят"}})
+    assert not wrong.is_correct and wrong.error_code == "wrong_form"
+    assert "-ут" in wrong.feedback["en"]
 
 
 def test_the_dialogue_has_seven_lines(client, db, seeded):
@@ -655,7 +684,7 @@ def test_seeding_again_gives_an_old_fill_in_its_lines(session, db):
     db.execute(text("UPDATE exercise SET payload = payload - 'rows' WHERE kind = 'fill_blank'"))
     seed(session)
     session.flush()
-    assert db.execute(text("SELECT count(*) FROM exercise WHERE payload ? 'rows'")).scalar_one() == 12
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE kind = 'fill_blank' AND payload ? 'rows'")).scalar_one() == 12
 
 
 def test_seeding_again_adds_no_picture_twice(session, db):

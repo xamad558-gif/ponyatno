@@ -1287,6 +1287,224 @@
     }
    },
    "feedback": {}
+  },
+  {
+   "slug": "exu_c1",
+   "kind": "conjugation",
+   "answer_mode": "client",
+   "grammar_code": "verb_present",
+   "concept": "to-study",
+   "prompt_target": "учи́ться",
+   "prompt_explain": {
+    "ar": "اكتب نهاية الفعل учи́ться (يدرس) مع كل ضمير.",
+    "en": "Write the ending of учи́ться (to study) for each person.",
+    "fr": "Écrivez la terminaison de учи́ться (étudier) pour chaque personne."
+   },
+   "payload": {
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rows": [
+     {
+      "text": "я уч{1}"
+     },
+     {
+      "text": "ты уч{2}"
+     },
+     {
+      "text": "он / она́ уч{3}"
+     },
+     {
+      "text": "мы уч{4}"
+     },
+     {
+      "text": "вы уч{5}"
+     },
+     {
+      "text": "они́ уч{6}"
+     }
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "усь",
+      "учусь"
+     ],
+     "2": [
+      "ишься",
+      "учишься"
+     ],
+     "3": [
+      "ится",
+      "учится"
+     ],
+     "4": [
+      "имся",
+      "учимся"
+     ],
+     "5": [
+      "итесь",
+      "учитесь"
+     ],
+     "6": [
+      "атся",
+      "учатся"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "مع я تكون النهاية ‎-усь: учусь.",
+     "en": "With я the ending is -усь: учусь.",
+     "fr": "Avec я la terminaison est -усь : учусь.",
+     "error_code": "wrong_form"
+    },
+    "2": {
+     "ar": "مع ты تكون النهاية ‎-ишься: учишься.",
+     "en": "With ты the ending is -ишься: учишься.",
+     "fr": "Avec ты la terminaison est -ишься : учишься.",
+     "error_code": "wrong_form"
+    },
+    "3": {
+     "ar": "مع он تكون النهاية ‎-ится: учится.",
+     "en": "With он the ending is -ится: учится.",
+     "fr": "Avec он la terminaison est -ится : учится.",
+     "error_code": "wrong_form"
+    },
+    "4": {
+     "ar": "مع мы تكون النهاية ‎-имся: учимся.",
+     "en": "With мы the ending is -имся: учимся.",
+     "fr": "Avec мы la terminaison est -имся : учимся.",
+     "error_code": "wrong_form"
+    },
+    "5": {
+     "ar": "مع вы تكون النهاية ‎-итесь: учитесь.",
+     "en": "With вы the ending is -итесь: учитесь.",
+     "fr": "Avec вы la terminaison est -итесь : учитесь.",
+     "error_code": "wrong_form"
+    },
+    "6": {
+     "ar": "مع они تكون النهاية ‎-атся: учатся.",
+     "en": "With они the ending is -атся: учатся.",
+     "fr": "Avec они la terminaison est -атся : учатся.",
+     "error_code": "wrong_form"
+    }
+   }
+  },
+  {
+   "slug": "exu_c2",
+   "kind": "conjugation",
+   "answer_mode": "client",
+   "grammar_code": "verb_present",
+   "concept": "to-live",
+   "prompt_target": "жить",
+   "prompt_explain": {
+    "ar": "اكتب نهاية الفعل жить (يسكن، يعيش) مع كل ضمير.",
+    "en": "Write the ending of жить (to live) for each person.",
+    "fr": "Écrivez la terminaison de жить (habiter, vivre) pour chaque personne."
+   },
+   "payload": {
+    "blanks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "rows": [
+     {
+      "text": "я жив{1}"
+     },
+     {
+      "text": "ты жив{2}"
+     },
+     {
+      "text": "он / она́ жив{3}"
+     },
+     {
+      "text": "мы жив{4}"
+     },
+     {
+      "text": "вы жив{5}"
+     },
+     {
+      "text": "они́ жив{6}"
+     }
+    ]
+   },
+   "correct": {
+    "blanks": {
+     "1": [
+      "у",
+      "живу"
+     ],
+     "2": [
+      "ёшь",
+      "живёшь"
+     ],
+     "3": [
+      "ёт",
+      "живёт"
+     ],
+     "4": [
+      "ём",
+      "живём"
+     ],
+     "5": [
+      "ёте",
+      "живёте"
+     ],
+     "6": [
+      "ут",
+      "живут"
+     ]
+    }
+   },
+   "feedback": {
+    "1": {
+     "ar": "مع я تكون النهاية ‎-у: живу.",
+     "en": "With я the ending is -у: живу.",
+     "fr": "Avec я la terminaison est -у : живу.",
+     "error_code": "wrong_form"
+    },
+    "2": {
+     "ar": "مع ты تكون النهاية ‎-ёшь: живёшь.",
+     "en": "With ты the ending is -ёшь: живёшь.",
+     "fr": "Avec ты la terminaison est -ёшь : живёшь.",
+     "error_code": "wrong_form"
+    },
+    "3": {
+     "ar": "مع он تكون النهاية ‎-ёт: живёт.",
+     "en": "With он the ending is -ёт: живёт.",
+     "fr": "Avec он la terminaison est -ёт : живёт.",
+     "error_code": "wrong_form"
+    },
+    "4": {
+     "ar": "مع мы تكون النهاية ‎-ём: живём.",
+     "en": "With мы the ending is -ём: живём.",
+     "fr": "Avec мы la terminaison est -ём : живём.",
+     "error_code": "wrong_form"
+    },
+    "5": {
+     "ar": "مع вы تكون النهاية ‎-ёте: живёте.",
+     "en": "With вы the ending is -ёте: живёте.",
+     "fr": "Avec вы la terminaison est -ёте : живёте.",
+     "error_code": "wrong_form"
+    },
+    "6": {
+     "ar": "مع они تكون النهاية ‎-ут: живут.",
+     "en": "With они the ending is -ут: живут.",
+     "fr": "Avec они la terminaison est -ут : живут.",
+     "error_code": "wrong_form"
+    }
+   }
   }
  ],
  "items": [
@@ -1382,6 +1600,12 @@
   {
    "position": 15,
    "step": 3,
+   "item_type": "exercise",
+   "ref": "exu_c1"
+  },
+  {
+   "position": 16,
+   "step": 3,
    "item_type": "verb",
    "ref": "to-live",
    "options": {
@@ -1391,97 +1615,103 @@
    }
   },
   {
-   "position": 16,
+   "position": 17,
+   "step": 3,
+   "item_type": "exercise",
+   "ref": "exu_c2"
+  },
+  {
+   "position": 18,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_1"
   },
   {
-   "position": 17,
+   "position": 19,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_2"
   },
   {
-   "position": 18,
+   "position": 20,
    "step": 4,
    "item_type": "grammar",
    "ref": "prep_place"
   },
   {
-   "position": 19,
+   "position": 21,
    "step": 4,
    "item_type": "exercise",
    "ref": "exu_3"
   },
   {
-   "position": 20,
+   "position": 22,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v-dekanate"
   },
   {
-   "position": 21,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_4"
   },
   {
-   "position": 22,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_5"
   },
   {
-   "position": 23,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_6"
   },
   {
-   "position": 24,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "dl1"
   },
   {
-   "position": 25,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "rep2"
   },
   {
-   "position": 26,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "rep3"
   },
   {
-   "position": 27,
+   "position": 29,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_7"
   },
   {
-   "position": 28,
+   "position": 30,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_8"
   },
   {
-   "position": 29,
+   "position": 31,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_9"
   },
   {
-   "position": 30,
+   "position": 32,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_10"
   },
   {
-   "position": 31,
+   "position": 33,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_11"
