@@ -174,12 +174,14 @@ button { font: inherit; cursor: pointer; }
 .match-col { display: grid; gap: 8px; align-content: start; }
 .option.tile { width: 100%; display: flex; align-items: center; gap: 8px; }
 .option.paired { background: #f2f5fa; }
+.option.paired.right { background: #e9f3ec; }
 .option.wrong { border-color: #d9822b; background: #fdf1e5; }
 .pair-num { flex: none; display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #1f3a5f; color: #fff; font: 700 13px/1 system-ui, sans-serif; }
 
 /* Order: the sentence being built above the words left to place. */
 .order-line, .order-bank { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
 .order-line { min-height: 52px; padding: 6px; border-bottom: 2px solid var(--line); align-items: center; }
+.order-bank { min-height: 52px; }
 .order-line.right { border-color: var(--ok); }
 .order-line.wrong { border-color: #d9822b; }
 .order-line .option.tile, .order-bank .option.tile { width: auto; }

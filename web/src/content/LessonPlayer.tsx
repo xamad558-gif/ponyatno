@@ -263,9 +263,6 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
                 onClick={() => setOrder([...order, o.id])}><Ru>{o.text_target ?? ""}</Ru></button>
             ))}
           </div>
-          {result && !result.is_correct && wantOrder && (
-            <p>{t("expected")}: <Ru>{wantOrder.map(label).join(" ")}</Ru></p>
-          )}
         </>
       ) : isFill ? gaps(item.prompt_target ?? "") : (
         <>
@@ -290,6 +287,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
           {result.feedback && <p><Mixed text={result.feedback} /></p>}
           {expectedOption && <p>{t("expected")}: <bdi className="ru">{expectedOption}</bdi></p>}
+          {isOrder && !result.is_correct && wantOrder && <p>{t("expected")}: <Ru>{wantOrder.map(label).join(" ")}</Ru></p>}
           {!result.saved && <p className="small muted">{t("offline_check")}</p>}
         </div>
       )}
