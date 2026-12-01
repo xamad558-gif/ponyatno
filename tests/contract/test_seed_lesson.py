@@ -625,7 +625,7 @@ def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, license, alt FROM media_asset WHERE storage_key LIKE 'unit1/%'")).all()
-    assert len(rows) == 44                           # 24 words, 7 dialogue scenes and 13 pictures for questions
+    assert len(rows) == 45                           # 24 words, 7 dialogue scenes and 14 pictures for questions
     for key, status, source, license_, alt in rows:
         assert status == "published" and source == "ai_generated" and license_.strip()
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -646,7 +646,7 @@ def test_unit_2_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, alt FROM media_asset WHERE storage_key LIKE 'unit2/%'")).all()
-    assert len(rows) == 31                           # 15 words, 5 dialogue scenes, 9 for questions, 2 for words
+    assert len(rows) == 32                           # 15 words, 5 dialogue scenes, 10 for questions, 2 for words
     for key, status, source, alt in rows:
         assert status == "published" and source == "ai_generated"
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -731,6 +731,11 @@ def test_every_fill_in_of_units_1_and_2_is_split_into_lines(db, seeded):
         " WHERE e.kind = 'fill_blank' AND e.payload ? 'rows'"
     )).scalars().all()
     assert len(rows) == 12 and sum(rows) == 65
+    without = db.execute(text(
+        "SELECT row->>'text' FROM exercise e, jsonb_array_elements(e.payload->'rows') row"
+        " WHERE e.kind = 'fill_blank' AND row->>'image_id' IS NULL"
+    )).scalars().all()
+    assert without == ["сл{6}во"]                   # every line has a picture of its word, but «слово» is abstract
 
 
 def test_v1_does_not_carry_the_lines(client, db, seeded):
