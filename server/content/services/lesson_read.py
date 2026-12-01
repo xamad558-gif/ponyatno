@@ -478,7 +478,7 @@ class LessonAssembler:
                 key: text
                 for key, entry in (payload.get("feedback") or {}).items()
                 if (text := self._feedback(entry, item.id, f"blank.{key}.feedback"))
-            } if client and exercise.kind == "fill_blank" else {},
+            } if client and exercise.kind in ("fill_blank", "conjugation") else {},
             image=self._image(exercise.image_id, item.id, "image"),
             spots=[
                 schemas.ImageSpot(position=spot.position, x=float(spot.x), y=float(spot.y))

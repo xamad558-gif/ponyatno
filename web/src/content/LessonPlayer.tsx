@@ -77,7 +77,9 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const [blanks, setBlanks] = useState<Record<string, string>>({});
   const [result, setResult] = useState<Result | null>(null);
   const [token] = useState(newToken);
-  const isFill = item.exercise_type === "fill_blank";
+  // A conjugation is a fill-in laid out as a table: one person per row.
+  const isConj = item.exercise_type === "conjugation";
+  const isFill = item.exercise_type === "fill_blank" || isConj;
   const options = useMemo(() => mixed(item.options, item.exercise_id), [item]);
 
   async function submit() {
@@ -100,15 +102,26 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const expectedOption = result && !result.is_correct && typeof result.expected?.id === "string"
     ? optionLabel(item.options.find((o) => o.id === result.expected!.id)) : null;
 
-  // A text with {1}-style gaps, each gap an input.
+  const norm = (s: unknown) => String(s ?? "").trim().toLowerCase().replace(/ё/g, "е").replace(/́/g, "");
+  const expectedBlanks = (result?.expected?.blanks ?? null) as Record<string, string[]> | null;
+
+  // A text with {1}-style gaps, each gap an input. Once checked, a wrong gap
+  // shows what was expected beside it.
   function gaps(text: string) {
     return (
       <p className="ru fill" dir="ltr">
         {text.split(/(\{\d+\})/).map((part, i) => {
           const m = part.match(/^\{(\d+)\}$/);
           if (!m) return <span key={i}>{part}</span>;
-          return <input key={i} className="blank" aria-label={`${t("type_here")} ${m[1]}`} disabled={!!result}
-            value={blanks[m[1]] ?? ""} onChange={(e) => setBlanks({ ...blanks, [m[1]]: e.target.value })} />;
+          const want = expectedBlanks?.[m[1]];
+          const ok = want ? want.map(norm).includes(norm(blanks[m[1]])) : null;
+          return (
+            <span key={i}>
+              <input className={`blank ${ok === true ? "right" : ok === false ? "wrong" : ""}`} aria-label={`${t("type_here")} ${m[1]}`} disabled={!!result}
+                value={blanks[m[1]] ?? ""} onChange={(e) => setBlanks({ ...blanks, [m[1]]: e.target.value })} />
+              {ok === false && <span className="blank-expected"> → {want![0]}</span>}
+            </span>
+          );
         })}
       </p>
     );
@@ -119,7 +132,25 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
       {/* The scene the question is about: a hint, not the answer itself. */}
       {item.image && <LessonPicture picture={item.image} className="scene-pic" />}
       {item.prompt_explain && <p className="muted"><Mixed text={item.prompt_explain} /></p>}
-      {isFill && item.rows?.length ? (
+      {isConj ? (
+        // The infinitive, then one row per person: pronoun, stem, the ending to type.
+        <>
+          {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
+          <table className="conj-table" dir="ltr">
+            <tbody>
+              {(item.rows ?? []).map((row, i) => {
+                const [pronoun, ...rest] = row.text.split(/\s(?=\S*\{)/);
+                return (
+                  <tr key={i}>
+                    <th scope="row"><Ru>{pronoun}</Ru></th>
+                    <td>{gaps(rest.join(" "))}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </>
+      ) : isFill && item.rows?.length ? (
         // One word per line, with a picture of its meaning beside it.
         <ol className="fill-rows">
           {item.rows.map((row, i) => (

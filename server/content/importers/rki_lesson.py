@@ -36,7 +36,8 @@ FORMAT = "rki-lesson/1"
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml"}
 TEST_STEP = 8
 CHOICE_KINDS = {"mcq", "listen"}
-COPIED_KINDS = {"fill_blank", "match", "order"}
+# A conjugation is a fill-in laid out as a table: one row per person.
+COPIED_KINDS = {"fill_blank", "conjugation", "match", "order"}
 
 
 def present(**fields):

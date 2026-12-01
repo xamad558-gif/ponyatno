@@ -86,6 +86,14 @@ button { font: inherit; cursor: pointer; }
 .fill-row { display: flex; align-items: center; gap: 14px; padding: 6px; border: 1px solid #e6dfd2; border-radius: 10px; background: #fffdf8; }
 .fill-row .fill { margin: 0; }
 .row-pic { width: 76px; height: 76px; flex: none; object-fit: cover; border-radius: 8px; background: #efe9dd; }
+.conj-table { border-collapse: collapse; margin: 4px 0 12px; }
+.conj-table th { text-align: start; font-weight: 400; padding: 6px 18px 6px 4px; color: #5b6470; white-space: nowrap; }
+.conj-table td { padding: 4px; }
+.conj-table tr + tr { border-top: 1px solid #e6dfd2; }
+.conj-table .fill { margin: 0; }
+.blank.right { border-color: #2f7d4f; background: #eef7f0; }
+.blank.wrong { border-color: #b5562a; background: #fbefe9; }
+.blank-expected { color: #2f7d4f; font-weight: 600; }
 .blank { width: 2.4em; font: inherit; text-align: center; border: 0; border-bottom: 2px solid var(--blue); background: #f3f6fb; margin: 0 2px; }
 .verdict { margin-top: 12px; padding: 10px 14px; border-radius: 9px; }
 .verdict.ok { background: #e9f3ec; color: var(--ok); }
