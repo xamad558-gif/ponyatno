@@ -89,6 +89,7 @@ button { font: inherit; cursor: pointer; }
 .conj-table td { padding: 4px; }
 .conj-table tr + tr { border-top: 1px solid #e6dfd2; }
 .conj-table .fill { margin: 0; }
+.conj-table .blank { width: 6.5em; }
 .blank.right { border-color: #2f7d4f; background: #eef7f0; }
 .blank.wrong { border-color: #b5562a; background: #fbefe9; }
 .blank-expected { color: #2f7d4f; font-weight: 600; }
