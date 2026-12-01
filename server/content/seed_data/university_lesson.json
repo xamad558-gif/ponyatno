@@ -1551,6 +1551,175 @@
    "correct": {
     "spot": 3
    }
+  },
+  {
+   "slug": "exu_m1",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "декана́т"
+     },
+     {
+      "id": "w2",
+      "text": "студе́нческий биле́т"
+     },
+     {
+      "id": "w3",
+      "text": "ле́кция"
+     },
+     {
+      "id": "w4",
+      "text": "аудито́рия"
+     },
+     {
+      "id": "w5",
+      "text": "спра́вка"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "العمادة",
+       "en": "dean's office",
+       "fr": "décanat"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "البطاقة الجامعية",
+       "en": "student ID card",
+       "fr": "carte d’étudiant"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "محاضرة",
+       "en": "lecture",
+       "fr": "cours magistral"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "قاعة دراسية",
+       "en": "classroom",
+       "fr": "salle de cours"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "إفادة (وثيقة رسمية)",
+       "en": "certificate (official document)",
+       "fr": "attestation (document officiel)"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "exu_o1",
+   "kind": "order",
+   "answer_mode": "client",
+   "grammar_code": "prep_place",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أسكن في السكن الجامعي.",
+    "en": "Put the words in order: I live in a dormitory.",
+    "fr": "Mettez les mots dans l’ordre : j’habite à la résidence universitaire."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Я"
+     },
+     {
+      "id": "2",
+      "text": "живу́"
+     },
+     {
+      "id": "3",
+      "text": "в"
+     },
+     {
+      "id": "4",
+      "text": "общежи́тии."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  },
+  {
+   "slug": "exu_o2",
+   "kind": "order",
+   "answer_mode": "client",
+   "grammar_code": "prep_place",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: المحاضرة في القاعة 105.",
+    "en": "Put the words in order: the lecture is in room 105.",
+    "fr": "Mettez les mots dans l’ordre : le cours est dans la salle 105."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Ле́кция"
+     },
+     {
+      "id": "2",
+      "text": "в"
+     },
+     {
+      "id": "3",
+      "text": "аудито́рии"
+     },
+     {
+      "id": "4",
+      "text": "сто"
+     },
+     {
+      "id": "5",
+      "text": "пять."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
   }
  ],
  "items": [
@@ -1622,36 +1791,42 @@
   },
   {
    "position": 12,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s1"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "exu_m1"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s2"
+   "ref": "s1"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s3"
+   "ref": "s2"
   },
   {
    "position": 15,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s4"
+   "ref": "s3"
   },
   {
    "position": 16,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5"
+   "ref": "s4"
   },
   {
    "position": 17,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5"
+  },
+  {
+   "position": 18,
    "step": 3,
    "item_type": "verb",
    "ref": "to-study",
@@ -1662,13 +1837,13 @@
    }
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_c1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 3,
    "item_type": "verb",
    "ref": "to-live",
@@ -1679,106 +1854,118 @@
    }
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_c2"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_1"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_2"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 4,
    "item_type": "grammar",
    "ref": "prep_place"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 4,
    "item_type": "exercise",
    "ref": "exu_3"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v-dekanate"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_4"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_5"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_6"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 6,
    "item_type": "sentence",
    "ref": "dl1"
   },
   {
-   "position": 30,
+   "position": 31,
    "step": 6,
    "item_type": "sentence",
    "ref": "rep2"
   },
   {
-   "position": 31,
+   "position": 32,
    "step": 6,
    "item_type": "sentence",
    "ref": "rep3"
   },
   {
-   "position": 32,
+   "position": 33,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_7"
   },
   {
-   "position": 33,
+   "position": 34,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_8"
   },
   {
-   "position": 34,
+   "position": 35,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_9"
   },
   {
-   "position": 35,
+   "position": 36,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_10"
   },
   {
-   "position": 36,
+   "position": 37,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_11"
+  },
+  {
+   "position": 38,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "exu_o1"
+  },
+  {
+   "position": 39,
+   "step": 7,
+   "item_type": "exercise",
+   "ref": "exu_o2"
   }
  ],
  "scenes": [
