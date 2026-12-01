@@ -29,7 +29,7 @@ from ..models.lexical import (
     sentence_group_seq,
 )
 from ..models.material import Dialogue, DialogueLine, Exercise, GrammarRule
-from ..models.media import MediaAsset
+from ..models.media import ImageSpot, MediaAsset
 from ..services.lesson_item import LessonItemService
 
 FORMAT = "rki-lesson/1"
@@ -268,6 +268,13 @@ class RkiLessonImporter:
             if "sentence" in source:
                 payload["sentence_id"] = self.sentences[source["sentence"]].id
             correct = {"id": entry["correct"]["option_id"]}
+        elif kind == "locate":
+            # A numbered point on one of the lesson's scenes: the payload lists
+            # the numbers offered, `correct` names one of them.
+            spots = {spot["position"] for spot in self._scene_spec(entry["scene"])["spots"]}
+            payload, correct = {"spots": list(source["spots"])}, {"spot": entry["correct"]["spot"]}
+            if not set(payload["spots"]) <= spots or correct["spot"] not in payload["spots"]:
+                raise LessonFileError(f"exercise {entry['slug']!r}: its spots must be on scene {entry['scene']!r}")
         elif kind in COPIED_KINDS:
             payload, correct = dict(source), dict(entry["correct"])
             if "rows" in payload:
@@ -289,6 +296,7 @@ class RkiLessonImporter:
                 grammar_code=entry.get("grammar_code"),
                 lexeme_id=self.words[concept].id if concept else None,
                 verb_form_id=self._verb_form(verb_form).id if verb_form else None,
+                image_id=self._scene(entry["scene"]).id if kind == "locate" else None,
                 prompt_target=entry.get("prompt_target"),
                 prompt_explain=entry.get("prompt_explain"),
                 hint_explain=entry.get("hint_explain"),
@@ -311,6 +319,8 @@ class RkiLessonImporter:
             return {"dialogue_id": self.dialogues[ref].id}
         if kind == "exercise":
             return {"exercise_id": self.exercises[ref].id}
+        if kind == "scene":
+            return {"media_asset_id": self._scene(ref).id}
         raise LessonFileError(f"item type {kind!r} is not supported")
 
     # -- run -----------------------------------------------------------------
@@ -342,6 +352,28 @@ class RkiLessonImporter:
                 status="published",
             )
         )
+
+    # A scene is a picture with numbered points, each pointing at a word of the
+    # course. The points belong to the picture (image_spot.asset_id), so they are
+    # written once, the first time the picture is imported.
+
+    def _scene_spec(self, slug: str) -> dict:
+        for scene in self.doc.get("scenes", []):
+            if scene["slug"] == slug:
+                return scene
+        raise LessonFileError(f"scene {slug!r} is not in the file")
+
+    def _scene(self, slug: str) -> MediaAsset:
+        spec = self._scene_spec(slug)
+        picture = self._picture(spec["image"])
+        if self._one(ImageSpot, asset_id=picture.id) is None:
+            for spot in spec["spots"]:
+                concept = self._one(Concept, slug=spot["concept"])
+                if concept is None:
+                    raise LessonFileError(f"scene {slug!r}: no concept {spot['concept']!r}")
+                self._add(ImageSpot(asset_id=picture.id, position=spot["position"],
+                                    x=spot["x"], y=spot["y"], concept_id=concept.id))
+        return picture
 
     def _rows(self, entry: dict) -> list[dict]:
         """A fill-in's words, each with its gaps and the id of its picture."""
