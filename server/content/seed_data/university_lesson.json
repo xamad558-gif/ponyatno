@@ -1505,6 +1505,52 @@
      "error_code": "wrong_form"
     }
    }
+  },
+  {
+   "slug": "exu_l1",
+   "kind": "locate",
+   "answer_mode": "client",
+   "grammar_code": null,
+   "scene": "campus",
+   "prompt_target": "Где библиоте́ка?",
+   "prompt_explain": {
+    "ar": "أين المكتبة؟ اضغط على رقمها في الصورة.",
+    "en": "Where is the library? Tap its number in the picture.",
+    "fr": "Où est la bibliothèque ? Touchez son numéro dans l’image."
+   },
+   "payload": {
+    "spots": [
+     1,
+     2,
+     3
+    ]
+   },
+   "correct": {
+    "spot": 1
+   }
+  },
+  {
+   "slug": "exu_l2",
+   "kind": "locate",
+   "answer_mode": "client",
+   "grammar_code": null,
+   "scene": "campus",
+   "prompt_target": "Где общежи́тие?",
+   "prompt_explain": {
+    "ar": "أين السكن الجامعي؟ اضغط على رقمه في الصورة.",
+    "en": "Where is the dormitory? Tap its number in the picture.",
+    "fr": "Où est la résidence universitaire ? Touchez son numéro dans l’image."
+   },
+   "payload": {
+    "spots": [
+     1,
+     2,
+     3
+    ]
+   },
+   "correct": {
+    "spot": 3
+   }
   }
  ],
  "items": [
@@ -1558,36 +1604,54 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s1"
+   "step": 1,
+   "item_type": "scene",
+   "ref": "campus"
   },
   {
    "position": 10,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s2"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "exu_l1"
   },
   {
    "position": 11,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s3"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "exu_l2"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s4"
+   "ref": "s1"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5"
+   "ref": "s2"
   },
   {
    "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s3"
+  },
+  {
+   "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s4"
+  },
+  {
+   "position": 16,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5"
+  },
+  {
+   "position": 17,
    "step": 3,
    "item_type": "verb",
    "ref": "to-study",
@@ -1598,13 +1662,13 @@
    }
   },
   {
-   "position": 15,
+   "position": 18,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_c1"
   },
   {
-   "position": 16,
+   "position": 19,
    "step": 3,
    "item_type": "verb",
    "ref": "to-live",
@@ -1615,106 +1679,143 @@
    }
   },
   {
-   "position": 17,
+   "position": 20,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_c2"
   },
   {
-   "position": 18,
+   "position": 21,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_1"
   },
   {
-   "position": 19,
+   "position": 22,
    "step": 3,
    "item_type": "exercise",
    "ref": "exu_2"
   },
   {
-   "position": 20,
+   "position": 23,
    "step": 4,
    "item_type": "grammar",
    "ref": "prep_place"
   },
   {
-   "position": 21,
+   "position": 24,
    "step": 4,
    "item_type": "exercise",
    "ref": "exu_3"
   },
   {
-   "position": 22,
+   "position": 25,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v-dekanate"
   },
   {
-   "position": 23,
+   "position": 26,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_4"
   },
   {
-   "position": 24,
+   "position": 27,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_5"
   },
   {
-   "position": 25,
+   "position": 28,
    "step": 5,
    "item_type": "exercise",
    "ref": "exu_6"
   },
   {
-   "position": 26,
+   "position": 29,
    "step": 6,
    "item_type": "sentence",
    "ref": "dl1"
   },
   {
-   "position": 27,
+   "position": 30,
    "step": 6,
    "item_type": "sentence",
    "ref": "rep2"
   },
   {
-   "position": 28,
+   "position": 31,
    "step": 6,
    "item_type": "sentence",
    "ref": "rep3"
   },
   {
-   "position": 29,
+   "position": 32,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_7"
   },
   {
-   "position": 30,
+   "position": 33,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_8"
   },
   {
-   "position": 31,
+   "position": 34,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_9"
   },
   {
-   "position": 32,
+   "position": 35,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_10"
   },
   {
-   "position": 33,
+   "position": 36,
    "step": 7,
    "item_type": "exercise",
    "ref": "exu_11"
+  }
+ ],
+ "scenes": [
+  {
+   "slug": "campus",
+   "image": {
+    "width": 800,
+    "height": 800,
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only.",
+    "file": "a1/scene_campus.jpg",
+    "alt": {
+     "ar": "حرم جامعي: مكتبة ومبنى الجامعة والسكن",
+     "en": "A campus: a library, the main building and a dormitory",
+     "fr": "Un campus : une bibliothèque, le bâtiment principal et une résidence"
+    }
+   },
+   "spots": [
+    {
+     "position": 1,
+     "x": 14,
+     "y": 48,
+     "concept": "library"
+    },
+    {
+     "position": 2,
+     "x": 54,
+     "y": 38,
+     "concept": "university"
+    },
+    {
+     "position": 3,
+     "x": 89,
+     "y": 45,
+     "concept": "dormitory"
+    }
+   ]
   }
  ]
 }

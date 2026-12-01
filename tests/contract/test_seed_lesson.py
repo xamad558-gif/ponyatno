@@ -140,7 +140,8 @@ def test_it_passes_the_contract(client, db, seeded):
 def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
     types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
     assert types == (
-        ["vocabulary"] * 8 + ["sentence"] * 5                # 1 words, 2 sentences
+        ["vocabulary"] * 8 + ["scene"] + ["exercise"] * 2    # 1 words, then the campus with its numbers
+        + ["sentence"] * 5                                    # 2 sentences
         + ["verb", "exercise"] * 2 + ["exercise"] * 2        # 3 each verb, its table, then choices
         + ["grammar", "exercise"]                             # 4 the rule
         + ["dialogue"] + ["exercise"] * 3                     # 5 listening
@@ -215,6 +216,29 @@ def test_a_conjugation_takes_the_ending_or_the_whole_form(db, seeded, session):
     assert "-ут" in wrong.feedback["en"]
 
 
+def test_the_campus_scene_numbers_three_places(client, db, seeded):
+    items = lesson(client, db, seeded, "fr")["items"]
+    scene = next(i for i in items if i["type"] == "scene")
+    assert scene["image"]["url"]
+    assert [(s["position"], s["form"], s["explain"]) for s in scene["spots"]] == [
+        (1, "библиотека", "bibliothèque"), (2, "университет", "université"), (3, "общежитие", "résidence universitaire"),
+    ]
+    assert all(0 < s["x"] < 100 and 0 < s["y"] < 100 for s in scene["spots"])
+
+
+def test_a_locate_question_asks_for_a_number_on_the_campus(client, db, seeded, session):
+    items = lesson(client, db, seeded, "ar")["items"]
+    scene = next(i for i in items if i["type"] == "scene")
+    questions = [i for i in items if i.get("exercise_type") == "locate"]
+    assert [q["prompt_target"] for q in questions] == ["Где библиоте́ка?", "Где общежи́тие?"]
+    for question in questions:
+        assert question["image"]["url"] == scene["image"]["url"]
+        assert [s["position"] for s in question["spots"]] == [1, 2, 3]
+        right = question["validation"]["correct_spot"]
+        assert grade(session, exercise_id=question["exercise_id"], answer={"spot": right})
+        assert not grade(session, exercise_id=question["exercise_id"], answer={"spot": 2})
+
+
 def test_the_dialogue_has_seven_lines(client, db, seeded):
     items = lesson(client, db, seeded, "ar")["items"]
     dialogue = next(i for i in items if i["type"] == "dialogue")
@@ -229,6 +253,8 @@ def test_each_exercise_grades_its_own_answer(client, db, seeded, session):
         validation = exercise["validation"]
         if "correct_option_id" in validation:
             right = {"id": validation["correct_option_id"]}
+        elif "correct_spot" in validation:
+            right = {"spot": validation["correct_spot"]}
         else:
             right = validation
         assert grade(session, exercise_id=exercise["exercise_id"], answer=right)
