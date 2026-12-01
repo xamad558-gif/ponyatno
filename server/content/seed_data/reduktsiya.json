@@ -1179,7 +1179,18 @@
      },
      {
       "text": "М{5}сква́",
-      "image": null
+      "image": {
+       "file": "unit2/q_l9_moskva.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "موسكو: الكرملين على ضفة النهر",
+        "en": "Moscow: the Kremlin on the river bank",
+        "fr": "Moscou : le Kremlin au bord de la rivière"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
      },
      {
       "text": "Д{6}ро́га",
