@@ -10,6 +10,9 @@ import "./strings";
 interface Target { text: string; stressed_text?: string | null; marked_text?: string | null; audio?: Audio | null }
 interface Explain { text: string }
 interface Picture { url: string; width?: number | null; height?: number | null; alt_explain?: string | null }
+// A numbered point on a picture: x and y in percent from the top-left corner.
+interface Spot { position: number; x: number; y: number }
+interface SceneSpot extends Spot { form: string; stressed_form: string | null; explain: string | null }
 interface Example { target: Target; explain: Explain | null }
 interface Option { id: string; text_target: string | null; text_explain?: string | null; feedback_explain?: string | null }
 // An option is Russian text, or a choice in the student's language.
@@ -19,9 +22,9 @@ type Item =
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
   | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
   | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null; image?: Picture | null }[] }
-  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string>; image?: Picture | null; rows?: { text: string; image: Picture | null }[] }
+  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string>; image?: Picture | null; rows?: { text: string; image: Picture | null }[]; spots?: Spot[] }
   | { type: "verb"; item_id: number; lexeme: { form: string; stressed_form: string | null }; explanations: { form: string }[]; forms: { form: string; stressed_form: string | null; person: number | null; number: string; tense: string }[] }
-  | { type: "scene"; item_id: number };
+  | { type: "scene"; item_id: number; image: Picture; spots: SceneSpot[] };
 interface Lesson { lesson_id: number; title_target: string; title_explain: string | null; objective_explain: string | null; topic: { id: number }; items: Item[] }
 
 // What the learner subsystem answers for one exercise (POST /me/attempts/{id}/answers).
@@ -58,7 +61,9 @@ function localCheck(item: Extract<Item, { type: "exercise" }>, answer: Record<st
   let ok = false;
   // Why the answer is wrong, as the server would say it (Д-35, v2 only).
   let feedback: string | null = null;
-  if ("correct_option_id" in v) {
+  if ("correct_spot" in v) {
+    ok = answer.spot === v.correct_spot;
+  } else if ("correct_option_id" in v) {
     ok = answer.id === v.correct_option_id;
     if (!ok) feedback = item.options.find((o) => o.id === answer.id)?.feedback_explain ?? null;
   } else if ("blanks" in v) {
@@ -81,9 +86,12 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const isConj = item.exercise_type === "conjugation";
   const isFill = item.exercise_type === "fill_blank" || isConj;
   const options = useMemo(() => mixed(item.options, item.exercise_id), [item]);
+  // Locate: the answer is a numbered point on the picture.
+  const isLocate = item.exercise_type === "locate";
+  const [spot, setSpot] = useState<number | null>(null);
 
   async function submit() {
-    const answer = isFill ? { blanks } : { id: choice };
+    const answer = isFill ? { blanks } : isLocate ? { spot } : { id: choice };
     let r: Result;
     if (attemptId === null) r = localCheck(item, answer);
     else {
@@ -99,6 +107,8 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
     onAnswered(r);
   }
 
+  // The server reveals `{spot}`, a local check `{correct_spot}`.
+  const rightSpot = (result?.expected?.spot ?? result?.expected?.correct_spot ?? null) as number | null;
   const expectedOption = result && !result.is_correct && typeof result.expected?.id === "string"
     ? optionLabel(item.options.find((o) => o.id === result.expected!.id)) : null;
 
@@ -130,9 +140,15 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   return (
     <div className="exercise">
       {/* The scene the question is about: a hint, not the answer itself. */}
-      {item.image && <LessonPicture picture={item.image} className="scene-pic" />}
+      {item.image && !isLocate && <LessonPicture picture={item.image} className="scene-pic" />}
       {item.prompt_explain && <p className="muted"><Mixed text={item.prompt_explain} /></p>}
-      {isConj ? (
+      {isLocate && item.image ? (
+        <>
+          {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
+          <SpotPicture picture={item.image} spots={item.spots ?? []} chosen={spot} disabled={!!result} onChoose={setSpot}
+            right={result ? rightSpot : null} wrong={result && !result.is_correct ? spot : null} />
+        </>
+      ) : isConj ? (
         // The infinitive, then one row per person: pronoun, stem, the ending to type.
         <>
           {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
@@ -175,9 +191,9 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
         </>
       )}
       {item.hint_explain && !result && <p className="small muted"><Mixed text={item.hint_explain} /></p>}
-      {!isFill && !choice && !result && <p className="small muted">{t("choose_first")}</p>}
+      {!isFill && !(isLocate ? spot : choice) && !result && <p className="small muted">{t("choose_first")}</p>}
       {/* Until the attempt exists an answer could only be checked locally and would be lost. */}
-      {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : !choice)} onClick={submit}>{t("check")}</button>}
+      {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : isLocate ? spot === null : !choice)} onClick={submit}>{t("check")}</button>}
       {result && (
         <div className={`verdict ${result.is_correct ? "ok" : "bad"}`} role="status">
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
@@ -199,6 +215,41 @@ function Mixed({ text }: { text: string }) {
 
 // A lesson picture: the alt text is in the student's language; the size, when
 // known, keeps the page from jumping while it loads.
+// A picture with numbered buttons on it. The picture is never mirrored, so
+// neither are the points: the frame stays left to right in an Arabic page.
+function SpotPicture({ picture, spots, chosen, right, wrong, disabled, onChoose }: {
+  picture: Picture; spots: Spot[]; chosen: number | null; right?: number | null; wrong?: number | null; disabled?: boolean; onChoose: (n: number) => void;
+}) {
+  return (
+    <div className="spot-pic" dir="ltr">
+      <LessonPicture picture={picture} className="spot-img" />
+      {spots.map((s) => (
+        <button key={s.position} type="button" disabled={disabled} aria-pressed={chosen === s.position}
+          className={`spot ${chosen === s.position ? "chosen" : ""} ${right === s.position ? "right" : ""} ${wrong === s.position ? "wrong" : ""}`}
+          style={{ left: `${s.x}%`, top: `${s.y}%` }} onClick={() => onChoose(s.position)}>
+          {s.position}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function Scene({ item }: { item: Extract<Item, { type: "scene" }> }) {
+  const { t } = useSession();
+  const [chosen, setChosen] = useState<number | null>(null);
+  const spot = item.spots.find((s) => s.position === chosen);
+  return (
+    <div className="item">
+      <div className="kind">{t("lesson_scene")}</div>
+      <SpotPicture picture={item.image} spots={item.spots} chosen={chosen} onChoose={setChosen} />
+      {spot ? (
+        <p className="big"><span className="spot-num">{spot.position}</span> <Ru>{spot.stressed_form || spot.form}</Ru> <Speak text={spot.stressed_form || spot.form} />
+          {spot.explain && <span className="meaning"> — {spot.explain}</span>}</p>
+      ) : <p className="small muted">{t("tap_number")}</p>}
+    </div>
+  );
+}
+
 function LessonPicture({ picture, className }: { picture: Picture; className: string }) {
   return <img className={className} src={picture.url} alt={picture.alt_explain ?? ""} loading="lazy"
     width={picture.width ?? undefined} height={picture.height ?? undefined} />;
@@ -254,6 +305,8 @@ function ItemView({ item, attemptId, ready, onAnswered }: { item: Item; attemptI
           </tbody></table>
         </div>
       );
+    case "scene":
+      return <Scene key={item.item_id} item={item} />;
     case "exercise":
       return (
         <div className="item">
@@ -295,7 +348,7 @@ export function LessonPlayer() {
   useEffect(() => {
     api<Lesson>(`/api/v2/content/lessons/${id}`)
       .then((l) => {
-        setLesson({ ...l, items: l.items.filter((i) => i.type !== "scene") });
+        setLesson(l);
         return post<{ attempt_id: number }>("/api/v1/me/attempts", { kind: "practice", lesson_id: l.lesson_id })
           .then((a) => setAttemptId(a.attempt_id))
           .catch(() => setAttemptId(null))
@@ -311,7 +364,7 @@ export function LessonPlayer() {
     if (shownLang.current === lang) return;
     shownLang.current = lang;
     api<Lesson>(`/api/v2/content/lessons/${id}`)
-      .then((l) => setLesson({ ...l, items: l.items.filter((i) => i.type !== "scene") }))
+      .then((l) => setLesson(l))
       .catch(() => { /* keep the texts already shown */ });
   }, [id, lang]);
 
