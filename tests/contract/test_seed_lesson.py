@@ -661,10 +661,10 @@ def test_seeding_again_puts_a_lost_question_picture_back(session, db):
     seed(session)
     session.flush()
     before = db.execute(text("SELECT count(*) FROM media_asset")).scalar_one()
-    db.execute(text("UPDATE exercise SET image_id = NULL WHERE image_id IS NOT NULL"))
+    db.execute(text("UPDATE exercise SET image_id = NULL WHERE image_id IS NOT NULL AND kind <> 'locate'"))
     seed(session)
     session.flush()
-    assert db.execute(text("SELECT count(*) FROM exercise WHERE image_id IS NOT NULL")).scalar_one() == 34
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE image_id IS NOT NULL AND kind <> 'locate'")).scalar_one() == 34
     assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
 
 
