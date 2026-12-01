@@ -140,13 +140,13 @@ def test_it_passes_the_contract(client, db, seeded):
 def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
     types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
     assert types == (
-        ["vocabulary"] * 8 + ["scene"] + ["exercise"] * 2    # 1 words, then the campus with its numbers
+        ["vocabulary"] * 8 + ["scene"] + ["exercise"] * 3    # 1 words, the campus with its numbers, a match
         + ["sentence"] * 5                                    # 2 sentences
         + ["verb", "exercise"] * 2 + ["exercise"] * 2        # 3 each verb, its table, then choices
         + ["grammar", "exercise"]                             # 4 the rule
         + ["dialogue"] + ["exercise"] * 3                     # 5 listening
         + ["sentence"] * 3                                    # 6 repeat after
-        + ["exercise"] * 5                                    # 7 writing
+        + ["exercise"] * 7                                    # 7 writing, then putting words in order
     )
 
 
@@ -237,6 +237,46 @@ def test_a_locate_question_asks_for_a_number_on_the_campus(client, db, seeded, s
         right = question["validation"]["correct_spot"]
         assert grade(session, exercise_id=question["exercise_id"], answer={"spot": right})
         assert not grade(session, exercise_id=question["exercise_id"], answer={"spot": 2})
+
+
+def test_a_match_joins_five_words_to_their_meanings(client, db, seeded, session):
+    items = lesson(client, db, seeded, "fr")["items"]
+    match = next(i for i in items if i.get("exercise_type") == "match")
+    words = {o["id"]: o["text_target"] for o in match["options"] if o["text_target"]}
+    meanings = {o["id"]: o["text_explain"] for o in match["options"] if not o["text_target"]}
+    pairs = match["validation"]["pairs"]
+    assert {words[w]: meanings[m] for w, m in pairs.items()}["декана́т"] == "décanat"
+    assert len(pairs) == 5 and set(pairs.values()) == set(meanings)
+    assert grade(session, exercise_id=match["exercise_id"], answer={"pairs": pairs})
+    swapped = {**pairs, "w1": pairs["w2"], "w2": pairs["w1"]}
+    assert not grade(session, exercise_id=match["exercise_id"], answer={"pairs": swapped})
+    assert not grade(session, exercise_id=match["exercise_id"], answer={"pairs": {"w1": pairs["w1"]}})
+
+
+def test_an_order_question_builds_a_sentence_from_its_words(client, db, seeded, session):
+    items = lesson(client, db, seeded, "en")["items"]
+    questions = [i for i in items if i.get("exercise_type") == "order"]
+    built = [" ".join(next(o["text_target"] for o in q["options"] if o["id"] == i) for i in q["validation"]["order"])
+             for q in questions]
+    assert built == ["Я живу́ в общежи́тии.", "Ле́кция в аудито́рии сто пять."]
+    first = questions[0]
+    right = first["validation"]["order"]
+    assert grade(session, exercise_id=first["exercise_id"], answer={"order": right})
+    assert not grade(session, exercise_id=first["exercise_id"], answer={"order": right[::-1]})
+
+
+def test_a_match_or_order_that_does_not_add_up_is_refused():
+    from server.content.importers.rki_lesson import LessonFileError, RkiLessonImporter
+    match = {"slug": "m", "kind": "match"}
+    payload = {"options": [{"id": "w1", "text": "кот"}, {"id": "m1", "text_explain": {"en": "cat"}},
+                           {"id": "m2", "text_explain": {"en": "dog"}}]}
+    with pytest.raises(LessonFileError):
+        RkiLessonImporter._check_tiles(match, payload, {"pairs": {"w1": "m1"}})
+    order = {"slug": "o", "kind": "order"}
+    tiles = {"options": [{"id": "1", "text": "Это"}, {"id": "2", "text": "кот."}]}
+    RkiLessonImporter._check_tiles(order, tiles, {"order": ["1", "2"]})
+    with pytest.raises(LessonFileError):
+        RkiLessonImporter._check_tiles(order, tiles, {"order": ["1", "1"]})
 
 
 def test_the_dialogue_has_seven_lines(client, db, seeded):

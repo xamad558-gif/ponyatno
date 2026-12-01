@@ -281,6 +281,7 @@ class RkiLessonImporter:
                 payload["rows"] = self._rows(entry)
             if entry.get("feedback"):
                 payload["feedback"] = entry["feedback"]
+            self._check_tiles(entry, payload, correct)
         else:
             raise LessonFileError(f"exercise kind {kind!r} is not supported by the importer yet")
 
@@ -306,6 +307,30 @@ class RkiLessonImporter:
                 status="published",
             ))
         )
+
+    @staticmethod
+    def _check_tiles(entry: dict, payload: dict, correct: dict) -> None:
+        """A match joins each Russian word to one meaning; an order uses every word once.
+
+        Russian words are options with `text`, meanings options with
+        `text_explain` only, so the student's language picks the meaning.
+        """
+        ids = [option["id"] for option in payload.get("options", [])]
+        problem = None
+        if entry["kind"] == "match":
+            words = {o["id"] for o in payload["options"] if o.get("text")}
+            meanings = set(ids) - words
+            pairs = correct.get("pairs", {})
+            if set(pairs) != words or sorted(pairs.values()) != sorted(meanings):
+                problem = "its pairs must join every word to a different meaning"
+        elif entry["kind"] == "order":
+            orders = [correct.get("order", [])] + correct.get("also", [])
+            if any(sorted(order) != sorted(ids) for order in orders):
+                problem = "each order must use every word once"
+        if len(ids) != len(set(ids)):
+            problem = "option ids repeat"
+        if problem:
+            raise LessonFileError(f"exercise {entry['slug']!r}: {problem}")
 
     def _item_refs(self, item: dict) -> dict[str, int]:
         ref, kind = item["ref"], item["item_type"]
