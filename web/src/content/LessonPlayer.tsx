@@ -47,6 +47,19 @@ function mixed<T>(items: T[], seed: number): T[] {
   return out;
 }
 
+// Tiles to put in order, or meanings beside their words: a short list can come
+// out of mixed() almost as authored, and then the answer is already on screen.
+// Try other orders until at most a third of the tiles stay where they were.
+function scrambled<T>(items: T[], seed: number): T[] {
+  const fixed = (out: T[]) => out.filter((x, i) => x === items[i]).length;
+  const limit = Math.floor(items.length / 3);
+  for (let k = 0; k < 50; k++) {
+    const out = mixed(items, seed + k * 7919);
+    if (items.length < 2 || fixed(out) <= limit) return out;
+  }
+  return [...items.slice(1), items[0]];
+}
+
 function newToken(): string {
   return typeof crypto !== "undefined" && "randomUUID" in crypto
     ? crypto.randomUUID()
@@ -92,7 +105,8 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   // A conjugation is a fill-in laid out as a table: one person per row.
   const isConj = item.exercise_type === "conjugation";
   const isFill = item.exercise_type === "fill_blank" || isConj;
-  const options = useMemo(() => mixed(item.options, item.exercise_id), [item]);
+  const options = useMemo(
+    () => (item.exercise_type === "order" ? scrambled : mixed)(item.options, item.exercise_id), [item]);
   // Locate: the answer is a numbered point on the picture.
   const isLocate = item.exercise_type === "locate";
   const [spot, setSpot] = useState<number | null>(null);
@@ -103,7 +117,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const [picked, setPicked] = useState<string | null>(null);
   const [order, setOrder] = useState<string[]>([]);
   const words = item.options.filter((o) => o.text_target);
-  const meanings = useMemo(() => mixed(item.options.filter((o) => !o.text_target), item.exercise_id + 1), [item]);
+  const meanings = useMemo(() => scrambled(item.options.filter((o) => !o.text_target), item.exercise_id + 1), [item]);
   const answered = isFill ? Object.keys(blanks).length > 0 : isLocate ? spot !== null
     : isMatch ? words.length > 0 && Object.keys(pairs).length === words.length
     : isOrder ? order.length === item.options.length : !!choice;
@@ -132,6 +146,8 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
 
   const wantPairs = (result?.expected?.pairs ?? null) as Record<string, string> | null;
   const wantOrder = (result?.expected?.order ?? null) as string[] | null;
+  // Tiles of one letter each build a word: no spaces between them.
+  const letters = isOrder && item.options.every((o) => [...(o.text_target ?? "").replace(/́/g, "")].length === 1);
   const label = (id: string) => optionLabel(item.options.find((o) => o.id === id)) ?? "";
 
   // Tapping a word picks it; tapping a meaning then joins the two. A pair
@@ -251,7 +267,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
         <>
           {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
           <div className={`order-line ${result ? (result.is_correct ? "right" : "wrong") : ""}`} dir="ltr">
-            {order.length === 0 && <span className="small muted">{t("tap_words")}</span>}
+            {order.length === 0 && <span className="small muted">{t(letters ? "tap_letters" : "tap_words")}</span>}
             {order.map((id) => (
               <button key={id} type="button" className="option tile" disabled={!!result}
                 onClick={() => setOrder(order.filter((o) => o !== id))}><Ru>{label(id)}</Ru></button>
@@ -287,7 +303,7 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
           {result.feedback && <p><Mixed text={result.feedback} /></p>}
           {expectedOption && <p>{t("expected")}: <bdi className="ru">{expectedOption}</bdi></p>}
-          {isOrder && !result.is_correct && wantOrder && <p>{t("expected")}: <Ru>{wantOrder.map(label).join(" ")}</Ru></p>}
+          {isOrder && !result.is_correct && wantOrder && <p>{t("expected")}: <Ru>{wantOrder.map(label).join(letters ? "" : " ")}</Ru></p>}
           {!result.saved && <p className="small muted">{t("offline_check")}</p>}
         </div>
       )}

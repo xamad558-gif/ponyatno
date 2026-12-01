@@ -368,8 +368,10 @@ def test_the_first_lesson_is_complete_in_arabic_and_english(client, db, seeded):
 def test_the_first_lesson_follows_its_steps(client, db, seeded):
     types = [i["type"] for i in first(client, db, seeded)["items"]]
     assert types == (
-        ["vocabulary"] * 6 + ["sentence"] * 5 + ["grammar"] + ["exercise"] * 3
-        + ["dialogue"] + ["exercise"] * 3 + ["sentence"] * 3 + ["exercise"]
+        ["vocabulary"] * 6 + ["exercise"]                      # 1 words, then a match
+        + ["sentence"] * 5 + ["grammar"] + ["exercise"] * 3
+        + ["dialogue"] + ["exercise"] * 3 + ["sentence"] * 3
+        + ["exercise"] * 2                                     # 7 the letters, then кот in order
     )
 
 
@@ -397,10 +399,34 @@ def test_every_first_lesson_exercise_grades_its_own_answer(db, seeded, session):
         text("SELECT id, correct FROM exercise WHERE lesson_id = :l"),
         {"l": seeded.lessons[FIRST]},
     ).all()
-    assert len(rows) == 13
+    assert len(rows) == 15
     for exercise_id, correct in rows:
         assert grade(session, exercise_id=exercise_id, answer=correct)
         assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})
+
+
+LETTER_LESSONS = ["bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6"]
+
+
+def test_each_letters_lesson_matches_its_words_and_spells_one(client, db, seeded, session):
+    """A match after the words, a word spelt from its letters in step 7."""
+    headers = student(db, "ar")
+    for slug in LETTER_LESSONS:
+        r = client.get(f"/api/v2/content/lessons/{seeded.lessons[slug]}", headers=headers)
+        assert r.status_code == 200, r.text
+        items = r.json()["items"]
+        kinds = [(n, i.get("exercise_type")) for n, i in enumerate(items) if i.get("exercise_type") in ("match", "order")]
+        after_words = max(n for n, i in enumerate(items) if i["type"] == "vocabulary") + 1
+        assert kinds == [(after_words, "match"), (len(items) - 1, "order")], slug   # step 8 is not served
+        match = next(i for i in items if i.get("exercise_type") == "match")
+        new = {i["lexeme"]["stressed_form"] or i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"}
+        assert {o["text_target"] for o in match["options"] if o["text_target"]} <= new, slug
+        spell = next(i for i in items if i.get("exercise_type") == "order")
+        tiles = {o["id"]: o["text_target"] for o in spell["options"]}
+        assert all(len(t) == 1 for t in tiles.values()), slug
+        word = "".join(tiles[i] for i in spell["validation"]["order"])
+        assert word in {i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"}, slug
+        assert grade(session, exercise_id=spell["exercise_id"], answer={"order": spell["validation"]["order"]})
 
 
 def test_the_listening_question_points_at_its_sentence(db, seeded):
