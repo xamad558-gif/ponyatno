@@ -1,0 +1,34 @@
+# Render blueprint: the API on the free plan. See docs/deploy/DEPLOY.md.
+#
+# Each start brings the schema up to date and loads the demonstration
+# lessons; both steps change nothing when there is nothing to do. The free
+# plan has no pre-deploy command, so they run here.
+#
+# Pictures are served by the API from server/content/media (no S3_ENDPOINT),
+# as in development.
+
+services:
+  - type: web
+    name: ponyatno-api
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: >-
+      alembic upgrade head &&
+      python -m server.content.seed &&
+      uvicorn server.main:app --host 0.0.0.0 --port $PORT
+      --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      # Supabase session pooler, with the driver prefix:
+      # postgresql+psycopg://postgres.<ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres?sslmode=require
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      # The Netlify address, e.g. https://ponyatno.netlify.app
+      - key: CORS_ORIGINS
+        sync: false
