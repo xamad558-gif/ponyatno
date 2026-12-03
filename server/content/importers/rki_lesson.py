@@ -16,7 +16,7 @@ it), and an exercise the file no longer has goes back to ``draft`` instead of
 being deleted, so old answers and quizzes still find it. The lesson keeps its
 id, so progress and homework stay with it; the new revision makes students
 start a new attempt. A lesson an editor has opened (draft or review) is never
-replaced from a file.
+replaced from a file. Decision Д-60.
 """
 
 from __future__ import annotations
