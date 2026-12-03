@@ -4,6 +4,7 @@
   "slug": "vezhlivo",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "zdravstvuyte",
    "title": {
@@ -1328,6 +1329,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "vezhlivo_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "спаси́бо"
+     },
+     {
+      "id": "w2",
+      "text": "пожа́луйста"
+     },
+     {
+      "id": "w3",
+      "text": "извини́те"
+     },
+     {
+      "id": "w4",
+      "text": "ме́дленно"
+     },
+     {
+      "id": "w5",
+      "text": "ещё раз"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "شكرًا",
+       "en": "thank you",
+       "fr": "merci"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "من فضلك؛ عفوًا (ردًا على الشكر)",
+       "en": "please; you’re welcome",
+       "fr": "s’il vous plaît ; de rien"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "عفوًا، آسف، لو سمحت",
+       "en": "excuse me, sorry",
+       "fr": "excusez-moi, pardon"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "ببطء",
+       "en": "slowly",
+       "fr": "lentement"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مرة أخرى",
+       "en": "once more, again",
+       "fr": "encore une fois"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "vezhlivo_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: عفوًا، لا أفهم.",
+    "en": "Put the words in order: Sorry, I don’t understand.",
+    "fr": "Mettez les mots dans l’ordre : Excusez-moi, je ne comprends pas."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Извини́те,"
+     },
+     {
+      "id": "2",
+      "text": "я"
+     },
+     {
+      "id": "3",
+      "text": "не"
+     },
+     {
+      "id": "4",
+      "text": "понима́ю."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1381,144 +1505,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s16_spasibo"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "vezhlivo_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s16_ne_ponimayu"
+   "ref": "s16_spasibo"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s16_povtorite"
+   "ref": "s16_ne_ponimayu"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s16_medlenno"
+   "ref": "s16_povtorite"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s16_ne_bank"
+   "ref": "s16_medlenno"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s16_ne_vrach"
+   "ref": "s16_ne_bank"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s16_ne_vrach"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "phr_polite"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex16_g_ne"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex16_g_net"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex16_g_reply"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_ne_ponimayu"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex16_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex16_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex16_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s16_ne_ponimayu"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s16_povtorite"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s16_medlenno"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex16_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q16_1_spasibo"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q16_2_ne"
+   "ref": "vezhlivo_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q16_3_medlenno"
+   "ref": "q16_1_spasibo"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q16_4_repeat"
+   "ref": "q16_2_ne"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q16_5_listen"
+   "ref": "q16_3_medlenno"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_4_repeat"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q16_5_listen"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q16_6_izvinite"

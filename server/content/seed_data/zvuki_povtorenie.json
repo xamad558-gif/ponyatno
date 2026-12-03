@@ -4,6 +4,7 @@
   "slug": "zvuki_povtorenie",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -1444,6 +1445,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "zvuki_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "окно́"
+     },
+     {
+      "id": "w2",
+      "text": "молоко́"
+     },
+     {
+      "id": "w3",
+      "text": "соба́ка"
+     },
+     {
+      "id": "w4",
+      "text": "друг"
+     },
+     {
+      "id": "w5",
+      "text": "хлеб"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "نافذة، شبّاك",
+       "en": "window",
+       "fr": "fenêtre"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "حليب",
+       "en": "milk",
+       "fr": "lait"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "كلب",
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "صديق",
+       "en": "friend",
+       "fr": "ami"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "خبز",
+       "en": "bread",
+       "fr": "pain"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "zvuki_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: الحليب هنا، والخبز هناك.",
+    "en": "Put the words in order: The milk is here, the bread is there.",
+    "fr": "Mettez les mots dans l’ordre : Le lait est ici, le pain est là-bas."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Молоко́"
+     },
+     {
+      "id": "2",
+      "text": "здесь,"
+     },
+     {
+      "id": "3",
+      "text": "хлеб"
+     },
+     {
+      "id": "4",
+      "text": "там."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1497,162 +1621,174 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s11_drug"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "zvuki_povtorenie_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_moloko"
+   "ref": "s11_drug"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_sobaka"
+   "ref": "s11_moloko"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_moskva"
+   "ref": "s11_sobaka"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_sad"
+   "ref": "s11_moskva"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_komnata"
+   "ref": "s11_sad"
   },
   {
    "position": 15,
-   "step": 4,
-   "item_type": "grammar",
-   "ref": "phon_stress"
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_komnata"
   },
   {
    "position": 16,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_reduction"
+   "ref": "phon_stress"
   },
   {
    "position": 17,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_devoicing"
+   "ref": "phon_reduction"
   },
   {
    "position": 18,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_intonation"
+   "ref": "phon_devoicing"
   },
   {
    "position": 19,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex11_g_sobaka"
+   "item_type": "grammar",
+   "ref": "phon_intonation"
   },
   {
    "position": 20,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex11_g_moloko"
+   "ref": "ex11_g_sobaka"
   },
   {
    "position": 21,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex11_g_sad"
+   "ref": "ex11_g_moloko"
   },
   {
    "position": 22,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex11_g_sad"
+  },
+  {
+   "position": 23,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gde_sobaka"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex11_d1"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex11_d2"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex11_d3"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "s11_drug"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s11_moloko"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 6,
    "item_type": "sentence",
    "ref": "s11_sobaka"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex11_write"
   },
   {
-   "position": 30,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q11_1_golova"
-  },
-  {
    "position": 31,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q11_2_spell"
+   "ref": "zvuki_povtorenie_order"
   },
   {
    "position": 32,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q11_3_glaz"
+   "ref": "q11_1_golova"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q11_4_question"
+   "ref": "q11_2_spell"
   },
   {
    "position": 34,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q11_5_listen"
+   "ref": "q11_3_glaz"
   },
   {
    "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_4_question"
+  },
+  {
+   "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_5_listen"
+  },
+  {
+   "position": 37,
    "step": 8,
    "item_type": "exercise",
    "ref": "q11_6_doroga"

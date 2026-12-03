@@ -4,6 +4,7 @@
   "slug": "mnozhestvennoe",
   "level": "pre_a1",
   "position": 4,
+  "revision": 2,
   "topic": {
    "slug": "moi_veshchi",
    "title": {
@@ -1020,6 +1021,124 @@
      "error_code": "rule"
     }
    }
+  },
+  {
+   "slug": "mnozhestvennoe_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "они́"
+     },
+     {
+      "id": "w2",
+      "text": "уро́к"
+     },
+     {
+      "id": "w3",
+      "text": "карти́на"
+     },
+     {
+      "id": "w4",
+      "text": "оши́бка"
+     },
+     {
+      "id": "w5",
+      "text": "па́рта"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "هم، هنّ؛ (لغير العاقل) هي",
+       "en": "they",
+       "fr": "ils, elles"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "درس، حصة",
+       "en": "lesson, class",
+       "fr": "cours, leçon"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "لوحة، صورة",
+       "en": "picture, painting",
+       "fr": "tableau, image"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "خطأ",
+       "en": "mistake",
+       "fr": "faute, erreur"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "طاولة الدرس",
+       "en": "school desk",
+       "fr": "pupitre"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "mnozhestvennoe_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: هذه كتبي.",
+    "en": "Put the words in order: These are my books.",
+    "fr": "Mettez les mots dans l’ordre : Ce sont mes livres."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Э́то"
+     },
+     {
+      "id": "2",
+      "text": "мои́"
+     },
+     {
+      "id": "3",
+      "text": "кни́ги."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1061,144 +1180,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s22_knigi"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "mnozhestvennoe_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s22_kartiny"
+   "ref": "s22_knigi"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s22_studenty"
+   "ref": "s22_kartiny"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s22_uroki"
+   "ref": "s22_studenty"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s22_oshibki"
+   "ref": "s22_uroki"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s22_okna"
+   "ref": "s22_oshibki"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s22_okna"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "noun_plural_nom"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex22_g1"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex22_g2"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex22_g3"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gde_ruchki"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex22_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex22_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex22_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s22_knigi"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s22_kartiny"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s22_okna"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex22_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q22_1"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q22_2"
+   "ref": "mnozhestvennoe_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q22_3"
+   "ref": "q22_1"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q22_4"
+   "ref": "q22_2"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q22_5"
+   "ref": "q22_3"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_4"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q22_5"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q22_6"

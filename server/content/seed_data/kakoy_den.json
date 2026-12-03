@@ -4,6 +4,7 @@
   "slug": "kakoy_den",
   "level": "pre_a1",
   "position": 4,
+  "revision": 2,
   "topic": {
    "slug": "na_zanyatii",
    "title": {
@@ -1100,6 +1101,129 @@
      "error_code": "rule"
     }
    }
+  },
+  {
+   "slug": "kakoy_den_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "сего́дня"
+     },
+     {
+      "id": "w2",
+      "text": "за́втра"
+     },
+     {
+      "id": "w3",
+      "text": "пя́тница"
+     },
+     {
+      "id": "w4",
+      "text": "суббо́та"
+     },
+     {
+      "id": "w5",
+      "text": "воскресе́нье"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "اليوم",
+       "en": "today",
+       "fr": "aujourd’hui"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "غدًا",
+       "en": "tomorrow",
+       "fr": "demain"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "الجمعة",
+       "en": "Friday",
+       "fr": "vendredi"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "السبت",
+       "en": "Saturday",
+       "fr": "samedi"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "الأحد",
+       "en": "Sunday",
+       "fr": "dimanche"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "kakoy_den_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب أيام الأسبوع، ابدأ بالاثنين.",
+    "en": "Put the days in order, starting with Monday.",
+    "fr": "Mettez les jours dans l’ordre, en commençant par lundi."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "понеде́льник"
+     },
+     {
+      "id": "2",
+      "text": "вто́рник"
+     },
+     {
+      "id": "3",
+      "text": "среда́"
+     },
+     {
+      "id": "4",
+      "text": "четве́рг"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1159,144 +1283,156 @@
   },
   {
    "position": 10,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s27_segodnya"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "kakoy_den_match"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s27_zavtra"
+   "ref": "s27_segodnya"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s27_sreda"
+   "ref": "s27_zavtra"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s27_pyatnitsa"
+   "ref": "s27_sreda"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s27_subbota"
+   "ref": "s27_pyatnitsa"
   },
   {
    "position": 15,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s27_voskresenye"
+   "ref": "s27_subbota"
   },
   {
    "position": 16,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s27_voskresenye"
+  },
+  {
+   "position": 17,
    "step": 4,
    "item_type": "grammar",
    "ref": "phr_days"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex27_g1"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex27_g2"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex27_g3"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_segodnya_urok"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex27_d1"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex27_d2"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex27_d3"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s27_segodnya"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s27_zavtra"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "s27_sreda"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex27_write"
   },
   {
-   "position": 28,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q27_1"
-  },
-  {
    "position": 29,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q27_2"
+   "ref": "kakoy_den_order"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q27_3"
+   "ref": "q27_1"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q27_4"
+   "ref": "q27_2"
   },
   {
    "position": 32,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q27_5"
+   "ref": "q27_3"
   },
   {
    "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_4"
+  },
+  {
+   "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q27_5"
+  },
+  {
+   "position": 35,
    "step": 8,
    "item_type": "exercise",
    "ref": "q27_6"

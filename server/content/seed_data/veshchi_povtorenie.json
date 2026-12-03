@@ -4,6 +4,7 @@
   "slug": "veshchi_povtorenie",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "moi_veshchi",
    "title": {
@@ -927,6 +928,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "veshchi_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "вещь"
+     },
+     {
+      "id": "w2",
+      "text": "ра́дио"
+     },
+     {
+      "id": "w3",
+      "text": "фо́то"
+     },
+     {
+      "id": "w4",
+      "text": "су́мка"
+     },
+     {
+      "id": "w5",
+      "text": "ла́мпа"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "شيء؛ (في الجمع) أغراض",
+       "en": "thing; (plural) belongings",
+       "fr": "chose ; (au pluriel) affaires"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "راديو",
+       "en": "radio",
+       "fr": "radio"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "صورة فوتوغرافية",
+       "en": "photo",
+       "fr": "photo"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "حقيبة",
+       "en": "bag",
+       "fr": "sac"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مصباح",
+       "en": "lamp",
+       "fr": "lampe"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "veshchi_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أين الراديو؟ ها هو.",
+    "en": "Put the words in order: Where is the radio? Here it is.",
+    "fr": "Mettez les mots dans l’ordre : Où est la radio ? La voilà."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Где"
+     },
+     {
+      "id": "2",
+      "text": "ра́дио?"
+     },
+     {
+      "id": "3",
+      "text": "Вот"
+     },
+     {
+      "id": "4",
+      "text": "оно́."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -950,156 +1074,168 @@
   },
   {
    "position": 4,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s23_veshchi"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "veshchi_povtorenie_match"
   },
   {
    "position": 5,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s23_foto"
+   "ref": "s23_veshchi"
   },
   {
    "position": 6,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s23_radio"
+   "ref": "s23_foto"
   },
   {
    "position": 7,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s23_shkaf"
+   "ref": "s23_radio"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s23_komnata"
+   "ref": "s23_shkaf"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s23_kresla"
+   "ref": "s23_komnata"
   },
   {
    "position": 10,
-   "step": 4,
-   "item_type": "grammar",
-   "ref": "noun_gender"
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s23_kresla"
   },
   {
    "position": 11,
    "step": 4,
    "item_type": "grammar",
-   "ref": "poss_nom"
+   "ref": "noun_gender"
   },
   {
    "position": 12,
    "step": 4,
    "item_type": "grammar",
-   "ref": "noun_plural_nom"
+   "ref": "poss_nom"
   },
   {
    "position": 13,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex23_g1"
+   "item_type": "grammar",
+   "ref": "noun_plural_nom"
   },
   {
    "position": 14,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex23_g2"
+   "ref": "ex23_g1"
   },
   {
    "position": 15,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex23_g3"
+   "ref": "ex23_g2"
   },
   {
    "position": 16,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex23_g3"
+  },
+  {
+   "position": 17,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_moya_komnata"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex23_d1"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex23_d2"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex23_d3"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 6,
    "item_type": "sentence",
    "ref": "s23_veshchi"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s23_foto"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s23_komnata"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex23_write"
   },
   {
-   "position": 24,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q23_1"
-  },
-  {
    "position": 25,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q23_2"
+   "ref": "veshchi_povtorenie_order"
   },
   {
    "position": 26,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q23_3"
+   "ref": "q23_1"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q23_4"
+   "ref": "q23_2"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q23_5"
+   "ref": "q23_3"
   },
   {
    "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_4"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q23_5"
+  },
+  {
+   "position": 31,
    "step": 8,
    "item_type": "exercise",
    "ref": "q23_6"

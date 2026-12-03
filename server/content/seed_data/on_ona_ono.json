@@ -4,6 +4,7 @@
   "slug": "on_ona_ono",
   "level": "pre_a1",
   "position": 1,
+  "revision": 2,
   "topic": {
    "slug": "moi_veshchi",
    "title": {
@@ -1211,6 +1212,124 @@
      "error_code": "gender"
     }
    }
+  },
+  {
+   "slug": "on_ona_ono_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "су́мка"
+     },
+     {
+      "id": "w2",
+      "text": "ла́мпа"
+     },
+     {
+      "id": "w3",
+      "text": "кре́сло"
+     },
+     {
+      "id": "w4",
+      "text": "письмо́"
+     },
+     {
+      "id": "w5",
+      "text": "ме́сто"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "حقيبة",
+       "en": "bag",
+       "fr": "sac"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "مصباح",
+       "en": "lamp",
+       "fr": "lampe"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "كرسي بذراعين",
+       "en": "armchair",
+       "fr": "fauteuil"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "رسالة",
+       "en": "letter",
+       "fr": "lettre"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مكان، مقعد",
+       "en": "place, seat",
+       "fr": "place"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "on_ona_ono_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: هذا مكاني.",
+    "en": "Put the words in order: This is my seat.",
+    "fr": "Mettez les mots dans l’ordre : C’est ma place."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Э́то"
+     },
+     {
+      "id": "2",
+      "text": "моё"
+     },
+     {
+      "id": "3",
+      "text": "ме́сто."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1264,144 +1383,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s19_sumka"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "on_ona_ono_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s19_pismo"
+   "ref": "s19_sumka"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s19_stol"
+   "ref": "s19_pismo"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s19_lampa"
+   "ref": "s19_stol"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s19_tetrad"
+   "ref": "s19_lampa"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s19_mesto"
+   "ref": "s19_tetrad"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s19_mesto"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "noun_gender"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex19_g1"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex19_g2"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex19_g3"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gde_ona"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex19_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex19_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex19_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s19_sumka"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s19_pismo"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s19_stol"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex19_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q19_1"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q19_2"
+   "ref": "on_ona_ono_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q19_3"
+   "ref": "q19_1"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q19_4"
+   "ref": "q19_2"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q19_5"
+   "ref": "q19_3"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q19_5"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q19_6"

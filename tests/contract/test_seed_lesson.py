@@ -408,25 +408,41 @@ def test_every_first_lesson_exercise_grades_its_own_answer(db, seeded, session):
 LETTER_LESSONS = ["bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6"]
 
 
-def test_each_letters_lesson_matches_its_words_and_spells_one(client, db, seeded, session):
-    """A match after the words, a word spelt from its letters in step 7."""
+def test_every_pre_a1_lesson_has_a_match_and_an_order(client, db, seeded, session):
+    """A match after the words; an order question that closes step 7."""
+    from server.content.seed import PRE_A1
+
     headers = student(db, "ar")
-    for slug in LETTER_LESSONS:
+    for slug in PRE_A1:
         r = client.get(f"/api/v2/content/lessons/{seeded.lessons[slug]}", headers=headers)
         assert r.status_code == 200, r.text
         items = r.json()["items"]
         kinds = [(n, i.get("exercise_type")) for n, i in enumerate(items) if i.get("exercise_type") in ("match", "order")]
         after_words = max(n for n, i in enumerate(items) if i["type"] == "vocabulary") + 1
         assert kinds == [(after_words, "match"), (len(items) - 1, "order")], slug   # step 8 is not served
+        match = items[after_words]
+        words = [o for o in match["options"] if o["text_target"]]
+        meanings = [o for o in match["options"] if not o["text_target"]]
+        assert len(words) == len(meanings) == 5, slug
+        assert len({o["text_explain"] for o in meanings}) == 5, slug     # no two meanings read the same
+        assert grade(session, exercise_id=match["exercise_id"], answer={"pairs": match["validation"]["pairs"]})
+        order = items[-1]
+        assert grade(session, exercise_id=order["exercise_id"], answer={"order": order["validation"]["order"]})
+
+
+def test_each_letters_lesson_spells_one_of_its_words(client, db, seeded):
+    headers = student(db, "ar")
+    for slug in LETTER_LESSONS:
+        r = client.get(f"/api/v2/content/lessons/{seeded.lessons[slug]}", headers=headers)
+        items = r.json()["items"]
         match = next(i for i in items if i.get("exercise_type") == "match")
         new = {i["lexeme"]["stressed_form"] or i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"}
         assert {o["text_target"] for o in match["options"] if o["text_target"]} <= new, slug
-        spell = next(i for i in items if i.get("exercise_type") == "order")
+        spell = items[-1]
         tiles = {o["id"]: o["text_target"] for o in spell["options"]}
         assert all(len(t) == 1 for t in tiles.values()), slug
         word = "".join(tiles[i] for i in spell["validation"]["order"])
         assert word in {i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"}, slug
-        assert grade(session, exercise_id=spell["exercise_id"], answer={"order": spell["validation"]["order"]})
 
 
 def test_the_listening_question_points_at_its_sentence(db, seeded):
@@ -571,7 +587,7 @@ def test_every_new_unit_exercise_grades_its_own_answer(db, seeded, session):
         "SELECT e.id, e.correct FROM exercise e JOIN lesson s ON s.id = e.lesson_id "
         "JOIN topic t ON t.id = s.topic_id WHERE t.slug IN ('moi_veshchi', 'na_zanyatii', 'ya_chitayu')"
     )).all()
-    assert len(rows) == 5 * 13 + 5 * 13 + 4 * 15 + 13
+    assert len(rows) == 5 * 15 + 5 * 15 + 4 * 17 + 15    # each lesson: 13 or 15, plus a match and an order
     for exercise_id, correct in rows:
         assert grade(session, exercise_id=exercise_id, answer=correct)
         assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})

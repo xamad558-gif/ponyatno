@@ -4,6 +4,7 @@
   "slug": "chto_eto",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "zdravstvuyte",
    "title": {
@@ -1256,6 +1257,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "chto_eto_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "кни́га"
+     },
+     {
+      "id": "w2",
+      "text": "ру́чка"
+     },
+     {
+      "id": "w3",
+      "text": "каранда́ш"
+     },
+     {
+      "id": "w4",
+      "text": "тетра́дь"
+     },
+     {
+      "id": "w5",
+      "text": "ключ"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "كتاب",
+       "en": "book",
+       "fr": "livre"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "قلم حبر",
+       "en": "pen",
+       "fr": "stylo"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "قلم رصاص",
+       "en": "pencil",
+       "fr": "crayon"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "دفتر",
+       "en": "notebook",
+       "fr": "cahier"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مفتاح",
+       "en": "key",
+       "fr": "clé"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "chto_eto_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أين هاتفي؟",
+    "en": "Put the words in order: Where is my phone?",
+    "fr": "Mettez les mots dans l’ordre : Où est mon téléphone ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Где"
+     },
+     {
+      "id": "2",
+      "text": "мой"
+     },
+     {
+      "id": "3",
+      "text": "телефо́н?"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1309,144 +1428,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s14_kniga"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "chto_eto_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s14_ruchka"
+   "ref": "s14_kniga"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s14_tetrad"
+   "ref": "s14_ruchka"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s14_slovar"
+   "ref": "s14_tetrad"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s14_telefon"
+   "ref": "s14_slovar"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s14_klyuch"
+   "ref": "s14_telefon"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s14_klyuch"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "q_chto_eto"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex14_g_thing"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex14_g_shto"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex14_g_eto"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_chto_eto"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex14_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex14_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex14_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s14_kniga"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s14_ruchka"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s14_telefon"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex14_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q14_1_pen"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q14_2_kniga"
+   "ref": "chto_eto_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q14_3_klyuch"
+   "ref": "q14_1_pen"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q14_4_tetrad"
+   "ref": "q14_2_kniga"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q14_5_listen"
+   "ref": "q14_3_klyuch"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_4_tetrad"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q14_5_listen"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q14_6_slovar"

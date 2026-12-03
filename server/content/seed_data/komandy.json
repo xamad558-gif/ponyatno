@@ -4,6 +4,7 @@
   "slug": "komandy",
   "level": "pre_a1",
   "position": 1,
+  "revision": 2,
   "topic": {
    "slug": "na_zanyatii",
    "title": {
@@ -1088,6 +1089,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "komandy_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "чита́йте"
+     },
+     {
+      "id": "w2",
+      "text": "слу́шайте"
+     },
+     {
+      "id": "w3",
+      "text": "пиши́те"
+     },
+     {
+      "id": "w4",
+      "text": "откро́йте"
+     },
+     {
+      "id": "w5",
+      "text": "закро́йте"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "اقرؤوا",
+       "en": "read",
+       "fr": "lisez"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "استمعوا",
+       "en": "listen",
+       "fr": "écoutez"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "اكتبوا",
+       "en": "write",
+       "fr": "écrivez"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "افتحوا",
+       "en": "open",
+       "fr": "ouvrez"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "أغلقوا",
+       "en": "close",
+       "fr": "fermez"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "komandy_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: استمعوا وكرّروا.",
+    "en": "Put the words in order: Listen and repeat.",
+    "fr": "Mettez les mots dans l’ordre : Écoutez et répétez."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Слу́шайте"
+     },
+     {
+      "id": "2",
+      "text": "и"
+     },
+     {
+      "id": "3",
+      "text": "повтори́те."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1141,144 +1260,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s24_chitayte"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "komandy_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s24_slushayte"
+   "ref": "s24_chitayte"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s24_pishite"
+   "ref": "s24_slushayte"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s24_smotrite"
+   "ref": "s24_pishite"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s24_otkroyte"
+   "ref": "s24_smotrite"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s24_vmeste"
+   "ref": "s24_otkroyte"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s24_vmeste"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "phr_classroom"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex24_g1"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex24_g2"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex24_g3"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_na_uroke"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex24_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex24_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex24_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s24_chitayte"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s24_slushayte"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s24_otvechayte"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex24_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q24_1"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q24_2"
+   "ref": "komandy_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q24_3"
+   "ref": "q24_1"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q24_4"
+   "ref": "q24_2"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q24_5"
+   "ref": "q24_3"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q24_5"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q24_6"
