@@ -4,6 +4,7 @@
   "slug": "moy_moya",
   "level": "pre_a1",
   "position": 2,
+  "revision": 2,
   "topic": {
    "slug": "moi_veshchi",
    "title": {
@@ -1134,6 +1135,124 @@
      "error_code": "gender"
     }
    }
+  },
+  {
+   "slug": "moy_moya_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "моя́"
+     },
+     {
+      "id": "w2",
+      "text": "твой"
+     },
+     {
+      "id": "w3",
+      "text": "твоя́"
+     },
+     {
+      "id": "w4",
+      "text": "ваш"
+     },
+     {
+      "id": "w5",
+      "text": "па́спорт"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "لي، ـي (للمؤنث)",
+       "en": "my (feminine)",
+       "fr": "ma"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "لك، ـكَ (للمذكر)",
+       "en": "your (informal, masculine)",
+       "fr": "ton"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "لك (للمؤنث)",
+       "en": "your (informal, feminine)",
+       "fr": "ta"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "لكم؛ لحضرتك (للمذكر)",
+       "en": "your (formal or plural, masculine)",
+       "fr": "votre (masculin)"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "جواز السفر",
+       "en": "passport",
+       "fr": "passeport"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "moy_moya_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: هذا كتابي.",
+    "en": "Put the words in order: This is my book.",
+    "fr": "Mettez les mots dans l’ordre : C’est mon livre."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Э́то"
+     },
+     {
+      "id": "2",
+      "text": "моя́"
+     },
+     {
+      "id": "3",
+      "text": "кни́га."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1187,144 +1306,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s20_kniga"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "moy_moya_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s20_telefon"
+   "ref": "s20_kniga"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s20_sumka"
+   "ref": "s20_telefon"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s20_pasport"
+   "ref": "s20_sumka"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s20_komnata"
+   "ref": "s20_pasport"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s20_mesto"
+   "ref": "s20_komnata"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s20_mesto"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "poss_nom"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex20_g1"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex20_g2"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex20_g3"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_vash_pasport"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex20_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex20_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex20_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s20_kniga"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s20_telefon"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s20_pasport"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex20_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q20_1"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q20_2"
+   "ref": "moy_moya_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q20_3"
+   "ref": "q20_1"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q20_4"
+   "ref": "q20_2"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q20_5"
+   "ref": "q20_3"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q20_5"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q20_6"

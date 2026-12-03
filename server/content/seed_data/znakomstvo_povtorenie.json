@@ -4,6 +4,7 @@
   "slug": "znakomstvo_povtorenie",
   "level": "pre_a1",
   "position": 6,
+  "revision": 2,
   "topic": {
    "slug": "zdravstvuyte",
    "title": {
@@ -1217,6 +1218,129 @@
      "error_code": "rule"
     }
    }
+  },
+  {
+   "slug": "znakomstvo_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "о́чень"
+     },
+     {
+      "id": "w2",
+      "text": "прия́тно"
+     },
+     {
+      "id": "w3",
+      "text": "то́же"
+     },
+     {
+      "id": "w4",
+      "text": "спаси́бо"
+     },
+     {
+      "id": "w5",
+      "text": "до свида́ния"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "جدًا",
+       "en": "very",
+       "fr": "très"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "سارّ، لطيف",
+       "en": "pleasant, nice",
+       "fr": "agréable"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "أيضًا",
+       "en": "too, also",
+       "fr": "aussi"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "شكرًا",
+       "en": "thank you",
+       "fr": "merci"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مع السلامة، إلى اللقاء",
+       "en": "goodbye",
+       "fr": "au revoir"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "znakomstvo_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أنا أيضًا من سوريا.",
+    "en": "Put the words in order: I am from Syria too.",
+    "fr": "Mettez les mots dans l’ordre : Moi aussi, je viens de Syrie."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Я"
+     },
+     {
+      "id": "2",
+      "text": "то́же"
+     },
+     {
+      "id": "3",
+      "text": "из"
+     },
+     {
+      "id": "4",
+      "text": "Си́рии."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1240,168 +1364,180 @@
   },
   {
    "position": 4,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s17_priyatno"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "znakomstvo_povtorenie_match"
   },
   {
    "position": 5,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s17_tozhe"
+   "ref": "s17_priyatno"
   },
   {
    "position": 6,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s17_menya"
+   "ref": "s17_tozhe"
   },
   {
    "position": 7,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s17_kto"
+   "ref": "s17_menya"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s17_chto"
+   "ref": "s17_kto"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s17_bye"
+   "ref": "s17_chto"
   },
   {
    "position": 10,
-   "step": 4,
-   "item_type": "grammar",
-   "ref": "phr_greeting"
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s17_bye"
   },
   {
    "position": 11,
    "step": 4,
    "item_type": "grammar",
-   "ref": "q_kto_eto"
+   "ref": "phr_greeting"
   },
   {
    "position": 12,
    "step": 4,
    "item_type": "grammar",
-   "ref": "q_chto_eto"
+   "ref": "q_kto_eto"
   },
   {
    "position": 13,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phr_origin"
+   "ref": "q_chto_eto"
   },
   {
    "position": 14,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phr_polite"
+   "ref": "phr_origin"
   },
   {
    "position": 15,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex17_g_priyatno"
+   "item_type": "grammar",
+   "ref": "phr_polite"
   },
   {
    "position": 16,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex17_g_tozhe"
+   "ref": "ex17_g_priyatno"
   },
   {
    "position": 17,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex17_g_chto"
+   "ref": "ex17_g_tozhe"
   },
   {
    "position": 18,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex17_g_chto"
+  },
+  {
+   "position": 19,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_znakomstvo"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex17_d1"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex17_d2"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex17_d3"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s17_menya"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s17_tozhe"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s17_priyatno"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex17_write"
   },
   {
-   "position": 26,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q17_1_kto"
-  },
-  {
    "position": 27,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q17_2_polite"
+   "ref": "znakomstvo_povtorenie_order"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q17_3_tozhe"
+   "ref": "q17_1_kto"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q17_4_hello"
+   "ref": "q17_2_polite"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q17_5_listen"
+   "ref": "q17_3_tozhe"
   },
   {
    "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_4_hello"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q17_5_listen"
+  },
+  {
+   "position": 33,
    "step": 8,
    "item_type": "exercise",
    "ref": "q17_6_chto"

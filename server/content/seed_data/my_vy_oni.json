@@ -4,6 +4,7 @@
   "slug": "my_vy_oni",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "ya_chitayu",
    "title": {
@@ -1342,6 +1343,124 @@
     }
    },
    "feedback": {}
+  },
+  {
+   "slug": "my_vy_oni_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "мы"
+     },
+     {
+      "id": "w2",
+      "text": "гру́ппа"
+     },
+     {
+      "id": "w3",
+      "text": "упражне́ние"
+     },
+     {
+      "id": "w4",
+      "text": "пра́вило"
+     },
+     {
+      "id": "w5",
+      "text": "язы́к"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "نحن",
+       "en": "we",
+       "fr": "nous"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "مجموعة، شعبة",
+       "en": "group, class",
+       "fr": "groupe"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "تمرين",
+       "en": "exercise",
+       "fr": "exercice"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "قاعدة",
+       "en": "rule",
+       "fr": "règle"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "لغة؛ لسان",
+       "en": "language; tongue",
+       "fr": "langue"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "my_vy_oni_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: نحن نقرأ النص.",
+    "en": "Put the words in order: We are reading the text.",
+    "fr": "Mettez les mots dans l’ordre : Nous lisons le texte."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Мы"
+     },
+     {
+      "id": "2",
+      "text": "чита́ем"
+     },
+     {
+      "id": "3",
+      "text": "текст."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1389,42 +1508,48 @@
   },
   {
    "position": 8,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s31_my"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "my_vy_oni_match"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s31_vy"
+   "ref": "s31_my"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s31_oni"
+   "ref": "s31_vy"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s31_gruppa"
+   "ref": "s31_oni"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s31_zadanie"
+   "ref": "s31_gruppa"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s31_uprazhnenie"
+   "ref": "s31_zadanie"
   },
   {
    "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s31_uprazhnenie"
+  },
+  {
+   "position": 15,
    "step": 3,
    "item_type": "verb",
    "ref": "chitat",
@@ -1443,7 +1568,7 @@
    }
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 3,
    "item_type": "verb",
    "ref": "znat",
@@ -1462,7 +1587,7 @@
    }
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 3,
    "item_type": "verb",
    "ref": "ponimat",
@@ -1481,121 +1606,127 @@
    }
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 3,
    "item_type": "exercise",
    "ref": "ex31_v1"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 3,
    "item_type": "exercise",
    "ref": "ex31_v2"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 4,
    "item_type": "grammar",
    "ref": "verb_present_pl"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex31_g1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex31_g2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex31_g3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_my_chitaem"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex31_d1"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex31_d2"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex31_d3"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s31_my"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 6,
    "item_type": "sentence",
    "ref": "s31_vy"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 6,
    "item_type": "sentence",
    "ref": "s31_yazyk"
   },
   {
-   "position": 30,
+   "position": 31,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex31_write"
   },
   {
-   "position": 31,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q31_1"
-  },
-  {
    "position": 32,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q31_2"
+   "ref": "my_vy_oni_order"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q31_3"
+   "ref": "q31_1"
   },
   {
    "position": 34,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q31_4"
+   "ref": "q31_2"
   },
   {
    "position": 35,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q31_5"
+   "ref": "q31_3"
   },
   {
    "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_4"
+  },
+  {
+   "position": 37,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q31_5"
+  },
+  {
+   "position": 38,
    "step": 8,
    "item_type": "exercise",
    "ref": "q31_6"

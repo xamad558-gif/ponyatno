@@ -4,6 +4,7 @@
   "slug": "oglushenie",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -1548,6 +1549,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "oglushenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "друг"
+     },
+     {
+      "id": "w2",
+      "text": "сад"
+     },
+     {
+      "id": "w3",
+      "text": "глаз"
+     },
+     {
+      "id": "w4",
+      "text": "зуб"
+     },
+     {
+      "id": "w5",
+      "text": "нож"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "صديق",
+       "en": "friend",
+       "fr": "ami"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "حديقة",
+       "en": "garden",
+       "fr": "jardin"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "عين",
+       "en": "eye",
+       "fr": "œil"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "سن، ضرس",
+       "en": "tooth",
+       "fr": "dent"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "سكين",
+       "en": "knife",
+       "fr": "couteau"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "oglushenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «صديق».",
+    "en": "Put the letters in order to write “friend”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « ami »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "д"
+     },
+     {
+      "id": "2",
+      "text": "р"
+     },
+     {
+      "id": "3",
+      "text": "у"
+     },
+     {
+      "id": "4",
+      "text": "г"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1589,144 +1713,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s9_drug"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "oglushenie_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s9_sad"
+   "ref": "s9_drug"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s9_nozh"
+   "ref": "s9_sad"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s9_muzh"
+   "ref": "s9_nozh"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s9_zub"
+   "ref": "s9_muzh"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s9_glaz"
+   "ref": "s9_zub"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s9_glaz"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_devoicing"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex9_g_drug"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex9_g_nozh"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex9_g_glaz"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_drug"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex9_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex9_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex9_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s9_drug"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s9_sad"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s9_nozh"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex9_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q9_1_zub"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q9_2_drug"
+   "ref": "oglushenie_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q9_3_nozh"
+   "ref": "q9_1_zub"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q9_4_khleb"
+   "ref": "q9_2_drug"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q9_5_listen"
+   "ref": "q9_3_nozh"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_4_khleb"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q9_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q9_6_sad"
