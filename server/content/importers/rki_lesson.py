@@ -7,6 +7,16 @@ a later lesson can point at a word taught earlier.
 Step 8 (the lesson test) is stored as ``answer_mode='server'`` exercises of
 the lesson but gets no lesson item: quiz questions are served by
 ``/me/quizzes``, never by the lesson endpoint, because they carry the answer.
+
+A lesson already in the database is left alone, except that new pictures and
+sounds are attached. A file whose ``lesson.revision`` is higher than the
+stored one replaces the lesson's content: its items are rebuilt from the file,
+an exercise that did not change keeps its row (and the answers that point at
+it), and an exercise the file no longer has goes back to ``draft`` instead of
+being deleted, so old answers and quizzes still find it. The lesson keeps its
+id, so progress and homework stay with it; the new revision makes students
+start a new attempt. A lesson an editor has opened (draft or review) is never
+replaced from a file.
 """
 
 from __future__ import annotations
@@ -57,6 +67,7 @@ class LessonFileError(ValueError):
 class ImportResult:
     lesson_id: int
     created: bool
+    replaced: bool = False
 
 
 class RkiLessonImporter:
@@ -255,6 +266,24 @@ class RkiLessonImporter:
         return dialogue
 
     def _exercise(self, entry: dict) -> Exercise:
+        row = self._exercise_row(entry)
+        same = next((old for old in self.old_exercises if self._same_exercise(old, row)), None)
+        if same is None:
+            return self._add(row)
+        self.old_exercises.remove(same)
+        same.status = "published"
+        return same
+
+    # What a student sees and how the answer is checked. Two rows equal in
+    # these are the same exercise, whatever their ids.
+    EXERCISE_FIELDS = ("kind", "answer_mode", "grammar_code", "lexeme_id", "verb_form_id", "image_id",
+                       "prompt_target", "prompt_explain", "hint_explain", "payload", "correct")
+
+    @classmethod
+    def _same_exercise(cls, old: Exercise, new: Exercise) -> bool:
+        return all(getattr(old, name) == getattr(new, name) for name in cls.EXERCISE_FIELDS)
+
+    def _exercise_row(self, entry: dict) -> Exercise:
         kind = entry["kind"]
         source = entry.get("payload") or {}
         if kind in CHOICE_KINDS:
@@ -287,8 +316,7 @@ class RkiLessonImporter:
 
         concept = entry.get("concept")
         verb_form = entry.get("verb_form")
-        return self._add(
-            Exercise(**present(
+        return Exercise(**present(
                 kind=kind,
                 answer_mode=entry["answer_mode"],
                 level_code=self.level.code,
@@ -297,7 +325,8 @@ class RkiLessonImporter:
                 grammar_code=entry.get("grammar_code"),
                 lexeme_id=self.words[concept].id if concept else None,
                 verb_form_id=self._verb_form(verb_form).id if verb_form else None,
-                image_id=self._scene(entry["scene"]).id if kind == "locate" else None,
+                image_id=(self._scene(entry["scene"]).id if kind == "locate"
+                          else self._picture(entry["image"]).id if entry.get("image") else None),
                 prompt_target=entry.get("prompt_target"),
                 prompt_explain=entry.get("prompt_explain"),
                 hint_explain=entry.get("hint_explain"),
@@ -306,7 +335,6 @@ class RkiLessonImporter:
                 source="authored",
                 status="published",
             ))
-        )
 
     @staticmethod
     def _check_tiles(entry: dict, payload: dict, correct: dict) -> None:
@@ -477,10 +505,14 @@ class RkiLessonImporter:
         self.topic = self._topic()
 
         found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
-        if found:
+        revision = self.meta.get("revision", 1)
+        if found and (revision <= found.revision or found.status != "published"):
             self._attach_pictures(found)
             self._attach_audio()
             return ImportResult(lesson_id=found.id, created=False)
+        if found:
+            self._replace(found, revision)
+            return ImportResult(lesson_id=found.id, created=False, replaced=True)
 
         self.lesson = self._add(
             Lesson(
@@ -492,9 +524,31 @@ class RkiLessonImporter:
                 author_id=self.author_id,
                 status="published",
                 published_at=datetime.now(UTC),
+                revision=revision,
             )
         )
+        self.old_exercises: list[Exercise] = []
+        self._build()
+        return ImportResult(lesson_id=self.lesson.id, created=True)
 
+    def _replace(self, lesson: Lesson, revision: int) -> None:
+        """Rebuild a published lesson from a newer file, keeping its id."""
+        self.lesson = lesson
+        lesson.title = self.meta["title"]
+        lesson.objective = self.meta.get("objective")
+        lesson.position = self.meta["position"]
+        lesson.revision = revision
+        for item in self.session.scalars(select(LessonItem).filter_by(lesson_id=lesson.id)):
+            self.session.delete(item)
+        self.session.flush()
+        self.old_exercises = list(self.session.scalars(
+            select(Exercise).filter_by(lesson_id=lesson.id).order_by(Exercise.id)))
+        self._build()
+        for gone in self.old_exercises:
+            gone.status = "draft"
+        self.session.flush()
+
+    def _build(self) -> None:
         doc = self.doc
         self.words = {c["slug"]: self._concept(c) for c in doc.get("concepts", [])}
         for verb in doc.get("verbs", []):
@@ -517,7 +571,6 @@ class RkiLessonImporter:
             )
         self._attach_pictures(self.lesson)
         self._attach_audio()
-        return ImportResult(lesson_id=self.lesson.id, created=True)
 
 
 def import_lesson(session: Session, doc: dict, author_id: int) -> ImportResult:

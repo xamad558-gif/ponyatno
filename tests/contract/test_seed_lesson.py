@@ -793,3 +793,99 @@ def test_seeding_again_adds_no_picture_twice(session, db):
     session.flush()
     assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
     assert db.execute(text("SELECT image_id FROM concept WHERE slug = 'kot'")).scalar_one() is not None
+
+
+# --- a newer lesson file replaces the lesson -----------------------------------
+
+def _first_file() -> dict:
+    import json
+
+    from server.content.seed import SEED_DATA
+    return json.loads((SEED_DATA / f"{FIRST}.json").read_text(encoding="utf8"))
+
+
+def _statuses(db, lesson_id: int) -> dict[int, str]:
+    return dict(db.execute(text("SELECT id, status FROM exercise WHERE lesson_id = :l"), {"l": lesson_id}).all())
+
+
+def _newer_first_file() -> dict:
+    """bukvy_1 one revision on: the letter order is gone, one prompt reworded."""
+    doc = _first_file()
+    doc["lesson"]["revision"] = doc["lesson"].get("revision", 1) + 1
+    doc["exercises"] = [e for e in doc["exercises"] if e["slug"] != "b1_order"]
+    doc["items"] = [i for i in doc["items"] if i["ref"] != "b1_order"]
+    for position, item in enumerate(doc["items"], 1):
+        item["position"] = position
+    match = next(e for e in doc["exercises"] if e["slug"] == "b1_match")
+    match["prompt_explain"] = {**match["prompt_explain"], "ar": "صِل الكلمة بمعناها."}
+    return doc
+
+
+def test_a_newer_file_replaces_the_lesson_and_keeps_its_id(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    before = _statuses(db, lesson_id)
+    result = import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    assert (result.lesson_id, result.created, result.replaced) == (lesson_id, False, True)
+    after = _statuses(db, lesson_id)
+    # Nothing is deleted: the reworded match is a new row, the old one and the
+    # dropped order go back to draft, everything else keeps its row.
+    assert set(before) < set(after) and len(after) == len(before) + 1
+    drafts = {i for i, status in after.items() if status == "draft"}
+    assert len(drafts) == 2 and drafts <= set(before)
+    kinds = dict(db.execute(text("SELECT id, kind FROM exercise WHERE id = ANY(:ids)"), {"ids": list(drafts)}).all())
+    assert sorted(kinds.values()) == ["match", "order"]
+    served = db.execute(text(
+        "SELECT exercise_id FROM lesson_item WHERE lesson_id = :l AND exercise_id IS NOT NULL"), {"l": lesson_id}).scalars().all()
+    assert not set(served) & drafts and len(served) == len(set(served))
+    assert db.execute(text("SELECT revision FROM lesson WHERE id = :l"), {"l": lesson_id}).scalar_one() == \
+        _newer_first_file()["lesson"]["revision"]
+
+
+def test_the_newer_lesson_is_what_students_get(client, db, session, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    items = first(client, db, seeded)["items"]
+    assert [i.get("exercise_type") for i in items].count("order") == 0
+    match = next(i for i in items if i.get("exercise_type") == "match")
+    assert match["prompt_explain"] == "صِل الكلمة بمعناها."
+
+
+def test_an_answer_to_a_dropped_exercise_keeps_its_exercise(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    order = db.execute(text("SELECT id FROM exercise WHERE lesson_id = :l AND kind = 'order'"), {"l": lesson_id}).scalar_one()
+    import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    assert db.execute(text("SELECT status FROM exercise WHERE id = :e"), {"e": order}).scalar_one() == "draft"
+    assert grade(session, exercise_id=order, answer={"order": ["1", "2", "3"]})
+
+
+def test_the_same_revision_changes_nothing(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    doc = _newer_first_file()
+    doc["lesson"]["revision"] = _first_file()["lesson"].get("revision", 1)
+    items = db.execute(text("SELECT id FROM lesson_item WHERE lesson_id = :l ORDER BY id"), {"l": lesson_id}).scalars().all()
+    result = import_lesson(session, doc, author_id=1)
+    session.flush()
+    assert not result.replaced
+    assert db.execute(text("SELECT id FROM lesson_item WHERE lesson_id = :l ORDER BY id"), {"l": lesson_id}).scalars().all() == items
+    assert "draft" not in _statuses(db, lesson_id).values()
+
+
+def test_a_lesson_an_editor_has_open_is_not_replaced(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    db.execute(text("UPDATE lesson SET status = 'review', published_at = NULL WHERE id = :l"), {"l": lesson_id})
+    result = import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    assert not result.replaced
+    assert "draft" not in _statuses(db, lesson_id).values()
