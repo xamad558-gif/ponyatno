@@ -1,11 +1,11 @@
 # Render blueprint: the API on the free plan. See docs/deploy/DEPLOY.md.
 #
-# Each start brings the schema up to date and loads the demonstration
-# lessons; both steps change nothing when there is nothing to do. The free
+# Each start brings the schema up to date and loads the lessons; with
+# DEMO_PASSWORD set it also prepares the demonstration accounts. The free
 # plan has no pre-deploy command, so they run here.
 #
-# Pictures are served by the API from server/content/media (no S3_ENDPOINT),
-# as in development.
+# Pictures and recordings are served by the API from server/content/media
+# (no S3_ENDPOINT), as in development.
 
 services:
   - type: web
@@ -16,7 +16,7 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: >-
       alembic upgrade head &&
-      python -m server.content.seed &&
+      if [ -n "$DEMO_PASSWORD" ]; then python -m server.demo; else python -m server.content.seed; fi &&
       uvicorn server.main:app --host 0.0.0.0 --port $PORT
       --proxy-headers --forwarded-allow-ips='*'
     healthCheckPath: /health
@@ -31,4 +31,8 @@ services:
         generateValue: true
       # The Netlify address, e.g. https://ponyatno.netlify.app
       - key: CORS_ORIGINS
+        sync: false
+      # Optional: the password of the six demonstration accounts (server/demo.py).
+      # Leave it empty to load the lessons only.
+      - key: DEMO_PASSWORD
         sync: false
