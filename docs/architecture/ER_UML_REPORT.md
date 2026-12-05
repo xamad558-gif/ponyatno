@@ -631,7 +631,7 @@ stateDiagram-v2
 - Validation must cover required locales, Russian linguistic quality, references, exercises, accessibility-relevant text, and provenance where imported.
 - `publish` and `archive` require authorization. Before implementation, the team must decide whether audit history is an append-only table, external event sink, or both, and define actor/time/reason fields and retention.
 - Invalid transitions, such as `Draft → Published` without validation, are rejected by the content service and tested. A checked status column alone cannot validate cross-row translation or exercise completeness.
-- Revision numbering is decided: a revision number is allocated when a new revision is created, either by an editor opening one (Д-18) or by importing a lesson file with a higher `lesson.revision` (Д-60), never at publish time. A newer file rebuilds a published lesson's items and keeps its id; exercises it drops go back to `draft` instead of being deleted. Archived-content restoration is still intentionally omitted.
+- Revision numbering is decided: a revision number is allocated when a new revision is created, either by an editor opening one (Д-18) or by importing a lesson file with a higher `lesson.revision` (Д-60), never at publish time. A newer file rebuilds a published lesson's items and keeps its id; exercises it drops are withdrawn (migration 004, Д-52) instead of being deleted, and `lesson_progress.lesson_revision` keeps the revision a result was earned on (Д-61). Archived-content restoration is still intentionally omitted.
 
 ## 11. Decision and enforcement log
 

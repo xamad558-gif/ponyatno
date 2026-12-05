@@ -12,9 +12,12 @@ teacher reports — keys off the ``grammar_code`` it carries.
 
 from __future__ import annotations
 
+from datetime import datetime
+
 from sqlalchemy import (
     BigInteger,
     CheckConstraint,
+    DateTime,
     ForeignKey,
     Index,
     Integer,
@@ -29,6 +32,7 @@ from ...core.base import Base, IdMixin, TimestampMixin
 from ...core.constants import (
     AnswerMode,
     ContentSource,
+    ContentStatus,
     ExerciseKind,
     PublishStatus,
     enum_check,
@@ -62,8 +66,10 @@ class GrammarRule(Base, IdMixin, TimestampMixin):
     explanation: Mapped[dict | None] = mapped_column(JSONB)
     position: Mapped[int] = mapped_column(Integer, nullable=False)
     status: Mapped[str] = mapped_column(
-        Text, nullable=False, default=PublishStatus.DRAFT
+        Text, nullable=False, default=ContentStatus.DRAFT
     )
+    # 004: published content is withdrawn, never deleted (Д-52).
+    withdrawn_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
     __table_args__ = (
         UniqueConstraint("code"),
@@ -72,7 +78,11 @@ class GrammarRule(Base, IdMixin, TimestampMixin):
         # the same slot — same pattern as topic and lesson.
         UniqueConstraint("level_code", "position"),
         CheckConstraint("position > 0", name="position_positive"),
-        enum_check("status", PublishStatus, name="status_valid"),
+        enum_check("status", ContentStatus, name="status_valid"),
+        CheckConstraint(
+            "(status = 'withdrawn') = (withdrawn_at IS NOT NULL)",
+            name="withdrawn_at_matches_status",
+        ),
         # No index on level_code alone: UNIQUE(level_code, position) covers it.
         *lang_map_checks("title", requires_ru=True),
         *lang_map_checks("explanation"),
@@ -250,14 +260,20 @@ class Exercise(Base, IdMixin, TimestampMixin):
         Text, nullable=False, default=ContentSource.AUTHORED
     )
     status: Mapped[str] = mapped_column(
-        Text, nullable=False, default=PublishStatus.DRAFT
+        Text, nullable=False, default=ContentStatus.DRAFT
     )
+    # 004: published content is withdrawn, never deleted (Д-52).
+    withdrawn_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
     __table_args__ = (
         enum_check("kind", ExerciseKind, name="kind_valid"),
         enum_check("answer_mode", AnswerMode, name="answer_mode_valid"),
         enum_check("source", ContentSource, name="source_valid"),
-        enum_check("status", PublishStatus, name="status_valid"),
+        enum_check("status", ContentStatus, name="status_valid"),
+        CheckConstraint(
+            "(status = 'withdrawn') = (withdrawn_at IS NOT NULL)",
+            name="withdrawn_at_matches_status",
+        ),
         CheckConstraint(
             "num_nonnulls(lexeme_id, verb_form_id) <= 1",
             name="at_most_one_target",
