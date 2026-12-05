@@ -110,6 +110,7 @@ def finish_first_unit(session: Session, student: UserAccount) -> int:
             row = LessonProgress(user_id=student.id, lesson_id=lesson.id)
             session.add(row)
         row.status, row.score = "completed", 90
+        row.lesson_revision = lesson.revision  # the revision the result belongs to (Д-61)
         row.started_at = row.started_at or now
         row.completed_at = row.completed_at or now
     session.flush()
