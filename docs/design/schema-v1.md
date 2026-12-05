@@ -99,7 +99,7 @@ CREATE DOMAIN lang_code AS text
 `id` · `topic_id` FK · `slug` · `title` jsonb · `objective` jsonb · `position` · `status` CHECK(draft, review, published) · `revision` int default 1 · `author_id` FK · `published_at` null
 UNIQUE(`topic_id`, `slug`)
 
-`revision` يُعطى عند إنشاء نسخة جديدة، لا عند النشر: حين يفتح المحرّر نسخة للتعديل (Д-18)، أو حين يُستورد ملف الدرس برقم نسخة أعلى (Д-60). `attempt.lesson_revision` يسجّله، فيبقى معروفًا أي نسخة درسها الطالب. `lesson_progress` لا يسجّله (الفجوة F1 في `docs/TEST_REPORT_2026-11-07.md`).
+`revision` يُعطى عند إنشاء نسخة جديدة، لا عند النشر: حين يفتح المحرّر نسخة للتعديل (Д-18)، أو حين يُستورد ملف الدرس برقم نسخة أعلى (Д-60). `attempt.lesson_revision` يسجّله، فيبقى معروفًا أي نسخة درسها الطالب. و`lesson_progress.lesson_revision` يسجّل النسخة التي حصل عليها الطالب على نتيجته (الهجرة 004، Д-61)، فسُدّت الفجوة F1.
 
 ### lesson_item
 `id` · `lesson_id` FK · `position` · `item_type` CHECK · ثم `lexeme_id`, `sentence_id`, `grammar_rule_id`, `dialogue_id`, `exercise_id` — كلها nullable مع:

@@ -847,15 +847,17 @@ def test_a_newer_file_replaces_the_lesson_and_keeps_its_id(session, db, seeded):
     assert (result.lesson_id, result.created, result.replaced) == (lesson_id, False, True)
     after = _statuses(db, lesson_id)
     # Nothing is deleted: the reworded match is a new row, the old one and the
-    # dropped order go back to draft, everything else keeps its row.
+    # dropped order are withdrawn (Д-52), everything else keeps its row.
     assert set(before) < set(after) and len(after) == len(before) + 1
-    drafts = {i for i, status in after.items() if status == "draft"}
-    assert len(drafts) == 2 and drafts <= set(before)
-    kinds = dict(db.execute(text("SELECT id, kind FROM exercise WHERE id = ANY(:ids)"), {"ids": list(drafts)}).all())
+    gone = {i for i, status in after.items() if status == "withdrawn"}
+    assert len(gone) == 2 and gone <= set(before)
+    assert db.execute(text("SELECT bool_and(withdrawn_at IS NOT NULL) FROM exercise WHERE id = ANY(:ids)"),
+                      {"ids": list(gone)}).scalar_one()
+    kinds = dict(db.execute(text("SELECT id, kind FROM exercise WHERE id = ANY(:ids)"), {"ids": list(gone)}).all())
     assert sorted(kinds.values()) == ["match", "order"]
     served = db.execute(text(
         "SELECT exercise_id FROM lesson_item WHERE lesson_id = :l AND exercise_id IS NOT NULL"), {"l": lesson_id}).scalars().all()
-    assert not set(served) & drafts and len(served) == len(set(served))
+    assert not set(served) & gone and len(served) == len(set(served))
     assert db.execute(text("SELECT revision FROM lesson WHERE id = :l"), {"l": lesson_id}).scalar_one() == \
         _newer_first_file()["lesson"]["revision"]
 
@@ -878,8 +880,22 @@ def test_an_answer_to_a_dropped_exercise_keeps_its_exercise(session, db, seeded)
     order = db.execute(text("SELECT id FROM exercise WHERE lesson_id = :l AND kind = 'order'"), {"l": lesson_id}).scalar_one()
     import_lesson(session, _newer_first_file(), author_id=1)
     session.flush()
-    assert db.execute(text("SELECT status FROM exercise WHERE id = :e"), {"e": order}).scalar_one() == "draft"
+    assert db.execute(text("SELECT status FROM exercise WHERE id = :e"), {"e": order}).scalar_one() == "withdrawn"
     assert grade(session, exercise_id=order, answer={"order": ["1", "2", "3"]})
+
+
+def test_an_exercise_that_comes_back_is_published_again_on_its_own_row(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    order = db.execute(text("SELECT id FROM exercise WHERE lesson_id = :l AND kind = 'order'"), {"l": lesson_id}).scalar_one()
+    import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    again = _first_file()
+    again["lesson"]["revision"] = _newer_first_file()["lesson"]["revision"] + 1
+    import_lesson(session, again, author_id=1)
+    session.flush()
+    assert db.execute(text("SELECT status, withdrawn_at FROM exercise WHERE id = :e"), {"e": order}).one() ==         ("published", None)
 
 
 def test_the_same_revision_changes_nothing(session, db, seeded):
@@ -893,7 +909,7 @@ def test_the_same_revision_changes_nothing(session, db, seeded):
     session.flush()
     assert not result.replaced
     assert db.execute(text("SELECT id FROM lesson_item WHERE lesson_id = :l ORDER BY id"), {"l": lesson_id}).scalars().all() == items
-    assert "draft" not in _statuses(db, lesson_id).values()
+    assert "withdrawn" not in _statuses(db, lesson_id).values()
 
 
 def test_a_lesson_an_editor_has_open_is_not_replaced(session, db, seeded):
@@ -904,4 +920,4 @@ def test_a_lesson_an_editor_has_open_is_not_replaced(session, db, seeded):
     result = import_lesson(session, _newer_first_file(), author_id=1)
     session.flush()
     assert not result.replaced
-    assert "draft" not in _statuses(db, lesson_id).values()
+    assert "withdrawn" not in _statuses(db, lesson_id).values()

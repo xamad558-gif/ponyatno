@@ -31,6 +31,29 @@ class LessonStatus(StrEnum):
     DRAFT = "draft"
     REVIEW = "review"
     PUBLISHED = "published"
+    WITHDRAWN = "withdrawn"      # 004: published content is withdrawn (Д-52)
+
+
+class ContentStatus(StrEnum):
+    """exercise and grammar_rule: draft -> published -> withdrawn (Д-52)."""
+
+    DRAFT = "draft"
+    PUBLISHED = "published"
+    WITHDRAWN = "withdrawn"
+
+
+class LexemeStatus(StrEnum):
+    """004: a word has no draft stage of its own; it is active or withdrawn."""
+
+    ACTIVE = "active"
+    WITHDRAWN = "withdrawn"
+
+
+class CardStatus(StrEnum):
+    """004: a card of withdrawn content is suspended, not deleted (Д-61а)."""
+
+    ACTIVE = "active"
+    SUSPENDED = "suspended"
 
 
 class LessonItemType(StrEnum):
