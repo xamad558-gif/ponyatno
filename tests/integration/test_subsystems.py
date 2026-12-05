@@ -7,7 +7,7 @@ analysis for the group -> review cards -> a quiz with snapshots -> translation
 by the student's language -> deletions.
 
 Each test runs inside a transaction that is rolled back. ``xfail`` marks an
-open gap, not a success: F1, F3 and G2 stay listed until they are closed (G1 is closed).
+open gap, not a success. F1, F3 and G2 were closed by migrations 004 and 005, G1 in the service.
 """
 
 from __future__ import annotations
@@ -390,8 +390,8 @@ def test_one_word_has_separate_cards_per_aspect_and_no_duplicates(db, world):
 def make_quiz(db, w, group: int) -> tuple[int, int]:
     quiz = one(
         db,
-        "INSERT INTO quiz (author_id, study_group_id, title, question_count, seed) "
-        "VALUES (:t, :g, 'Тест 1', 1, 42) RETURNING id",
+        "INSERT INTO quiz (author_id, study_group_id, title, question_count, seed, content_version) "
+        "VALUES (:t, :g, 'Тест 1', 1, 42, 'bank-1-test') RETURNING id",
         t=w.teacher, g=group,
     )
     question = one(
@@ -553,17 +553,17 @@ def test_learner_tables_reach_content_through_sixteen_keys(db):
     assert len(crossing) == 16
 
 
-# --- open gaps: each stays xfail until it is really closed -------------------------------
+# --- gaps closed by migrations 004 and 005 ----------------------------------------------
 
-@pytest.mark.xfail(strict=True, raises=AssertionError, reason="F1: lesson_progress has no lesson revision; needs migration 004")
-def test_f1_lesson_progress_records_the_revision(db):
-    columns = db.execute(text(
-        "SELECT column_name FROM information_schema.columns WHERE table_name = 'lesson_progress'"
-    )).scalars().all()
-    assert "lesson_revision" in columns
+def test_f1_lesson_progress_records_the_revision(db, world):
+    db.execute(text("INSERT INTO lesson_progress (user_id, lesson_id, lesson_revision) VALUES (:u, :l, 1)"),
+               {"u": world.amina, "l": world.lesson})
+    with pytest.raises(IntegrityError):
+        with db.begin_nested():
+            db.execute(text("INSERT INTO lesson_progress (user_id, lesson_id) VALUES (:u, :l)"),
+                       {"u": world.jean, "l": world.lesson})
 
 
-@pytest.mark.xfail(strict=True, raises=pytest.fail.Exception, reason="F3: quiz_question.kind has no CHECK; needs migration 004")
 def test_f3_quiz_question_kind_is_checked(db, world):
     quiz, _ = make_quiz(db, world, make_group(db, world))
     with pytest.raises(IntegrityError):
@@ -581,9 +581,7 @@ def test_g1_a_review_card_needs_a_russian_word():
     from server.learner.services.review_card import NotRussian, ReviewCardService  # noqa: F401
 
 
-@pytest.mark.xfail(strict=True, raises=IntegrityError,
-                   reason="G2: UNIQUE(learning_list_id, position) is not deferrable; the service must shift in two steps")
-def test_g2_two_words_swap_places_in_one_update(db, world):
+def _list(db, world) -> int:
     words = one(
         db,
         "INSERT INTO learning_list (owner_user_id, title) VALUES (:u, 'Мои слова') RETURNING id",
@@ -594,8 +592,80 @@ def test_g2_two_words_swap_places_in_one_update(db, world):
              "VALUES (:w, :a, 1), (:w, :b, 2)"),
         {"w": words, "a": world.noun, "b": world.verb},
     )
-    with db.begin_nested():
-        db.execute(
-            text("UPDATE list_item SET position = 3 - position WHERE learning_list_id = :w"),
-            {"w": words},
-        )
+    return words
+
+
+def _order(db, words: int) -> list[int]:
+    return db.execute(text("SELECT lexeme_id FROM list_item WHERE learning_list_id = :w ORDER BY position"),
+                      {"w": words}).scalars().all()
+
+
+def test_g2_two_words_swap_places_in_one_update(db, world):
+    words = _list(db, world)
+    db.execute(text("UPDATE list_item SET position = 3 - position WHERE learning_list_id = :w"), {"w": words})
+    assert _order(db, words) == [world.verb, world.noun]
+
+
+def test_g2_a_real_duplicate_position_is_still_rejected(db, world):
+    words = _list(db, world)
+    with pytest.raises(IntegrityError):
+        with db.begin_nested():
+            db.execute(text("UPDATE list_item SET position = 1 WHERE learning_list_id = :w"), {"w": words})
+
+
+# --- withdrawal instead of deletion (Д-52) and the service guards -------------------------
+
+def test_a_withdrawn_lesson_keeps_its_publication_date(db, world):
+    db.execute(text("UPDATE lesson SET status = 'published', published_at = now() WHERE id = :l"),
+               {"l": world.lesson})
+    db.execute(text("UPDATE lesson SET status = 'withdrawn', withdrawn_at = now() WHERE id = :l"),
+               {"l": world.lesson})
+    assert one(db, "SELECT published_at IS NOT NULL FROM lesson WHERE id = :l", l=world.lesson)
+
+
+def test_withdrawal_has_a_date_and_a_lesson_must_have_been_published(db, world):
+    for sql in ("UPDATE exercise SET status = 'withdrawn' WHERE id = :x",
+                "UPDATE lexeme SET status = 'withdrawn' WHERE id = :x",
+                "UPDATE lesson SET status = 'withdrawn', withdrawn_at = now(), published_at = NULL WHERE id = :x"):
+        target = world.lesson if "lesson" in sql else world.prep if "exercise" in sql else world.noun
+        with pytest.raises(IntegrityError):
+            with db.begin_nested():
+                db.execute(text(sql), {"x": target})
+
+def test_reorder_list_sets_the_new_order_in_one_call(db, world):
+    from server.learner.services.guards import reorder_list
+
+    words = _list(db, world)
+    reorder_list(db, learning_list_id=words, lexeme_ids=[world.verb, world.noun])
+    assert _order(db, words) == [world.verb, world.noun]
+
+
+def test_reorder_list_refuses_other_words(db, world):
+    from server.learner.services.guards import ListMismatch, reorder_list
+
+    words = _list(db, world)
+    for wrong in ([world.noun], [world.noun, world.noun], [world.noun, world.verb_form]):
+        with pytest.raises(ListMismatch):
+            reorder_list(db, learning_list_id=words, lexeme_ids=wrong)
+
+
+def test_withdrawing_a_word_suspends_its_cards_and_its_verb_form_cards(db, world):
+    from server.learner.services.guards import suspend_cards
+
+    db.execute(text(CARD), dict(u=world.amina, t="meaning", l=world.verb, v=None))
+    db.execute(text(CARD), dict(u=world.amina, t="verb_conjugation", l=None, v=world.verb_form))
+    db.execute(text(CARD), dict(u=world.amina, t="meaning", l=world.noun, v=None))
+    assert suspend_cards(db, lexeme_id=world.verb) == 2
+    first = one(db, "SELECT max(suspended_at) FROM review_card WHERE status = 'suspended'")
+    assert suspend_cards(db, lexeme_id=world.verb) == 0
+    assert one(db, "SELECT max(suspended_at) FROM review_card WHERE status = 'suspended'") == first
+    assert one(db, "SELECT count(*) FROM review_card WHERE status = 'active'") == 1
+
+
+def test_suspend_cards_needs_exactly_one_target(db, world):
+    from server.learner.services.guards import suspend_cards
+
+    with pytest.raises(ValueError):
+        suspend_cards(db)
+    with pytest.raises(ValueError):
+        suspend_cards(db, lexeme_id=world.noun, grammar_rule_id=world.rule)

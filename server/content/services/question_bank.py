@@ -14,6 +14,7 @@ module and :mod:`grading`, never through content tables directly.
 
 from __future__ import annotations
 
+import hashlib
 import random
 from collections.abc import Mapping
 from dataclasses import dataclass, replace
@@ -70,6 +71,18 @@ def _published_exercises():
             Topic.status == PublishStatus.PUBLISHED,
         )
     )
+
+
+def version(session: Session) -> str:
+    """Which state of the bank a test is drawn from (Д-51, ``quiz.content_version``).
+
+    A hash of the published exercises the bank offers and when each last
+    changed: the same seed on the same version gives the same questions."""
+    rows = session.execute(
+        _published_exercises().with_only_columns(Exercise.id, Exercise.updated_at).order_by(Exercise.id)
+    ).all()
+    digest = hashlib.sha256("".join(f"{i}:{t.isoformat()};" for i, t in rows).encode()).hexdigest()
+    return f"bank-{len(rows)}-{digest[:16]}"
 
 
 def snapshot(exercise: Exercise) -> Question:

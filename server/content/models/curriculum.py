@@ -136,6 +136,8 @@ class Lesson(Base, IdMixin, TimestampMixin):
         BigInteger, ForeignKey("user_account.id", ondelete="RESTRICT"), nullable=False
     )
     published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    # 004: published content is withdrawn, never deleted (Д-52).
+    withdrawn_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     # 003: the picture on the lesson's opening screen (Д-45).
     cover_image_id: Mapped[int | None] = mapped_column(
         BigInteger, ForeignKey("media_asset.id", ondelete="RESTRICT")
@@ -156,8 +158,14 @@ class Lesson(Base, IdMixin, TimestampMixin):
         CheckConstraint("position > 0", name="position_positive"),
         # A published lesson always has a timestamp; a draft never does.
         CheckConstraint(
-            "(status = 'published') = (published_at IS NOT NULL)",
+            # 004: a withdrawn lesson keeps the date it was published, and
+            # only something that was published can be withdrawn (Д-52).
+            "(status IN ('published', 'withdrawn')) = (published_at IS NOT NULL)",
             name="published_at_matches_status",
+        ),
+        CheckConstraint(
+            "(status = 'withdrawn') = (withdrawn_at IS NOT NULL)",
+            name="withdrawn_at_matches_status",
         ),
         *lang_map_checks("title", requires_ru=True),
         *lang_map_checks("objective"),

@@ -56,7 +56,7 @@ def _quiz(session: Session, teacher: UserAccount, group: StudyGroup, title: str,
         raise ApiError(422, "bank_empty", "No test questions for this topic yet.") from exc
     quiz = Quiz(author_id=teacher.id, study_group_id=group.id, title=title, grammar_code=grammar_code,
                 question_count=len(questions), kinds=sorted({q.kind for q in questions}), seed=seed,
-                source="procedural", status="approved")
+                content_version=bank.version(session), source="procedural", status="approved")
     quiz.questions = [
         QuizQuestion(position=i, kind=q.kind, exercise_id=q.exercise_id, lexeme_id=q.lexeme_id,
                      verb_form_id=q.verb_form_id, grammar_code=q.grammar_code,
