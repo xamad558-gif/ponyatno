@@ -12,8 +12,8 @@ A lesson already in the database is left alone, except that new pictures and
 sounds are attached. A file whose ``lesson.revision`` is higher than the
 stored one replaces the lesson's content: its items are rebuilt from the file,
 an exercise that did not change keeps its row (and the answers that point at
-it), and an exercise the file no longer has goes back to ``draft`` instead of
-being deleted, so old answers and quizzes still find it. The lesson keeps its
+it), and an exercise the file no longer has is withdrawn (Д-52) instead of being
+deleted, so old answers and quizzes still find it. The lesson keeps its
 id, so progress and homework stay with it; the new revision makes students
 start a new attempt. A lesson an editor has opened (draft or review) is never
 replaced from a file. Decision Д-60.
@@ -271,7 +271,7 @@ class RkiLessonImporter:
         if same is None:
             return self._add(row)
         self.old_exercises.remove(same)
-        same.status = "published"
+        same.status, same.withdrawn_at = "published", None
         return same
 
     # What a student sees and how the answer is checked. Two rows equal in
@@ -544,8 +544,11 @@ class RkiLessonImporter:
         self.old_exercises = list(self.session.scalars(
             select(Exercise).filter_by(lesson_id=lesson.id).order_by(Exercise.id)))
         self._build()
+        # Published is withdrawn, never deleted (Д-52); a draft stays a draft.
+        now = datetime.now(UTC)
         for gone in self.old_exercises:
-            gone.status = "draft"
+            if gone.status == "published":
+                gone.status, gone.withdrawn_at = "withdrawn", now
         self.session.flush()
 
     def _build(self) -> None:

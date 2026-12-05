@@ -106,7 +106,7 @@ def start(session: Session, user: UserAccount, topic_id: int) -> dict[str, Any]:
     questions = bank.pick(session, topic_id=topic_id, count=QUESTIONS, seed=seed)
     quiz = Quiz(author_id=user.id, study_group_id=None, topic_id=topic_id, title=f"Итоговый тест: {title}",
                 question_count=len(questions), kinds=sorted({q.kind for q in questions}), seed=seed,
-                source="procedural", status="approved")
+                content_version=bank.version(session), source="procedural", status="approved")
     quiz.questions = [
         QuizQuestion(position=i, kind=q.kind, exercise_id=q.exercise_id, lexeme_id=q.lexeme_id,
                      verb_form_id=q.verb_form_id, grammar_code=q.grammar_code,

@@ -34,7 +34,7 @@ from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from ...core.base import Base, IdMixin, TimestampMixin
-from ...core.constants import enum_check
+from ...core.constants import ExerciseKind, enum_check
 
 
 class Quiz(Base, IdMixin, TimestampMixin):
@@ -71,6 +71,15 @@ class Quiz(Base, IdMixin, TimestampMixin):
     question_count: Mapped[int] = mapped_column(Integer, nullable=False)
     kinds: Mapped[list | None] = mapped_column(JSONB)
     seed: Mapped[int | None] = mapped_column(BigInteger)
+    # 004: which state of the exercise bank the quiz was generated from
+    # (Д-51). Same seed + same content_version = same set of questions. The
+    # exact set that was handed out is the quiz_question rows themselves:
+    # each names its source and keeps a snapshot, and published sources are
+    # withdrawn, never deleted (Д-52), so the ids do not go NULL.
+    content_version: Mapped[str] = mapped_column(
+        Text, nullable=False,
+        comment="версия банка упражнений на момент генерации (Д-51)",
+    )
 
     source: Mapped[str] = mapped_column(Text, nullable=False, server_default="procedural")
     status: Mapped[str] = mapped_column(Text, nullable=False, server_default="draft")
@@ -89,6 +98,9 @@ class Quiz(Base, IdMixin, TimestampMixin):
         enum_check("status", ("draft", "approved"), name="status_valid"),
         CheckConstraint(
             "question_count BETWEEN 1 AND 50", name="question_count_range"
+        ),
+        CheckConstraint(
+            "length(btrim(content_version)) > 0", name="content_version_not_blank"
         ),
         Index("ix_quiz_author_id_created_at", "author_id", "created_at"),
         Index("ix_quiz_study_group_id", "study_group_id"),
@@ -141,6 +153,9 @@ class QuizQuestion(Base, IdMixin, TimestampMixin):
     __table_args__ = (
         UniqueConstraint("quiz_id", "position"),
         CheckConstraint("position > 0", name="position_positive"),
+        # 004: one list of kinds for both subsystems (Д-53) - the same
+        # ExerciseKind as exercise.kind, so a new kind reaches both CHECKs.
+        enum_check("kind", ExerciseKind, name="kind_valid"),
         Index("ix_quiz_question_exercise_id", "exercise_id"),
         Index("ix_quiz_question_lexeme_id", "lexeme_id"),
         Index("ix_quiz_question_verb_form_id", "verb_form_id"),

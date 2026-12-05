@@ -15,10 +15,13 @@ know that.
 
 from __future__ import annotations
 
+from datetime import datetime
+
 from sqlalchemy import (
     BigInteger,
     Boolean,
     CheckConstraint,
+    DateTime,
     Computed,
     ForeignKey,
     Index,
@@ -33,6 +36,7 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from ...core.base import Base, IdMixin, TimestampMixin
 from ...core.constants import (
+    LexemeStatus,
     Aspect,
     Gender,
     Number,
@@ -146,6 +150,14 @@ class Lexeme(Base, IdMixin, TimestampMixin):
         Text, Computed("search_norm(form)", persisted=True)
     )
 
+    # 004: a word that students have seen is withdrawn, never deleted (Д-52).
+    # The default keeps imports and inserts that do not mention it working.
+    status: Mapped[str] = mapped_column(
+        Text, nullable=False, server_default=LexemeStatus.ACTIVE.value,
+        comment="active | withdrawn - опубликованное не удаляют (Д-52)",
+    )
+    withdrawn_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
     concept: Mapped[Concept] = relationship(back_populates="lexemes")
     verb_profile: Mapped["VerbProfile | None"] = relationship(
         back_populates="lexeme",
@@ -156,6 +168,11 @@ class Lexeme(Base, IdMixin, TimestampMixin):
 
     __table_args__ = (
         UniqueConstraint("concept_id", "lang", "form"),
+        enum_check("status", LexemeStatus, name="status_known"),
+        CheckConstraint(
+            "(status = 'withdrawn') = (withdrawn_at IS NOT NULL)",
+            name="withdrawn_at_matches_status",
+        ),
         enum_check("pos", PartOfSpeech, name="pos_valid"),
         enum_check("gender", Gender, name="gender_valid"),
         CheckConstraint(

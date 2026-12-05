@@ -43,10 +43,12 @@ def _own_attempt(session: Session, user: UserAccount, attempt_id: int) -> Attemp
     return attempt
 
 
-def _progress(session: Session, user_id: int, lesson_id: int) -> LessonProgress:
+def _progress(session: Session, user_id: int, lesson_id: int, revision: int) -> LessonProgress:
+    """The student's row for the lesson; a new one starts on ``revision`` (Д-61)."""
     row = session.get(LessonProgress, (user_id, lesson_id))
     if row is None:
-        row = LessonProgress(user_id=user_id, lesson_id=lesson_id, status=ProgressStatus.NOT_STARTED)
+        row = LessonProgress(user_id=user_id, lesson_id=lesson_id, status=ProgressStatus.NOT_STARTED,
+                             lesson_revision=revision)
         session.add(row)
     return row
 
@@ -79,7 +81,7 @@ def start(session: Session, user: UserAccount, lesson_id: int) -> Attempt:
         lesson_id=lesson.id, lesson_revision=lesson.revision, started_at=_now(),
     )
     session.add(attempt)
-    progress = _progress(session, user.id, lesson.id)
+    progress = _progress(session, user.id, lesson.id, lesson.revision)
     if progress.status == ProgressStatus.NOT_STARTED:
         progress.status = ProgressStatus.IN_PROGRESS
         progress.started_at = _now()
@@ -169,7 +171,9 @@ def finish(session: Session, user: UserAccount, attempt_id: int) -> dict[str, An
         attempt.completed_at = _now()
         attempt.score = score
         if attempt.lesson_id is not None:
-            progress = _progress(session, user.id, attempt.lesson_id)
+            progress = _progress(session, user.id, attempt.lesson_id, attempt.lesson_revision)
+            # The result belongs to the revision it was earned on (Д-61).
+            progress.lesson_revision = attempt.lesson_revision
             if progress.started_at is None:
                 progress.started_at = attempt.started_at
             progress.status = ProgressStatus.COMPLETED

@@ -35,6 +35,7 @@ from ...core.base import Base, IdMixin, TimestampMixin
 from ...core.constants import (
     AttemptKind,
     AttemptStatus,
+    CardStatus,
     CardType,
     ProgressStatus,
     enum_check,
@@ -222,9 +223,17 @@ class LessonProgress(Base, TimestampMixin):
     score: Mapped[int | None] = mapped_column(Integer)
     started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    # 004: the revision of the lesson this result was earned on (Д-61). The
+    # service writes lesson.revision when the student starts the lesson and
+    # compares it on display ("the lesson changed after you finished it").
+    lesson_revision: Mapped[int] = mapped_column(
+        Integer, nullable=False,
+        comment="редакция урока, на которой получен результат (Д-61)",
+    )
 
     __table_args__ = (
         enum_check("status", ProgressStatus, name="status_valid"),
+        CheckConstraint("lesson_revision >= 1", name="lesson_revision_positive"),
         CheckConstraint(
             "(status = 'completed') = (completed_at IS NOT NULL)",
             name="completed_at_matches_status",
@@ -280,8 +289,21 @@ class ReviewCard(Base, IdMixin, TimestampMixin):
     lapses: Mapped[int] = mapped_column(Integer, nullable=False, server_default="0")
     due_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
     last_reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    # 004: when the word, form or rule behind the card is withdrawn, the card
+    # is suspended, not deleted - its history stays (Д-61а, Д-52). The daily
+    # queue reads status = 'active'; ix_review_card_user_id_due_at serves it.
+    status: Mapped[str] = mapped_column(
+        Text, nullable=False, server_default=CardStatus.ACTIVE.value,
+        comment="active | suspended - приостановлена при отзыве (Д-61а)",
+    )
+    suspended_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
     __table_args__ = (
+        enum_check("status", CardStatus, name="status_known"),
+        CheckConstraint(
+            "(status = 'suspended') = (suspended_at IS NOT NULL)",
+            name="suspended_at_matches_status",
+        ),
         CheckConstraint(
             "num_nonnulls(lexeme_id, verb_form_id, grammar_rule_id) = 1",
             name="exactly_one_ref",
