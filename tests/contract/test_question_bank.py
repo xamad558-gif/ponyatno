@@ -170,3 +170,20 @@ def test_a_paper_does_not_keep_the_right_answer_first(session, seeded):
     assert all(by_id[q.exercise_id].prompt["options"] == q.prompt["options"] for q in questions)  # same seed, same order
     for q in questions:
         assert sorted(o["id"] for o in q.prompt["options"]) == sorted(o["id"] for o in q.grading["options"])
+
+
+def test_a_dialogue_question_keeps_its_picture_in_a_test(session, seeded):
+    # «Кто там?» has a different answer in each lesson of the unit: only the
+    # picture tells the student which scene the question is about.
+    unit = session.execute(text("SELECT topic_id FROM lesson WHERE slug = 'bukvy_1'")).scalar_one()
+    questions = bank.pick(session, topic_id=unit, count=bank.questions_per_unit(session)[unit], seed=4)
+    pictured = session.execute(text("SELECT id FROM exercise WHERE image_id IS NOT NULL")).scalars().all()
+    with_image = [q for q in questions if q.exercise_id in set(pictured)]
+    assert with_image
+    assert all(q.prompt["image"] for q in with_image)
+    assert all(q.prompt["image"] is None for q in questions if q.exercise_id not in set(pictured))
+    shown = bank.localize(with_image[0].prompt, "ar", "en")
+    assert shown["image"]["url"].startswith("/media/img_") or shown["image"]["url"].startswith("http")
+    assert shown["image"]["alt_explain"]
+    assert "key" not in shown["image"]                 # the storage key never leaves the server
+    assert bank.localize({**with_image[0].prompt, "image": None}, "ar", "en")["image"] is None
