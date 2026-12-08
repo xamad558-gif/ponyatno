@@ -148,7 +148,7 @@ def error_stats(
         return []
     since = datetime.now(UTC) - timedelta(days=days)
     rows = session.execute(
-        select(AttemptAnswer.grammar_code, AttemptAnswer.is_correct, Attempt.lesson_id)
+        select(AttemptAnswer.grammar_code, AttemptAnswer.is_correct, Attempt.lesson_id, Attempt.user_id)
         .join(Attempt, Attempt.id == AttemptAnswer.attempt_id)
         .where(
             Attempt.user_id.in_(user_ids),
@@ -159,10 +159,16 @@ def error_stats(
     answers: Counter[str] = Counter()
     wrong: Counter[str] = Counter()
     wrong_lessons: dict[str, Counter[int]] = defaultdict(Counter)
-    for code, correct, lesson_id in rows:
+    # Who answered and who went wrong: one student's slip and a whole class's
+    # confusion call for different help (a word in private, a lesson for all).
+    answered_by: dict[str, set[int]] = defaultdict(set)
+    wrong_by: dict[str, set[int]] = defaultdict(set)
+    for code, correct, lesson_id, user_id in rows:
         answers[code] += 1
+        answered_by[code].add(user_id)
         if not correct:
             wrong[code] += 1
+            wrong_by[code].add(user_id)
             if lesson_id is not None:
                 wrong_lessons[code][lesson_id] += 1
     if not answers:
@@ -182,6 +188,9 @@ def error_stats(
             "answers": total,
             "wrong": wrong[code],
             "share": round(wrong[code] / total, 2),
+            "students": len(answered_by[code]),
+            "students_wrong": len(wrong_by[code]),
+            "wrong_student_ids": sorted(wrong_by[code]),
             "enough_data": total >= min_answers,
             "recommended_lesson": {"id": lesson.id, "title": _text(lesson.title, "ru")} if lesson and wrong[code] else None,
         })

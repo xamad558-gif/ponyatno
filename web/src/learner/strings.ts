@@ -269,3 +269,28 @@ addStrings({
   en: { my_account: "My account", account_title: "My account", account_languages: "Languages", account_languages_note: "Saved in your account, on every device. The language menu at the top changes this device only.", account_save: "Save", account_saved: "Saved." },
   fr: { my_account: "Mon compte", account_title: "Mon compte", account_languages: "Langues", account_languages_note: "Enregistré dans votre compte, sur tous vos appareils. Le menu de langue en haut ne change que cet appareil.", account_save: "Enregistrer", account_saved: "Enregistré." },
 });
+
+// The teacher acts on what the report shows: who made an error, and homework
+// for some of the group only.
+addStrings({
+  ru: {
+    err_students: "Ошиблись: {n} из {total} студентов", err_whole_group: "вся группа",
+    hw_to: "Кому", hw_whole_group: "Всей группе", hw_some_students: "Выбранным студентам",
+    err_pick_student: "Отметьте хотя бы одного студента.",
+  },
+  ar: {
+    err_students: "أخطأ فيه: {n} من {total} من الطلاب", err_whole_group: "المجموعة كلها",
+    hw_to: "لمن", hw_whole_group: "للمجموعة كلها", hw_some_students: "لطلاب أختارهم",
+    err_pick_student: "اختر طالبًا واحدًا على الأقل.",
+  },
+  en: {
+    err_students: "Wrong: {n} of {total} students", err_whole_group: "the whole group",
+    hw_to: "For", hw_whole_group: "The whole group", hw_some_students: "Chosen students",
+    err_pick_student: "Tick at least one student.",
+  },
+  fr: {
+    err_students: "Erreurs : {n} étudiants sur {total}", err_whole_group: "tout le groupe",
+    hw_to: "Pour", hw_whole_group: "Tout le groupe", hw_some_students: "Étudiants choisis",
+    err_pick_student: "Cochez au moins un étudiant.",
+  },
+});
