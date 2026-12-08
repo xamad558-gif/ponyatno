@@ -144,18 +144,32 @@ def _tries(session: Session, a: Assignment) -> dict[int, dict[str, Any]]:
     """Per student, since the work was set: how many tries and the best score.
 
     A lesson counts its practice runs, a test its sittings, a word list the
-    reviews of its words.
+    reviews of its words, and names the words the student has not recalled
+    yet: their last answer since the work was set was "forgot".
     """
     users = [r.user_id for r in a.recipients]
     if a.assignment_type == "list":
         words = [i.lexeme_id for i in session.get(LearningList, a.learning_list_id).items]
-        rows = session.execute(
-            select(ReviewCard.user_id, func.count()).where(
+        cards = session.execute(
+            select(ReviewCard.user_id, ReviewCard.lexeme_id, ReviewCard.repetitions).where(
                 ReviewCard.user_id.in_(users), ReviewCard.lexeme_id.in_(words),
                 ReviewCard.last_reviewed_at >= a.created_at,
-            ).group_by(ReviewCard.user_id)
+            )
         ).all()
-        return {u: {"attempts": n, "best_score": None} for u, n in rows}
+        # SM-2 sets repetitions to 0 only on "again", so a reviewed card at 0
+        # is a word the student forgot the last time they saw it.
+        forgotten_ids = {lexeme for _, lexeme, reps in cards if reps == 0}
+        shown = bank.words(session, sorted(forgotten_ids), "ru", None) if forgotten_ids else {}
+        order = {w: i for i, w in enumerate(words)}
+        out: dict[int, dict[str, Any]] = {}
+        for user, lexeme, reps in cards:
+            entry = out.setdefault(user, {"attempts": 0, "best_score": None, "forgotten": []})
+            entry["attempts"] += 1
+            if reps == 0:
+                entry["forgotten"].append(lexeme)
+        for entry in out.values():
+            entry["forgotten"] = [shown[w]["stressed"] for w in sorted(entry["forgotten"], key=order.get) if w in shown]
+        return out
     which = (Attempt.lesson_id == a.lesson_id) & (Attempt.kind == AttemptKind.PRACTICE) if a.assignment_type == "lesson"         else (Attempt.quiz_id == a.quiz_id) & (Attempt.kind == AttemptKind.QUIZ)
     rows = session.execute(
         select(Attempt.user_id, func.count(), func.max(Attempt.score))
