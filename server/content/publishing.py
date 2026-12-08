@@ -18,9 +18,10 @@ lesson before it.
 from __future__ import annotations
 
 from datetime import UTC, datetime
-from typing import Annotated
+from dataclasses import asdict
+from typing import Annotated, Any
 
-from fastapi import APIRouter, Depends, Path
+from fastapi import APIRouter, Body, Depends, Path, Query
 from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
@@ -32,6 +33,7 @@ from ..core.errors import ApiError
 from ..core.models import UserAccount
 from .models.curriculum import Lesson, LessonItem, Level, Topic
 from .models.workflow import ContentReview
+from .upload import upload
 
 admin_content = APIRouter(prefix="/api/v1/admin/content", tags=["admin content"])
 only_admin = require_roles("admin")
@@ -164,3 +166,41 @@ def publish_lesson(lesson_id: LessonId, me: UserAccount = Depends(only_admin),
     publish(session, lesson_id, me)
     session.commit()
     return _one(session, lesson_id, me.ui_lang)
+
+
+class UploadResult(BaseModel):
+    ok: bool
+    action: str
+    slug: str | None
+    title: str | None
+    level: str | None
+    topic: str | None
+    revision: int | None
+    current_revision: int | None
+    current_status: str | None
+    steps: int
+    exercises: int
+    words: int
+    lesson_id: int | None
+    errors: list[str]
+
+
+@admin_content.post("/lessons/upload", response_model=UploadResult)
+def upload_lesson(
+    doc: Annotated[Any, Body()],
+    apply: Annotated[bool, Query()] = False,
+    me: UserAccount = Depends(only_admin),
+    session: Session = Depends(get_session),
+):
+    """Check a lesson file (``apply=false``) or load it (``apply=true``).
+
+    A file that does not hold is answered 200 with ``ok: false`` and the
+    reasons: the check itself succeeded. Nothing is written unless the file
+    holds and ``apply`` is true.
+    """
+    report = upload(session, doc, me, apply=apply)
+    if apply and report.ok:
+        session.commit()
+    else:
+        session.rollback()
+    return UploadResult(**asdict(report))

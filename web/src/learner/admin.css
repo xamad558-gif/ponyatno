@@ -18,3 +18,7 @@
 .badge.lesson-published { background: #dcefe2; }
 .badge.lesson-withdrawn { background: #f3dcd6; }
 .badge.lesson-draft, .badge.lesson-review { background: #ebe5d9; }
+.al-check { padding: 10px 12px; border-radius: 8px; display: grid; gap: 4px; }
+.al-check.ok { background: #e7f3ea; }
+.al-check.bad { background: #f8e6e1; }
+.al-check ul { margin: 4px 0 0; padding-inline-start: 20px; font-size: 14px; }
