@@ -1,7 +1,9 @@
 # Render blueprint: the whole demonstration as one free web service. The
 # image (Dockerfile.render) builds the web client and runs the API, which
 # serves the client too, so there is one address and no CORS or proxy.
-# The database is on Supabase. See docs/deploy/DEPLOY.md.
+# The database is Render's free PostgreSQL (it expires 30 days after it is
+# created); Supabase works too, by giving DATABASE_URL by hand.
+# See docs/deploy/DEPLOY.md.
 #
 # Pictures and recordings are served by the API from server/content/media
 # (no S3_ENDPOINT), as in development.
@@ -16,13 +18,22 @@ services:
     dockerContext: .
     healthCheckPath: /health
     envVars:
-      # Supabase session pooler, with the driver prefix:
-      # postgresql+psycopg://postgres.<ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres?sslmode=require
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: ponyatno-db
+          property: connectionString
       - key: JWT_SECRET
         generateValue: true
       # Optional: the password of the six demonstration accounts (server/demo.py).
       # Leave it empty to load the lessons only.
       - key: DEMO_PASSWORD
         sync: false
+
+databases:
+  - name: ponyatno-db
+    plan: free
+    region: frankfurt
+    postgresMajorVersion: "16"
+    databaseName: ponyatno
+    user: ponyatno
+    ipAllowList: []   # reachable only from Render services

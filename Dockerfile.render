@@ -22,6 +22,9 @@ COPY --from=web /web/dist /app/web/dist
 # Each start brings the schema up to date and loads the lessons; with
 # DEMO_PASSWORD set it also prepares the demonstration accounts. The free
 # plan has no pre-deploy command, so they run here.
-CMD alembic upgrade head && \
+# DATABASE_URL may come as postgres:// or postgresql:// (Render's own
+# database); the project's driver needs postgresql+psycopg://.
+CMD export DATABASE_URL="postgresql+psycopg://${DATABASE_URL#*://}" && \
+    alembic upgrade head && \
     if [ -n "$DEMO_PASSWORD" ]; then python -m server.demo; else python -m server.content.seed; fi && \
     exec uvicorn server.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'
