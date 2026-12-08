@@ -494,7 +494,7 @@ export function LessonPlayer() {
     return (
       <div className="card center stack">
         <h1>{t("done_title")}</h1>
-        <p className="big">{done.correct} / {done.total} <span className="muted small">{t("done_score")}</span></p>
+        <p className="big"><bdi dir="ltr">{done.correct} / {done.total}</bdi> <span className="muted small">{t("done_score")}</span></p>
         <Link className="btn" to="/learn">{t("to_map")}</Link>
       </div>
     );
