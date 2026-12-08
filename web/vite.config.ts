@@ -43,7 +43,7 @@ export default defineConfig({
         // address never does: a cached page in place of a failed request would
         // look like a successful answer.
         navigateFallback: "index.html",
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/media\//, /^\/(docs|redoc|openapi\.json|health|ready)/],
         runtimeCaching: [
           {
             // Lessons and the course map: show the stored copy at once, refresh

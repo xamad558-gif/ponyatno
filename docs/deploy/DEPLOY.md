@@ -6,18 +6,17 @@
 
 | الجزء | الخدمة | الملف |
 |---|---|---|
-| الواجهة (React/Vite) | Netlify | `netlify.toml` |
-| الـAPI (FastAPI) | Render، الخطة المجانية | `render.yaml` |
+| الواجهة (React/Vite) والـAPI (FastAPI) معًا | Render، خدمة مجانية واحدة | `render.yaml` و`Dockerfile.render` |
 | قاعدة البيانات (PostgreSQL) | Supabase | — |
 | الصور والتسجيلات | يخدمها الـAPI من `server/content/media` | — |
 
-المتصفح يكلّم Netlify وحده: Netlify يمرّر `/api/*` و`/media/*` إلى Render، كما يفعل بروكسي Vite محليًا. لذلك لا يحتاج الكود أي تعديل، ولا عنوان API مكتوبًا في الواجهة.
+صورة Docker واحدة تبني الواجهة (`web/dist`) ثم تشغّل الـAPI، والـAPI يقدّم الواجهة أيضًا (`server/web.py`، يفعّله المتغيّر `WEB_DIST` المضبوط داخل الصورة). فالموقع كله عنوان واحد: لا CORS ولا بروكسي، ولا عنوان API مكتوب في الواجهة. محليًا لا يتغيّر شيء: Vite يقدّم الواجهة ويمرّر `/api` كما كان.
 
 ## حدود الخطط المجانية
 
 - **Render:** ينام الخادم بعد 15 دقيقة بلا طلبات، وأول طلب بعدها ينتظر نحو دقيقة. افتح الموقع قبل العرض بدقيقتين.
 - **Supabase:** قاعدة 500 MB، وتتوقّف المشاريع المجانية بعد أسبوع بلا نشاط؛ تُستأنف من لوحة Supabase.
-- **Netlify:** 100 GB نقل شهريًا و300 دقيقة بناء؛ أكثر من كافٍ للعرض.
+- **Render (Docker):** البناء الأول نحو 5–10 دقائق، لأنه يبني الواجهة ويثبّت مكتبات Python.
 
 ## 1. Supabase: قاعدة البيانات
 
@@ -36,31 +35,31 @@
 
 لا حاجة لإنشاء الجداول يدويًا: Render يشغّل `alembic upgrade head` عند كل تشغيل، وهي تنشئ الجداول الـ31 وامتداد `pg_trgm`.
 
-## 2. Render: الـAPI
+## 2. Render: الموقع كله
 
 1. ادخل Render بحساب GitHub، ثم *New → Blueprint*، واختر المستودع والفرع `deploy/demo`.
-2. Render يقرأ `render.yaml` ويطلب قيمتين:
+2. Render يقرأ `render.yaml` ويطلب:
    - `DATABASE_URL`: العنوان من الخطوة 1.4.
-   - `CORS_ORIGINS`: عنوان Netlify (مثلًا `https://ponyatno.netlify.app`). يمكن تركه مؤقتًا ثم تعديله بعد الخطوة 3.
    - `DEMO_PASSWORD` (اختياري): كلمة مرور حسابات العرض الستة (`admin@demo.test` و`olga@` و`amal@` و`moussa@` و`layla@` و`reviewer@`)، ثماني أحرف على الأقل. إن تُرك فارغًا تُحمَّل الدروس وحدها.
    - `JWT_SECRET` يولّده Render وحده.
-3. بعد التشغيل افتح `https://ponyatno-api.onrender.com/ready`، والجواب المتوقّع `{"status":"ready"}`.
-   إن أعطى Render اسمًا آخر للخدمة، فعدّل العنوانين في `netlify.toml`.
+3. بعد التشغيل افتح `https://<الاسم>.onrender.com/ready`، والجواب المتوقّع `{"status":"ready"}`. الاسم يظهر في لوحة Render (المقترح `ponyatno`).
 
 عند كل تشغيل: `alembic upgrade head`، ثم `python -m server.demo` إن وُجدت `DEMO_PASSWORD` وإلا `python -m server.content.seed`، ثم `uvicorn`. تحميل الدروس لا يكرّر شيئًا موجودًا. أما `server.demo` فيعيد حسابات العرض الستة إلى حالتها الأولى عند كل تشغيل، ومنها كل استيقاظ للخادم بعد نومه؛ حسابات الطلاب المسجّلين لا تتأثر.
 
-## 3. Netlify: الواجهة
+## 3. التحقق
 
-1. *Add new site → Import an existing project*، واختر المستودع والفرع `deploy/demo`.
-2. الإعدادات تُقرأ من `netlify.toml` (المجلد `web`، الأمر `npm run build`، الناتج `dist`)، فلا تغيّر شيئًا.
-3. بعد النشر، ضع عنوان الموقع في `CORS_ORIGINS` على Render.
-
-## 4. التحقق
-
-- `https://<site>.netlify.app/api/v1/...` يعيد بيانات (لا صفحة HTML).
+- `https://<الاسم>.onrender.com/` يفتح صفحة الدخول، و`/api/v1/...` يعيد بيانات JSON (لا صفحة HTML).
 - صفحة درس تفتح مباشرة من الرابط وبعد التحديث (قاعدة `/* → /index.html`).
 - الصور تظهر (`/media/img_<id>`).
 - القاعدة الجديدة بلا حسابات طلاب: يسجّل الطالب نفسه من صفحة التسجيل (`POST /api/v1/auth/register`).
+
+## تجربة الصورة محليًا
+
+```
+docker build -f Dockerfile.render -t ponyatno-render .
+docker run --rm -p 8090:10000 -e PORT=10000 -e DATABASE_URL=... -e JWT_SECRET=... ponyatno-render
+```
+ثم افتح `http://localhost:8090`. استعمل قاعدة فارغة للتجربة: التشغيل يُنشئ الجداول ويحمّل الدروس.
 
 ## الوسائط حين تكبر
 
@@ -68,4 +67,4 @@
 
 ## ما لا يدخل المستودع
 
-عنوان القاعدة وكلمة مرورها و`JWT_SECRET` تُكتب في لوحتي Render وNetlify فقط، لا في ملف داخل المستودع.
+عنوان القاعدة وكلمة مرورها و`JWT_SECRET` تُكتب في لوحة Render فقط، لا في ملف داخل المستودع.
