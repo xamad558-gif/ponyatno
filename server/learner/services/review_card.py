@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 
-from sqlalchemy import select
+from sqlalchemy import select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
@@ -84,6 +84,25 @@ class ReviewCardService:
                 index_elements=["user_id", "lexeme_id", "card_type"],
                 index_where=ReviewCard.lexeme_id.is_not(None),
             )
+        )
+        return result.rowcount or 0
+
+    def due_now(self, user_id: int, lexeme_ids: Iterable[int]) -> int:
+        """Bring these words' cards forward to now, keeping their history.
+
+        Homework asks for a review today: a word the student already met in a
+        lesson may be scheduled days ahead, and the list could not be done
+        before then. Only the date moves; interval and ease stay, so the next
+        grade continues the student's own schedule."""
+        ids = list(dict.fromkeys(lexeme_ids))
+        if not ids:
+            return 0
+        now = self.now()
+        result = self.session.execute(
+            update(ReviewCard)
+            .where(ReviewCard.user_id == user_id, ReviewCard.lexeme_id.in_(ids),
+                   ReviewCard.card_type == CardType.MEANING, ReviewCard.due_at > now)
+            .values(due_at=now, updated_at=now)
         )
         return result.rowcount or 0
 

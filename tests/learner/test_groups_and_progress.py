@@ -199,3 +199,16 @@ def test_an_archived_group_is_gone_for_everyone_but_its_records_stay(client, db)
     # The name is free again, and the archived group is still in the database.
     assert client.post("/api/v1/groups", json={"name": "ИДБ-23-19"}, headers=t).status_code == 201
     assert db.execute(text("SELECT count(*) FROM study_group")).scalar_one() == 2
+
+
+def test_the_report_says_how_many_students_made_each_error(client, db):
+    t, gid, code = teacher_with_code(client)
+    amal, omar = register(client, "amal@x.org"), register(client, "omar@x.org")
+    join(client, amal, code)
+    join(client, omar, code)
+    ex = exercise(db, "bukvy_1")
+    send(client, amal, start(client, amal, db), ex, {"id": "b"})       # wrong
+    send(client, omar, start(client, omar, db), ex, {"id": "a"})       # right
+    topic = {e["grammar_code"]: e for e in client.get(f"/api/v1/groups/{gid}/report", headers=t).json()["errors"]}["phon_letters"]
+    amal_id = client.get("/api/v1/auth/me", headers=amal).json()["id"]
+    assert (topic["students"], topic["students_wrong"], topic["wrong_student_ids"]) == (2, 1, [amal_id])
