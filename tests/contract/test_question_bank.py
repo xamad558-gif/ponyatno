@@ -187,3 +187,16 @@ def test_a_dialogue_question_keeps_its_picture_in_a_test(session, seeded):
     assert shown["image"]["alt_explain"]
     assert "key" not in shown["image"]                 # the storage key never leaves the server
     assert bank.localize({**with_image[0].prompt, "image": None}, "ar", "en")["image"] is None
+
+
+def test_a_teacher_picks_lessons_in_course_order(session, seeded):
+    """Topic positions restart in every level, so a later level's first topic
+    must not slip in among the first level's lessons."""
+    from sqlalchemy import select
+
+    from server.content.models.curriculum import Level
+
+    rank = {code: pos for code, pos in session.execute(select(Level.code, Level.position))}
+    levels = [lesson["level"] for lesson in bank.overview(session, "ar", "en")["lessons"]]
+    assert len(set(levels)) > 1, "the seed should span more than one level"
+    assert [rank[code] for code in levels] == sorted(rank[code] for code in levels)

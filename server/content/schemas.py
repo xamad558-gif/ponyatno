@@ -369,6 +369,7 @@ class BankLesson(BaseModel):
     title: str
     title_explain: str | None = None
     topic: str
+    level: str  # level code, so a form can group lessons by level
     questions: int
     words: int
 
