@@ -1,5 +1,4 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Link } from "react-router-dom";
 import { ApiError, api, post } from "../shared/api";
 import { useSession, type Role } from "../shared/session";
 import "./admin.css";
@@ -75,7 +74,7 @@ export function AdminPage() {
                 {(overview.accounts[r]?.inactive ?? 0) > 0 && <span className="muted small">+{overview.accounts[r].inactive} {t("adm_inactive")}</span>}
               </div>
             ))}
-            <Link to="/admin/lessons" className="adm-stat adm-link"><span className="muted small">{t("adm_lessons")}</span><strong>{overview.lessons_published}</strong><span className="small">{t("adm_manage_lessons")} ›</span></Link>
+            <div className="adm-stat"><span className="muted small">{t("adm_lessons")}</span><strong>{overview.lessons_published}</strong></div>
             <div className="adm-stat"><span className="muted small">{t("adm_groups")}</span><strong>{overview.groups_active}</strong></div>
           </div>
         )}
