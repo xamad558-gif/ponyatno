@@ -31,6 +31,9 @@ class Settings(BaseSettings):
     s3_bucket: str = "ponyatno"
     s3_access_key: str | None = None
     s3_secret_key: str | None = None
+    # The built client (web/dist). Set on the server so one process serves
+    # the app and the API; unset in development, where Vite serves the client.
+    web_dist: str | None = None
 
     @property
     def cors_origin_list(self) -> list[str]:

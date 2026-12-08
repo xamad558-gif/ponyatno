@@ -1,0 +1,15 @@
+# Never in an image: secrets, local data, build leftovers.
+.env
+.env.*
+!.env.example
+.git
+.venv
+venv
+tmp
+reports
+books
+_import
+**/node_modules
+web/dist
+**/__pycache__
+.pytest_cache

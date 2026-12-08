@@ -24,6 +24,7 @@ from .core.settings import get_settings
 from .learner.api import auth as learner_auth
 from .learner.api import groups_router as learner_groups
 from .learner.api import me_router as learner_me
+from .web import install_web
 
 
 def create_app() -> FastAPI:
@@ -58,6 +59,8 @@ def create_app() -> FastAPI:
             raise ApiError(503, "not_ready", "The database is not reachable.") from exc
         return {"status": "ready"}
 
+    # Last: its catch-all route must not shadow the API.
+    install_web(app, settings.web_dist)
     return app
 
 
