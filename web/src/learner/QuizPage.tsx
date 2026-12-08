@@ -5,9 +5,11 @@ import { useSession } from "../shared/session";
 import "./strings";
 
 interface Option { id: string; text_target: string | null; text_explain: string | null }
+interface Picture { url: string; width: number | null; height: number | null; alt_explain: string | null }
 interface Question {
   id: number; position: number; answered: boolean; kind: string;
   prompt_target: string | null; prompt_explain: string | null; options: Option[]; text: string | null;
+  image?: Picture | null;
 }
 interface Paper { attempt_id: number; title: string; questions: Question[] }
 interface Result {
@@ -130,6 +132,8 @@ export function QuizRunner({ startUrl, back, backLabel, onRetry }: {
       <p className="small muted">{t("quiz_note")}</p>
       <div className="card exercise">
         {question.prompt_explain && <p className="muted">{question.prompt_explain}</p>}
+        {question.image && <img className="scene-pic" src={question.image.url} alt={question.image.alt_explain ?? ""}
+          width={question.image.width ?? undefined} height={question.image.height ?? undefined} />}
         {isFill ? (
           <p className="ru fill" dir="ltr">{parts.map((part, i) => {
             const m = part.match(/^\{(\d+)\}$/);
