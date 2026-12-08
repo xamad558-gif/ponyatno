@@ -4,6 +4,7 @@
   "slug": "kto_eto",
   "level": "pre_a1",
   "position": 2,
+  "revision": 2,
   "topic": {
    "slug": "zdravstvuyte",
    "title": {
@@ -1283,6 +1284,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "kto_eto_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "студе́нт"
+     },
+     {
+      "id": "w2",
+      "text": "студе́нтка"
+     },
+     {
+      "id": "w3",
+      "text": "преподава́тель"
+     },
+     {
+      "id": "w4",
+      "text": "сосе́д"
+     },
+     {
+      "id": "w5",
+      "text": "врач"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "طالب",
+       "en": "student (male)",
+       "fr": "étudiant"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "طالبة",
+       "en": "student (female)",
+       "fr": "étudiante"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "أستاذ، مدرّس (في الجامعة)",
+       "en": "teacher, lecturer",
+       "fr": "enseignant, professeur"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "جار",
+       "en": "neighbour (male)",
+       "fr": "voisin"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "طبيب، طبيبة",
+       "en": "doctor",
+       "fr": "médecin"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "kto_eto_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: هذا جاري.",
+    "en": "Put the words in order: This is my neighbour.",
+    "fr": "Mettez les mots dans l’ordre : C’est mon voisin."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Э́то"
+     },
+     {
+      "id": "2",
+      "text": "мой"
+     },
+     {
+      "id": "3",
+      "text": "сосе́д."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1336,144 +1455,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s13_sosed"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "kto_eto_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s13_student"
+   "ref": "s13_sosed"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s13_sosedka"
+   "ref": "s13_student"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s13_podruga"
+   "ref": "s13_sosedka"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s13_vrach"
+   "ref": "s13_podruga"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s13_malchik"
+   "ref": "s13_vrach"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s13_malchik"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "q_kto_eto"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex13_g_animal"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex13_g_eto"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex13_g_fem"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_kto_eto"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex13_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex13_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex13_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s13_sosed"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s13_student"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s13_vrach"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex13_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q13_1_animal"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q13_2_prep"
+   "ref": "kto_eto_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q13_3_vrach"
+   "ref": "q13_1_animal"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q13_4_fem"
+   "ref": "q13_2_prep"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q13_5_listen"
+   "ref": "q13_3_vrach"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_4_fem"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q13_5_listen"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q13_6_podruga"

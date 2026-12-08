@@ -4,6 +4,7 @@
   "slug": "privet",
   "level": "pre_a1",
   "position": 1,
+  "revision": 2,
   "topic": {
    "slug": "zdravstvuyte",
    "title": {
@@ -1380,6 +1381,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "privet_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "здра́вствуйте"
+     },
+     {
+      "id": "w2",
+      "text": "приве́т"
+     },
+     {
+      "id": "w3",
+      "text": "до свида́ния"
+     },
+     {
+      "id": "w4",
+      "text": "пока́"
+     },
+     {
+      "id": "w5",
+      "text": "ты"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "السلام عليكم، مرحبًا (رسمي)",
+       "en": "hello (formal)",
+       "fr": "bonjour (poli)"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "مرحبًا، أهلًا (بين الأصدقاء)",
+       "en": "hi",
+       "fr": "salut"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "مع السلامة، إلى اللقاء",
+       "en": "goodbye",
+       "fr": "au revoir"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "باي، إلى اللقاء (بين الأصدقاء)",
+       "en": "bye",
+       "fr": "salut, à plus"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "أنتَ، أنتِ (لصديق)",
+       "en": "you (to a friend)",
+       "fr": "tu"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "privet_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: اسمي أمينة.",
+    "en": "Put the words in order: My name is Amina.",
+    "fr": "Mettez les mots dans l’ordre : Je m’appelle Amina."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Меня́"
+     },
+     {
+      "id": "2",
+      "text": "зову́т"
+     },
+     {
+      "id": "3",
+      "text": "Ами́на."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1433,144 +1552,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s12_zdravstvuyte"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "privet_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s12_privet"
+   "ref": "s12_zdravstvuyte"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s12_kak_vas"
+   "ref": "s12_privet"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s12_poka"
+   "ref": "s12_kak_vas"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s12_ty"
+   "ref": "s12_poka"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s12_vy"
+   "ref": "s12_ty"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s12_vy"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "phr_greeting"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex12_g_teacher"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex12_g_friend"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex12_g_vy"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_privet"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex12_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex12_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex12_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s12_zdravstvuyte"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s12_kak_vas"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s12_poka"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex12_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q12_1_bye"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q12_2_privet"
+   "ref": "privet_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q12_3_name"
+   "ref": "q12_1_bye"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q12_4_ty"
+   "ref": "q12_2_privet"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q12_5_listen"
+   "ref": "q12_3_name"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_4_ty"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q12_5_listen"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q12_6_poka"

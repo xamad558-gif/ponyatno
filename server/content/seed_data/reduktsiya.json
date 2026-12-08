@@ -4,6 +4,7 @@
   "slug": "reduktsiya",
   "level": "pre_a1",
   "position": 2,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -44,7 +45,8 @@
     "transliteration": {
      "lat": "moloko",
      "ar": "مالاكو"
-    }
+    },
+    "audio": "audio/pre_a1/w_moloko.mp3"
    },
    "ar": [
     {
@@ -65,6 +67,18 @@
     "ar": "ثلاث О، والمنبورة الأخيرة فقط: [малако́].",
     "en": "Three О; only the last one is stressed: [малако́].",
     "fr": "Trois О ; seul le dernier est accentué : [малако́]."
+   },
+   "image": {
+    "file": "unit2/l9_moloko.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "حليب",
+     "en": "milk",
+     "fr": "lait"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -78,7 +92,8 @@
     "transliteration": {
      "lat": "khorosho",
      "ar": "خاراشو"
-    }
+    },
+    "audio": "audio/pre_a1/w_khorosho.mp3"
    },
    "ar": [
     {
@@ -113,7 +128,8 @@
     "transliteration": {
      "lat": "Moskva",
      "ar": "ماسكفا"
-    }
+    },
+    "audio": "audio/pre_a1/w_moskva.mp3"
    },
    "ar": [
     {
@@ -148,7 +164,8 @@
     "transliteration": {
      "lat": "sobaka",
      "ar": "ساباكا"
-    }
+    },
+    "audio": "audio/pre_a1/w_sobaka.mp3"
    },
    "ar": [
     {
@@ -169,6 +186,18 @@
     "ar": "يُنطق [саба́ка].",
     "en": "Said [саба́ка].",
     "fr": "Se prononce [саба́ка]."
+   },
+   "image": {
+    "file": "unit2/l9_sobaka.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "كلب",
+     "en": "dog",
+     "fr": "chien"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -183,7 +212,8 @@
     "transliteration": {
      "lat": "golova",
      "ar": "غالافا"
-    }
+    },
+    "audio": "audio/pre_a1/w_golova.mp3"
    },
    "ar": [
     {
@@ -204,6 +234,18 @@
     "ar": "يُنطق [галава́].",
     "en": "Said [галава́].",
     "fr": "Se prononce [галава́]."
+   },
+   "image": {
+    "file": "unit2/l9_golova.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "رأس",
+     "en": "head",
+     "fr": "tête"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -218,7 +260,8 @@
     "transliteration": {
      "lat": "doroga",
      "ar": "داروغا"
-    }
+    },
+    "audio": "audio/pre_a1/w_doroga.mp3"
    },
    "ar": [
     {
@@ -239,6 +282,18 @@
     "ar": "يُنطق [даро́га].",
     "en": "Said [даро́га].",
     "fr": "Se prononce [даро́га]."
+   },
+   "image": {
+    "file": "unit2/l9_doroga.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "طريق",
+     "en": "road, way",
+     "fr": "route, chemin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -467,7 +522,8 @@
    "slug": "s8_moloko",
    "ru": {
     "text": "Это молоко? Да, молоко.",
-    "stressed_text": "Э́то молоко́? Да, молоко́."
+    "stressed_text": "Э́то молоко́? Да, молоко́.",
+    "audio": "audio/pre_a1/s_df14f500d7.mp3"
    },
    "ar": {
     "text": "هل هذا حليب؟ نعم، حليب."
@@ -494,7 +550,8 @@
    "slug": "s8_moskva",
    "ru": {
     "text": "Москва — город.",
-    "stressed_text": "Москва́ — го́род."
+    "stressed_text": "Москва́ — го́род.",
+    "audio": "audio/pre_a1/s_0a840ed49b.mp3"
    },
    "ar": {
     "text": "موسكو مدينة."
@@ -521,7 +578,8 @@
    "slug": "s8_sobaka",
    "ru": {
     "text": "Тут собака, там кот.",
-    "stressed_text": "Тут соба́ка, там кот."
+    "stressed_text": "Тут соба́ка, там кот.",
+    "audio": "audio/pre_a1/s_3594eb59cb.mp3"
    },
    "ar": {
     "text": "هنا كلب، وهناك قط."
@@ -556,7 +614,8 @@
    "slug": "s8_khorosho",
    "ru": {
     "text": "Мама тут? Хорошо!",
-    "stressed_text": "Ма́ма тут? Хорошо́!"
+    "stressed_text": "Ма́ма тут? Хорошо́!",
+    "audio": "audio/pre_a1/s_c122f5c12f.mp3"
    },
    "ar": {
     "text": "ماما هنا؟ جيد!"
@@ -583,7 +642,8 @@
    "slug": "s8_doroga",
    "ru": {
     "text": "Дорога там. Там центр.",
-    "stressed_text": "Доро́га там. Там центр."
+    "stressed_text": "Доро́га там. Там центр.",
+    "audio": "audio/pre_a1/s_c4c63fe4c3.mp3"
    },
    "ar": {
     "text": "الطريق هناك. هناك المركز."
@@ -610,7 +670,8 @@
    "slug": "s8_golova",
    "ru": {
     "text": "Голова, нос, рука.",
-    "stressed_text": "Голова́, нос, рука́."
+    "stressed_text": "Голова́, нос, рука́.",
+    "audio": "audio/pre_a1/s_246ebeee73.mp3"
    },
    "ar": {
     "text": "رأس، أنف، يد."
@@ -641,7 +702,8 @@
    "slug": "v_moloko_1",
    "ru": {
     "text": "Мама, это молоко?",
-    "stressed_text": "Ма́ма, э́то молоко́?"
+    "stressed_text": "Ма́ма, э́то молоко́?",
+    "audio": "audio/pre_a1/s_66f3995d43.mp3"
    },
    "ar": {
     "text": "ماما، هل هذا حليب؟"
@@ -658,7 +720,8 @@
    "slug": "v_moloko_2",
    "ru": {
     "text": "Да, молоко. Тут хлеб.",
-    "stressed_text": "Да, молоко́. Тут хлеб."
+    "stressed_text": "Да, молоко́. Тут хлеб.",
+    "audio": "audio/pre_a1/s_d0a6f1617a.mp3"
    },
    "ar": {
     "text": "نعم، حليب. وهنا خبز."
@@ -675,7 +738,8 @@
    "slug": "v_moloko_3",
    "ru": {
     "text": "Хорошо! Собака тут?",
-    "stressed_text": "Хорошо́! Соба́ка тут?"
+    "stressed_text": "Хорошо́! Соба́ка тут?",
+    "audio": "audio/pre_a1/s_bddec33bdc.mp3"
    },
    "ar": {
     "text": "حسنًا! هل الكلب هنا؟"
@@ -692,7 +756,8 @@
    "slug": "v_moloko_4",
    "ru": {
     "text": "Нет, собака там. Кот тут.",
-    "stressed_text": "Нет, соба́ка там. Кот тут."
+    "stressed_text": "Нет, соба́ка там. Кот тут.",
+    "audio": "audio/pre_a1/s_cdf3522a63.mp3"
    },
    "ar": {
     "text": "لا، الكلب هناك. القط هنا."
@@ -754,7 +819,19 @@
      "speaker": "Ма́ма",
      "sentence": "v_moloko_4"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l9_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+     "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+     "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
@@ -906,6 +983,18 @@
      "fr": "Maman dit « Да, молоко́. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l9_moloko.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "حليب",
+     "en": "milk",
+     "fr": "lait"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -941,6 +1030,18 @@
      "fr": "Maman dit « Нет, соба́ка там. » C’est le chat qui est ici.",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l9_sobaka_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأم تشير إلى كلب بعيد عند الباب، والابن ينظر",
+     "en": "Mum points at a dog far away by the door; her son looks",
+     "fr": "Maman montre un chien loin, près de la porte ; son fils regarde"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -976,6 +1077,18 @@
      "fr": "Maman dit « Тут хлеб. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l9_moloko_khleb.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "زجاجة حليب ورغيف خبز معًا على الطاولة",
+     "en": "A bottle of milk and a loaf of bread together on the table",
+     "fr": "Une bouteille de lait et un pain côte à côte sur la table"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1003,6 +1116,98 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "мол{1}ко́",
+      "image": {
+       "file": "unit2/l9_moloko.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "حليب",
+        "en": "milk",
+        "fr": "lait"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Х{2}рошо́!",
+      "image": {
+       "file": "unit2/w_khorosho.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "توم يرفع إبهامه مبتسمًا: جيد",
+        "en": "Tom smiles and gives a thumbs up: good",
+        "fr": "Tom sourit et lève le pouce : bien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "с{3}ба́ка",
+      "image": {
+       "file": "unit2/l9_sobaka.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "كلب",
+        "en": "dog",
+        "fr": "chien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "г{4}лова́",
+      "image": {
+       "file": "unit2/l9_golova.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "رأس",
+        "en": "head",
+        "fr": "tête"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "М{5}сква́",
+      "image": {
+       "file": "unit2/q_l9_moskva.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "موسكو: الكرملين على ضفة النهر",
+        "en": "Moscow: the Kremlin on the river bank",
+        "fr": "Moscou : le Kremlin au bord de la rivière"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Д{6}ро́га",
+      "image": {
+       "file": "unit2/l9_doroga.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "طريق",
+        "en": "road, way",
+        "fr": "route, chemin"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1355,6 +1560,139 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "reduktsiya_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "молоко́"
+     },
+     {
+      "id": "w2",
+      "text": "Москва́"
+     },
+     {
+      "id": "w3",
+      "text": "соба́ка"
+     },
+     {
+      "id": "w4",
+      "text": "голова́"
+     },
+     {
+      "id": "w5",
+      "text": "доро́га"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "حليب",
+       "en": "milk",
+       "fr": "lait"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "موسكو",
+       "en": "Moscow",
+       "fr": "Moscou"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "كلب",
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "رأس",
+       "en": "head",
+       "fr": "tête"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "طريق",
+       "en": "road, way",
+       "fr": "route, chemin"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "reduktsiya_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «موسكو».",
+    "en": "Put the letters in order to write “Moscow”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « Moscou »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "М"
+     },
+     {
+      "id": "2",
+      "text": "о"
+     },
+     {
+      "id": "3",
+      "text": "с"
+     },
+     {
+      "id": "4",
+      "text": "к"
+     },
+     {
+      "id": "5",
+      "text": "в"
+     },
+     {
+      "id": "6",
+      "text": "а"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   }
   }
  ],
  "items": [
@@ -1396,144 +1734,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s8_moloko"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "reduktsiya_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s8_moskva"
+   "ref": "s8_moloko"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s8_sobaka"
+   "ref": "s8_moskva"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s8_khorosho"
+   "ref": "s8_sobaka"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s8_doroga"
+   "ref": "s8_khorosho"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s8_golova"
+   "ref": "s8_doroga"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s8_golova"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_reduction"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex8_g_moloko"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex8_g_voda"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex8_g_dom"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_moloko"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex8_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex8_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex8_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s8_moloko"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s8_moskva"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s8_khorosho"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex8_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q8_1_spell"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q8_2_moloko"
+   "ref": "reduktsiya_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q8_3_sobaka"
+   "ref": "q8_1_spell"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q8_4_golova"
+   "ref": "q8_2_moloko"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q8_5_listen"
+   "ref": "q8_3_sobaka"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_4_golova"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q8_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q8_6_doroga"

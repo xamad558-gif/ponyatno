@@ -4,6 +4,7 @@
   "slug": "otkuda",
   "level": "pre_a1",
   "position": 4,
+  "revision": 2,
   "topic": {
    "slug": "zdravstvuyte",
    "title": {
@@ -1414,6 +1415,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "otkuda_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "отку́да"
+     },
+     {
+      "id": "w2",
+      "text": "страна́"
+     },
+     {
+      "id": "w3",
+      "text": "из Еги́пта"
+     },
+     {
+      "id": "w4",
+      "text": "из Си́рии"
+     },
+     {
+      "id": "w5",
+      "text": "из Ира́ка"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "من أين",
+       "en": "where from",
+       "fr": "d’où"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "بلد، دولة",
+       "en": "country",
+       "fr": "pays"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "من مصر",
+       "en": "from Egypt",
+       "fr": "d’Égypte"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "من سوريا",
+       "en": "from Syria",
+       "fr": "de Syrie"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "من العراق",
+       "en": "from Iraq",
+       "fr": "d’Irak"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "otkuda_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: صديقي من مالي.",
+    "en": "Put the words in order: My friend is from Mali.",
+    "fr": "Mettez les mots dans l’ordre : Mon ami vient du Mali."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Мой"
+     },
+     {
+      "id": "2",
+      "text": "друг"
+     },
+     {
+      "id": "3",
+      "text": "из"
+     },
+     {
+      "id": "4",
+      "text": "Мали́."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1467,144 +1591,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s15_otkuda"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "otkuda_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s15_a_vy"
+   "ref": "s15_otkuda"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s15_irak"
+   "ref": "s15_a_vy"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s15_mali"
+   "ref": "s15_irak"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s15_strana"
+   "ref": "s15_mali"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s15_otkuda_on"
+   "ref": "s15_strana"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s15_otkuda_on"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "phr_origin"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex15_g_egypt"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex15_g_a"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex15_g_otkuda"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_otkuda"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex15_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex15_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex15_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s15_otkuda"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s15_a_vy"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s15_mali"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex15_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q15_1_otkuda"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q15_2_iraq"
+   "ref": "otkuda_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q15_3_strana"
+   "ref": "q15_1_otkuda"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q15_4_a_vy"
+   "ref": "q15_2_iraq"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q15_5_listen"
+   "ref": "q15_3_strana"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_4_a_vy"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q15_5_listen"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q15_6_answer"

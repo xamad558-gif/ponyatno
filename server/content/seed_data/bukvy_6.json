@@ -4,6 +4,7 @@
   "slug": "bukvy_6",
   "level": "pre_a1",
   "position": 6,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -43,7 +44,8 @@
     "transliteration": {
      "lat": "khleb",
      "ar": "خليب"
-    }
+    },
+    "audio": "audio/pre_a1/w_khleb.mp3"
    },
    "ar": [
     {
@@ -90,7 +92,8 @@
     "transliteration": {
      "lat": "kofe",
      "ar": "كوفي"
-    }
+    },
+    "audio": "audio/pre_a1/w_kofe.mp3"
    },
    "ar": [
     {
@@ -136,7 +139,8 @@
     "transliteration": {
      "lat": "shkaf",
      "ar": "شكاف"
-    }
+    },
+    "audio": "audio/pre_a1/w_shkaf.mp3"
    },
    "ar": [
     {
@@ -182,7 +186,8 @@
     "transliteration": {
      "lat": "den'",
      "ar": "دين"
-    }
+    },
+    "audio": "audio/pre_a1/w_den.mp3"
    },
    "ar": [
     {
@@ -216,7 +221,8 @@
     "transliteration": {
      "lat": "dver'",
      "ar": "دڤير"
-    }
+    },
+    "audio": "audio/pre_a1/w_dver.mp3"
    },
    "ar": [
     {
@@ -263,7 +269,8 @@
     "transliteration": {
      "lat": "pod'yezd",
      "ar": "پادْيِيست"
-    }
+    },
+    "audio": "audio/pre_a1/w_podyezd.mp3"
    },
    "ar": [
     {
@@ -547,7 +554,8 @@
    "slug": "s5_moy_shkaf",
    "ru": {
     "text": "Это мой шкаф. Стол тут.",
-    "stressed_text": "Э́то мой шкаф. Стол тут."
+    "stressed_text": "Э́то мой шкаф. Стол тут.",
+    "audio": "audio/pre_a1/s_a205086df9.mp3"
    },
    "ar": {
     "text": "هذه خزانتي. والطاولة هنا."
@@ -586,7 +594,8 @@
    "slug": "s5_khleb_tut",
    "ru": {
     "text": "Хлеб тут, мёд там.",
-    "stressed_text": "Хлеб тут, мёд там."
+    "stressed_text": "Хлеб тут, мёд там.",
+    "audio": "audio/pre_a1/s_4626052f49.mp3"
    },
    "ar": {
     "text": "الخبز هنا، والعسل هناك."
@@ -621,7 +630,8 @@
    "slug": "s5_dom_podyezd",
    "ru": {
     "text": "Это мой дом. Тут подъезд.",
-    "stressed_text": "Э́то мой дом. Тут подъе́зд."
+    "stressed_text": "Э́то мой дом. Тут подъе́зд.",
+    "audio": "audio/pre_a1/s_97bb483f68.mp3"
    },
    "ar": {
     "text": "هذا بيتي. هنا مدخل العمارة."
@@ -656,7 +666,8 @@
    "slug": "sb6_kofe_chay",
    "ru": {
     "text": "Это кофе? Нет, это чай.",
-    "stressed_text": "Э́то ко́фе? Нет, э́то чай."
+    "stressed_text": "Э́то ко́фе? Нет, э́то чай.",
+    "audio": "audio/pre_a1/s_b389108d2b.mp3"
    },
    "ar": {
     "text": "هل هذه قهوة؟ لا، هذا شاي."
@@ -687,7 +698,8 @@
    "slug": "sb6_dver_shkaf",
    "ru": {
     "text": "Дверь тут, шкаф там.",
-    "stressed_text": "Дверь тут, шкаф там."
+    "stressed_text": "Дверь тут, шкаф там.",
+    "audio": "audio/pre_a1/s_d56fd5cb17.mp3"
    },
    "ar": {
     "text": "الباب هنا، والخزانة هناك."
@@ -722,7 +734,8 @@
    "slug": "sb6_moy_den",
    "ru": {
     "text": "Мама, это мой день!",
-    "stressed_text": "Ма́ма, э́то мой день!"
+    "stressed_text": "Ма́ма, э́то мой день!",
+    "audio": "audio/pre_a1/s_a55899420c.mp3"
    },
    "ar": {
     "text": "ماما، هذا يومي!"
@@ -753,7 +766,8 @@
    "slug": "v_obshchezhitii_utro_1",
    "ru": {
     "text": "Амина, кофе тут?",
-    "stressed_text": "Ами́на, ко́фе тут?"
+    "stressed_text": "Ами́на, ко́фе тут?",
+    "audio": "audio/pre_a1/s_335882507c.mp3"
    },
    "ar": {
     "text": "أمينة، هل القهوة هنا؟"
@@ -770,7 +784,8 @@
    "slug": "v_obshchezhitii_utro_2",
    "ru": {
     "text": "Нет, тут чай. Кофе там.",
-    "stressed_text": "Нет, тут чай. Ко́фе там."
+    "stressed_text": "Нет, тут чай. Ко́фе там.",
+    "audio": "audio/pre_a1/s_eda1c3c7b8.mp3"
    },
    "ar": {
     "text": "لا، هنا شاي. القهوة هناك."
@@ -787,7 +802,8 @@
    "slug": "v_obshchezhitii_utro_3",
    "ru": {
     "text": "Хлеб там?",
-    "stressed_text": "Хлеб там?"
+    "stressed_text": "Хлеб там?",
+    "audio": "audio/pre_a1/s_cecbbca212.mp3"
    },
    "ar": {
     "text": "هل الخبز هناك؟"
@@ -804,7 +820,8 @@
    "slug": "v_obshchezhitii_utro_4",
    "ru": {
     "text": "Да, хлеб там. Мёд тут.",
-    "stressed_text": "Да, хлеб там. Мёд тут."
+    "stressed_text": "Да, хлеб там. Мёд тут.",
+    "audio": "audio/pre_a1/s_0aaeca11dc.mp3"
    },
    "ar": {
     "text": "نعم، الخبز هناك. والعسل هنا."
@@ -821,7 +838,8 @@
    "slug": "v_obshchezhitii_utro_5",
    "ru": {
     "text": "Кофе, хлеб, мёд! Это мой день!",
-    "stressed_text": "Ко́фе, хлеб, мёд! Э́то мой день!"
+    "stressed_text": "Ко́фе, хлеб, мёд! Э́то мой день!",
+    "audio": "audio/pre_a1/s_c3ac94bd70.mp3"
    },
    "ar": {
     "text": "قهوة وخبز وعسل! هذا يومي!"
@@ -1071,6 +1089,18 @@
      "fr": "Amina dit « Нет, тут чай. Ко́фе там. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l6_kofe_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أمينة تشير إلى القهوة على رف بعيد، والشاي أمام توم",
+     "en": "Amina points at the coffee on a far shelf; the tea is in front of Tom",
+     "fr": "Amina montre le café sur une étagère au loin ; le thé est devant Tom"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1106,6 +1136,18 @@
      "fr": "Amina dit « Да, хлеб там. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l6_khleb_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم يشير إلى الخبز بعيدًا في المطبخ، والعسل بجانبه",
+     "en": "Tom points at the bread far away in the kitchen; the honey is next to him",
+     "fr": "Tom montre le pain au loin dans la cuisine ; le miel est à côté de lui"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1151,6 +1193,18 @@
      "fr": "Le café est là-bas. Amina dit « Мёд тут. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l6_chay_myod.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "كوب شاي وبرطمان عسل معًا",
+     "en": "A cup of tea and a jar of honey together",
+     "fr": "Une tasse de thé et un pot de miel côte à côte"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1178,6 +1232,98 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "шка{1}",
+      "image": {
+       "file": "unit1/l6_shkaf.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خزانة، دولاب",
+        "en": "wardrobe, cupboard",
+        "fr": "armoire, placard"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}леб",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "ко́{3}е",
+      "image": {
+       "file": "unit1/l6_kofe.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "قهوة",
+        "en": "coffee",
+        "fr": "café"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "под{4}е́зд",
+      "image": {
+       "file": "unit1/l6_podyezd.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدخل العمارة",
+        "en": "entrance (of a block of flats)",
+        "fr": "entrée d’immeuble"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Двер{5}",
+      "image": {
+       "file": "unit1/l6_dver.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "باب",
+        "en": "door",
+        "fr": "porte"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "мой ден{6}",
+      "image": {
+       "file": "unit1/l6_scene.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مطبخ السكن في الصباح: أين القهوة؟",
+        "en": "The dormitory kitchen in the morning: where is the coffee?",
+        "fr": "La cuisine du foyer le matin : où est le café ?"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1518,6 +1664,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "b6_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "хлеб"
+     },
+     {
+      "id": "w2",
+      "text": "ко́фе"
+     },
+     {
+      "id": "w3",
+      "text": "шкаф"
+     },
+     {
+      "id": "w4",
+      "text": "день"
+     },
+     {
+      "id": "w5",
+      "text": "дверь"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "خبز",
+       "en": "bread",
+       "fr": "pain"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "قهوة",
+       "en": "coffee",
+       "fr": "café"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "خزانة",
+       "en": "wardrobe",
+       "fr": "armoire"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "يوم",
+       "en": "day",
+       "fr": "jour"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "باب",
+       "en": "door",
+       "fr": "porte"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b6_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «يوم».",
+    "en": "Put the letters in order to write “day”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « jour »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "д"
+     },
+     {
+      "id": "2",
+      "text": "е"
+     },
+     {
+      "id": "3",
+      "text": "н"
+     },
+     {
+      "id": "4",
+      "text": "ь"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1559,144 +1828,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s5_moy_shkaf"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b6_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_khleb_tut"
+   "ref": "s5_moy_shkaf"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_dom_podyezd"
+   "ref": "s5_khleb_tut"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "sb6_kofe_chay"
+   "ref": "s5_dom_podyezd"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "sb6_dver_shkaf"
+   "ref": "sb6_kofe_chay"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "sb6_moy_den"
+   "ref": "sb6_dver_shkaf"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "sb6_moy_den"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_soft"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_soft_sign"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_kh"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "exb6_g_f"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_obshchezhitii_utro"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "exb6_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "exb6_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "exb6_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_moy_shkaf"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "sb6_kofe_chay"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_dom_podyezd"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "exb6_write_letters"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "qb6_1_hard_sign"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q5_3_khleb"
+   "ref": "b6_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_6_den"
+   "ref": "qb6_1_hard_sign"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "qb6_4_shkaf"
+   "ref": "q5_3_khleb"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "qb6_5_listen"
+   "ref": "q5_6_den"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "qb6_4_shkaf"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "qb6_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "qb6_6_dver"

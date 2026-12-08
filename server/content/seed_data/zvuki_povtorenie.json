@@ -4,6 +4,7 @@
   "slug": "zvuki_povtorenie",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -457,7 +458,8 @@
    "slug": "s11_drug",
    "ru": {
     "text": "Где мой друг? Вот он.",
-    "stressed_text": "Где мой друг? Вот он."
+    "stressed_text": "Где мой друг? Вот он.",
+    "audio": "audio/pre_a1/s_0b4b86f1c7.mp3"
    },
    "ar": {
     "text": "أين صديقي؟ ها هو."
@@ -492,7 +494,8 @@
    "slug": "s11_moloko",
    "ru": {
     "text": "Молоко здесь, хлеб там.",
-    "stressed_text": "Молоко́ здесь, хлеб там."
+    "stressed_text": "Молоко́ здесь, хлеб там.",
+    "audio": "audio/pre_a1/s_0cd9e73152.mp3"
    },
    "ar": {
     "text": "الحليب هنا، والخبز هناك."
@@ -523,7 +526,8 @@
    "slug": "s11_sobaka",
    "ru": {
     "text": "Собака дома? Да, дома.",
-    "stressed_text": "Соба́ка до́ма? Да, до́ма."
+    "stressed_text": "Соба́ка до́ма? Да, до́ма.",
+    "audio": "audio/pre_a1/s_ac011fb1fe.mp3"
    },
    "ar": {
     "text": "هل الكلب في البيت؟ نعم، في البيت."
@@ -550,7 +554,8 @@
    "slug": "s11_moskva",
    "ru": {
     "text": "Хорошо! Это Москва.",
-    "stressed_text": "Хорошо́! Э́то Москва́."
+    "stressed_text": "Хорошо́! Э́то Москва́.",
+    "audio": "audio/pre_a1/s_736d2853e2.mp3"
    },
    "ar": {
     "text": "جميل! هذه موسكو."
@@ -577,7 +582,8 @@
    "slug": "s11_sad",
    "ru": {
     "text": "Это мой сад. Там море.",
-    "stressed_text": "Э́то мой сад. Там мо́ре."
+    "stressed_text": "Э́то мой сад. Там мо́ре.",
+    "audio": "audio/pre_a1/s_fdfc72805a.mp3"
    },
    "ar": {
     "text": "هذه حديقتي. وهناك البحر."
@@ -604,7 +610,8 @@
    "slug": "s11_komnata",
    "ru": {
     "text": "Где комната? Вот окно.",
-    "stressed_text": "Где ко́мната? Вот окно́."
+    "stressed_text": "Где ко́мната? Вот окно́.",
+    "audio": "audio/pre_a1/s_a4eee1b799.mp3"
    },
    "ar": {
     "text": "أين الغرفة؟ ها هي النافذة."
@@ -631,7 +638,8 @@
    "slug": "v_gde_sobaka_1",
    "ru": {
     "text": "Где собака?",
-    "stressed_text": "Где соба́ка?"
+    "stressed_text": "Где соба́ка?",
+    "audio": "audio/pre_a1/s_66f9229d81.mp3"
    },
    "ar": {
     "text": "أين الكلب؟"
@@ -648,7 +656,8 @@
    "slug": "v_gde_sobaka_2",
    "ru": {
     "text": "Собака здесь. Вот собака!",
-    "stressed_text": "Соба́ка здесь. Вот соба́ка!"
+    "stressed_text": "Соба́ка здесь. Вот соба́ка!",
+    "audio": "audio/pre_a1/s_a28e05c982.mp3"
    },
    "ar": {
     "text": "الكلب هنا. ها هو الكلب!"
@@ -665,7 +674,8 @@
    "slug": "v_gde_sobaka_3",
    "ru": {
     "text": "Хорошо. Где молоко?",
-    "stressed_text": "Хорошо́. Где молоко́?"
+    "stressed_text": "Хорошо́. Где молоко́?",
+    "audio": "audio/pre_a1/s_8c4e1f8153.mp3"
    },
    "ar": {
     "text": "حسنًا. أين الحليب؟"
@@ -682,7 +692,8 @@
    "slug": "v_gde_sobaka_4",
    "ru": {
     "text": "Молоко дома.",
-    "stressed_text": "Молоко́ до́ма."
+    "stressed_text": "Молоко́ до́ма.",
+    "audio": "audio/pre_a1/s_37aff50930.mp3"
    },
    "ar": {
     "text": "الحليب في البيت."
@@ -784,7 +795,19 @@
      "speaker": "Ами́на",
      "sentence": "v_gde_sobaka_4"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l12_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم وأمينة في ساحة السكن، وكلب قريب منهما",
+     "en": "Tom and Amina in the dormitory courtyard, a dog close to them",
+     "fr": "Tom et Amina dans la cour de la résidence, un chien tout près"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
@@ -936,6 +959,18 @@
      "fr": "Amina dit « Соба́ка здесь. » C’est le lait qui est à la maison.",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l12_sobaka_zdes.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أمينة تشير إلى كلب بجانبها وبجانب توم",
+     "en": "Amina points at a dog right next to her and Tom",
+     "fr": "Amina montre un chien juste à côté d’elle et de Tom"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -971,6 +1006,18 @@
      "fr": "Amina dit « Молоко́ до́ма. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l12_moloko_doma.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "زجاجة حليب في ثلاجة البيت",
+     "en": "A bottle of milk in the fridge at home",
+     "fr": "Une bouteille de lait dans le frigo, à la maison"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1032,6 +1079,83 @@
      "3",
      "4",
      "5"
+    ],
+    "rows": [
+     {
+      "text": "дру{1}",
+      "image": {
+       "file": "unit2/l10_drug.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "صديق",
+        "en": "friend",
+        "fr": "ami"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "М{2}локо́",
+      "image": {
+       "file": "unit2/l9_moloko.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "حليب",
+        "en": "milk",
+        "fr": "lait"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Соба́ка д{3}ма",
+      "image": {
+       "file": "unit2/l9_scene.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+        "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+        "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Хле{4}",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Хор{5}шо́!",
+      "image": {
+       "file": "unit2/w_khorosho.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "توم يرفع إبهامه مبتسمًا: جيد",
+        "en": "Tom smiles and gives a thumbs up: good",
+        "fr": "Tom sourit et lève le pouce : bien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1321,6 +1445,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "zvuki_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "окно́"
+     },
+     {
+      "id": "w2",
+      "text": "молоко́"
+     },
+     {
+      "id": "w3",
+      "text": "соба́ка"
+     },
+     {
+      "id": "w4",
+      "text": "друг"
+     },
+     {
+      "id": "w5",
+      "text": "хлеб"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "نافذة، شبّاك",
+       "en": "window",
+       "fr": "fenêtre"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "حليب",
+       "en": "milk",
+       "fr": "lait"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "كلب",
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "صديق",
+       "en": "friend",
+       "fr": "ami"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "خبز",
+       "en": "bread",
+       "fr": "pain"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "zvuki_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: الحليب هنا، والخبز هناك.",
+    "en": "Put the words in order: The milk is here, the bread is there.",
+    "fr": "Mettez les mots dans l’ordre : Le lait est ici, le pain est là-bas."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Молоко́"
+     },
+     {
+      "id": "2",
+      "text": "здесь,"
+     },
+     {
+      "id": "3",
+      "text": "хлеб"
+     },
+     {
+      "id": "4",
+      "text": "там."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1374,162 +1621,174 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s11_drug"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "zvuki_povtorenie_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_moloko"
+   "ref": "s11_drug"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_sobaka"
+   "ref": "s11_moloko"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_moskva"
+   "ref": "s11_sobaka"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_sad"
+   "ref": "s11_moskva"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s11_komnata"
+   "ref": "s11_sad"
   },
   {
    "position": 15,
-   "step": 4,
-   "item_type": "grammar",
-   "ref": "phon_stress"
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s11_komnata"
   },
   {
    "position": 16,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_reduction"
+   "ref": "phon_stress"
   },
   {
    "position": 17,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_devoicing"
+   "ref": "phon_reduction"
   },
   {
    "position": 18,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_intonation"
+   "ref": "phon_devoicing"
   },
   {
    "position": 19,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex11_g_sobaka"
+   "item_type": "grammar",
+   "ref": "phon_intonation"
   },
   {
    "position": 20,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex11_g_moloko"
+   "ref": "ex11_g_sobaka"
   },
   {
    "position": 21,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex11_g_sad"
+   "ref": "ex11_g_moloko"
   },
   {
    "position": 22,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex11_g_sad"
+  },
+  {
+   "position": 23,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gde_sobaka"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex11_d1"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex11_d2"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex11_d3"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "s11_drug"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s11_moloko"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 6,
    "item_type": "sentence",
    "ref": "s11_sobaka"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex11_write"
   },
   {
-   "position": 30,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q11_1_golova"
-  },
-  {
    "position": 31,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q11_2_spell"
+   "ref": "zvuki_povtorenie_order"
   },
   {
    "position": 32,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q11_3_glaz"
+   "ref": "q11_1_golova"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q11_4_question"
+   "ref": "q11_2_spell"
   },
   {
    "position": 34,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q11_5_listen"
+   "ref": "q11_3_glaz"
   },
   {
    "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_4_question"
+  },
+  {
+   "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q11_5_listen"
+  },
+  {
+   "position": 37,
    "step": 8,
    "item_type": "exercise",
    "ref": "q11_6_doroga"

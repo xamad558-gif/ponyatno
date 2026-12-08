@@ -4,6 +4,7 @@
   "slug": "ya_znayu",
   "level": "pre_a1",
   "position": 1,
+  "revision": 2,
   "topic": {
    "slug": "ya_chitayu",
    "title": {
@@ -1142,6 +1143,124 @@
     }
    },
    "feedback": {}
+  },
+  {
+   "slug": "ya_znayu_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "вопро́с"
+     },
+     {
+      "id": "w2",
+      "text": "отве́т"
+     },
+     {
+      "id": "w3",
+      "text": "а́дрес"
+     },
+     {
+      "id": "w4",
+      "text": "коне́чно"
+     },
+     {
+      "id": "w5",
+      "text": "и́ли"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "سؤال",
+       "en": "question",
+       "fr": "question"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "جواب",
+       "en": "answer",
+       "fr": "réponse"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "عنوان",
+       "en": "address",
+       "fr": "adresse"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "طبعًا",
+       "en": "of course",
+       "fr": "bien sûr"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "أو، أم",
+       "en": "or",
+       "fr": "ou"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "ya_znayu_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: لا أعرف.",
+    "en": "Put the words in order: I don’t know.",
+    "fr": "Mettez les mots dans l’ordre : Je ne sais pas."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Я"
+     },
+     {
+      "id": "2",
+      "text": "не"
+     },
+     {
+      "id": "3",
+      "text": "зна́ю."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1189,42 +1308,48 @@
   },
   {
    "position": 8,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s29_znayu"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "ya_znayu_match"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s29_ne_znayu"
+   "ref": "s29_znayu"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s29_znaesh"
+   "ref": "s29_ne_znayu"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s29_vopros"
+   "ref": "s29_znaesh"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s29_konechno"
+   "ref": "s29_vopros"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s29_ili"
+   "ref": "s29_konechno"
   },
   {
    "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s29_ili"
+  },
+  {
+   "position": 15,
    "step": 3,
    "item_type": "verb",
    "ref": "znat",
@@ -1242,121 +1367,127 @@
    }
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 3,
    "item_type": "exercise",
    "ref": "ex29_v1"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 3,
    "item_type": "exercise",
    "ref": "ex29_v2"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "grammar",
    "ref": "verb_present_conj1"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex29_g1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex29_g2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex29_g3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_ty_znaesh"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex29_d1"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex29_d2"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex29_d3"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s29_ne_znayu"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "s29_znaesh"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s29_konechno"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex29_write"
   },
   {
-   "position": 29,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q29_1"
-  },
-  {
    "position": 30,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q29_2"
+   "ref": "ya_znayu_order"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q29_3"
+   "ref": "q29_1"
   },
   {
    "position": 32,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q29_4"
+   "ref": "q29_2"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q29_5"
+   "ref": "q29_3"
   },
   {
    "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_4"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q29_5"
+  },
+  {
+   "position": 36,
    "step": 8,
    "item_type": "exercise",
    "ref": "q29_6"

@@ -4,6 +4,7 @@
   "slug": "semya",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "moi_veshchi",
    "title": {
@@ -1096,6 +1097,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "semya_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "брат"
+     },
+     {
+      "id": "w2",
+      "text": "сестра́"
+     },
+     {
+      "id": "w3",
+      "text": "дочь"
+     },
+     {
+      "id": "w4",
+      "text": "ба́бушка"
+     },
+     {
+      "id": "w5",
+      "text": "де́душка"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "أخ",
+       "en": "brother",
+       "fr": "frère"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "أخت",
+       "en": "sister",
+       "fr": "sœur"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "ابنة",
+       "en": "daughter",
+       "fr": "fille"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "جدة",
+       "en": "grandmother",
+       "fr": "grand-mère"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "جد",
+       "en": "grandfather",
+       "fr": "grand-père"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "semya_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: هذه أسرتي.",
+    "en": "Put the words in order: Here is my family.",
+    "fr": "Mettez les mots dans l’ordre : Voici ma famille."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Вот"
+     },
+     {
+      "id": "2",
+      "text": "моя́"
+     },
+     {
+      "id": "3",
+      "text": "семья́."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1149,144 +1268,156 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s21_semya"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "semya_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s21_brat"
+   "ref": "s21_semya"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s21_sestra"
+   "ref": "s21_brat"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s21_dedushka"
+   "ref": "s21_sestra"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s21_dela"
+   "ref": "s21_dedushka"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s21_zovut"
+   "ref": "s21_dela"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s21_zovut"
+  },
+  {
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "poss_nom"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex21_g1"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex21_g2"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex21_g3"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_moya_semya"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex21_d1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex21_d2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex21_d3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s21_semya"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s21_sestra"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s21_dela"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex21_write"
   },
   {
-   "position": 27,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q21_1"
-  },
-  {
    "position": 28,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q21_2"
+   "ref": "semya_order"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q21_3"
+   "ref": "q21_1"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q21_4"
+   "ref": "q21_2"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q21_5"
+   "ref": "q21_3"
   },
   {
    "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_4"
+  },
+  {
+   "position": 33,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q21_5"
+  },
+  {
+   "position": 34,
    "step": 8,
    "item_type": "exercise",
    "ref": "q21_6"

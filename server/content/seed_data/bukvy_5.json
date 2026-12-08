@@ -4,6 +4,7 @@
   "slug": "bukvy_5",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -43,7 +44,8 @@
     "transliteration": {
      "lat": "chay",
      "ar": "تشاي"
-    }
+    },
+    "audio": "audio/pre_a1/w_chay.mp3"
    },
    "ar": [
     {
@@ -89,7 +91,8 @@
     "transliteration": {
      "lat": "borshch",
      "ar": "بورشّ"
-    }
+    },
+    "audio": "audio/pre_a1/w_borshch.mp3"
    },
    "ar": [
     {
@@ -136,7 +139,8 @@
     "transliteration": {
      "lat": "zhurnal",
      "ar": "جورنال"
-    }
+    },
+    "audio": "audio/pre_a1/w_zhurnal.mp3"
    },
    "ar": [
     {
@@ -182,7 +186,8 @@
     "transliteration": {
      "lat": "tsentr",
      "ar": "تسينتر"
-    }
+    },
+    "audio": "audio/pre_a1/w_tsentr.mp3"
    },
    "ar": [
     {
@@ -229,7 +234,8 @@
     "transliteration": {
      "lat": "shkola",
      "ar": "شكولا"
-    }
+    },
+    "audio": "audio/pre_a1/w_shkola.mp3"
    },
    "ar": [
     {
@@ -276,7 +282,8 @@
     "transliteration": {
      "lat": "mashina",
      "ar": "ماشينا"
-    }
+    },
+    "audio": "audio/pre_a1/w_mashina.mp3"
    },
    "ar": [
     {
@@ -560,7 +567,8 @@
    "slug": "s5_shkola_tsentr",
    "ru": {
     "text": "Это мой город. Тут школа, там центр.",
-    "stressed_text": "Э́то мой го́род. Тут шко́ла, там центр."
+    "stressed_text": "Э́то мой го́род. Тут шко́ла, там центр.",
+    "audio": "audio/pre_a1/s_caffae43d5.mp3"
    },
    "ar": {
     "text": "هذه مدينتي. هنا المدرسة، وهناك المركز."
@@ -603,7 +611,8 @@
    "slug": "s5_chay_borshch",
    "ru": {
     "text": "Это чай? Нет, это борщ.",
-    "stressed_text": "Э́то чай? Нет, э́то борщ."
+    "stressed_text": "Э́то чай? Нет, э́то борщ.",
+    "audio": "audio/pre_a1/s_1da63143c3.mp3"
    },
    "ar": {
     "text": "هل هذا شاي؟ لا، هذا بورش."
@@ -634,7 +643,8 @@
    "slug": "s5_zhurnal",
    "ru": {
     "text": "Это журнал? Да, мой журнал.",
-    "stressed_text": "Э́то журна́л? Да, мой журна́л."
+    "stressed_text": "Э́то журна́л? Да, мой журна́л.",
+    "audio": "audio/pre_a1/s_86fdce09f9.mp3"
    },
    "ar": {
     "text": "هل هذه مجلة؟ نعم، مجلتي."
@@ -665,7 +675,8 @@
    "slug": "s5_mashina_papa",
    "ru": {
     "text": "Машина тут, папа там.",
-    "stressed_text": "Маши́на тут, па́па там."
+    "stressed_text": "Маши́на тут, па́па там.",
+    "audio": "audio/pre_a1/s_9b5e57827d.mp3"
    },
    "ar": {
     "text": "السيارة هنا، وبابا هناك."
@@ -700,7 +711,8 @@
    "slug": "s5_tsentr_bank",
    "ru": {
     "text": "Центр там. Банк там.",
-    "stressed_text": "Центр там. Банк там."
+    "stressed_text": "Центр там. Банк там.",
+    "audio": "audio/pre_a1/s_cb563c5e7d.mp3"
    },
    "ar": {
     "text": "المركز هناك. والبنك هناك."
@@ -731,7 +743,8 @@
    "slug": "s5_chay_myod",
    "ru": {
     "text": "Чай тут, мёд там. Стол тут.",
-    "stressed_text": "Чай тут, мёд там. Стол тут."
+    "stressed_text": "Чай тут, мёд там. Стол тут.",
+    "audio": "audio/pre_a1/s_3d86d75cb6.mp3"
    },
    "ar": {
     "text": "الشاي هنا، والعسل هناك. والطاولة هنا."
@@ -770,7 +783,8 @@
    "slug": "v_obshchezhitii_1",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -787,7 +801,8 @@
    "slug": "v_obshchezhitii_2",
    "ru": {
     "text": "Это я, Том.",
-    "stressed_text": "Э́то я, Том."
+    "stressed_text": "Э́то я, Том.",
+    "audio": "audio/pre_a1/s_398e4bc0dc.mp3"
    },
    "ar": {
     "text": "أنا، توم."
@@ -804,7 +819,8 @@
    "slug": "v_obshchezhitii_3",
    "ru": {
     "text": "Том, это чай. Мёд там, вода тут.",
-    "stressed_text": "Том, э́то чай. Мёд там, вода́ тут."
+    "stressed_text": "Том, э́то чай. Мёд там, вода́ тут.",
+    "audio": "audio/pre_a1/s_03b7879718.mp3"
    },
    "ar": {
     "text": "توم، هذا شاي. العسل هناك، والماء هنا."
@@ -821,7 +837,8 @@
    "slug": "v_obshchezhitii_4",
    "ru": {
     "text": "Борщ тут?",
-    "stressed_text": "Борщ тут?"
+    "stressed_text": "Борщ тут?",
+    "audio": "audio/pre_a1/s_64f9831c7e.mp3"
    },
    "ar": {
     "text": "هل البورش هنا؟"
@@ -838,7 +855,8 @@
    "slug": "v_obshchezhitii_5",
    "ru": {
     "text": "Да, борщ тут. Рис там.",
-    "stressed_text": "Да, борщ тут. Рис там."
+    "stressed_text": "Да, борщ тут. Рис там.",
+    "audio": "audio/pre_a1/s_eb5af7124e.mp3"
    },
    "ar": {
     "text": "نعم، البورش هنا. والأرز هناك."
@@ -855,7 +873,8 @@
    "slug": "v_obshchezhitii_6",
    "ru": {
     "text": "Борщ? Да! Это мой борщ!",
-    "stressed_text": "Борщ? Да! Э́то мой борщ!"
+    "stressed_text": "Борщ? Да! Э́то мой борщ!",
+    "audio": "audio/pre_a1/s_6564bb30f8.mp3"
    },
    "ar": {
     "text": "بورش؟ نعم! هذا بورشي!"
@@ -1119,6 +1138,18 @@
      "fr": "« Кто там ? » porte sur une personne. Tom dit « Э́то я, Том. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l5_eto_ya.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أمينة تفتح الباب، وتوم يشير إلى نفسه",
+     "en": "Amina opens the door; Tom points at himself",
+     "fr": "Amina ouvre la porte ; Tom se montre du doigt"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1154,6 +1185,18 @@
      "fr": "Amina dit « Да, борщ тут. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l5_borshch_tut.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أمينة تشير إلى صحن البورش أمام توم",
+     "en": "Amina points at the bowl of borscht in front of Tom",
+     "fr": "Amina montre le bol de bortsch devant Tom"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1199,6 +1242,18 @@
      "fr": "Le miel est là-bas. D’abord : « Том, э́то чай. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l5_chay.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أمينة تناول توم كوب شاي",
+     "en": "Amina hands Tom a cup of tea",
+     "fr": "Amina tend une tasse de thé à Tom"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1226,6 +1281,98 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "{1}ко́ла",
+      "image": {
+       "file": "unit1/l5_shkola.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدرسة",
+        "en": "school",
+        "fr": "école"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}ентр",
+      "image": {
+       "file": "unit1/l5_tsentr.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مركز، وسط المدينة",
+        "en": "centre, city centre",
+        "fr": "centre, centre-ville"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{3}ай",
+      "image": {
+       "file": "unit1/l5_chay.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "شاي",
+        "en": "tea",
+        "fr": "thé"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "бор{4}",
+      "image": {
+       "file": "unit1/l5_borshch.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بورش (حساء الشمندر)",
+        "en": "borsch (beetroot soup)",
+        "fr": "bortsch (soupe de betterave)"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{5}урна́л",
+      "image": {
+       "file": "unit1/l5_zhurnal.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مجلة",
+        "en": "magazine",
+        "fr": "magazine, revue"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "ма{6}и́на",
+      "image": {
+       "file": "unit1/l5_mashina.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "سيارة",
+        "en": "car",
+        "fr": "voiture"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1566,6 +1713,134 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "b5_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "чай"
+     },
+     {
+      "id": "w2",
+      "text": "борщ"
+     },
+     {
+      "id": "w3",
+      "text": "журна́л"
+     },
+     {
+      "id": "w4",
+      "text": "центр"
+     },
+     {
+      "id": "w5",
+      "text": "шко́ла"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "شاي",
+       "en": "tea",
+       "fr": "thé"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "بورش (حساء الشمندر)",
+       "en": "borsch (beetroot soup)",
+       "fr": "bortsch"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "مجلة",
+       "en": "magazine",
+       "fr": "magazine, revue"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "مركز، وسط المدينة",
+       "en": "centre",
+       "fr": "centre"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مدرسة",
+       "en": "school",
+       "fr": "école"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b5_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «مدرسة».",
+    "en": "Put the letters in order to write “school”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « école »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "ш"
+     },
+     {
+      "id": "2",
+      "text": "к"
+     },
+     {
+      "id": "3",
+      "text": "о"
+     },
+     {
+      "id": "4",
+      "text": "л"
+     },
+     {
+      "id": "5",
+      "text": "а"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
   }
  ],
  "items": [
@@ -1607,144 +1882,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s5_shkola_tsentr"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b5_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_chay_borshch"
+   "ref": "s5_shkola_tsentr"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_zhurnal"
+   "ref": "s5_chay_borshch"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_mashina_papa"
+   "ref": "s5_zhurnal"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_tsentr_bank"
+   "ref": "s5_mashina_papa"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_chay_myod"
+   "ref": "s5_tsentr_bank"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_chay_myod"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_hushing"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_hard"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_zh"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_shch"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_obshchezhitii"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex5_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex5_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex5_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_chay_borshch"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_shkola_tsentr"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_mashina_papa"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex5_write_letters"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q5_1_letter_ts"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q5_2_chay"
+   "ref": "b5_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_3_shkola"
+   "ref": "q5_1_letter_ts"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_4_zhurnal"
+   "ref": "q5_2_chay"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_5_listen"
+   "ref": "q5_3_shkola"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_4_zhurnal"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q5_6_mashina"

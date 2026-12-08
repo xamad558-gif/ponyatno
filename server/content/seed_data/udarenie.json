@@ -4,6 +4,7 @@
   "slug": "udarenie",
   "level": "pre_a1",
   "position": 1,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -44,7 +45,8 @@
     "transliteration": {
      "lat": "okno",
      "ar": "أكنو"
-    }
+    },
+    "audio": "audio/pre_a1/w_okno.mp3"
    },
    "ar": [
     {
@@ -65,6 +67,18 @@
     "ar": "النبر على المقطع الأخير: ок-НО́.",
     "en": "Stress on the last syllable: ок-НО́.",
     "fr": "Accent sur la dernière syllabe : ок-НО́."
+   },
+   "image": {
+    "file": "unit2/l8_okno.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "نافذة، شبّاك",
+     "en": "window",
+     "fr": "fenêtre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -79,7 +93,8 @@
     "transliteration": {
      "lat": "slovo",
      "ar": "سلوفا"
-    }
+    },
+    "audio": "audio/pre_a1/w_slovo.mp3"
    },
    "ar": [
     {
@@ -114,7 +129,8 @@
     "transliteration": {
      "lat": "ruka",
      "ar": "روكا"
-    }
+    },
+    "audio": "audio/pre_a1/w_ruka.mp3"
    },
    "ar": [
     {
@@ -135,6 +151,18 @@
     "ar": "النبر على الآخر: ру-КА́.",
     "en": "Stress on the end: ру-КА́.",
     "fr": "Accent à la fin : ру-КА́."
+   },
+   "image": {
+    "file": "unit2/l8_ruka.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "يد",
+     "en": "hand, arm",
+     "fr": "main, bras"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -149,7 +177,8 @@
     "transliteration": {
      "lat": "noga",
      "ar": "ناغا"
-    }
+    },
+    "audio": "audio/pre_a1/w_noga.mp3"
    },
    "ar": [
     {
@@ -170,6 +199,18 @@
     "ar": "النبر على الآخر: но-ГА́.",
     "en": "Stress on the end: но-ГА́.",
     "fr": "Accent à la fin : но-ГА́."
+   },
+   "image": {
+    "file": "unit2/l8_noga.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "رِجل، قدم",
+     "en": "leg, foot",
+     "fr": "jambe, pied"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -184,7 +225,8 @@
     "transliteration": {
      "lat": "komnata",
      "ar": "كومناتا"
-    }
+    },
+    "audio": "audio/pre_a1/w_komnata.mp3"
    },
    "ar": [
     {
@@ -205,6 +247,18 @@
     "ar": "ثلاثة مقاطع، والنبر على الأول: КО́М-на-та.",
     "en": "Three syllables, stress on the first: КО́М-на-та.",
     "fr": "Trois syllabes, accent sur la première : КО́М-на-та."
+   },
+   "image": {
+    "file": "unit2/l8_komnata.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "غرفة",
+     "en": "room",
+     "fr": "pièce, chambre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -219,7 +273,8 @@
     "transliteration": {
      "lat": "more",
      "ar": "موريه"
-    }
+    },
+    "audio": "audio/pre_a1/w_more.mp3"
    },
    "ar": [
     {
@@ -240,6 +295,18 @@
     "ar": "النبر على الأول: МО́-ре.",
     "en": "Stress on the first: МО́-ре.",
     "fr": "Accent sur la première : МО́-ре."
+   },
+   "image": {
+    "file": "unit2/l8_more.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "بحر",
+     "en": "sea",
+     "fr": "mer"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -442,7 +509,8 @@
    "slug": "s7_okno",
    "ru": {
     "text": "Мой стол тут, окно там.",
-    "stressed_text": "Мой стол тут, окно́ там."
+    "stressed_text": "Мой стол тут, окно́ там.",
+    "audio": "audio/pre_a1/s_c07fd1e580.mp3"
    },
    "ar": {
     "text": "طاولتي هنا، والنافذة هناك."
@@ -473,7 +541,8 @@
    "slug": "s7_ruka_noga",
    "ru": {
     "text": "Тут рука, там нога.",
-    "stressed_text": "Тут рука́, там нога́."
+    "stressed_text": "Тут рука́, там нога́.",
+    "audio": "audio/pre_a1/s_20845be8e9.mp3"
    },
    "ar": {
     "text": "هنا يد، وهناك رِجل."
@@ -500,7 +569,8 @@
    "slug": "s7_komnata",
    "ru": {
     "text": "Это комната. Тут стол, там шкаф.",
-    "stressed_text": "Э́то ко́мната. Тут стол, там шкаф."
+    "stressed_text": "Э́то ко́мната. Тут стол, там шкаф.",
+    "audio": "audio/pre_a1/s_14825eae67.mp3"
    },
    "ar": {
     "text": "هذه غرفة. هنا طاولة، وهناك خزانة."
@@ -531,7 +601,8 @@
    "slug": "s7_more",
    "ru": {
     "text": "Это юг. Море там, мой дом тут.",
-    "stressed_text": "Э́то юг. Мо́ре там, мой дом тут."
+    "stressed_text": "Э́то юг. Мо́ре там, мой дом тут.",
+    "audio": "audio/pre_a1/s_086e899bc1.mp3"
    },
    "ar": {
     "text": "هذا الجنوب. البحر هناك، وبيتي هنا."
@@ -566,7 +637,8 @@
    "slug": "s7_slovo",
    "ru": {
     "text": "«Мама» — это слово. «Чай» — слово.",
-    "stressed_text": "«Ма́ма» — э́то сло́во. «Чай» — сло́во."
+    "stressed_text": "«Ма́ма» — э́то сло́во. «Чай» — сло́во.",
+    "audio": "audio/pre_a1/s_dbfd8705fb.mp3"
    },
    "ar": {
     "text": "«ماما» كلمة. «شاي» كلمة."
@@ -597,7 +669,8 @@
    "slug": "s7_noga_net",
    "ru": {
     "text": "Нога? Нет, рука.",
-    "stressed_text": "Нога́? Нет, рука́."
+    "stressed_text": "Нога́? Нет, рука́.",
+    "audio": "audio/pre_a1/s_b95a6fcd8f.mp3"
    },
    "ar": {
     "text": "رِجل؟ لا، يد."
@@ -628,7 +701,8 @@
    "slug": "v_slovo_1",
    "ru": {
     "text": "Это окно.",
-    "stressed_text": "Э́то окно́."
+    "stressed_text": "Э́то окно́.",
+    "audio": "audio/pre_a1/s_1af23e4def.mp3"
    },
    "ar": {
     "text": "هذه نافذة."
@@ -645,7 +719,8 @@
    "slug": "v_slovo_2",
    "ru": {
     "text": "Окно?",
-    "stressed_text": "Окно́?"
+    "stressed_text": "Окно́?",
+    "audio": "audio/pre_a1/s_9ef3f15afa.mp3"
    },
    "ar": {
     "text": "نافذة؟"
@@ -662,7 +737,8 @@
    "slug": "v_slovo_3",
    "ru": {
     "text": "Да, окно. Тут стол, там шкаф.",
-    "stressed_text": "Да, окно́. Тут стол, там шкаф."
+    "stressed_text": "Да, окно́. Тут стол, там шкаф.",
+    "audio": "audio/pre_a1/s_1ab008aa67.mp3"
    },
    "ar": {
     "text": "نعم، نافذة. هنا طاولة، وهناك خزانة."
@@ -679,7 +755,8 @@
    "slug": "v_slovo_4",
    "ru": {
     "text": "Это комната?",
-    "stressed_text": "Э́то ко́мната?"
+    "stressed_text": "Э́то ко́мната?",
+    "audio": "audio/pre_a1/s_fd04ecd8d4.mp3"
    },
    "ar": {
     "text": "هل هذه غرفة؟"
@@ -696,7 +773,8 @@
    "slug": "v_slovo_5",
    "ru": {
     "text": "Да, комната. Там море!",
-    "stressed_text": "Да, ко́мната. Там мо́ре!"
+    "stressed_text": "Да, ко́мната. Там мо́ре!",
+    "audio": "audio/pre_a1/s_b610baa0f8.mp3"
    },
    "ar": {
     "text": "نعم، غرفة. وهناك البحر!"
@@ -713,7 +791,8 @@
    "slug": "v_slovo_6",
    "ru": {
     "text": "Море? Так!",
-    "stressed_text": "Мо́ре? Так!"
+    "stressed_text": "Мо́ре? Так!",
+    "audio": "audio/pre_a1/s_4992cdedad.mp3"
    },
    "ar": {
     "text": "البحر؟ رائع!"
@@ -783,7 +862,19 @@
      "speaker": "Ами́на",
      "sentence": "v_slovo_6"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l8_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
+     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
+     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
@@ -967,6 +1058,18 @@
      "fr": "La mer vient à la fin. D’abord : « Э́то окно́. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l8_okno.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أولغا تشير إلى النافذة، وأمينة تنظر",
+     "en": "Olga points at the window; Amina looks",
+     "fr": "Olga montre la fenêtre ; Amina regarde"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1002,6 +1105,18 @@
      "fr": "Olga dit « Да, ко́мната. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l8_komnata.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "غرفة",
+     "en": "room",
+     "fr": "pièce, chambre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1037,6 +1152,18 @@
      "fr": "La table est ici : « Тут стол. » Là-bas : « Там мо́ре ! »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l8_more_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أولغا تشير إلى البحر بعيدًا من النافذة",
+     "en": "Olga points at the sea far away through the window",
+     "fr": "Olga montre la mer au loin par la fenêtre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1064,6 +1191,87 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "ок{1}о́",
+      "image": {
+       "file": "unit2/l8_okno.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "نافذة، شبّاك",
+        "en": "window",
+        "fr": "fenêtre"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "р{2}ка́",
+      "image": {
+       "file": "unit2/l8_ruka.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "يد",
+        "en": "hand, arm",
+        "fr": "main, bras"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "н{3}га́",
+      "image": {
+       "file": "unit2/l8_noga.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "رِجل، قدم",
+        "en": "leg, foot",
+        "fr": "jambe, pied"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "к{4}мната",
+      "image": {
+       "file": "unit2/l8_komnata.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "غرفة",
+        "en": "room",
+        "fr": "pièce, chambre"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Мо́р{5}",
+      "image": {
+       "file": "unit2/l8_more.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "بحر",
+        "en": "sea",
+        "fr": "mer"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "сл{6}во",
+      "image": null
+     }
     ]
    },
    "correct": {
@@ -1368,6 +1576,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "udarenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "окно́"
+     },
+     {
+      "id": "w2",
+      "text": "сло́во"
+     },
+     {
+      "id": "w3",
+      "text": "рука́"
+     },
+     {
+      "id": "w4",
+      "text": "нога́"
+     },
+     {
+      "id": "w5",
+      "text": "мо́ре"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "نافذة، شبّاك",
+       "en": "window",
+       "fr": "fenêtre"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "كلمة",
+       "en": "word",
+       "fr": "mot"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "يد",
+       "en": "hand",
+       "fr": "main"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "رِجل، قدم",
+       "en": "leg, foot",
+       "fr": "jambe, pied"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "بحر",
+       "en": "sea",
+       "fr": "mer"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "udarenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «يد».",
+    "en": "Put the letters in order to write “hand”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « main »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "р"
+     },
+     {
+      "id": "2",
+      "text": "у"
+     },
+     {
+      "id": "3",
+      "text": "к"
+     },
+     {
+      "id": "4",
+      "text": "а"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1409,144 +1740,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s7_okno"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "udarenie_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s7_ruka_noga"
+   "ref": "s7_okno"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s7_komnata"
+   "ref": "s7_ruka_noga"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s7_more"
+   "ref": "s7_komnata"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s7_slovo"
+   "ref": "s7_more"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s7_noga_net"
+   "ref": "s7_slovo"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s7_noga_net"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_stress"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex7_g_zhurnal"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex7_g_komnata"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex7_g_one"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_slovo"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex7_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex7_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex7_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s7_okno"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s7_komnata"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s7_ruka_noga"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex7_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q7_1_ruka"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q7_2_okno"
+   "ref": "udarenie_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q7_3_komnata"
+   "ref": "q7_1_ruka"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q7_4_gorod"
+   "ref": "q7_2_okno"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q7_5_listen"
+   "ref": "q7_3_komnata"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_4_gorod"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q7_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q7_6_slovo"

@@ -4,6 +4,7 @@
   "slug": "intonatsiya",
   "level": "pre_a1",
   "position": 4,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -42,7 +43,8 @@
     "transliteration": {
      "lat": "gde",
      "ar": "غدي"
-    }
+    },
+    "audio": "audio/pre_a1/w_gde.mp3"
    },
    "ar": [
     {
@@ -75,7 +77,8 @@
     "transliteration": {
      "lat": "kak",
      "ar": "كاك"
-    }
+    },
+    "audio": "audio/pre_a1/w_kak.mp3"
    },
    "ar": [
     {
@@ -108,7 +111,8 @@
     "transliteration": {
      "lat": "vot",
      "ar": "ڤوت"
-    }
+    },
+    "audio": "audio/pre_a1/w_vot.mp3"
    },
    "ar": [
     {
@@ -141,7 +145,8 @@
     "transliteration": {
      "lat": "zdes'",
      "ar": "زديس"
-    }
+    },
+    "audio": "audio/pre_a1/w_zdes.mp3"
    },
    "ar": [
     {
@@ -175,7 +180,8 @@
     "transliteration": {
      "lat": "seychas",
      "ar": "سيتشاس"
-    }
+    },
+    "audio": "audio/pre_a1/w_seychas.mp3"
    },
    "ar": [
     {
@@ -209,7 +215,8 @@
     "transliteration": {
      "lat": "doma",
      "ar": "دوما"
-    }
+    },
+    "audio": "audio/pre_a1/w_doma.mp3"
    },
    "ar": [
     {
@@ -458,7 +465,8 @@
    "slug": "s10_gde_bank",
    "ru": {
     "text": "Где банк? Вот банк.",
-    "stressed_text": "Где банк? Вот банк."
+    "stressed_text": "Где банк? Вот банк.",
+    "audio": "audio/pre_a1/s_5f5fd46e9e.mp3"
    },
    "ar": {
     "text": "أين البنك؟ ها هو البنك."
@@ -489,7 +497,8 @@
    "slug": "s10_papa_doma",
    "ru": {
     "text": "Папа дома? Да, дома.",
-    "stressed_text": "Па́па до́ма? Да, до́ма."
+    "stressed_text": "Па́па до́ма? Да, до́ма.",
+    "audio": "audio/pre_a1/s_618adcbb4f.mp3"
    },
    "ar": {
     "text": "هل بابا في البيت؟ نعم، في البيت."
@@ -520,7 +529,8 @@
    "slug": "s10_gde_chay",
    "ru": {
     "text": "Где мой чай? Вот чай.",
-    "stressed_text": "Где мой чай? Вот чай."
+    "stressed_text": "Где мой чай? Вот чай.",
+    "audio": "audio/pre_a1/s_13b0c376c0.mp3"
    },
    "ar": {
     "text": "أين شايي؟ ها هو الشاي."
@@ -555,7 +565,8 @@
    "slug": "s10_zdes",
    "ru": {
     "text": "Мама здесь, папа там.",
-    "stressed_text": "Ма́ма здесь, па́па там."
+    "stressed_text": "Ма́ма здесь, па́па там.",
+    "audio": "audio/pre_a1/s_f16e3efbe5.mp3"
    },
    "ar": {
     "text": "ماما هنا، وبابا هناك."
@@ -590,7 +601,8 @@
    "slug": "s10_seychas",
    "ru": {
     "text": "Сейчас май. Хорошо!",
-    "stressed_text": "Сейча́с май. Хорошо́!"
+    "stressed_text": "Сейча́с май. Хорошо́!",
+    "audio": "audio/pre_a1/s_42ea95692b.mp3"
    },
    "ar": {
     "text": "الآن شهر مايو. جميل!"
@@ -621,7 +633,8 @@
    "slug": "s10_kak",
    "ru": {
     "text": "Как? Это банк?",
-    "stressed_text": "Как? Э́то банк?"
+    "stressed_text": "Как? Э́то банк?",
+    "audio": "audio/pre_a1/s_9c6656169c.mp3"
    },
    "ar": {
     "text": "ماذا؟ هل هذا بنك؟"
@@ -648,7 +661,8 @@
    "slug": "v_gde_mama_1",
    "ru": {
     "text": "Папа, где мама?",
-    "stressed_text": "Па́па, где ма́ма?"
+    "stressed_text": "Па́па, где ма́ма?",
+    "audio": "audio/pre_a1/s_52eaec5bce.mp3"
    },
    "ar": {
     "text": "بابا، أين ماما؟"
@@ -665,7 +679,8 @@
    "slug": "v_gde_mama_2",
    "ru": {
     "text": "Мама дома.",
-    "stressed_text": "Ма́ма до́ма."
+    "stressed_text": "Ма́ма до́ма.",
+    "audio": "audio/pre_a1/s_952df27aa8.mp3"
    },
    "ar": {
     "text": "ماما في البيت."
@@ -682,7 +697,8 @@
    "slug": "v_gde_mama_3",
    "ru": {
     "text": "Дома? Сейчас?",
-    "stressed_text": "До́ма? Сейча́с?"
+    "stressed_text": "До́ма? Сейча́с?",
+    "audio": "audio/pre_a1/s_e1c2e61890.mp3"
    },
    "ar": {
     "text": "في البيت؟ الآن؟"
@@ -699,7 +715,8 @@
    "slug": "v_gde_mama_4",
    "ru": {
     "text": "Да, сейчас дома. Вот дом!",
-    "stressed_text": "Да, сейча́с до́ма. Вот дом!"
+    "stressed_text": "Да, сейча́с до́ма. Вот дом!",
+    "audio": "audio/pre_a1/s_de960d721d.mp3"
    },
    "ar": {
     "text": "نعم، الآن في البيت. ها هو البيت!"
@@ -716,7 +733,8 @@
    "slug": "v_gde_mama_5",
    "ru": {
     "text": "Где мой кот?",
-    "stressed_text": "Где мой кот?"
+    "stressed_text": "Где мой кот?",
+    "audio": "audio/pre_a1/s_d73ed900c7.mp3"
    },
    "ar": {
     "text": "أين قطي؟"
@@ -733,7 +751,8 @@
    "slug": "v_gde_mama_6",
    "ru": {
     "text": "Кот здесь.",
-    "stressed_text": "Кот здесь."
+    "stressed_text": "Кот здесь.",
+    "audio": "audio/pre_a1/s_fd56adc9fc.mp3"
    },
    "ar": {
     "text": "القط هنا."
@@ -803,7 +822,19 @@
      "speaker": "Па́па",
      "sentence": "v_gde_mama_6"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l11_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأبوه في الشارع أمام بيتهما، والقط بجانب الابن",
+     "en": "The son and his father in the street in front of their house, the cat next to the son",
+     "fr": "Le fils et son père dans la rue devant leur maison, le chat à côté du fils"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
@@ -953,6 +984,18 @@
      "fr": "Papa dit « Ма́ма до́ма. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l11_mama_doma.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأم في البيت تقرأ كتابًا",
+     "en": "Mum at home, reading a book",
+     "fr": "Maman à la maison, en train de lire un livre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -988,6 +1031,18 @@
      "fr": "« Вот дом ! » parle de la maison. Pour le chat : « Кот здесь. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l11_kot_zdes.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأب يشير إلى القط بجانب ابنه مباشرة",
+     "en": "Dad points at the cat right next to his son",
+     "fr": "Papa montre le chat juste à côté de son fils"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1057,6 +1112,83 @@
      "3",
      "4",
      "5"
+    ],
+    "rows": [
+     {
+      "text": "{1}де банк?",
+      "image": {
+       "file": "unit1/q_l7_bank_tam.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الأم تشير إلى بنك بعيد في آخر الشارع، والابن ينظر",
+        "en": "Mum points at a bank far down the street; her son looks",
+        "fr": "Maman montre une banque au bout de la rue ; son fils regarde"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}от банк",
+      "image": {
+       "file": "unit1/l3_bank.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بنك",
+        "en": "bank",
+        "fr": "banque"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "д{3}ма",
+      "image": {
+       "file": "unit2/l9_scene.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+        "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+        "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "зд{4}сь",
+      "image": {
+       "file": "unit2/q_l11_kot_zdes.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الأب يشير إلى القط بجانب ابنه مباشرة",
+        "en": "Dad points at the cat right next to his son",
+        "fr": "Papa montre le chat juste à côté de son fils"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Сей{5}а́с",
+      "image": {
+       "file": "unit2/w_seychas.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "ساعة حائط: الوقت الآن",
+        "en": "A wall clock: the time now",
+        "fr": "Une horloge murale : l’heure maintenant"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1371,6 +1503,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "intonatsiya_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "где"
+     },
+     {
+      "id": "w2",
+      "text": "как"
+     },
+     {
+      "id": "w3",
+      "text": "здесь"
+     },
+     {
+      "id": "w4",
+      "text": "сейча́с"
+     },
+     {
+      "id": "w5",
+      "text": "до́ма"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "أين",
+       "en": "where",
+       "fr": "où"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "كيف",
+       "en": "how",
+       "fr": "comment"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "هنا",
+       "en": "here",
+       "fr": "ici"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "الآن",
+       "en": "now",
+       "fr": "maintenant"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "في البيت",
+       "en": "at home",
+       "fr": "à la maison"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "intonatsiya_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أين شايي؟",
+    "en": "Put the words in order: Where is my tea?",
+    "fr": "Mettez les mots dans l’ordre : Où est mon thé ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Где"
+     },
+     {
+      "id": "2",
+      "text": "мой"
+     },
+     {
+      "id": "3",
+      "text": "чай?"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1412,144 +1662,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s10_gde_bank"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "intonatsiya_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_papa_doma"
+   "ref": "s10_gde_bank"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_gde_chay"
+   "ref": "s10_papa_doma"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_zdes"
+   "ref": "s10_gde_chay"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_seychas"
+   "ref": "s10_zdes"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_kak"
+   "ref": "s10_seychas"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_kak"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_intonation"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex10_g_statement"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex10_g_gde"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex10_g_yesno"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gde_mama"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex10_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex10_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex10_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s10_gde_bank"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s10_papa_doma"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s10_gde_chay"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex10_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q10_1_gde"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q10_2_seychas"
+   "ref": "intonatsiya_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q10_3_vot"
+   "ref": "q10_1_gde"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q10_4_yesno"
+   "ref": "q10_2_seychas"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q10_5_listen"
+   "ref": "q10_3_vot"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_4_yesno"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q10_6_zdes"

@@ -4,6 +4,7 @@
   "slug": "bukvy_1",
   "level": "pre_a1",
   "position": 1,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -45,7 +46,8 @@
     "transliteration": {
      "lat": "mama",
      "ar": "ماما"
-    }
+    },
+    "audio": "audio/pre_a1/w_mama.mp3"
    },
    "ar": [
     {
@@ -95,7 +97,8 @@
     "transliteration": {
      "lat": "kot",
      "ar": "كوت"
-    }
+    },
+    "audio": "audio/pre_a1/w_kot.mp3"
    },
    "ar": [
     {
@@ -138,7 +141,8 @@
     "transliteration": {
      "lat": "tam",
      "ar": "تام"
-    }
+    },
+    "audio": "audio/pre_a1/w_tam.mp3"
    },
    "ar": [
     {
@@ -166,7 +170,8 @@
     "transliteration": {
      "lat": "tut",
      "ar": "توت"
-    }
+    },
+    "audio": "audio/pre_a1/w_tut.mp3"
    },
    "ar": [
     {
@@ -194,7 +199,8 @@
     "transliteration": {
      "lat": "kto",
      "ar": "كتو"
-    }
+    },
+    "audio": "audio/pre_a1/w_kto.mp3"
    },
    "ar": [
     {
@@ -227,7 +233,8 @@
     "transliteration": {
      "lat": "tak",
      "ar": "تاك"
-    }
+    },
+    "audio": "audio/pre_a1/w_tak.mp3"
    },
    "ar": [
     {
@@ -255,7 +262,8 @@
    "ru": {
     "form": "Том",
     "pos": "noun",
-    "gender": "m"
+    "gender": "m",
+    "audio": "audio/pre_a1/w_tom.mp3"
    },
    "ar": [
     {
@@ -280,7 +288,8 @@
    "slug": "s_mama_tut",
    "ru": {
     "text": "Мама тут.",
-    "stressed_text": "Ма́ма тут."
+    "stressed_text": "Ма́ма тут.",
+    "audio": "audio/pre_a1/s_04cc3ee980.mp3"
    },
    "ar": {
     "text": "ماما هنا."
@@ -307,7 +316,8 @@
    "slug": "s_kot_tam",
    "ru": {
     "text": "Кот там.",
-    "stressed_text": "Кот там."
+    "stressed_text": "Кот там.",
+    "audio": "audio/pre_a1/s_9c00a1e2c6.mp3"
    },
    "ar": {
     "text": "القط هناك."
@@ -334,7 +344,8 @@
    "slug": "s_kto_tam",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -361,7 +372,8 @@
    "slug": "s_kto_tut",
    "ru": {
     "text": "Кто тут?",
-    "stressed_text": "Кто тут?"
+    "stressed_text": "Кто тут?",
+    "audio": "audio/pre_a1/s_41bc79ed19.mp3"
    },
    "ar": {
     "text": "مَن هنا؟"
@@ -388,7 +400,8 @@
    "slug": "s_tak_kot_tut",
    "ru": {
     "text": "Так, кот тут.",
-    "stressed_text": "Так, кот тут."
+    "stressed_text": "Так, кот тут.",
+    "audio": "audio/pre_a1/s_54da9d607c.mp3"
    },
    "ar": {
     "text": "إذن، القط هنا."
@@ -415,7 +428,8 @@
    "slug": "s_dlg1",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -432,7 +446,8 @@
    "slug": "s_dlg2",
    "ru": {
     "text": "Мама.",
-    "stressed_text": "Ма́ма."
+    "stressed_text": "Ма́ма.",
+    "audio": "audio/pre_a1/s_b61fb33ceb.mp3"
    },
    "ar": {
     "text": "أنا ماما."
@@ -449,7 +464,8 @@
    "slug": "s_dlg3",
    "ru": {
     "text": "Кот там?",
-    "stressed_text": "Кот там?"
+    "stressed_text": "Кот там?",
+    "audio": "audio/pre_a1/s_a551c66c19.mp3"
    },
    "ar": {
     "text": "هل القط هناك؟"
@@ -466,7 +482,8 @@
    "slug": "s_dlg4",
    "ru": {
     "text": "Кот тут.",
-    "stressed_text": "Кот тут."
+    "stressed_text": "Кот тут.",
+    "audio": "audio/pre_a1/s_4bcdf7f193.mp3"
    },
    "ar": {
     "text": "القط هنا."
@@ -724,6 +741,18 @@
      "error_code": "wrong_word",
      "fr": "Tom demande « Кто там? », Maman répond « Ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/l1_scene.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
+     "en": "Tom at home by a closed door, with the cat beside him",
+     "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -769,6 +798,18 @@
      "error_code": "wrong_word",
      "fr": "C’est Tom qui demande. La réponse est « Ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/l1_mama.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أم",
+     "en": "mum, mother",
+     "fr": "maman, mère"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -804,6 +845,18 @@
      "error_code": "wrong_word",
      "fr": "Maman dit : « Кот тут. »"
     }
+   },
+   "image": {
+    "file": "unit1/q_l1_kot_tut.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم يشير إلى القط عند قدميه",
+     "en": "Tom points at the cat right at his feet",
+     "fr": "Tom montre le chat juste à ses pieds"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -830,6 +883,83 @@
      "3",
      "4",
      "5"
+    ],
+    "rows": [
+     {
+      "text": "{1}то там?",
+      "image": {
+       "file": "unit1/l1_scene.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "توم في البيت قرب باب مغلق، والقط بجانبه",
+        "en": "Tom at home by a closed door, with the cat beside him",
+        "fr": "Tom chez lui près d’une porte fermée, avec le chat à côté"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Ма́м{2}",
+      "image": {
+       "file": "unit1/l1_mama.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "أم",
+        "en": "mum, mother",
+        "fr": "maman, mère"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "К{3}т там?",
+      "image": {
+       "file": "unit1/l1_kot.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "قط",
+        "en": "cat (male)",
+        "fr": "chat"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "К{4}т",
+      "image": {
+       "file": "unit1/l1_kot.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "قط",
+        "en": "cat (male)",
+        "fr": "chat"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "т{5}т",
+      "image": {
+       "file": "unit1/q_l1_kot_tut.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "توم يشير إلى القط عند قدميه",
+        "en": "Tom points at the cat right at his feet",
+        "fr": "Tom montre le chat juste à ses pieds"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1140,6 +1270,124 @@
      "fr": "ма́ма contient А."
     }
    }
+  },
+  {
+   "slug": "b1_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "ма́ма"
+     },
+     {
+      "id": "w2",
+      "text": "кот"
+     },
+     {
+      "id": "w3",
+      "text": "там"
+     },
+     {
+      "id": "w4",
+      "text": "тут"
+     },
+     {
+      "id": "w5",
+      "text": "кто"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "أم",
+       "en": "mum",
+       "fr": "maman"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "en": "cat",
+       "ar": "قط",
+       "fr": "chat"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "هناك",
+       "en": "there",
+       "fr": "là-bas"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "هنا",
+       "en": "here",
+       "fr": "ici"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مَن",
+       "en": "who",
+       "fr": "qui"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b1_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «قط».",
+    "en": "Put the letters in order to write “cat”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « chat »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "к"
+     },
+     {
+      "id": "2",
+      "text": "о"
+     },
+     {
+      "id": "3",
+      "text": "т"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1181,138 +1429,150 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s_mama_tut"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b1_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_kot_tam"
+   "ref": "s_mama_tut"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_kto_tam"
+   "ref": "s_kot_tam"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_kto_tut"
+   "ref": "s_kto_tam"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_tak_kot_tut"
+   "ref": "s_kto_tut"
   },
   {
    "position": 12,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_tak_kot_tut"
+  },
+  {
+   "position": 13,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_letters"
   },
   {
-   "position": 13,
+   "position": 14,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_m"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_u"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_o"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 5,
    "item_type": "dialogue",
    "ref": "kto_tam"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d1"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d2"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d3"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_kto_tam"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_mama_tut"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_kot_tam"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex_write_letters"
   },
   {
-   "position": 24,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q1_letter_u"
-  },
-  {
    "position": 25,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q2_kot"
+   "ref": "b1_order"
   },
   {
    "position": 26,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q3_tam"
+   "ref": "q1_letter_u"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q4_kto"
+   "ref": "q2_kot"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_listen"
+   "ref": "q3_tam"
   },
   {
    "position": 29,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q4_kto"
+  },
+  {
+   "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_listen"
+  },
+  {
+   "position": 31,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_letter_o"

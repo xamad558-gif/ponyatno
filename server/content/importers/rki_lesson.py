@@ -7,17 +7,28 @@ a later lesson can point at a word taught earlier.
 Step 8 (the lesson test) is stored as ``answer_mode='server'`` exercises of
 the lesson but gets no lesson item: quiz questions are served by
 ``/me/quizzes``, never by the lesson endpoint, because they carry the answer.
+
+A lesson already in the database is left alone, except that new pictures and
+sounds are attached. A file whose ``lesson.revision`` is higher than the
+stored one replaces the lesson's content: its items are rebuilt from the file,
+an exercise that did not change keeps its row (and the answers that point at
+it), and an exercise the file no longer has is withdrawn (Д-52) instead of being
+deleted, so old answers and quizzes still find it. The lesson keeps its
+id, so progress and homework stay with it; the new revision makes students
+start a new attempt. A lesson an editor has opened (draft or review) is never
+replaced from a file. Decision Д-60.
 """
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from datetime import UTC, datetime
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from ..models.curriculum import Lesson, Level, Topic
+from ..models.curriculum import Lesson, LessonItem, Level, Topic
 from ..models.lexical import (
     Concept,
     Lexeme,
@@ -28,14 +39,15 @@ from ..models.lexical import (
     sentence_group_seq,
 )
 from ..models.material import Dialogue, DialogueLine, Exercise, GrammarRule
-from ..models.media import MediaAsset
+from ..models.media import ImageSpot, MediaAsset
 from ..services.lesson_item import LessonItemService
 
 FORMAT = "rki-lesson/1"
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml"}
 TEST_STEP = 8
 CHOICE_KINDS = {"mcq", "listen"}
-COPIED_KINDS = {"fill_blank", "match", "order"}
+# A conjugation is a fill-in laid out as a table: one row per person.
+COPIED_KINDS = {"fill_blank", "conjugation", "match", "order"}
 
 
 def present(**fields):
@@ -55,6 +67,7 @@ class LessonFileError(ValueError):
 class ImportResult:
     lesson_id: int
     created: bool
+    replaced: bool = False
 
 
 class RkiLessonImporter:
@@ -198,6 +211,8 @@ class RkiLessonImporter:
                     lang="ru",
                     text=ru["text"],
                     stressed_text=ru.get("stressed_text"),
+                    # «[..]» around the part that changes, as in «университе́т[е]»
+                    **present(marked_text=ru.get("marked_text")),
                     level_code=self.level.code,
                     status="published",
                 )
@@ -251,6 +266,24 @@ class RkiLessonImporter:
         return dialogue
 
     def _exercise(self, entry: dict) -> Exercise:
+        row = self._exercise_row(entry)
+        same = next((old for old in self.old_exercises if self._same_exercise(old, row)), None)
+        if same is None:
+            return self._add(row)
+        self.old_exercises.remove(same)
+        same.status, same.withdrawn_at = "published", None
+        return same
+
+    # What a student sees and how the answer is checked. Two rows equal in
+    # these are the same exercise, whatever their ids.
+    EXERCISE_FIELDS = ("kind", "answer_mode", "grammar_code", "lexeme_id", "verb_form_id", "image_id",
+                       "prompt_target", "prompt_explain", "hint_explain", "payload", "correct")
+
+    @classmethod
+    def _same_exercise(cls, old: Exercise, new: Exercise) -> bool:
+        return all(getattr(old, name) == getattr(new, name) for name in cls.EXERCISE_FIELDS)
+
+    def _exercise_row(self, entry: dict) -> Exercise:
         kind = entry["kind"]
         source = entry.get("payload") or {}
         if kind in CHOICE_KINDS:
@@ -264,17 +297,26 @@ class RkiLessonImporter:
             if "sentence" in source:
                 payload["sentence_id"] = self.sentences[source["sentence"]].id
             correct = {"id": entry["correct"]["option_id"]}
+        elif kind == "locate":
+            # A numbered point on one of the lesson's scenes: the payload lists
+            # the numbers offered, `correct` names one of them.
+            spots = {spot["position"] for spot in self._scene_spec(entry["scene"])["spots"]}
+            payload, correct = {"spots": list(source["spots"])}, {"spot": entry["correct"]["spot"]}
+            if not set(payload["spots"]) <= spots or correct["spot"] not in payload["spots"]:
+                raise LessonFileError(f"exercise {entry['slug']!r}: its spots must be on scene {entry['scene']!r}")
         elif kind in COPIED_KINDS:
             payload, correct = dict(source), dict(entry["correct"])
+            if "rows" in payload:
+                payload["rows"] = self._rows(entry)
             if entry.get("feedback"):
                 payload["feedback"] = entry["feedback"]
+            self._check_tiles(entry, payload, correct)
         else:
             raise LessonFileError(f"exercise kind {kind!r} is not supported by the importer yet")
 
         concept = entry.get("concept")
         verb_form = entry.get("verb_form")
-        return self._add(
-            Exercise(**present(
+        return Exercise(**present(
                 kind=kind,
                 answer_mode=entry["answer_mode"],
                 level_code=self.level.code,
@@ -283,6 +325,8 @@ class RkiLessonImporter:
                 grammar_code=entry.get("grammar_code"),
                 lexeme_id=self.words[concept].id if concept else None,
                 verb_form_id=self._verb_form(verb_form).id if verb_form else None,
+                image_id=(self._scene(entry["scene"]).id if kind == "locate"
+                          else self._picture(entry["image"]).id if entry.get("image") else None),
                 prompt_target=entry.get("prompt_target"),
                 prompt_explain=entry.get("prompt_explain"),
                 hint_explain=entry.get("hint_explain"),
@@ -291,7 +335,30 @@ class RkiLessonImporter:
                 source="authored",
                 status="published",
             ))
-        )
+
+    @staticmethod
+    def _check_tiles(entry: dict, payload: dict, correct: dict) -> None:
+        """A match joins each Russian word to one meaning; an order uses every word once.
+
+        Russian words are options with `text`, meanings options with
+        `text_explain` only, so the student's language picks the meaning.
+        """
+        ids = [option["id"] for option in payload.get("options", [])]
+        problem = None
+        if entry["kind"] == "match":
+            words = {o["id"] for o in payload["options"] if o.get("text")}
+            meanings = set(ids) - words
+            pairs = correct.get("pairs", {})
+            if set(pairs) != words or sorted(pairs.values()) != sorted(meanings):
+                problem = "its pairs must join every word to a different meaning"
+        elif entry["kind"] == "order":
+            orders = [correct.get("order", [])] + correct.get("also", [])
+            if any(sorted(order) != sorted(ids) for order in orders):
+                problem = "each order must use every word once"
+        if len(ids) != len(set(ids)):
+            problem = "option ids repeat"
+        if problem:
+            raise LessonFileError(f"exercise {entry['slug']!r}: {problem}")
 
     def _item_refs(self, item: dict) -> dict[str, int]:
         ref, kind = item["ref"], item["item_type"]
@@ -305,6 +372,8 @@ class RkiLessonImporter:
             return {"dialogue_id": self.dialogues[ref].id}
         if kind == "exercise":
             return {"exercise_id": self.exercises[ref].id}
+        if kind == "scene":
+            return {"media_asset_id": self._scene(ref).id}
         raise LessonFileError(f"item type {kind!r} is not supported")
 
     # -- run -----------------------------------------------------------------
@@ -337,7 +406,40 @@ class RkiLessonImporter:
             )
         )
 
-    def _attach_pictures(self) -> None:
+    # A scene is a picture with numbered points, each pointing at a word of the
+    # course. The points belong to the picture (image_spot.asset_id), so they are
+    # written once, the first time the picture is imported.
+
+    def _scene_spec(self, slug: str) -> dict:
+        for scene in self.doc.get("scenes", []):
+            if scene["slug"] == slug:
+                return scene
+        raise LessonFileError(f"scene {slug!r} is not in the file")
+
+    def _scene(self, slug: str) -> MediaAsset:
+        spec = self._scene_spec(slug)
+        picture = self._picture(spec["image"])
+        if self._one(ImageSpot, asset_id=picture.id) is None:
+            for spot in spec["spots"]:
+                concept = self._one(Concept, slug=spot["concept"])
+                if concept is None:
+                    raise LessonFileError(f"scene {slug!r}: no concept {spot['concept']!r}")
+                self._add(ImageSpot(asset_id=picture.id, position=spot["position"],
+                                    x=spot["x"], y=spot["y"], concept_id=concept.id))
+        return picture
+
+    def _rows(self, entry: dict) -> list[dict]:
+        """A fill-in's words, each with its gaps and the id of its picture."""
+        rows = entry["payload"]["rows"]
+        found = [gap for row in rows for gap in re.findall(r"\{(\w+)\}", row["text"])]
+        if sorted(found) != sorted(entry["payload"]["blanks"]):
+            raise LessonFileError(f"exercise {entry['slug']!r}: the rows must hold each gap exactly once")
+        return [
+            {"text": row["text"], "image_id": self._picture(row["image"]).id if row.get("image") else None}
+            for row in rows
+        ]
+
+    def _attach_pictures(self, lesson: Lesson) -> None:
         for entry in self.doc.get("concepts", []):
             if not entry.get("image"):
                 continue
@@ -353,6 +455,47 @@ class RkiLessonImporter:
             first = self._one(DialogueLine, dialogue_id=dialogue.id, position=1)
             if first is not None and first.image_id is None:
                 first.image_id = self._picture(entry["image"]).id
+        # An exercise is found through its lesson item: exercises have no slug of their own.
+        positions = {
+            item["ref"]: item["position"]
+            for item in self.doc["items"]
+            if item["item_type"] == "exercise" and item["step"] != TEST_STEP
+        }
+        for entry in self.doc.get("exercises", []):
+            if not entry.get("image") or entry["slug"] not in positions:
+                continue
+            item = self._one(LessonItem, lesson_id=lesson.id, position=positions[entry["slug"]])
+            exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
+            if exercise is not None and exercise.image_id is None:
+                exercise.image_id = self._picture(entry["image"]).id
+        # A fill-in imported before it was split into rows gets its rows.
+        for entry in self.doc.get("exercises", []):
+            if "rows" not in entry.get("payload", {}) or entry["slug"] not in positions:
+                continue
+            item = self._one(LessonItem, lesson_id=lesson.id, position=positions[entry["slug"]])
+            exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
+            if exercise is not None and "rows" not in exercise.payload:
+                exercise.payload = {**exercise.payload, "rows": self._rows(entry)}
+        self.session.flush()
+
+    # Recordings: ``ru.audio`` on a concept or a sentence names a file under
+    # server/content/media/ (``audio/unit1/w_mama.mp3``). The path is the
+    # ``audio_key`` the lesson contract turns into a URL. Like pictures, a
+    # recording is attached also to a lesson already in the database and never
+    # replaces one already set.
+
+    def _attach_audio(self) -> None:
+        for entry in self.doc.get("concepts", []):
+            key = entry["ru"].get("audio")
+            concept = self._one(Concept, slug=entry["slug"]) if key else None
+            russian = self._one(Lexeme, concept_id=concept.id, lang="ru") if concept else None
+            if russian is not None and russian.audio_key is None:
+                russian.audio_key = key
+        for entry in self.doc.get("sentences", []):
+            key = entry["ru"].get("audio")
+            russian = self._one(Sentence, lang="ru", text=entry["ru"]["text"]) if key else None
+            if russian is not None and russian.audio_key is None:
+                russian.audio_key = key
         self.session.flush()
 
     def run(self) -> ImportResult:
@@ -362,9 +505,14 @@ class RkiLessonImporter:
         self.topic = self._topic()
 
         found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
-        if found:
-            self._attach_pictures()
+        revision = self.meta.get("revision", 1)
+        if found and (revision <= found.revision or found.status != "published"):
+            self._attach_pictures(found)
+            self._attach_audio()
             return ImportResult(lesson_id=found.id, created=False)
+        if found:
+            self._replace(found, revision)
+            return ImportResult(lesson_id=found.id, created=False, replaced=True)
 
         self.lesson = self._add(
             Lesson(
@@ -376,9 +524,34 @@ class RkiLessonImporter:
                 author_id=self.author_id,
                 status="published",
                 published_at=datetime.now(UTC),
+                revision=revision,
             )
         )
+        self.old_exercises: list[Exercise] = []
+        self._build()
+        return ImportResult(lesson_id=self.lesson.id, created=True)
 
+    def _replace(self, lesson: Lesson, revision: int) -> None:
+        """Rebuild a published lesson from a newer file, keeping its id."""
+        self.lesson = lesson
+        lesson.title = self.meta["title"]
+        lesson.objective = self.meta.get("objective")
+        lesson.position = self.meta["position"]
+        lesson.revision = revision
+        for item in self.session.scalars(select(LessonItem).filter_by(lesson_id=lesson.id)):
+            self.session.delete(item)
+        self.session.flush()
+        self.old_exercises = list(self.session.scalars(
+            select(Exercise).filter_by(lesson_id=lesson.id).order_by(Exercise.id)))
+        self._build()
+        # Published is withdrawn, never deleted (Д-52); a draft stays a draft.
+        now = datetime.now(UTC)
+        for gone in self.old_exercises:
+            if gone.status == "published":
+                gone.status, gone.withdrawn_at = "withdrawn", now
+        self.session.flush()
+
+    def _build(self) -> None:
         doc = self.doc
         self.words = {c["slug"]: self._concept(c) for c in doc.get("concepts", [])}
         for verb in doc.get("verbs", []):
@@ -399,8 +572,8 @@ class RkiLessonImporter:
                 options={**(item.get("options") or {}), "step": item["step"]},
                 **self._item_refs(item),
             )
-        self._attach_pictures()
-        return ImportResult(lesson_id=self.lesson.id, created=True)
+        self._attach_pictures(self.lesson)
+        self._attach_audio()
 
 
 def import_lesson(session: Session, doc: dict, author_id: int) -> ImportResult:

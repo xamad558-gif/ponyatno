@@ -220,6 +220,12 @@ class LessonAssembler:
             | {image for _, _, image in self.words.values() if image}
             | {line.image_id for lines in self.lines.values() for line in lines if line.image_id}
             | ({lesson.cover_image_id} if lesson.cover_image_id else set())
+            | {
+                row["image_id"]
+                for e in self.exercises.values()
+                for row in (e.payload or {}).get("rows", [])
+                if row.get("image_id")
+            }
         )
         self.images = _rows_by_id(self.session, MediaAsset, image_ids)
 
@@ -472,12 +478,16 @@ class LessonAssembler:
                 key: text
                 for key, entry in (payload.get("feedback") or {}).items()
                 if (text := self._feedback(entry, item.id, f"blank.{key}.feedback"))
-            } if client and exercise.kind == "fill_blank" else {},
+            } if client and exercise.kind in ("fill_blank", "conjugation") else {},
             image=self._image(exercise.image_id, item.id, "image"),
             spots=[
                 schemas.ImageSpot(position=spot.position, x=float(spot.x), y=float(spot.y))
                 for spot in self.spots.get(exercise.image_id, [])
                 if spot.position in offered
+            ],
+            rows=[
+                schemas.FillRow(text=row["text"], image=self._image(row.get("image_id"), item.id, f"rows[{i}].image"))
+                for i, row in enumerate(payload.get("rows", []))
             ],
         )
 

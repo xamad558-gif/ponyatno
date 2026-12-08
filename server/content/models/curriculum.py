@@ -114,8 +114,11 @@ class Lesson(Base, IdMixin, TimestampMixin):
     Incrementing only at publish would leave an edited draft carrying the
     previously published number, so a reviewer's approval of "revision 3"
     could refer to content that differs from published revision 3.
-    ``lesson_progress`` and ``attempt`` record it too, so it stays knowable
-    which version a student actually studied.
+    A lesson file with a higher ``lesson.revision`` is the other way a
+    revision is created: the importer rebuilds the published lesson from it
+    (Д-60). ``attempt.lesson_revision`` and ``lesson_progress.lesson_revision``
+    (migration 004, Д-61) record the number, so it stays knowable which
+    version a student actually studied.
     """
 
     __tablename__ = "lesson"

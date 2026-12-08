@@ -4,6 +4,7 @@
   "slug": "bukvy_3",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -42,7 +43,8 @@
     "transliteration": {
      "lat": "da",
      "ar": "دا"
-    }
+    },
+    "audio": "audio/pre_a1/w_da.mp3"
    },
    "ar": [
     {
@@ -72,7 +74,8 @@
     "transliteration": {
      "lat": "bank",
      "ar": "بانك"
-    }
+    },
+    "audio": "audio/pre_a1/w_bank.mp3"
    },
    "ar": [
     {
@@ -117,7 +120,8 @@
     "transliteration": {
      "lat": "dom",
      "ar": "دوم"
-    }
+    },
+    "audio": "audio/pre_a1/w_dom.mp3"
    },
    "ar": [
     {
@@ -168,7 +172,8 @@
     "transliteration": {
      "lat": "voda",
      "ar": "ڤادا"
-    }
+    },
+    "audio": "audio/pre_a1/w_voda.mp3"
    },
    "ar": [
     {
@@ -216,7 +221,8 @@
     "transliteration": {
      "lat": "gorod",
      "ar": "گورات"
-    }
+    },
+    "audio": "audio/pre_a1/w_gorod.mp3"
    },
    "ar": [
     {
@@ -263,7 +269,8 @@
     "transliteration": {
      "lat": "zal",
      "ar": "زال"
-    }
+    },
+    "audio": "audio/pre_a1/w_zal.mp3"
    },
    "ar": [
     {
@@ -308,7 +315,8 @@
     "transliteration": {
      "lat": "stol",
      "ar": "ستول"
-    }
+    },
+    "audio": "audio/pre_a1/w_stol.mp3"
    },
    "ar": [
     {
@@ -538,7 +546,8 @@
    "slug": "s_eto_dom",
    "ru": {
     "text": "Это дом. Мама тут.",
-    "stressed_text": "Э́то дом. Ма́ма тут."
+    "stressed_text": "Э́то дом. Ма́ма тут.",
+    "audio": "audio/pre_a1/s_f3a79b7bfb.mp3"
    },
    "ar": {
     "text": "هذا البيت. ماما هنا."
@@ -565,7 +574,8 @@
    "slug": "s_da_bank",
    "ru": {
     "text": "Да, это банк.",
-    "stressed_text": "Да, э́то банк."
+    "stressed_text": "Да, э́то банк.",
+    "audio": "audio/pre_a1/s_69323aa815.mp3"
    },
    "ar": {
     "text": "نعم، هذا بنك."
@@ -592,7 +602,8 @@
    "slug": "s_voda_tut",
    "ru": {
     "text": "Вода тут, рис там.",
-    "stressed_text": "Вода́ тут, рис там."
+    "stressed_text": "Вода́ тут, рис там.",
+    "audio": "audio/pre_a1/s_df1eb8b0be.mp3"
    },
    "ar": {
     "text": "الماء هنا، والأرز هناك."
@@ -619,7 +630,8 @@
    "slug": "s_gorod",
    "ru": {
     "text": "Это город. Тут банк, там дом.",
-    "stressed_text": "Э́то го́род. Тут банк, там дом."
+    "stressed_text": "Э́то го́род. Тут банк, там дом.",
+    "audio": "audio/pre_a1/s_9c18172bca.mp3"
    },
    "ar": {
     "text": "هذه مدينة. هنا بنك، وهناك بيت."
@@ -650,7 +662,8 @@
    "slug": "s_stol_kot",
    "ru": {
     "text": "Стол тут, кот там.",
-    "stressed_text": "Стол тут, кот там."
+    "stressed_text": "Стол тут, кот там.",
+    "audio": "audio/pre_a1/s_8a48df84f9.mp3"
    },
    "ar": {
     "text": "الطاولة هنا، والقط هناك."
@@ -677,7 +690,8 @@
    "slug": "s_eto_zal",
    "ru": {
     "text": "Это зал? Да, это зал.",
-    "stressed_text": "Э́то зал? Да, э́то зал."
+    "stressed_text": "Э́то зал? Да, э́то зал.",
+    "audio": "audio/pre_a1/s_3307123392.mp3"
    },
    "ar": {
     "text": "هل هذه قاعة؟ نعم، هذه قاعة."
@@ -704,7 +718,8 @@
    "slug": "s_dlg1",
    "ru": {
     "text": "Папа, это банк?",
-    "stressed_text": "Па́па, э́то банк?"
+    "stressed_text": "Па́па, э́то банк?",
+    "audio": "audio/pre_a1/s_388d3b16dd.mp3"
    },
    "ar": {
     "text": "بابا، هل هذا بنك؟"
@@ -721,7 +736,8 @@
    "slug": "s_dlg2",
    "ru": {
     "text": "Да, это банк.",
-    "stressed_text": "Да, э́то банк."
+    "stressed_text": "Да, э́то банк.",
+    "audio": "audio/pre_a1/s_69323aa815.mp3"
    },
    "ar": {
     "text": "نعم، هذا بنك."
@@ -738,7 +754,8 @@
    "slug": "s_dlg3",
    "ru": {
     "text": "Там дом?",
-    "stressed_text": "Там дом?"
+    "stressed_text": "Там дом?",
+    "audio": "audio/pre_a1/s_dc1ec97886.mp3"
    },
    "ar": {
     "text": "وهناك بيت؟"
@@ -755,7 +772,8 @@
    "slug": "s_dlg4",
    "ru": {
     "text": "Да, там дом.",
-    "stressed_text": "Да, там дом."
+    "stressed_text": "Да, там дом.",
+    "audio": "audio/pre_a1/s_c271b553f7.mp3"
    },
    "ar": {
     "text": "نعم، هناك بيت."
@@ -772,7 +790,8 @@
    "slug": "s_dlg5",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -789,7 +808,8 @@
    "slug": "s_dlg6",
    "ru": {
     "text": "Там мама.",
-    "stressed_text": "Там ма́ма."
+    "stressed_text": "Там ма́ма.",
+    "audio": "audio/pre_a1/s_f9d8945edd.mp3"
    },
    "ar": {
     "text": "هناك ماما."
@@ -1065,6 +1085,18 @@
      "error_code": "wrong_word",
      "fr": "Cela répond à une autre question. Pour la banque, Papa dit « Да, э́то банк. »"
     }
+   },
+   "image": {
+    "file": "unit1/l3_bank.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "بنك",
+     "en": "bank",
+     "fr": "banque"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1110,6 +1142,18 @@
      "error_code": "wrong_word",
      "fr": "Papa dit « Там ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/q_l3_tam_mama.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأب يشير إلى الأم بعيدًا في الشارع",
+     "en": "Dad points at Mum far down the street",
+     "fr": "Papa montre Maman loin dans la rue"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1145,6 +1189,18 @@
      "error_code": "wrong_word",
      "fr": "Le fils dit « Па́па, э́то банк? » ; Maman est seulement là-bas."
     }
+   },
+   "image": {
+    "file": "unit1/q_l3_syn_papa.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن يتكلم مع أبيه في الشارع",
+     "en": "The son talks to his dad in the street",
+     "fr": "Le fils parle à son papa dans la rue"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1172,6 +1228,83 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "{1}а",
+      "image": {
+       "file": "unit1/l3_scene.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+        "en": "A boy and his father in a city street by a bank, a house behind them",
+        "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}анк",
+      "image": {
+       "file": "unit1/l3_bank.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بنك",
+        "en": "bank",
+        "fr": "banque"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{3}ода́",
+      "image": {
+       "file": "unit1/l3_voda.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "ماء",
+        "en": "water",
+        "fr": "eau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{4}о́ро{5}",
+      "image": {
+       "file": "unit1/l3_gorod.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدينة",
+        "en": "city, town",
+        "fr": "ville"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "сто{6}",
+      "image": {
+       "file": "unit1/l3_stol.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "طاولة",
+        "en": "table, desk",
+        "fr": "table, bureau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {
@@ -1498,6 +1631,129 @@
      "fr": "[s], c’est С. З est sa paire sonore : зал."
     }
    }
+  },
+  {
+   "slug": "b3_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "банк"
+     },
+     {
+      "id": "w2",
+      "text": "дом"
+     },
+     {
+      "id": "w3",
+      "text": "вода́"
+     },
+     {
+      "id": "w4",
+      "text": "го́род"
+     },
+     {
+      "id": "w5",
+      "text": "стол"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "بنك",
+       "en": "bank",
+       "fr": "banque"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "بيت",
+       "en": "house, home",
+       "fr": "maison"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city, town",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "طاولة",
+       "en": "table, desk",
+       "fr": "table, bureau"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b3_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «طاولة».",
+    "en": "Put the letters in order to write “table, desk”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « table, bureau »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "с"
+     },
+     {
+      "id": "2",
+      "text": "т"
+     },
+     {
+      "id": "3",
+      "text": "о"
+     },
+     {
+      "id": "4",
+      "text": "л"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1545,144 +1801,156 @@
   },
   {
    "position": 8,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s_eto_dom"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b3_match"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_da_bank"
+   "ref": "s_eto_dom"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_voda_tut"
+   "ref": "s_da_bank"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_gorod"
+   "ref": "s_voda_tut"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_stol_kot"
+   "ref": "s_gorod"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_eto_zal"
+   "ref": "s_stol_kot"
   },
   {
    "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_eto_zal"
+  },
+  {
+   "position": 15,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_voiced"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_b"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_v"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_pair"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gorode"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d1"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d2"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d3"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_da_bank"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_voda_tut"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_stol_kot"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex_write_letters"
   },
   {
-   "position": 26,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q1_pair_p"
-  },
-  {
    "position": 27,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q2_dom"
+   "ref": "b3_order"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q3_voda"
+   "ref": "q1_pair_p"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q4_gorod"
+   "ref": "q2_dom"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_listen"
+   "ref": "q3_voda"
   },
   {
    "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q4_gorod"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_listen"
+  },
+  {
+   "position": 33,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_letter_z"

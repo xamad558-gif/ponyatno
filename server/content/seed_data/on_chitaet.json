@@ -4,6 +4,7 @@
   "slug": "on_chitaet",
   "level": "pre_a1",
   "position": 2,
+  "revision": 2,
   "topic": {
    "slug": "ya_chitayu",
    "title": {
@@ -1271,6 +1272,124 @@
     }
    },
    "feedback": {}
+  },
+  {
+   "slug": "on_chitaet_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "текст"
+     },
+     {
+      "id": "w2",
+      "text": "газе́та"
+     },
+     {
+      "id": "w3",
+      "text": "по-ру́сски"
+     },
+     {
+      "id": "w4",
+      "text": "по-ара́бски"
+     },
+     {
+      "id": "w5",
+      "text": "немно́го"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "نص",
+       "en": "text",
+       "fr": "texte"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "جريدة",
+       "en": "newspaper",
+       "fr": "journal"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "بالروسية",
+       "en": "in Russian",
+       "fr": "en russe"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "بالعربية",
+       "en": "in Arabic",
+       "fr": "en arabe"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "قليلًا",
+       "en": "a little",
+       "fr": "un peu"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "on_chitaet_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أمينة تقرأ مجلة.",
+    "en": "Put the words in order: Amina is reading a magazine.",
+    "fr": "Mettez les mots dans l’ordre : Amina lit un magazine."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Ами́на"
+     },
+     {
+      "id": "2",
+      "text": "чита́ет"
+     },
+     {
+      "id": "3",
+      "text": "журна́л."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1324,42 +1443,48 @@
   },
   {
    "position": 9,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s30_chitaet"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "on_chitaet_match"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s30_zhurnal"
+   "ref": "s30_chitaet"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s30_ponimaet"
+   "ref": "s30_zhurnal"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s30_nemnogo"
+   "ref": "s30_ponimaet"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s30_po_arabski"
+   "ref": "s30_nemnogo"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s30_ty"
+   "ref": "s30_po_arabski"
   },
   {
    "position": 15,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s30_ty"
+  },
+  {
+   "position": 16,
    "step": 3,
    "item_type": "verb",
    "ref": "chitat",
@@ -1378,7 +1503,7 @@
    }
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 3,
    "item_type": "verb",
    "ref": "ponimat",
@@ -1397,121 +1522,127 @@
    }
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 3,
    "item_type": "exercise",
    "ref": "ex30_v1"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 3,
    "item_type": "exercise",
    "ref": "ex30_v2"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 4,
    "item_type": "grammar",
    "ref": "verb_present_3sg"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex30_g1"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex30_g2"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex30_g3"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_chto_on_chitaet"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex30_d1"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex30_d2"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex30_d3"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s30_chitaet"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 6,
    "item_type": "sentence",
    "ref": "s30_ponimaet"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 6,
    "item_type": "sentence",
    "ref": "s30_gazeta"
   },
   {
-   "position": 30,
+   "position": 31,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex30_write"
   },
   {
-   "position": 31,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q30_1"
-  },
-  {
    "position": 32,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q30_2"
+   "ref": "on_chitaet_order"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q30_3"
+   "ref": "q30_1"
   },
   {
    "position": 34,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q30_4"
+   "ref": "q30_2"
   },
   {
    "position": 35,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q30_5"
+   "ref": "q30_3"
   },
   {
    "position": 36,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_4"
+  },
+  {
+   "position": 37,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q30_5"
+  },
+  {
+   "position": 38,
    "step": 8,
    "item_type": "exercise",
    "ref": "q30_6"
