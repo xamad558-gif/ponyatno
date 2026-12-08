@@ -6,7 +6,10 @@ subsystem can store them in ``quiz_question`` and grade against the copy, not
 against an exercise edited after the test was made (:func:`grade_frozen`).
 
 Only kinds that work without media go into a test for now: ``listen`` needs
-recorded audio and ``locate`` a picture, which come later.
+recorded audio and ``locate`` a picture, which come later. A question that
+leans on a picture in its lesson (a dialogue question: «Кто там?» has a
+different answer in each lesson) keeps that picture in its copy; without it
+the question cannot be answered outside the lesson.
 
 The learner subsystem reads lessons, words and exercises only through this
 module and :mod:`grading`, never through content tables directly.
@@ -24,9 +27,12 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from ...core.constants import LessonStatus, PublishStatus
+from ...core.settings import get_settings
+from ...core.storage import MediaUrls, image_asset_id
 from ..models.curriculum import Lesson, LessonItem, Topic
 from ..models.lexical import Lexeme
 from ..models.material import Exercise, GrammarRule
+from ..models.media import MediaAsset
 from .grading import grade
 
 BANK_KINDS = ("mcq", "fill_blank")
@@ -85,7 +91,14 @@ def version(session: Session) -> str:
     return f"bank-{len(rows)}-{digest[:16]}"
 
 
-def snapshot(exercise: Exercise) -> Question:
+def _image(asset: MediaAsset | None) -> dict[str, Any] | None:
+    if asset is None:
+        return None
+    return {"id": asset.id, "key": asset.storage_key, "width": asset.width, "height": asset.height,
+            "alt": asset.alt}
+
+
+def snapshot(exercise: Exercise, image: MediaAsset | None = None) -> Question:
     payload = exercise.payload or {}
     options = payload.get("options", [])
     return Question(
@@ -102,6 +115,7 @@ def snapshot(exercise: Exercise) -> Question:
                         for o in options],
             "text": payload.get("text"),
             "blanks": payload.get("blanks"),
+            "image": _image(image),
         },
         grading={"options": options, "feedback": payload.get("feedback")},
         correct=exercise.correct,
@@ -132,7 +146,11 @@ def pick(
         raise EmptyBank()
     draw = random.Random(seed)
     chosen = draw.sample(list(exercises), min(count, len(exercises)))
-    return [_shuffled(snapshot(e), draw) for e in chosen]
+    image_ids = {e.image_id for e in chosen if e.image_id}
+    images = {}
+    if image_ids:
+        images = {a.id: a for a in session.scalars(select(MediaAsset).where(MediaAsset.id.in_(image_ids)))}
+    return [_shuffled(snapshot(e, images.get(e.image_id)), draw) for e in chosen]
 
 
 def _shuffled(question: Question, draw: random.Random) -> Question:
@@ -163,6 +181,22 @@ def localize(prompt: dict[str, Any], explain: str, fallback: str | None) -> dict
         ],
         "text": prompt.get("text"),
         "blanks": prompt.get("blanks"),
+        "image": _localized_image(prompt.get("image"), explain, fallback),
+    }
+
+
+def _localized_image(image: dict[str, Any] | None, explain: str, fallback: str | None) -> dict[str, Any] | None:
+    """The picture of a frozen question. The URL is made now, not frozen: a
+    presigned URL expires, the stored key does not."""
+    if not image:
+        return None
+    asset_id = image_asset_id(image["id"])
+    return {
+        "asset_id": asset_id,
+        "url": MediaUrls(get_settings()).url(image["key"], asset_id),
+        "width": image.get("width"),
+        "height": image.get("height"),
+        "alt_explain": _pick_lang(image.get("alt"), explain, fallback),
     }
 
 
