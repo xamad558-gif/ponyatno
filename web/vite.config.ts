@@ -57,6 +57,29 @@ export default defineConfig({
               cacheName: "ponyatno-content",
               expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 30 },
               cacheableResponse: { statuses: [200] },
+              // The server answers in the language of the account that asks,
+              // so one URL holds different lessons for different students. On
+              // a shared computer the stored copy of one student must not be
+              // shown to the next: the cache key carries the account id read
+              // from the token. Self-contained: workbox copies its source.
+              plugins: [
+                {
+                  cacheKeyWillBeUsed: async ({ request }) => {
+                    let who = "guest";
+                    try {
+                      const auth = request.headers.get("Authorization") ?? "";
+                      const part = auth.replace(/^Bearer\s+/i, "").split(".")[1];
+                      if (part) {
+                        const claims = JSON.parse(atob(part.replace(/-/g, "+").replace(/_/g, "/")));
+                        if (claims.sub) who = String(claims.sub);
+                      }
+                    } catch { /* not a token we can read: keep it apart as a guest */ }
+                    const key = new URL(request.url);
+                    key.searchParams.set("_account", who);
+                    return key.href;
+                  },
+                },
+              ],
             },
           },
           {
