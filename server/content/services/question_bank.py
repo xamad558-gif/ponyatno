@@ -29,7 +29,7 @@ from sqlalchemy.orm import Session
 from ...core.constants import LessonStatus, PublishStatus
 from ...core.settings import get_settings
 from ...core.storage import MediaUrls, image_asset_id
-from ..models.curriculum import Lesson, LessonItem, Topic
+from ..models.curriculum import Lesson, LessonItem, Level, Topic
 from ..models.lexical import Lexeme
 from ..models.material import Exercise, GrammarRule
 from ..models.media import MediaAsset
@@ -222,8 +222,10 @@ def overview(session: Session, explain: str, fallback: str | None) -> dict[str, 
     lessons = session.execute(
         select(Lesson, Topic)
         .join(Topic, Lesson.topic_id == Topic.id)
+        .join(Level, Topic.level_code == Level.code)
         .where(Lesson.status == LessonStatus.PUBLISHED, Topic.status == PublishStatus.PUBLISHED)
-        .order_by(Topic.position, Lesson.position)
+        # Course order: topic positions restart in every level.
+        .order_by(Level.position, Topic.position, Lesson.position)
     ).all()
     rules = session.execute(
         select(GrammarRule).where(GrammarRule.code.in_(by_code)).order_by(GrammarRule.position)
@@ -232,7 +234,7 @@ def overview(session: Session, explain: str, fallback: str | None) -> dict[str, 
         "lessons": [
             {"id": lesson.id, "title": lesson.title.get(TARGET) or lesson.title["ru"],
              "title_explain": _pick_lang(lesson.title, explain, fallback),
-             "topic": topic.title.get(TARGET) or topic.title["ru"],
+             "topic": topic.title.get(TARGET) or topic.title["ru"], "level": topic.level_code,
              "questions": counts.get(lesson.id, 0), "words": words.get(lesson.id, 0)}
             for lesson, topic in lessons
         ],
