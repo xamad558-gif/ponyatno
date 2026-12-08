@@ -7,7 +7,7 @@ import { answersLabel } from "./strings";
 
 interface Group { id: number; name: string; members: number }
 interface Student { id: number; name: string; native_lang: string; completed_lessons: number; average_score: number | null; last_activity: string | null }
-interface ErrorTopic { grammar_code: string; title: string; answers: number; wrong: number; share: number; enough_data: boolean }
+interface ErrorTopic { grammar_code: string; title: string; answers: number; wrong: number; share: number; enough_data: boolean; students: number; students_wrong: number }
 interface Report { id: number; name: string; students: Student[]; active_last_7_days: number; errors: ErrorTopic[] }
 
 // Students per native language, most common first: shows the teacher whom an
@@ -112,7 +112,7 @@ export function TeacherHome() {
               )}
             </div>
 
-            <TeacherAssignments groupId={report.id} />
+            <TeacherAssignments groupId={report.id} students={report.students} />
 
             <div className="card">
               <h2>{t("frequent_errors")}</h2>
@@ -121,6 +121,8 @@ export function TeacherHome() {
                   <div key={e.grammar_code} className="err">
                     <div className="row"><span>{e.title}</span>
                       <span className="muted small">{Math.round(e.share * 100)}% · {answersLabel(e.answers, "ru")}{!e.enough_data && ` · ${t("few_data")}`}</span></div>
+                    <p className="small">{t("err_students").replace("{n}", String(e.students_wrong)).replace("{total}", String(e.students))}
+                      {e.students > 1 && e.students_wrong === e.students && <b> · {t("err_whole_group")}</b>}</p>
                     <div className="bar"><i style={{ width: `${Math.round(e.share * 100)}%` }} /></div>
                   </div>
                 ))}

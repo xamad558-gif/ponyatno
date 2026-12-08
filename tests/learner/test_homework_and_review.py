@@ -278,3 +278,33 @@ def test_homework_needs_someone_to_receive_it(client, db):
     r = client.post(f"/api/v1/groups/{gid}/assignments",
                     json={"type": "lesson", "lesson_id": lesson_id(db, "bukvy_1")}, headers=t)
     assert (r.status_code, r.json()["error"]["code"]) == (422, "no_students")
+
+
+# --- package 16: homework the teacher can act on ------------------------------------
+
+def test_a_word_list_of_words_already_met_is_due_at_once(client, db):
+    """Words learned in a lesson wait days for review; set as homework, they
+    are due today, or the list could not be done before its due date."""
+    t, gid, s = group_with_student(client)
+    client.post(f"/api/v1/me/attempts/{start(client, s, db)}/finish", headers=s)
+    for card in client.get("/api/v1/me/review", headers=s).json()["cards"]:
+        client.post(f"/api/v1/me/review/{card['id']}", json={"grade": "good"}, headers=s)
+    assert client.get("/api/v1/me/review", headers=s).json()["due_count"] == 0
+    work = assign(client, t, gid, type="list", lesson_id=lesson_id(db, "bukvy_1"))
+    cards = client.get("/api/v1/me/review", headers=s).json()["cards"]
+    assert len(cards) == work["word_count"]
+    for card in cards:
+        assert client.post(f"/api/v1/me/review/{card['id']}", json={"grade": "good"}, headers=s).json()["interval_days"] > 1
+    assert client.get("/api/v1/me/assignments", headers=s).json()[0]["status"] == "completed"
+
+
+def test_homework_for_chosen_students_reaches_only_them(client, db):
+    t, gid, code = teacher_with_code(client)
+    amal, omar = register(client, "amal@x.org"), register(client, "omar@x.org")
+    join(client, amal, code)
+    join(client, omar, code)
+    amal_id = client.get("/api/v1/auth/me", headers=amal).json()["id"]
+    work = assign(client, t, gid, type="lesson", lesson_id=lesson_id(db, "bukvy_1"), student_ids=[amal_id])
+    assert [x["name"] for x in work["students"]] == ["amal"]
+    assert len(client.get("/api/v1/me/assignments", headers=amal).json()) == 1
+    assert client.get("/api/v1/me/assignments", headers=omar).json() == []

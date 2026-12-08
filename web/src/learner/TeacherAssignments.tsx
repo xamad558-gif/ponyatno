@@ -7,6 +7,7 @@ interface BankLesson { id: number; title: string; topic: string; questions: numb
 interface BankGrammar { code: string; title: string; level: string; questions: number }
 interface Bank { lessons: BankLesson[]; grammar: BankGrammar[] }
 interface Recipient { id: number; name: string; status: string; score: number | null; completed_at: string | null; attempts: number; best_score: number | null }
+interface GroupStudent { id: number; name: string }
 interface Assignment {
   id: number; type: "lesson" | "quiz" | "list"; title: string; due_at: string | null; created_at: string;
   question_count: number | null; word_count: number | null; done: number; total: number; students: Recipient[];
@@ -14,7 +15,7 @@ interface Assignment {
 
 // The teacher's homework card (ФТ-8): set a lesson, a test from the question
 // bank (by grammar topic or by lesson) or a lesson's words, and see who did it.
-export function TeacherAssignments({ groupId }: { groupId: number }) {
+export function TeacherAssignments({ groupId, students = [] }: { groupId: number; students?: GroupStudent[] }) {
   const { t } = useSession();
   const [bank, setBank] = useState<Bank | null>(null);
   const [items, setItems] = useState<Assignment[]>([]);
@@ -25,6 +26,9 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
   const [count, setCount] = useState(10);
   const [days, setDays] = useState(7);
   const [title, setTitle] = useState("");
+  // Empty means the whole group; otherwise only the ticked students get the work.
+  const [chosen, setChosen] = useState<number[]>([]);
+  const [toSome, setToSome] = useState(false);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
 
   const load = () => api<Assignment[]>(`/api/v1/groups/${groupId}/assignments`).then(setItems);
@@ -35,7 +39,8 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
       setGrammar(b.grammar[0]?.code ?? null);
     });
   }, []);
-  useEffect(() => { setMessage(null); load(); }, [groupId]);
+  useEffect(() => { setMessage(null); setToSome(false); setChosen([]); load(); }, [groupId]);
+  const toggle = (id: number) => setChosen((c) => (c.includes(id) ? c.filter((x) => x !== id) : [...c, id]));
 
   // How many questions the bank holds for the current choice: a test can never
   // be longer than that, so a larger request is cut down and the teacher is told.
@@ -47,14 +52,21 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
 
   async function submit(event: FormEvent) {
     event.preventDefault();
+    if (toSome && chosen.length === 0) {
+      setMessage({ ok: false, text: t("err_pick_student") });
+      return;
+    }
     const body = {
       type, title: title || null, due_days: days,
+      ...(toSome ? { student_ids: chosen } : {}),
       ...(byGrammar ? { grammar_code: grammar } : { lesson_id: lesson }),
       ...(type === "quiz" ? { count: questions } : {}),
     };
     try {
       await post(`/api/v1/groups/${groupId}/assignments`, body);
       setTitle("");
+      setChosen([]);
+      setToSome(false);
       setMessage({ ok: true, text: t("hw_created") });
       load();
     } catch (e) {
@@ -112,6 +124,18 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
             <p className="wide small muted" role="note">{t("few_questions").split("{n}").join(String(available))}</p>
           )}
           <label>{t("due_days")}<input type="number" min={1} max={60} value={days} onChange={(e) => setDays(Number(e.target.value))} /></label>
+          {students.length > 1 && (
+            <fieldset className="wide hw-to">
+              <legend>{t("hw_to")}</legend>
+              <label className="inline"><input type="radio" checked={!toSome} onChange={() => setToSome(false)} /> {t("hw_whole_group")}</label>
+              <label className="inline"><input type="radio" checked={toSome} onChange={() => setToSome(true)} /> {t("hw_some_students")}</label>
+              {toSome && (
+                <div className="hw-students">{students.map((s) => (
+                  <label key={s.id} className="inline"><input type="checkbox" checked={chosen.includes(s.id)} onChange={() => toggle(s.id)} /> {s.name}</label>
+                ))}</div>
+              )}
+            </fieldset>
+          )}
           <label className="wide">{t("hw_title")}<input value={title} maxLength={120} onChange={(e) => setTitle(e.target.value)} /></label>
           <div className="wide row">
             <button className="btn">{t("assign")}</button>
