@@ -1,0 +1,30 @@
+# Render: one service for the demonstration, the web client and the API
+# together (render.yaml, docs/deploy/DEPLOY.md). The development Dockerfile
+# next to it stays as it was.
+
+# 1. The client: web/dist.
+FROM node:20-slim AS web
+WORKDIR /web
+COPY web/package.json web/package-lock.json ./
+RUN npm ci
+COPY web/ ./
+RUN npm run build
+
+# 2. The API, which also serves web/dist (server/web.py).
+FROM python:3.12-slim
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 WEB_DIST=/app/web/dist
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+COPY --from=web /web/dist /app/web/dist
+
+# Each start brings the schema up to date and loads the lessons; with
+# DEMO_PASSWORD set it also prepares the demonstration accounts. The free
+# plan has no pre-deploy command, so they run here.
+# DATABASE_URL may come as postgres:// or postgresql:// (Render's own
+# database); the project's driver needs postgresql+psycopg://.
+CMD export DATABASE_URL="postgresql+psycopg://${DATABASE_URL#*://}" && \
+    alembic upgrade head && \
+    if [ -n "$DEMO_PASSWORD" ]; then python -m server.demo; else python -m server.content.seed; fi && \
+    exec uvicorn server.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'
