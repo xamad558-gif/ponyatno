@@ -1,12 +1,12 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { ApiError, api, post } from "../shared/api";
 import { useSession } from "../shared/session";
-import "./strings";
+import { wordsLabel } from "./strings";
 
 interface BankLesson { id: number; title: string; topic: string; questions: number; words: number }
 interface BankGrammar { code: string; title: string; level: string; questions: number }
 interface Bank { lessons: BankLesson[]; grammar: BankGrammar[] }
-interface Recipient { id: number; name: string; status: string; score: number | null; completed_at: string | null; attempts: number; best_score: number | null }
+interface Recipient { id: number; name: string; status: string; score: number | null; completed_at: string | null; attempts: number; best_score: number | null; forgotten?: string[] }
 interface GroupStudent { id: number; name: string }
 interface Assignment {
   id: number; type: "lesson" | "quiz" | "list"; title: string; due_at: string | null; created_at: string;
@@ -84,7 +84,7 @@ export function TeacherAssignments({ groupId, students = [] }: { groupId: number
 
   const date = (iso: string | null) => (iso ? new Date(iso).toLocaleDateString("ru-RU") : "—");
   const size = (a: Assignment) => a.question_count ? ` · ${a.question_count} ${t("hw_questions")}`
-    : a.word_count ? ` · ${a.word_count} ${t("hw_words")}` : "";
+    : a.word_count ? ` · ${wordsLabel(a.word_count)}` : "";
 
   return (
     <div className="card">
@@ -113,7 +113,7 @@ export function TeacherAssignments({ groupId, students = [] }: { groupId: number
             <label>{t("hw_lesson_pick")}
               <select value={lesson ?? ""} onChange={(e) => setLesson(Number(e.target.value))}>
                 {bank.lessons.map((l) => (
-                  <option key={l.id} value={l.id}>{l.topic} · {l.title} ({type === "list" ? `${l.words} ${t("hw_words")}` : `${l.questions} ${t("hw_questions")}`})</option>
+                  <option key={l.id} value={l.id}>{l.topic} · {l.title} ({type === "list" ? wordsLabel(l.words) : `${l.questions} ${t("hw_questions")}`})</option>
                 ))}
               </select></label>
           )}
@@ -152,11 +152,13 @@ export function TeacherAssignments({ groupId, students = [] }: { groupId: number
           <div className="table-wrap"><table className="table">
             <thead><tr><th>{t("student")}</th><th>{t("status")}</th>
               <th>{a.type === "list" ? t("words_reviewed") : t("attempts_n")}</th>
-              {a.type !== "list" && <th>{t("best_score")}</th>}</tr></thead>
+              <th>{a.type === "list" ? t("words_forgotten") : t("best_score")}</th></tr></thead>
             <tbody>{a.students.map((s) => (
               <tr key={s.id}><td>{s.name}</td><td>{t(`st_${s.status}`)}</td>
                 <td>{a.type === "list" ? <bdi dir="ltr">{s.attempts} / {a.word_count}</bdi> : s.attempts}</td>
-                {a.type !== "list" && <td>{s.best_score ?? "—"}</td>}</tr>
+                <td>{a.type === "list"
+                  ? (s.forgotten?.length ? <span className="ru" lang="ru">{s.forgotten.join(", ")}</span> : t("none_forgotten"))
+                  : s.best_score ?? "—"}</td></tr>
             ))}</tbody>
           </table></div>
           <p className="small"><button className="link-btn danger" onClick={() => remove(a)}>{t("delete_hw")}</button>

@@ -308,3 +308,21 @@ def test_homework_for_chosen_students_reaches_only_them(client, db):
     assert [x["name"] for x in work["students"]] == ["amal"]
     assert len(client.get("/api/v1/me/assignments", headers=amal).json()) == 1
     assert client.get("/api/v1/me/assignments", headers=omar).json() == []
+
+
+# --- package 17: the teacher sees the words a student forgot -------------------------
+
+def test_the_teacher_sees_which_words_a_student_forgot(client, db):
+    t, gid, s = group_with_student(client)
+    work = assign(client, t, gid, type="list", lesson_id=lesson_id(db, "bukvy_1"))
+    assert client.get(f"/api/v1/groups/{gid}/assignments", headers=t).json()[0]["students"][0]["attempts"] == 0
+    first, *rest = client.get("/api/v1/me/review", headers=s).json()["cards"]
+    client.post(f"/api/v1/me/review/{first['id']}", json={"grade": "again"}, headers=s)
+    for card in rest:
+        client.post(f"/api/v1/me/review/{card['id']}", json={"grade": "good"}, headers=s)
+    row = client.get(f"/api/v1/groups/{gid}/assignments", headers=t).json()[0]["students"][0]
+    assert row["attempts"] == work["word_count"]
+    assert row["forgotten"] == [first["word"]["stressed"]]
+    # Recalled the next time: no longer listed as forgotten.
+    client.post(f"/api/v1/me/review/{first['id']}", json={"grade": "good"}, headers=s)
+    assert client.get(f"/api/v1/groups/{gid}/assignments", headers=t).json()[0]["students"][0]["forgotten"] == []

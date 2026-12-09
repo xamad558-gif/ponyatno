@@ -3,7 +3,7 @@ import { ApiError, api, post } from "../shared/api";
 import { useSession } from "../shared/session";
 import { nameIn } from "./languages";
 import { TeacherAssignments } from "./TeacherAssignments";
-import { answersLabel } from "./strings";
+import { answersLabel, studentsNoun } from "./strings";
 
 interface Group { id: number; name: string; members: number }
 interface Student { id: number; name: string; native_lang: string; completed_lessons: number; average_score: number | null; last_activity: string | null }
@@ -21,7 +21,7 @@ function byLanguage(students: Student[]): [string, number][] {
 // The teacher's page (ФТ-9, ПР-1): own groups only. The server refuses any
 // other group with 404, so this page cannot show a stranger's students.
 export function TeacherHome() {
-  const { t } = useSession();
+  const { t, lang } = useSession();
   const [groups, setGroups] = useState<Group[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
   const [report, setReport] = useState<Report | null>(null);
@@ -121,7 +121,8 @@ export function TeacherHome() {
                   <div key={e.grammar_code} className="err">
                     <div className="row"><span>{e.title}</span>
                       <span className="muted small">{Math.round(e.share * 100)}% · {answersLabel(e.answers, "ru")}{!e.enough_data && ` · ${t("few_data")}`}</span></div>
-                    <p className="small">{t("err_students").replace("{n}", String(e.students_wrong)).replace("{total}", String(e.students))}
+                    <p className="small">{t("err_students").replace("{n}", String(e.students_wrong)).replace("{total}", String(e.students))
+                      .replace("{who}", studentsNoun(e.students_wrong, e.students, lang)).trim()}
                       {e.students > 1 && e.students_wrong === e.students && <b> · {t("err_whole_group")}</b>}</p>
                     <div className="bar"><i style={{ width: `${Math.round(e.share * 100)}%` }} /></div>
                   </div>

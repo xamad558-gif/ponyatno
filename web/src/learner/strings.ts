@@ -159,6 +159,24 @@ addStrings({
   },
 });
 
+// Russian chooses the noun form by the number's last digits: 1 слово,
+// 3 слова, 5 слов, 11 слов, 21 слово. forms = [one, few, many].
+export function ruPlural(n: number, forms: [string, string, string]): string {
+  const d = n % 10, h = n % 100;
+  return forms[d === 1 && h !== 11 ? 0 : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 1 : 2];
+}
+
+export const wordsLabel = (n: number) => `${n} ${ruPlural(n, ["слово", "слова", "слов"])}`;
+
+// "из 1 студента", "из 2 студентов": after из the noun is genitive, so only
+// the singular/plural split matters. The French noun follows the first number.
+export function studentsNoun(n: number, total: number, lang: string): string {
+  if (lang === "fr") return n > 1 ? "étudiants" : "étudiant";
+  if (lang === "en") return total === 1 ? "student" : "students";
+  if (lang === "ar") return "";
+  return total % 10 === 1 && total % 100 !== 11 ? "студента" : "студентов";
+}
+
 // "8 إجابة" is wrong Arabic and "1 answers" wrong English: the counted word
 // changes with the number, and differently in each language.
 export function answersLabel(n: number, lang: Lang | "ru"): string {
@@ -274,23 +292,31 @@ addStrings({
 // for some of the group only.
 addStrings({
   ru: {
-    err_students: "Ошиблись: {n} из {total} студентов", err_whole_group: "вся группа",
+    err_students: "Ошиблись: {n} из {total} {who}", err_whole_group: "вся группа",
     hw_to: "Кому", hw_whole_group: "Всей группе", hw_some_students: "Выбранным студентам",
     err_pick_student: "Отметьте хотя бы одного студента.",
   },
   ar: {
-    err_students: "أخطأ فيه: {n} من {total} من الطلاب", err_whole_group: "المجموعة كلها",
+    err_students: "أخطأ فيه: {n} من {total}", err_whole_group: "المجموعة كلها",
     hw_to: "لمن", hw_whole_group: "للمجموعة كلها", hw_some_students: "لطلاب أختارهم",
     err_pick_student: "اختر طالبًا واحدًا على الأقل.",
   },
   en: {
-    err_students: "Wrong: {n} of {total} students", err_whole_group: "the whole group",
+    err_students: "Wrong: {n} of {total} {who}", err_whole_group: "the whole group",
     hw_to: "For", hw_whole_group: "The whole group", hw_some_students: "Chosen students",
     err_pick_student: "Tick at least one student.",
   },
   fr: {
-    err_students: "Erreurs : {n} étudiants sur {total}", err_whole_group: "tout le groupe",
+    err_students: "Erreurs : {n} {who} sur {total}", err_whole_group: "tout le groupe",
     hw_to: "Pour", hw_whole_group: "Tout le groupe", hw_some_students: "Étudiants choisis",
     err_pick_student: "Cochez au moins un étudiant.",
   },
+});
+
+// Word-list results: the words a student forgot the last time they saw them.
+addStrings({
+  ru: { words_forgotten: "Не вспомнил(а)", none_forgotten: "—" },
+  ar: { words_forgotten: "لم يتذكّرها", none_forgotten: "—" },
+  en: { words_forgotten: "Not recalled", none_forgotten: "—" },
+  fr: { words_forgotten: "Pas retenus", none_forgotten: "—" },
 });
