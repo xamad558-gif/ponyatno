@@ -4,7 +4,7 @@ import { api } from "../shared/api";
 import { Cover } from "./LevelPage";
 import { useSession } from "../shared/session";
 import { ALPHABET, type Letter } from "./letters";
-import { russianVoice, speak, useVoice } from "./Speak";
+import { speak } from "./Speak";
 import "./strings";
 
 // The alphabet before unit 1. /learn/alphabet shows two picture cards, like the
@@ -15,7 +15,9 @@ import "./strings";
 // One flag per account: several students may share a computer (a university lab).
 const seenKey = (accountId: number | undefined) => `ponyatno.alphabet_seen.${accountId ?? "guest"}`;
 
-// The browser voice reads a lone letter by its name; Й Ъ Ь need the full name.
+// Each letter has two recordings in /alphabet/sound/: its name (<key>-name.mp3)
+// and its word (<key>-word.mp3). If a file cannot play, the browser's own Russian
+// voice reads the same text; it reads a lone letter by its name, so Й Ъ Ь need the full name.
 const NAME: Record<string, string> = {
   А: "а", Б: "бэ", В: "вэ", Г: "гэ", Д: "дэ", Е: "е", Ё: "ё", Ж: "жэ", З: "зэ", И: "и", Й: "и краткое",
   К: "ка", Л: "эль", М: "эм", Н: "эн", О: "о", П: "пэ", Р: "эр", С: "эс", Т: "тэ", У: "у", Ф: "эф",
@@ -45,22 +47,28 @@ function Picture({ letter, big }: { letter: Letter; big?: boolean }) {
   return <img className={`alpha-pic ${big ? "big" : ""}`} src={`/alphabet/${letter.key}.jpg`} alt="" loading="lazy" onError={() => setOk(false)} />;
 }
 
+const sound = (letter: Letter, kind: "name" | "word") => `/alphabet/sound/${letter.key}-${kind}.mp3`;
+
+function play(url: string, text: string, rate?: number) {
+  window.speechSynthesis?.cancel();
+  new window.Audio(url).play().catch(() => speak(text, null, rate));
+}
+
 function LetterCard({ letter, big, learned }: { letter: Letter; big?: boolean; learned?: boolean }) {
   const { t, lang } = useSession();
-  const voice = useVoice();
   const ex = lang === "ru" ? "ru" : lang;
   return (
     <article className={`alpha-card ${big ? "big" : ""} ${learned ? "learned" : ""}`} data-letter={letter.upper}>
       <div className="alpha-head">
         <bdi lang="ru" className="ru alpha-letter">{letter.upper} {letter.lower}</bdi>
-        {voice && <button type="button" className="speak" aria-label={`${t("listen")}: ${letter.upper}`}
-          onClick={() => speak(NAME[letter.upper], voice, 0.7)}><span aria-hidden="true">🔊</span></button>}
+        <button type="button" className="speak" aria-label={`${t("listen")}: ${letter.upper}`}
+          onClick={() => play(sound(letter, "name"), NAME[letter.upper], 0.7)}><span aria-hidden="true">🔊</span></button>
       </div>
       <Picture letter={letter} big={big} />
       <div className="alpha-row">
         <Word letter={letter} />
-        {voice && <button type="button" className="speak" aria-label={`${t("listen")}: ${letter.word}`}
-          onClick={() => speak(letter.word, voice)}><span aria-hidden="true">🔊</span></button>}
+        <button type="button" className="speak" aria-label={`${t("listen")}: ${letter.word}`}
+          onClick={() => play(sound(letter, "word"), letter.word)}><span aria-hidden="true">🔊</span></button>
       </div>
       <div className="small">{letter.meaning[ex]}</div>
       {learned && <div className="muted small">✓ {t("alphabet_learned")}</div>}
@@ -93,22 +101,6 @@ function useLearnedLessons(): Set<number> {
   return done;
 }
 
-// Without a Russian voice in the browser the sound buttons cannot work; say so
-// instead of leaving the student wondering. Voices load late in Chrome, so wait a moment.
-function VoiceNotice() {
-  const { t } = useSession();
-  const [missing, setMissing] = useState(false);
-  useEffect(() => {
-    if (!("speechSynthesis" in window)) { setMissing(true); return; }
-    const check = () => setMissing(!russianVoice());
-    const timer = window.setTimeout(check, 1500);
-    window.speechSynthesis.addEventListener("voiceschanged", check);
-    return () => { window.clearTimeout(timer); window.speechSynthesis.removeEventListener("voiceschanged", check); };
-  }, []);
-  if (!missing) return null;
-  return <p className="card alpha-notice" role="status">{t("alphabet_no_voice")}</p>;
-}
-
 // The two views of the alphabet: every letter at once, or one letter at a time to listen.
 function Tabs({ intro }: { intro: boolean }) {
   const { t } = useSession();
@@ -138,7 +130,6 @@ function Intro() {
       <h1>{t("alphabet_title")}</h1>
       <Tabs intro />
       <p className="muted">{t("alphabet_intro_text")}</p>
-      <VoiceNotice />
       <div className="muted small" aria-live="polite">{i + 1} / {ALPHABET.length}</div>
       <LetterCard key={letter.upper} letter={letter} big />
       <div className="alpha-actions">
@@ -161,7 +152,6 @@ function Reference() {
       <h1>{t("alphabet_title")}</h1>
       <Tabs intro={false} />
       <p className="muted">{t("alphabet_note")}</p>
-      <VoiceNotice />
       <div className="alpha-actions">
         <Link className="btn secondary" to="/learn">{t("to_map")}</Link>
       </div>
@@ -184,7 +174,6 @@ function Hub() {
       <p><Link className="link" to="/learn">{lang === "ar" ? "→" : "←"} {t("my_course")}</Link></p>
       <h1>{t("alphabet_title")}</h1>
       <p className="muted">{t("alphabet_banner_note")}</p>
-      <VoiceNotice />
       <div className="level-grid">
         {views.map((v) => (
           <Link key={v.view} to={`/learn/alphabet/${v.view}`} className="card level-card" data-view={v.view}>
