@@ -9,7 +9,7 @@ addStrings({
     adm_save: "احفظ", adm_cancel: "إلغاء", adm_create: "إنشاء حساب", adm_password: "كلمة المرور (8 أحرف على الأقل)",
     adm_explain_lang: "لغة الشرح", adm_created: "أُنشئ الحساب.", adm_password_set: "تغيّرت كلمة المرور.",
     adm_err_taken: "يوجد حساب بهذا البريد.", adm_err_self: "لا يمكنك تعطيل حسابك.", adm_err_input: "تحقّق من الحقول.",
-    adm_err_unknown: "تعذّر تنفيذ الطلب.", adm_total: "المجموع", adm_you: "أنت",
+    adm_err_unknown: "تعذّر تنفيذ الطلب.", adm_total: "المجموع", adm_you: "أنت", adm_manage_lessons: "إدارة الدروس",
     role_admin_plural: "مديرون", role_teacher_plural: "معلّمون", role_editor_plural: "محرّرون", role_student_plural: "طلاب",
   },
   en: {
@@ -20,7 +20,7 @@ addStrings({
     adm_save: "Save", adm_cancel: "Cancel", adm_create: "Create account", adm_password: "Password (at least 8 characters)",
     adm_explain_lang: "Explanation language", adm_created: "Account created.", adm_password_set: "Password changed.",
     adm_err_taken: "An account with this e-mail exists.", adm_err_self: "You cannot switch your own account off.", adm_err_input: "Check the fields.",
-    adm_err_unknown: "The request failed.", adm_total: "Total", adm_you: "you",
+    adm_err_unknown: "The request failed.", adm_total: "Total", adm_you: "you", adm_manage_lessons: "Manage lessons",
     role_admin_plural: "Administrators", role_teacher_plural: "Teachers", role_editor_plural: "Editors", role_student_plural: "Students",
   },
   fr: {
@@ -31,7 +31,7 @@ addStrings({
     adm_save: "Enregistrer", adm_cancel: "Annuler", adm_create: "Créer un compte", adm_password: "Mot de passe (8 caractères au moins)",
     adm_explain_lang: "Langue des explications", adm_created: "Compte créé.", adm_password_set: "Mot de passe changé.",
     adm_err_taken: "Un compte existe avec cet e-mail.", adm_err_self: "Vous ne pouvez pas désactiver votre propre compte.", adm_err_input: "Vérifiez les champs.",
-    adm_err_unknown: "La requête a échoué.", adm_total: "Total", adm_you: "vous",
+    adm_err_unknown: "La requête a échoué.", adm_total: "Total", adm_you: "vous", adm_manage_lessons: "Gérer les leçons",
     role_admin_plural: "Administrateurs", role_teacher_plural: "Enseignants", role_editor_plural: "Éditeurs", role_student_plural: "Étudiants",
   },
   ru: {
@@ -42,7 +42,7 @@ addStrings({
     adm_save: "Сохранить", adm_cancel: "Отмена", adm_create: "Создать учётную запись", adm_password: "Пароль (не менее 8 символов)",
     adm_explain_lang: "Язык объяснений", adm_created: "Учётная запись создана.", adm_password_set: "Пароль изменён.",
     adm_err_taken: "Учётная запись с этим e-mail уже есть.", adm_err_self: "Нельзя отключить собственную учётную запись.", adm_err_input: "Проверьте поля.",
-    adm_err_unknown: "Не удалось выполнить запрос.", adm_total: "Всего", adm_you: "вы",
+    adm_err_unknown: "Не удалось выполнить запрос.", adm_total: "Всего", adm_you: "вы", adm_manage_lessons: "Управлять уроками",
     role_admin_plural: "Администраторы", role_teacher_plural: "Преподаватели", role_editor_plural: "Редакторы", role_student_plural: "Студенты",
   },
 });
