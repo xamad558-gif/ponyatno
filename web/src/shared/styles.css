@@ -9,7 +9,9 @@ html, body { margin: 0; background: var(--bg); color: var(--ink); }
 body { font: 16px/1.55 "Segoe UI", Tahoma, Arial, sans-serif; }
 /* No bold or capitals on Arabic text: the script has no such emphasis (МП-6). */
 [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] .badge { font-weight: 600; text-transform: none; }
-.ru { font-family: "Times New Roman", Georgia, serif; font-size: 1.08em; }
+/* Cambria and Noto/PT Serif draw the stress mark on «и́» as an acute; Times New Roman and
+   Georgia draw it so that «мои́» reads as «мой». */
+.ru { font-family: Cambria, "Noto Serif", "PT Serif", "Times New Roman", serif; font-size: 1.08em; }
 
 .app { min-height: 100vh; display: flex; flex-direction: column; }
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px;

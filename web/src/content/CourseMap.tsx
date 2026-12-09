@@ -56,7 +56,7 @@ export function CourseMap() {
                     <span style={{ width: `${Math.round((100 * done) / lessons)}%` }} />
                   </div>
                 )}
-                <div className="small">{done > 0 ? `✓ ${done} / ${lessons}` : t("level_start")}</div>
+                <div className="small">{done > 0 ? <>✓ <bdi dir="ltr">{done} / {lessons}</bdi></> : t("level_start")}</div>
               </div>
             </Link>
           );

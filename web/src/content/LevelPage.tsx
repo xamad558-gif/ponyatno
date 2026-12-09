@@ -149,7 +149,7 @@ function Units({ code }: { code: string }) {
                 <Cover name={topic.slug} label={topic.title} />
                 <Ru>{topic.title}</Ru>
                 <span className="muted">{topic.title_explain} · {lessonsLabel(topic.lessons_count, lang)}</span>
-                {done > 0 && <span className="small">✓ {done} / {topic.lessons_count}</span>}
+                {done > 0 && <span className="small">✓ <bdi dir="ltr">{done} / {topic.lessons_count}</bdi></span>}
               </Link>
             </li>
           );
