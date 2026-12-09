@@ -23,11 +23,11 @@ from collections.abc import Mapping
 from dataclasses import dataclass, replace
 from typing import Any
 
+from pydantic_settings import BaseSettings, SettingsConfigDict
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from ...core.constants import LessonStatus, PublishStatus
-from ...core.settings import get_settings
 from ...core.storage import MediaUrls, image_asset_id
 from ..models.curriculum import Lesson, LessonItem, Level, Topic
 from ..models.lexical import Lexeme
@@ -185,6 +185,19 @@ def localize(prompt: dict[str, Any], explain: str, fallback: str | None) -> dict
     }
 
 
+class _StorageSettings(BaseSettings):
+    """Only what a picture URL needs. The full Settings also demands the
+    database and the token secret, which a caller of ``localize`` may not have
+    in its environment (the tests pass them through a dependency)."""
+
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+
+    s3_endpoint: str | None = None
+    s3_bucket: str = "ponyatno"
+    s3_access_key: str | None = None
+    s3_secret_key: str | None = None
+
+
 def _localized_image(image: dict[str, Any] | None, explain: str, fallback: str | None) -> dict[str, Any] | None:
     """The picture of a frozen question. The URL is made now, not frozen: a
     presigned URL expires, the stored key does not."""
@@ -193,7 +206,7 @@ def _localized_image(image: dict[str, Any] | None, explain: str, fallback: str |
     asset_id = image_asset_id(image["id"])
     return {
         "asset_id": asset_id,
-        "url": MediaUrls(get_settings()).url(image["key"], asset_id),
+        "url": MediaUrls(_StorageSettings()).url(image["key"], asset_id),
         "width": image.get("width"),
         "height": image.get("height"),
         "alt_explain": _pick_lang(image.get("alt"), explain, fallback),
