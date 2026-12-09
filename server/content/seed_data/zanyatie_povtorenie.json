@@ -4,6 +4,7 @@
   "slug": "zanyatie_povtorenie",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "na_zanyatii",
    "title": {
@@ -926,6 +927,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "zanyatie_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "но́мер"
+     },
+     {
+      "id": "w2",
+      "text": "все"
+     },
+     {
+      "id": "w3",
+      "text": "пра́вильно"
+     },
+     {
+      "id": "w4",
+      "text": "чита́йте"
+     },
+     {
+      "id": "w5",
+      "text": "сего́дня"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "رقم",
+       "en": "number",
+       "fr": "numéro"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "الجميع، كلهم",
+       "en": "everybody, all",
+       "fr": "tous, tout le monde"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "صحيح",
+       "en": "correct, right",
+       "fr": "c’est juste, correct"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "اقرؤوا",
+       "en": "read",
+       "fr": "lisez"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "اليوم",
+       "en": "today",
+       "fr": "aujourd’hui"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "zanyatie_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: الدرس هنا، الغرفة سبعة عشر.",
+    "en": "Put the words in order: The class is here, room seventeen.",
+    "fr": "Mettez les mots dans l’ordre : Le cours est ici, salle dix-sept."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Уро́к"
+     },
+     {
+      "id": "2",
+      "text": "здесь,"
+     },
+     {
+      "id": "3",
+      "text": "ко́мната"
+     },
+     {
+      "id": "4",
+      "text": "семна́дцать."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -949,162 +1073,174 @@
   },
   {
    "position": 4,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s28_nomer"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "zanyatie_povtorenie_match"
   },
   {
    "position": 5,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s28_pravilno"
+   "ref": "s28_nomer"
   },
   {
    "position": 6,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s28_vse"
+   "ref": "s28_pravilno"
   },
   {
    "position": 7,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s28_dni"
+   "ref": "s28_vse"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s28_pishite"
+   "ref": "s28_dni"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s28_komnata"
+   "ref": "s28_pishite"
   },
   {
    "position": 10,
-   "step": 4,
-   "item_type": "grammar",
-   "ref": "phr_classroom"
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s28_komnata"
   },
   {
    "position": 11,
    "step": 4,
    "item_type": "grammar",
-   "ref": "num_cardinal"
+   "ref": "phr_classroom"
   },
   {
    "position": 12,
    "step": 4,
    "item_type": "grammar",
-   "ref": "num_teens"
+   "ref": "num_cardinal"
   },
   {
    "position": 13,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phr_days"
+   "ref": "num_teens"
   },
   {
    "position": 14,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex28_g1"
+   "item_type": "grammar",
+   "ref": "phr_days"
   },
   {
    "position": 15,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex28_g2"
+   "ref": "ex28_g1"
   },
   {
    "position": 16,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex28_g3"
+   "ref": "ex28_g2"
   },
   {
    "position": 17,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex28_g3"
+  },
+  {
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_na_zanyatii"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex28_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex28_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex28_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s28_pravilno"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s28_vse"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s28_dni"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex28_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q28_1"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q28_2"
+   "ref": "zanyatie_povtorenie_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q28_3"
+   "ref": "q28_1"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q28_4"
+   "ref": "q28_2"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q28_5"
+   "ref": "q28_3"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_4"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q28_5"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q28_6"

@@ -4,6 +4,7 @@
   "slug": "pre_a1_povtorenie",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "ya_chitayu",
    "title": {
@@ -1049,6 +1050,143 @@
      "error_code": "wrong_form"
     }
    }
+  },
+  {
+   "slug": "pre_a1_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "тест"
+     },
+     {
+      "id": "w2",
+      "text": "всё"
+     },
+     {
+      "id": "w3",
+      "text": "молоде́ц"
+     },
+     {
+      "id": "w4",
+      "text": "пра́вильно"
+     },
+     {
+      "id": "w5",
+      "text": "вопро́с"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "اختبار",
+       "en": "test",
+       "fr": "test"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "كل شيء",
+       "en": "everything",
+       "fr": "tout"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "أحسنت!",
+       "en": "well done!",
+       "fr": "bravo !"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "صحيح",
+       "en": "correct",
+       "fr": "correct"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "سؤال",
+       "en": "question",
+       "fr": "question"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "pre_a1_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: نحن نقرأ ونفهم بالروسية.",
+    "en": "Put the words in order: We read and understand Russian.",
+    "fr": "Mettez les mots dans l’ordre : Nous lisons et comprenons le russe."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Мы"
+     },
+     {
+      "id": "2",
+      "text": "чита́ем"
+     },
+     {
+      "id": "3",
+      "text": "и"
+     },
+     {
+      "id": "4",
+      "text": "понима́ем"
+     },
+     {
+      "id": "5",
+      "text": "по-ру́сски."
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "also": [
+     [
+      "1",
+      "4",
+      "3",
+      "2",
+      "5"
+     ]
+    ]
+   }
   }
  ],
  "items": [
@@ -1072,42 +1210,48 @@
   },
   {
    "position": 4,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s33_test"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "pre_a1_povtorenie_match"
   },
   {
    "position": 5,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s33_vsyo"
+   "ref": "s33_test"
   },
   {
    "position": 6,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s33_semya"
+   "ref": "s33_vsyo"
   },
   {
    "position": 7,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s33_my"
+   "ref": "s33_semya"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s33_komnata"
+   "ref": "s33_my"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s33_veshchi"
+   "ref": "s33_komnata"
   },
   {
    "position": 10,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s33_veshchi"
+  },
+  {
+   "position": 11,
    "step": 3,
    "item_type": "verb",
    "ref": "chitat",
@@ -1118,145 +1262,151 @@
    }
   },
   {
-   "position": 11,
+   "position": 12,
    "step": 4,
    "item_type": "grammar",
    "ref": "noun_gender"
   },
   {
-   "position": 12,
+   "position": 13,
    "step": 4,
    "item_type": "grammar",
    "ref": "poss_nom"
   },
   {
-   "position": 13,
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "noun_plural_nom"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "grammar",
    "ref": "num_cardinal"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "grammar",
    "ref": "phr_days"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "grammar",
    "ref": "verb_present_conj1"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "grammar",
    "ref": "verb_present_pl"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex33_g1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex33_g2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex33_g3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_test"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex33_d1"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex33_d2"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex33_d3"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s33_vsyo"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "s33_semya"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s33_my"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex33_write"
   },
   {
-   "position": 29,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q33_1"
-  },
-  {
    "position": 30,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q33_2"
+   "ref": "pre_a1_povtorenie_order"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q33_3"
+   "ref": "q33_1"
   },
   {
    "position": 32,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q33_4"
+   "ref": "q33_2"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q33_5"
+   "ref": "q33_3"
   },
   {
    "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_4"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q33_5"
+  },
+  {
+   "position": 36,
    "step": 8,
    "item_type": "exercise",
    "ref": "q33_6"

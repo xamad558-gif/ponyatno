@@ -4,6 +4,7 @@
   "slug": "bukvy_5",
   "level": "pre_a1",
   "position": 5,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -1712,6 +1713,134 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "b5_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "чай"
+     },
+     {
+      "id": "w2",
+      "text": "борщ"
+     },
+     {
+      "id": "w3",
+      "text": "журна́л"
+     },
+     {
+      "id": "w4",
+      "text": "центр"
+     },
+     {
+      "id": "w5",
+      "text": "шко́ла"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "شاي",
+       "en": "tea",
+       "fr": "thé"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "بورش (حساء الشمندر)",
+       "en": "borsch (beetroot soup)",
+       "fr": "bortsch"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "مجلة",
+       "en": "magazine",
+       "fr": "magazine, revue"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "مركز، وسط المدينة",
+       "en": "centre",
+       "fr": "centre"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "مدرسة",
+       "en": "school",
+       "fr": "école"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b5_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «مدرسة».",
+    "en": "Put the letters in order to write “school”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « école »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "ш"
+     },
+     {
+      "id": "2",
+      "text": "к"
+     },
+     {
+      "id": "3",
+      "text": "о"
+     },
+     {
+      "id": "4",
+      "text": "л"
+     },
+     {
+      "id": "5",
+      "text": "а"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
   }
  ],
  "items": [
@@ -1753,144 +1882,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s5_shkola_tsentr"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b5_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_chay_borshch"
+   "ref": "s5_shkola_tsentr"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_zhurnal"
+   "ref": "s5_chay_borshch"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_mashina_papa"
+   "ref": "s5_zhurnal"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_tsentr_bank"
+   "ref": "s5_mashina_papa"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s5_chay_myod"
+   "ref": "s5_tsentr_bank"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s5_chay_myod"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_hushing"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_hard"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_zh"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex5_g_shch"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_obshchezhitii"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex5_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex5_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex5_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_chay_borshch"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_shkola_tsentr"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s5_mashina_papa"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex5_write_letters"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q5_1_letter_ts"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q5_2_chay"
+   "ref": "b5_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_3_shkola"
+   "ref": "q5_1_letter_ts"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_4_zhurnal"
+   "ref": "q5_2_chay"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_5_listen"
+   "ref": "q5_3_shkola"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_4_zhurnal"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q5_6_mashina"

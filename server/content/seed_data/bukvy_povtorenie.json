@@ -4,6 +4,7 @@
   "slug": "bukvy_povtorenie",
   "level": "pre_a1",
   "position": 7,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -1472,6 +1473,134 @@
      "error_code": "wrong_letter"
     }
    }
+  },
+  {
+   "slug": "bukvy_povtorenie_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "хлеб"
+     },
+     {
+      "id": "w2",
+      "text": "чай"
+     },
+     {
+      "id": "w3",
+      "text": "журна́л"
+     },
+     {
+      "id": "w4",
+      "text": "го́род"
+     },
+     {
+      "id": "w5",
+      "text": "вода́"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "خبز",
+       "en": "bread",
+       "fr": "pain"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "شاي",
+       "en": "tea",
+       "fr": "thé"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "مجلة",
+       "en": "magazine",
+       "fr": "magazine, revue"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city, town",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "bukvy_povtorenie_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «مركز المدينة».",
+    "en": "Put the letters in order to write “city centre”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « centre-ville »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "ц"
+     },
+     {
+      "id": "2",
+      "text": "е"
+     },
+     {
+      "id": "3",
+      "text": "н"
+     },
+     {
+      "id": "4",
+      "text": "т"
+     },
+     {
+      "id": "5",
+      "text": "р"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
   }
  ],
  "items": [
@@ -1531,174 +1660,186 @@
   },
   {
    "position": 10,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s6_sign_bank"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "bukvy_povtorenie_match"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s6_sign_tsentr"
+   "ref": "s6_sign_bank"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s6_sign_khleb"
+   "ref": "s6_sign_tsentr"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s6_sign_chay"
+   "ref": "s6_sign_khleb"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s6_mama_papa"
+   "ref": "s6_sign_chay"
   },
   {
    "position": 15,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s6_moy_gorod"
+   "ref": "s6_mama_papa"
   },
   {
    "position": 16,
-   "step": 4,
-   "item_type": "grammar",
-   "ref": "phon_letters"
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s6_moy_gorod"
   },
   {
    "position": 17,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_y_i"
+   "ref": "phon_letters"
   },
   {
    "position": 18,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_voiced"
+   "ref": "phon_y_i"
   },
   {
    "position": 19,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_iotated"
+   "ref": "phon_voiced"
   },
   {
    "position": 20,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_hushing"
+   "ref": "phon_iotated"
   },
   {
    "position": 21,
    "step": 4,
    "item_type": "grammar",
-   "ref": "phon_soft"
+   "ref": "phon_hushing"
   },
   {
    "position": 22,
    "step": 4,
-   "item_type": "exercise",
-   "ref": "ex6_g_n"
+   "item_type": "grammar",
+   "ref": "phon_soft"
   },
   {
    "position": 23,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex6_g_r"
+   "ref": "ex6_g_n"
   },
   {
    "position": 24,
    "step": 4,
    "item_type": "exercise",
-   "ref": "ex6_g_v"
+   "ref": "ex6_g_r"
   },
   {
    "position": 25,
+   "step": 4,
+   "item_type": "exercise",
+   "ref": "ex6_g_v"
+  },
+  {
+   "position": 26,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_vyveski"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex6_d1"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex6_d2"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex6_d3"
   },
   {
-   "position": 29,
+   "position": 30,
    "step": 6,
    "item_type": "sentence",
    "ref": "s6_mama_papa"
   },
   {
-   "position": 30,
+   "position": 31,
    "step": 6,
    "item_type": "sentence",
    "ref": "s6_moy_gorod"
   },
   {
-   "position": 31,
+   "position": 32,
    "step": 6,
    "item_type": "sentence",
    "ref": "s6_sign_tsentr"
   },
   {
-   "position": 32,
+   "position": 33,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex6_write_alphabet"
   },
   {
-   "position": 33,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q6_1_small_d"
-  },
-  {
    "position": 34,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q6_2_soft_sign"
+   "ref": "bukvy_povtorenie_order"
   },
   {
    "position": 35,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q6_3_sign_khleb"
+   "ref": "q6_1_small_d"
   },
   {
    "position": 36,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q6_4_ya"
+   "ref": "q6_2_soft_sign"
   },
   {
    "position": 37,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q6_5_listen"
+   "ref": "q6_3_sign_khleb"
   },
   {
    "position": 38,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_4_ya"
+  },
+  {
+   "position": 39,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q6_5_listen"
+  },
+  {
+   "position": 40,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_6_after_a"

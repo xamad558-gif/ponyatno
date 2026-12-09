@@ -4,6 +4,7 @@
   "slug": "bukvy_3",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -1630,6 +1631,129 @@
      "fr": "[s], c’est С. З est sa paire sonore : зал."
     }
    }
+  },
+  {
+   "slug": "b3_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "банк"
+     },
+     {
+      "id": "w2",
+      "text": "дом"
+     },
+     {
+      "id": "w3",
+      "text": "вода́"
+     },
+     {
+      "id": "w4",
+      "text": "го́род"
+     },
+     {
+      "id": "w5",
+      "text": "стол"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "بنك",
+       "en": "bank",
+       "fr": "banque"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "بيت",
+       "en": "house, home",
+       "fr": "maison"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "ماء",
+       "en": "water",
+       "fr": "eau"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "مدينة",
+       "en": "city, town",
+       "fr": "ville"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "طاولة",
+       "en": "table, desk",
+       "fr": "table, bureau"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b3_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «طاولة».",
+    "en": "Put the letters in order to write “table, desk”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « table, bureau »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "с"
+     },
+     {
+      "id": "2",
+      "text": "т"
+     },
+     {
+      "id": "3",
+      "text": "о"
+     },
+     {
+      "id": "4",
+      "text": "л"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1677,144 +1801,156 @@
   },
   {
    "position": 8,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s_eto_dom"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b3_match"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_da_bank"
+   "ref": "s_eto_dom"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_voda_tut"
+   "ref": "s_da_bank"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_gorod"
+   "ref": "s_voda_tut"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_stol_kot"
+   "ref": "s_gorod"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_eto_zal"
+   "ref": "s_stol_kot"
   },
   {
    "position": 14,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_eto_zal"
+  },
+  {
+   "position": 15,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_voiced"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_b"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_v"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_pair"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gorode"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d1"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d2"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d3"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_da_bank"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_voda_tut"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_stol_kot"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex_write_letters"
   },
   {
-   "position": 26,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q1_pair_p"
-  },
-  {
    "position": 27,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q2_dom"
+   "ref": "b3_order"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q3_voda"
+   "ref": "q1_pair_p"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q4_gorod"
+   "ref": "q2_dom"
   },
   {
    "position": 30,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_listen"
+   "ref": "q3_voda"
   },
   {
    "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q4_gorod"
+  },
+  {
+   "position": 32,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_listen"
+  },
+  {
+   "position": 33,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_letter_z"

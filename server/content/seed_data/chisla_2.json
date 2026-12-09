@@ -4,6 +4,7 @@
   "slug": "chisla_2",
   "level": "pre_a1",
   "position": 3,
+  "revision": 2,
   "topic": {
    "slug": "na_zanyatii",
    "title": {
@@ -1145,6 +1146,129 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "chisla_2_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "оди́ннадцать"
+     },
+     {
+      "id": "w2",
+      "text": "двена́дцать"
+     },
+     {
+      "id": "w3",
+      "text": "трина́дцать"
+     },
+     {
+      "id": "w4",
+      "text": "пятна́дцать"
+     },
+     {
+      "id": "w5",
+      "text": "два́дцать"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "أحد عشر",
+       "en": "eleven",
+       "fr": "onze"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "اثنا عشر",
+       "en": "twelve",
+       "fr": "douze"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "ثلاثة عشر",
+       "en": "thirteen",
+       "fr": "treize"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "خمسة عشر",
+       "en": "fifteen",
+       "fr": "quinze"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "عشرون",
+       "en": "twenty",
+       "fr": "vingt"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "chisla_2_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الأعداد من الأصغر إلى الأكبر.",
+    "en": "Put the numbers in order, from the smallest.",
+    "fr": "Mettez les nombres dans l’ordre, du plus petit au plus grand."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "шестна́дцать"
+     },
+     {
+      "id": "2",
+      "text": "семна́дцать"
+     },
+     {
+      "id": "3",
+      "text": "восемна́дцать"
+     },
+     {
+      "id": "4",
+      "text": "девятна́дцать"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
   }
  ],
  "items": [
@@ -1210,144 +1334,156 @@
   },
   {
    "position": 11,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s26_komnata"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "chisla_2_match"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s26_telefon"
+   "ref": "s26_komnata"
   },
   {
    "position": 13,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s26_dom"
+   "ref": "s26_telefon"
   },
   {
    "position": 14,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s26_klyuch"
+   "ref": "s26_dom"
   },
   {
    "position": 15,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s26_shkola"
+   "ref": "s26_klyuch"
   },
   {
    "position": 16,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s26_eshche"
+   "ref": "s26_shkola"
   },
   {
    "position": 17,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s26_eshche"
+  },
+  {
+   "position": 18,
    "step": 4,
    "item_type": "grammar",
    "ref": "num_teens"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex26_g1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex26_g2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex26_g3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_moy_telefon"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex26_d1"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex26_d2"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex26_d3"
   },
   {
-   "position": 25,
+   "position": 26,
    "step": 6,
    "item_type": "sentence",
    "ref": "s26_komnata"
   },
   {
-   "position": 26,
+   "position": 27,
    "step": 6,
    "item_type": "sentence",
    "ref": "s26_telefon"
   },
   {
-   "position": 27,
+   "position": 28,
    "step": 6,
    "item_type": "sentence",
    "ref": "s26_klyuch"
   },
   {
-   "position": 28,
+   "position": 29,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex26_write"
   },
   {
-   "position": 29,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q26_1"
-  },
-  {
    "position": 30,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q26_2"
+   "ref": "chisla_2_order"
   },
   {
    "position": 31,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q26_3"
+   "ref": "q26_1"
   },
   {
    "position": 32,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q26_4"
+   "ref": "q26_2"
   },
   {
    "position": 33,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q26_5"
+   "ref": "q26_3"
   },
   {
    "position": 34,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_4"
+  },
+  {
+   "position": 35,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q26_5"
+  },
+  {
+   "position": 36,
    "step": 8,
    "item_type": "exercise",
    "ref": "q26_6"

@@ -4,6 +4,7 @@
   "slug": "intonatsiya",
   "level": "pre_a1",
   "position": 4,
+  "revision": 2,
   "topic": {
    "slug": "kak_zvuchit_slovo",
    "title": {
@@ -1502,6 +1503,124 @@
      "error_code": "wrong_word"
     }
    }
+  },
+  {
+   "slug": "intonatsiya_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "где"
+     },
+     {
+      "id": "w2",
+      "text": "как"
+     },
+     {
+      "id": "w3",
+      "text": "здесь"
+     },
+     {
+      "id": "w4",
+      "text": "сейча́с"
+     },
+     {
+      "id": "w5",
+      "text": "до́ма"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "أين",
+       "en": "where",
+       "fr": "où"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "كيف",
+       "en": "how",
+       "fr": "comment"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "هنا",
+       "en": "here",
+       "fr": "ici"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "الآن",
+       "en": "now",
+       "fr": "maintenant"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "في البيت",
+       "en": "at home",
+       "fr": "à la maison"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "intonatsiya_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الكلمات: أين شايي؟",
+    "en": "Put the words in order: Where is my tea?",
+    "fr": "Mettez les mots dans l’ordre : Où est mon thé ?"
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "Где"
+     },
+     {
+      "id": "2",
+      "text": "мой"
+     },
+     {
+      "id": "3",
+      "text": "чай?"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1543,144 +1662,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s10_gde_bank"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "intonatsiya_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_papa_doma"
+   "ref": "s10_gde_bank"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_gde_chay"
+   "ref": "s10_papa_doma"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_zdes"
+   "ref": "s10_gde_chay"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_seychas"
+   "ref": "s10_zdes"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s10_kak"
+   "ref": "s10_seychas"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s10_kak"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_intonation"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex10_g_statement"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex10_g_gde"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex10_g_yesno"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "v_gde_mama"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex10_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex10_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex10_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s10_gde_bank"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s10_papa_doma"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s10_gde_chay"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex10_write"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q10_1_gde"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q10_2_seychas"
+   "ref": "intonatsiya_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q10_3_vot"
+   "ref": "q10_1_gde"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q10_4_yesno"
+   "ref": "q10_2_seychas"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q10_5_listen"
+   "ref": "q10_3_vot"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_4_yesno"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q10_5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q10_6_zdes"

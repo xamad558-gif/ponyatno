@@ -4,6 +4,7 @@
   "slug": "bukvy_2",
   "level": "pre_a1",
   "position": 2,
+  "revision": 2,
   "topic": {
    "slug": "bukvy_i_zvuki",
    "title": {
@@ -1440,6 +1441,124 @@
      "fr": "Elle ressemble seulement au *P* latin ; elle se lit [r] : рис."
     }
    }
+  },
+  {
+   "slug": "b2_match",
+   "kind": "match",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "صِل كل كلمة روسية بمعناها.",
+    "en": "Match each Russian word to its meaning.",
+    "fr": "Reliez chaque mot russe à son sens."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "w1",
+      "text": "па́па"
+     },
+     {
+      "id": "w2",
+      "text": "сын"
+     },
+     {
+      "id": "w3",
+      "text": "нос"
+     },
+     {
+      "id": "w4",
+      "text": "рис"
+     },
+     {
+      "id": "w5",
+      "text": "э́то"
+     },
+     {
+      "id": "m1",
+      "text_explain": {
+       "ar": "أب",
+       "en": "dad",
+       "fr": "papa"
+      }
+     },
+     {
+      "id": "m2",
+      "text_explain": {
+       "ar": "ابن",
+       "en": "son",
+       "fr": "fils"
+      }
+     },
+     {
+      "id": "m3",
+      "text_explain": {
+       "ar": "أنف",
+       "en": "nose",
+       "fr": "nez"
+      }
+     },
+     {
+      "id": "m4",
+      "text_explain": {
+       "ar": "أرز",
+       "en": "rice",
+       "fr": "riz"
+      }
+     },
+     {
+      "id": "m5",
+      "text_explain": {
+       "ar": "هذا",
+       "en": "this",
+       "fr": "c’est"
+      }
+     }
+    ]
+   },
+   "correct": {
+    "pairs": {
+     "w1": "m1",
+     "w2": "m2",
+     "w3": "m3",
+     "w4": "m4",
+     "w5": "m5"
+    }
+   }
+  },
+  {
+   "slug": "b2_order",
+   "kind": "order",
+   "answer_mode": "client",
+   "prompt_target": null,
+   "prompt_explain": {
+    "ar": "رتّب الحروف لتكتب كلمة «ابن».",
+    "en": "Put the letters in order to write “son”.",
+    "fr": "Mettez les lettres dans l’ordre pour écrire « fils »."
+   },
+   "payload": {
+    "options": [
+     {
+      "id": "1",
+      "text": "с"
+     },
+     {
+      "id": "2",
+      "text": "ы"
+     },
+     {
+      "id": "3",
+      "text": "н"
+     }
+    ]
+   },
+   "correct": {
+    "order": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
   }
  ],
  "items": [
@@ -1481,144 +1600,156 @@
   },
   {
    "position": 7,
-   "step": 2,
-   "item_type": "sentence",
-   "ref": "s_eto_papa"
+   "step": 1,
+   "item_type": "exercise",
+   "ref": "b2_match"
   },
   {
    "position": 8,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_kto_eto_syn"
+   "ref": "s_eto_papa"
   },
   {
    "position": 9,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_on_tut"
+   "ref": "s_kto_eto_syn"
   },
   {
    "position": 10,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_ris_tut"
+   "ref": "s_on_tut"
   },
   {
    "position": 11,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_eto_nos"
+   "ref": "s_ris_tut"
   },
   {
    "position": 12,
    "step": 2,
    "item_type": "sentence",
-   "ref": "s_mama_papa"
+   "ref": "s_eto_nos"
   },
   {
    "position": 13,
+   "step": 2,
+   "item_type": "sentence",
+   "ref": "s_mama_papa"
+  },
+  {
+   "position": 14,
    "step": 4,
    "item_type": "grammar",
    "ref": "phon_y_i"
   },
   {
-   "position": 14,
+   "position": 15,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_y"
   },
   {
-   "position": 15,
+   "position": 16,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_n"
   },
   {
-   "position": 16,
+   "position": 17,
    "step": 4,
    "item_type": "exercise",
    "ref": "ex_g_p"
   },
   {
-   "position": 17,
+   "position": 18,
    "step": 5,
    "item_type": "dialogue",
    "ref": "foto"
   },
   {
-   "position": 18,
+   "position": 19,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d1"
   },
   {
-   "position": 19,
+   "position": 20,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d2"
   },
   {
-   "position": 20,
+   "position": 21,
    "step": 5,
    "item_type": "exercise",
    "ref": "ex_d3"
   },
   {
-   "position": 21,
+   "position": 22,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_eto_papa"
   },
   {
-   "position": 22,
+   "position": 23,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_on_tut"
   },
   {
-   "position": 23,
+   "position": 24,
    "step": 6,
    "item_type": "sentence",
    "ref": "s_mama_papa"
   },
   {
-   "position": 24,
+   "position": 25,
    "step": 7,
    "item_type": "exercise",
    "ref": "ex_write_letters"
   },
   {
-   "position": 25,
-   "step": 8,
-   "item_type": "exercise",
-   "ref": "q1_letter_y"
-  },
-  {
    "position": 26,
-   "step": 8,
+   "step": 7,
    "item_type": "exercise",
-   "ref": "q2_syn"
+   "ref": "b2_order"
   },
   {
    "position": 27,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q3_nos"
+   "ref": "q1_letter_y"
   },
   {
    "position": 28,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q4_eto"
+   "ref": "q2_syn"
   },
   {
    "position": 29,
    "step": 8,
    "item_type": "exercise",
-   "ref": "q5_listen"
+   "ref": "q3_nos"
   },
   {
    "position": 30,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q4_eto"
+  },
+  {
+   "position": 31,
+   "step": 8,
+   "item_type": "exercise",
+   "ref": "q5_listen"
+  },
+  {
+   "position": 32,
    "step": 8,
    "item_type": "exercise",
    "ref": "q6_letter_r"

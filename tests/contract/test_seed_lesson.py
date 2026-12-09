@@ -18,6 +18,7 @@ from old_consumer import OldLesson
 from server.content.api import v1, v2
 from server.content.schemas import LessonResponse
 from server.content.seed import plain, seed, stressed
+from server.content.services.grading import check
 from server.content.services.lesson_item import grade
 from server.core.db import get_session
 from server.core.errors import install_error_handlers
@@ -139,12 +140,13 @@ def test_it_passes_the_contract(client, db, seeded):
 def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
     types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
     assert types == (
-        ["vocabulary"] * 8 + ["sentence"] * 5                # 1 words, 2 sentences
-        + ["verb"] * 2 + ["exercise"] * 2                    # 3 the verbs
+        ["vocabulary"] * 8 + ["scene"] + ["exercise"] * 3    # 1 words, the campus with its numbers, a match
+        + ["sentence"] * 5                                    # 2 sentences
+        + ["verb", "exercise"] * 2 + ["exercise"] * 2        # 3 each verb, its table, then choices
         + ["grammar", "exercise"]                             # 4 the rule
         + ["dialogue"] + ["exercise"] * 3                     # 5 listening
         + ["sentence"] * 3                                    # 6 repeat after
-        + ["exercise"] * 5                                    # 7 writing
+        + ["exercise"] * 7                                    # 7 writing, then putting words in order
     )
 
 
@@ -186,6 +188,97 @@ def test_a_verb_shows_six_present_forms(client, db, seeded):
     ]
 
 
+def test_each_verb_is_followed_by_its_conjugation_table(client, db, seeded):
+    items = lesson(client, db, seeded, "ar")["items"]
+    tables = [i for i in items if i.get("exercise_type") == "conjugation"]
+    assert [t["prompt_target"] for t in tables] == ["учи́ться", "жить"]
+    for table in tables:
+        before = items[items.index(table) - 1]
+        assert before["type"] == "verb" and before["lexeme"]["stressed_form"] == table["prompt_target"]
+        assert table["grammar_code"] == "verb_present"
+        # one row per person, each with one gap after the stem
+        assert [r["text"].split()[0] for r in table["rows"]] == ["я", "ты", "он", "мы", "вы", "они́"]
+        assert sorted(table["validation"]["blanks"]) == [str(n) for n in range(1, 7)]
+        assert set(table["blank_feedback_explain"]) == set(table["validation"]["blanks"])
+    assert tables[1]["rows"][0]["text"] == "я жив{1}"
+
+
+def test_a_conjugation_takes_the_ending_or_the_whole_form(db, seeded, session):
+    exercise_id = session.execute(text(
+        "SELECT id FROM exercise WHERE kind = 'conjugation' AND prompt_target = 'жить'"
+    )).scalar_one()
+    ending = {"blanks": {"1": "у", "2": "ешь", "3": "ёт", "4": "ём", "5": "ёте", "6": "ут"}}
+    whole = {"blanks": {**ending["blanks"], "1": "живу́"}}
+    assert grade(session, exercise_id=exercise_id, answer=ending)
+    assert grade(session, exercise_id=exercise_id, answer=whole)
+    wrong = check(session, exercise_id, {"blanks": {**ending["blanks"], "6": "ят"}})
+    assert not wrong.is_correct and wrong.error_code == "wrong_form"
+    assert "-ут" in wrong.feedback["en"]
+
+
+def test_the_campus_scene_numbers_three_places(client, db, seeded):
+    items = lesson(client, db, seeded, "fr")["items"]
+    scene = next(i for i in items if i["type"] == "scene")
+    assert scene["image"]["url"]
+    assert [(s["position"], s["form"], s["explain"]) for s in scene["spots"]] == [
+        (1, "библиотека", "bibliothèque"), (2, "университет", "université"), (3, "общежитие", "résidence universitaire"),
+    ]
+    assert all(0 < s["x"] < 100 and 0 < s["y"] < 100 for s in scene["spots"])
+
+
+def test_a_locate_question_asks_for_a_number_on_the_campus(client, db, seeded, session):
+    items = lesson(client, db, seeded, "ar")["items"]
+    scene = next(i for i in items if i["type"] == "scene")
+    questions = [i for i in items if i.get("exercise_type") == "locate"]
+    assert [q["prompt_target"] for q in questions] == ["Где библиоте́ка?", "Где общежи́тие?"]
+    for question in questions:
+        assert question["image"]["url"] == scene["image"]["url"]
+        assert [s["position"] for s in question["spots"]] == [1, 2, 3]
+        right = question["validation"]["correct_spot"]
+        assert grade(session, exercise_id=question["exercise_id"], answer={"spot": right})
+        assert not grade(session, exercise_id=question["exercise_id"], answer={"spot": 2})
+
+
+def test_a_match_joins_five_words_to_their_meanings(client, db, seeded, session):
+    items = lesson(client, db, seeded, "fr")["items"]
+    match = next(i for i in items if i.get("exercise_type") == "match")
+    words = {o["id"]: o["text_target"] for o in match["options"] if o["text_target"]}
+    meanings = {o["id"]: o["text_explain"] for o in match["options"] if not o["text_target"]}
+    pairs = match["validation"]["pairs"]
+    assert {words[w]: meanings[m] for w, m in pairs.items()}["декана́т"] == "décanat"
+    assert len(pairs) == 5 and set(pairs.values()) == set(meanings)
+    assert grade(session, exercise_id=match["exercise_id"], answer={"pairs": pairs})
+    swapped = {**pairs, "w1": pairs["w2"], "w2": pairs["w1"]}
+    assert not grade(session, exercise_id=match["exercise_id"], answer={"pairs": swapped})
+    assert not grade(session, exercise_id=match["exercise_id"], answer={"pairs": {"w1": pairs["w1"]}})
+
+
+def test_an_order_question_builds_a_sentence_from_its_words(client, db, seeded, session):
+    items = lesson(client, db, seeded, "en")["items"]
+    questions = [i for i in items if i.get("exercise_type") == "order"]
+    built = [" ".join(next(o["text_target"] for o in q["options"] if o["id"] == i) for i in q["validation"]["order"])
+             for q in questions]
+    assert built == ["Я живу́ в общежи́тии.", "Ле́кция в аудито́рии сто пять."]
+    first = questions[0]
+    right = first["validation"]["order"]
+    assert grade(session, exercise_id=first["exercise_id"], answer={"order": right})
+    assert not grade(session, exercise_id=first["exercise_id"], answer={"order": right[::-1]})
+
+
+def test_a_match_or_order_that_does_not_add_up_is_refused():
+    from server.content.importers.rki_lesson import LessonFileError, RkiLessonImporter
+    match = {"slug": "m", "kind": "match"}
+    payload = {"options": [{"id": "w1", "text": "кот"}, {"id": "m1", "text_explain": {"en": "cat"}},
+                           {"id": "m2", "text_explain": {"en": "dog"}}]}
+    with pytest.raises(LessonFileError):
+        RkiLessonImporter._check_tiles(match, payload, {"pairs": {"w1": "m1"}})
+    order = {"slug": "o", "kind": "order"}
+    tiles = {"options": [{"id": "1", "text": "Это"}, {"id": "2", "text": "кот."}]}
+    RkiLessonImporter._check_tiles(order, tiles, {"order": ["1", "2"]})
+    with pytest.raises(LessonFileError):
+        RkiLessonImporter._check_tiles(order, tiles, {"order": ["1", "1"]})
+
+
 def test_the_dialogue_has_seven_lines(client, db, seeded):
     items = lesson(client, db, seeded, "ar")["items"]
     dialogue = next(i for i in items if i["type"] == "dialogue")
@@ -200,6 +293,8 @@ def test_each_exercise_grades_its_own_answer(client, db, seeded, session):
         validation = exercise["validation"]
         if "correct_option_id" in validation:
             right = {"id": validation["correct_option_id"]}
+        elif "correct_spot" in validation:
+            right = {"spot": validation["correct_spot"]}
         else:
             right = validation
         assert grade(session, exercise_id=exercise["exercise_id"], answer=right)
@@ -273,8 +368,10 @@ def test_the_first_lesson_is_complete_in_arabic_and_english(client, db, seeded):
 def test_the_first_lesson_follows_its_steps(client, db, seeded):
     types = [i["type"] for i in first(client, db, seeded)["items"]]
     assert types == (
-        ["vocabulary"] * 6 + ["sentence"] * 5 + ["grammar"] + ["exercise"] * 3
-        + ["dialogue"] + ["exercise"] * 3 + ["sentence"] * 3 + ["exercise"]
+        ["vocabulary"] * 6 + ["exercise"]                      # 1 words, then a match
+        + ["sentence"] * 5 + ["grammar"] + ["exercise"] * 3
+        + ["dialogue"] + ["exercise"] * 3 + ["sentence"] * 3
+        + ["exercise"] * 2                                     # 7 the letters, then кот in order
     )
 
 
@@ -302,10 +399,50 @@ def test_every_first_lesson_exercise_grades_its_own_answer(db, seeded, session):
         text("SELECT id, correct FROM exercise WHERE lesson_id = :l"),
         {"l": seeded.lessons[FIRST]},
     ).all()
-    assert len(rows) == 13
+    assert len(rows) == 15
     for exercise_id, correct in rows:
         assert grade(session, exercise_id=exercise_id, answer=correct)
         assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})
+
+
+LETTER_LESSONS = ["bukvy_1", "bukvy_2", "bukvy_3", "bukvy_4", "bukvy_5", "bukvy_6"]
+
+
+def test_every_pre_a1_lesson_has_a_match_and_an_order(client, db, seeded, session):
+    """A match after the words; an order question that closes step 7."""
+    from server.content.seed import PRE_A1
+
+    headers = student(db, "ar")
+    for slug in PRE_A1:
+        r = client.get(f"/api/v2/content/lessons/{seeded.lessons[slug]}", headers=headers)
+        assert r.status_code == 200, r.text
+        items = r.json()["items"]
+        kinds = [(n, i.get("exercise_type")) for n, i in enumerate(items) if i.get("exercise_type") in ("match", "order")]
+        after_words = max(n for n, i in enumerate(items) if i["type"] == "vocabulary") + 1
+        assert kinds == [(after_words, "match"), (len(items) - 1, "order")], slug   # step 8 is not served
+        match = items[after_words]
+        words = [o for o in match["options"] if o["text_target"]]
+        meanings = [o for o in match["options"] if not o["text_target"]]
+        assert len(words) == len(meanings) == 5, slug
+        assert len({o["text_explain"] for o in meanings}) == 5, slug     # no two meanings read the same
+        assert grade(session, exercise_id=match["exercise_id"], answer={"pairs": match["validation"]["pairs"]})
+        order = items[-1]
+        assert grade(session, exercise_id=order["exercise_id"], answer={"order": order["validation"]["order"]})
+
+
+def test_each_letters_lesson_spells_one_of_its_words(client, db, seeded):
+    headers = student(db, "ar")
+    for slug in LETTER_LESSONS:
+        r = client.get(f"/api/v2/content/lessons/{seeded.lessons[slug]}", headers=headers)
+        items = r.json()["items"]
+        match = next(i for i in items if i.get("exercise_type") == "match")
+        new = {i["lexeme"]["stressed_form"] or i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"}
+        assert {o["text_target"] for o in match["options"] if o["text_target"]} <= new, slug
+        spell = items[-1]
+        tiles = {o["id"]: o["text_target"] for o in spell["options"]}
+        assert all(len(t) == 1 for t in tiles.values()), slug
+        word = "".join(tiles[i] for i in spell["validation"]["order"])
+        assert word in {i["lexeme"]["form"] for i in items if i["type"] == "vocabulary"}, slug
 
 
 def test_the_listening_question_points_at_its_sentence(db, seeded):
@@ -450,7 +587,7 @@ def test_every_new_unit_exercise_grades_its_own_answer(db, seeded, session):
         "SELECT e.id, e.correct FROM exercise e JOIN lesson s ON s.id = e.lesson_id "
         "JOIN topic t ON t.id = s.topic_id WHERE t.slug IN ('moi_veshchi', 'na_zanyatii', 'ya_chitayu')"
     )).all()
-    assert len(rows) == 5 * 13 + 5 * 13 + 4 * 15 + 13
+    assert len(rows) == 5 * 15 + 5 * 15 + 4 * 17 + 15    # each lesson: 13 or 15, plus a match and an order
     for exercise_id, correct in rows:
         assert grade(session, exercise_id=exercise_id, answer=correct)
         assert not grade(session, exercise_id=exercise_id, answer={"id": "z"})
@@ -530,7 +667,7 @@ def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, license, alt FROM media_asset WHERE storage_key LIKE 'unit1/%'")).all()
-    assert len(rows) == 44                           # 24 words, 7 dialogue scenes and 13 pictures for questions
+    assert len(rows) == 45                           # 24 words, 7 dialogue scenes and 14 pictures for questions
     for key, status, source, license_, alt in rows:
         assert status == "published" and source == "ai_generated" and license_.strip()
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -551,7 +688,7 @@ def test_unit_2_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, alt FROM media_asset WHERE storage_key LIKE 'unit2/%'")).all()
-    assert len(rows) == 31                           # 15 words, 5 dialogue scenes, 9 for questions, 2 for words
+    assert len(rows) == 32                           # 15 words, 5 dialogue scenes, 10 for questions, 2 for words
     for key, status, source, alt in rows:
         assert status == "published" and source == "ai_generated"
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -606,10 +743,10 @@ def test_seeding_again_puts_a_lost_question_picture_back(session, db):
     seed(session)
     session.flush()
     before = db.execute(text("SELECT count(*) FROM media_asset")).scalar_one()
-    db.execute(text("UPDATE exercise SET image_id = NULL WHERE image_id IS NOT NULL"))
+    db.execute(text("UPDATE exercise SET image_id = NULL WHERE image_id IS NOT NULL AND kind <> 'locate'"))
     seed(session)
     session.flush()
-    assert db.execute(text("SELECT count(*) FROM exercise WHERE image_id IS NOT NULL")).scalar_one() == 34
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE image_id IS NOT NULL AND kind <> 'locate'")).scalar_one() == 34
     assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
 
 
@@ -636,6 +773,11 @@ def test_every_fill_in_of_units_1_and_2_is_split_into_lines(db, seeded):
         " WHERE e.kind = 'fill_blank' AND e.payload ? 'rows'"
     )).scalars().all()
     assert len(rows) == 12 and sum(rows) == 65
+    without = db.execute(text(
+        "SELECT row->>'text' FROM exercise e, jsonb_array_elements(e.payload->'rows') row"
+        " WHERE e.kind = 'fill_blank' AND row->>'image_id' IS NULL"
+    )).scalars().all()
+    assert without == ["сл{6}во"]                   # every line has a picture of its word, but «слово» is abstract
 
 
 def test_v1_does_not_carry_the_lines(client, db, seeded):
@@ -655,7 +797,7 @@ def test_seeding_again_gives_an_old_fill_in_its_lines(session, db):
     db.execute(text("UPDATE exercise SET payload = payload - 'rows' WHERE kind = 'fill_blank'"))
     seed(session)
     session.flush()
-    assert db.execute(text("SELECT count(*) FROM exercise WHERE payload ? 'rows'")).scalar_one() == 12
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE kind = 'fill_blank' AND payload ? 'rows'")).scalar_one() == 12
 
 
 def test_seeding_again_adds_no_picture_twice(session, db):
@@ -667,3 +809,115 @@ def test_seeding_again_adds_no_picture_twice(session, db):
     session.flush()
     assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
     assert db.execute(text("SELECT image_id FROM concept WHERE slug = 'kot'")).scalar_one() is not None
+
+
+# --- a newer lesson file replaces the lesson -----------------------------------
+
+def _first_file() -> dict:
+    import json
+
+    from server.content.seed import SEED_DATA
+    return json.loads((SEED_DATA / f"{FIRST}.json").read_text(encoding="utf8"))
+
+
+def _statuses(db, lesson_id: int) -> dict[int, str]:
+    return dict(db.execute(text("SELECT id, status FROM exercise WHERE lesson_id = :l"), {"l": lesson_id}).all())
+
+
+def _newer_first_file() -> dict:
+    """bukvy_1 one revision on: the letter order is gone, one prompt reworded."""
+    doc = _first_file()
+    doc["lesson"]["revision"] = doc["lesson"].get("revision", 1) + 1
+    doc["exercises"] = [e for e in doc["exercises"] if e["slug"] != "b1_order"]
+    doc["items"] = [i for i in doc["items"] if i["ref"] != "b1_order"]
+    for position, item in enumerate(doc["items"], 1):
+        item["position"] = position
+    match = next(e for e in doc["exercises"] if e["slug"] == "b1_match")
+    match["prompt_explain"] = {**match["prompt_explain"], "ar": "صِل الكلمة بمعناها."}
+    return doc
+
+
+def test_a_newer_file_replaces_the_lesson_and_keeps_its_id(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    before = _statuses(db, lesson_id)
+    result = import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    assert (result.lesson_id, result.created, result.replaced) == (lesson_id, False, True)
+    after = _statuses(db, lesson_id)
+    # Nothing is deleted: the reworded match is a new row, the old one and the
+    # dropped order are withdrawn (Д-52), everything else keeps its row.
+    assert set(before) < set(after) and len(after) == len(before) + 1
+    gone = {i for i, status in after.items() if status == "withdrawn"}
+    assert len(gone) == 2 and gone <= set(before)
+    assert db.execute(text("SELECT bool_and(withdrawn_at IS NOT NULL) FROM exercise WHERE id = ANY(:ids)"),
+                      {"ids": list(gone)}).scalar_one()
+    kinds = dict(db.execute(text("SELECT id, kind FROM exercise WHERE id = ANY(:ids)"), {"ids": list(gone)}).all())
+    assert sorted(kinds.values()) == ["match", "order"]
+    served = db.execute(text(
+        "SELECT exercise_id FROM lesson_item WHERE lesson_id = :l AND exercise_id IS NOT NULL"), {"l": lesson_id}).scalars().all()
+    assert not set(served) & gone and len(served) == len(set(served))
+    assert db.execute(text("SELECT revision FROM lesson WHERE id = :l"), {"l": lesson_id}).scalar_one() == \
+        _newer_first_file()["lesson"]["revision"]
+
+
+def test_the_newer_lesson_is_what_students_get(client, db, session, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    items = first(client, db, seeded)["items"]
+    assert [i.get("exercise_type") for i in items].count("order") == 0
+    match = next(i for i in items if i.get("exercise_type") == "match")
+    assert match["prompt_explain"] == "صِل الكلمة بمعناها."
+
+
+def test_an_answer_to_a_dropped_exercise_keeps_its_exercise(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    order = db.execute(text("SELECT id FROM exercise WHERE lesson_id = :l AND kind = 'order'"), {"l": lesson_id}).scalar_one()
+    import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    assert db.execute(text("SELECT status FROM exercise WHERE id = :e"), {"e": order}).scalar_one() == "withdrawn"
+    assert grade(session, exercise_id=order, answer={"order": ["1", "2", "3"]})
+
+
+def test_an_exercise_that_comes_back_is_published_again_on_its_own_row(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    order = db.execute(text("SELECT id FROM exercise WHERE lesson_id = :l AND kind = 'order'"), {"l": lesson_id}).scalar_one()
+    import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    again = _first_file()
+    again["lesson"]["revision"] = _newer_first_file()["lesson"]["revision"] + 1
+    import_lesson(session, again, author_id=1)
+    session.flush()
+    assert db.execute(text("SELECT status, withdrawn_at FROM exercise WHERE id = :e"), {"e": order}).one() ==         ("published", None)
+
+
+def test_the_same_revision_changes_nothing(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    doc = _newer_first_file()
+    doc["lesson"]["revision"] = _first_file()["lesson"].get("revision", 1)
+    items = db.execute(text("SELECT id FROM lesson_item WHERE lesson_id = :l ORDER BY id"), {"l": lesson_id}).scalars().all()
+    result = import_lesson(session, doc, author_id=1)
+    session.flush()
+    assert not result.replaced
+    assert db.execute(text("SELECT id FROM lesson_item WHERE lesson_id = :l ORDER BY id"), {"l": lesson_id}).scalars().all() == items
+    assert "withdrawn" not in _statuses(db, lesson_id).values()
+
+
+def test_a_lesson_an_editor_has_open_is_not_replaced(session, db, seeded):
+    from server.content.importers.rki_lesson import import_lesson
+
+    lesson_id = seeded.lessons[FIRST]
+    db.execute(text("UPDATE lesson SET status = 'review', published_at = NULL WHERE id = :l"), {"l": lesson_id})
+    result = import_lesson(session, _newer_first_file(), author_id=1)
+    session.flush()
+    assert not result.replaced
+    assert "withdrawn" not in _statuses(db, lesson_id).values()
