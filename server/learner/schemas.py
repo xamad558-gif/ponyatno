@@ -70,6 +70,24 @@ class TokenResponse(BaseModel):
     account: Account
 
 
+class VerificationSent(BaseModel):
+    """Sign-up while e-mail confirmation is on: no token until the link is opened."""
+    status: Literal["verification_sent"] = "verification_sent"
+    email: str
+
+
+class ConfirmEmailRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    token: str = Field(min_length=10, max_length=2000)
+
+
+class ResendRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    email: str = Field(max_length=254, pattern=EMAIL)
+
+
 # --- practice attempts ----------------------------------------------------------
 
 class StartAttempt(BaseModel):

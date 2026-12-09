@@ -7,9 +7,10 @@ account takes effect at once, not when the token expires.
 
 from __future__ import annotations
 
+import time
 from typing import Any
 
-from fastapi import APIRouter, Depends, Response, status
+from fastapi import APIRouter, Depends, Request, Response, status
 from sqlalchemy.orm import Session
 
 from ..core.auth import get_current_user, require_roles
@@ -19,11 +20,11 @@ from ..core.models import UserAccount
 from ..core.settings import Settings, get_settings
 from ..content.services import question_bank as bank
 from .schemas import (
-    Account, AccountUpdate, AnswerRequest, AnswerResult, AssignmentCreate, AttemptFinished, AttemptStarted, GroupCreate,
-    InviteCreate, JoinRequest, LoginRequest, QuizAnswerRequest, RegisterRequest, ReviewRequest,
-    StartAttempt, TokenResponse,
+    Account, AccountUpdate, AnswerRequest, AnswerResult, AssignmentCreate, AttemptFinished, AttemptStarted,
+    ConfirmEmailRequest, GroupCreate, InviteCreate, JoinRequest, LoginRequest, QuizAnswerRequest, RegisterRequest,
+    ResendRequest, ReviewRequest, StartAttempt, TokenResponse, VerificationSent,
 )
-from .services import accounts, assignments, attempts, groups, progress, quizzes, unit_tests
+from .services import accounts, assignments, attempts, groups, mail, progress, quizzes, unit_tests
 from .services.review_card import ReviewCardService
 
 auth = APIRouter(prefix="/api/v1/auth", tags=["auth"])
@@ -38,13 +39,32 @@ def _token_response(account: UserAccount, settings: Settings) -> TokenResponse:
     return TokenResponse(access_token=token, expires_in=ttl, account=Account.model_validate(account))
 
 
-@auth.post("/register", response_model=TokenResponse, status_code=status.HTTP_201_CREATED)
+# One letter per account per minute: the resend button cannot be used to
+# flood a mailbox. Kept in memory; the service runs as one process.
+RESEND_PAUSE_SECONDS = 60
+_last_sent: dict[int, float] = {}
+
+
+def _send_confirmation(account: UserAccount, request: Request, settings: Settings) -> None:
+    base = (settings.public_url or str(request.base_url)).rstrip("/")
+    link = f"{base}/verify-email?token={accounts.email_token(account, settings)}"
+    _last_sent[account.id] = time.monotonic()
+    mail.send_confirmation(settings, email=account.email, name=account.full_name,
+                           lang=account.ui_lang or account.explain_lang, link=link)
+
+
+@auth.post("/register", response_model=TokenResponse | VerificationSent, status_code=status.HTTP_201_CREATED)
 def register(
     data: RegisterRequest,
+    request: Request,
     session: Session = Depends(get_session),
     settings: Settings = Depends(get_settings),
-) -> TokenResponse:
+) -> TokenResponse | VerificationSent:
     account = accounts.register(session, data, settings)
+    if accounts.needs_confirmation(account, settings):
+        session.commit()
+        _send_confirmation(account, request, settings)
+        return VerificationSent(email=account.email)
     response = _token_response(account, settings)
     session.commit()
     return response
@@ -57,9 +77,43 @@ def login(
     settings: Settings = Depends(get_settings),
 ) -> TokenResponse:
     account = accounts.authenticate(session, data.email, data.password)
+    if accounts.needs_confirmation(account, settings):
+        # Only after the right password, so this does not reveal which
+        # e-mails have accounts.
+        raise ApiError(403, "email_not_verified", "Confirm your e-mail first: open the link we sent.")
     response = _token_response(account, settings)
     session.commit()
     return response
+
+
+@auth.post("/verify-email", response_model=TokenResponse)
+def verify_email(
+    data: ConfirmEmailRequest,
+    session: Session = Depends(get_session),
+    settings: Settings = Depends(get_settings),
+) -> TokenResponse:
+    """Opening the link confirms the address and signs the student in."""
+    account = accounts.confirm_email(session, data.token, settings)
+    response = _token_response(account, settings)
+    session.commit()
+    return response
+
+
+@auth.post("/resend-verification", status_code=status.HTTP_202_ACCEPTED)
+def resend_verification(
+    data: ResendRequest,
+    request: Request,
+    session: Session = Depends(get_session),
+    settings: Settings = Depends(get_settings),
+) -> dict[str, str]:
+    """Send the letter again. The answer is the same whatever the e-mail, so
+    it does not tell which addresses have accounts."""
+    account = accounts.find_by_email(session, data.email)
+    if account is not None and account.is_active and accounts.needs_confirmation(account, settings):
+        last = _last_sent.get(account.id)
+        if last is None or time.monotonic() - last >= RESEND_PAUSE_SECONDS:
+            _send_confirmation(account, request, settings)
+    return {"status": "accepted"}
 
 
 @auth.get("/me", response_model=Account)

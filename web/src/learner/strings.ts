@@ -327,3 +327,42 @@ addStrings({
   en: { password_repeat: "Repeat password", password_mismatch: "The passwords do not match", show_password: "Show password", hide_password: "Hide password" },
   fr: { password_repeat: "Répétez le mot de passe", password_mismatch: "Les mots de passe ne correspondent pas", show_password: "Afficher le mot de passe", hide_password: "Masquer le mot de passe" },
 });
+
+addStrings({
+  ru: {
+    check_email_title: "Подтвердите e-mail", check_email_sent: "Мы отправили ссылку для подтверждения на адрес",
+    check_email_hint: "Откройте письмо и перейдите по ссылке, затем нажмите «Я подтвердил(а), продолжить». Если письма нет, проверьте папку «Спам».",
+    confirmed_continue: "Я подтвердил(а), продолжить", resend_email: "Отправить письмо ещё раз", resend_done: "Письмо отправлено ещё раз.",
+    still_not_verified: "E-mail ещё не подтверждён. Откройте ссылку из письма и попробуйте снова.",
+    verifying: "Подтверждаем e-mail…", link_problem_hint: "Войдите, чтобы получить новое письмо:",
+    err_email_not_verified: "Сначала подтвердите e-mail по ссылке из письма.",
+    err_link_expired: "Срок действия ссылки истёк.", err_link_invalid: "Ссылка недействительна.",
+  },
+  ar: {
+    check_email_title: "تأكيد البريد الإلكتروني", check_email_sent: "أرسلنا رابط التأكيد إلى",
+    check_email_hint: "افتح الرسالة واضغط الرابط، ثم اضغط «أكدت بريدي، متابعة». إن لم تجد الرسالة فانظر في مجلد الرسائل غير المرغوب فيها (Spam).",
+    confirmed_continue: "أكدت بريدي، متابعة", resend_email: "إعادة إرسال رسالة التأكيد", resend_done: "أرسلنا الرسالة مرة أخرى.",
+    still_not_verified: "لم يُؤكَّد البريد بعد. افتح رابط التأكيد ثم حاول مجددًا.",
+    verifying: "جارٍ تأكيد البريد…", link_problem_hint: "سجّل الدخول لتصلك رسالة جديدة:",
+    err_email_not_verified: "أكّد بريدك أولًا من الرابط الذي أرسلناه.",
+    err_link_expired: "انتهت صلاحية الرابط.", err_link_invalid: "الرابط غير صالح.",
+  },
+  en: {
+    check_email_title: "Confirm your e-mail", check_email_sent: "We sent a confirmation link to",
+    check_email_hint: "Open the letter and follow the link, then press «I have confirmed, continue». No letter? Look in the Spam folder.",
+    confirmed_continue: "I have confirmed, continue", resend_email: "Send the letter again", resend_done: "The letter was sent again.",
+    still_not_verified: "The e-mail is not confirmed yet. Open the link in the letter and try again.",
+    verifying: "Confirming your e-mail…", link_problem_hint: "Sign in to get a new letter:",
+    err_email_not_verified: "Confirm your e-mail first, with the link we sent.",
+    err_link_expired: "The link has expired.", err_link_invalid: "The link is not valid.",
+  },
+  fr: {
+    check_email_title: "Confirmez votre e-mail", check_email_sent: "Nous avons envoyé un lien de confirmation à",
+    check_email_hint: "Ouvrez la lettre et suivez le lien, puis appuyez sur « J’ai confirmé, continuer ». Pas de lettre ? Regardez dans les spams.",
+    confirmed_continue: "J’ai confirmé, continuer", resend_email: "Renvoyer la lettre", resend_done: "La lettre a été renvoyée.",
+    still_not_verified: "L’e-mail n’est pas encore confirmé. Ouvrez le lien de la lettre et réessayez.",
+    verifying: "Confirmation de l’e-mail…", link_problem_hint: "Connectez-vous pour recevoir une nouvelle lettre :",
+    err_email_not_verified: "Confirmez d’abord votre e-mail avec le lien envoyé.",
+    err_link_expired: "Le lien a expiré.", err_link_invalid: "Le lien n’est pas valide.",
+  },
+});

@@ -12,3 +12,6 @@ select.native-picker { width: 100%; box-sizing: border-box; }
   width: 36px; border: 0; background: none; color: var(--muted, #666); cursor: pointer; padding: 0; }
 .pw-eye[aria-pressed="true"] { color: var(--ink, #111); }
 .error-text { color: #b3261e; }
+.check-email { display: grid; gap: 10px; }
+.check-email-actions { display: grid; gap: 8px; }
+.btn-secondary { background: #fff; color: var(--ink, #1d2433); border: 1px solid var(--line); }

@@ -12,7 +12,7 @@ from datetime import UTC, datetime, timedelta
 import jwt
 from argon2 import PasswordHasher
 from argon2.exceptions import InvalidHashError, VerificationError, VerifyMismatchError
-from sqlalchemy import func, select
+from sqlalchemy import func, null, select
 from sqlalchemy.orm import Session
 
 from ...core.constants import UserRole
@@ -50,6 +50,10 @@ def register(session: Session, data: RegisterRequest, settings: Settings) -> Use
         ui = data.ui_lang or data.explain_lang
 
     account = UserAccount(
+        # NULL until the student opens the confirmation link; otherwise the
+        # server default confirms the address at once. null(), not None: a
+        # plain None is left out of the INSERT and the default would win.
+        **({"email_verified_at": null()} if settings.require_email_verification else {}),
         email=data.email.strip(),
         password_hash=hasher.hash(data.password),
         full_name=data.full_name.strip(),
@@ -95,6 +99,47 @@ def issue_token(account: UserAccount, settings: Settings) -> tuple[str, int]:
         "exp": now + timedelta(seconds=ttl),
     }
     return jwt.encode(claims, settings.jwt_secret, settings.jwt_algorithm), ttl
+
+
+# --- e-mail confirmation ------------------------------------------------------------
+# The link carries a signed token, so no table is needed. It names the account
+# and the address: if the address changes, an old link stops working.
+EMAIL_PURPOSE = "verify_email"
+
+
+def needs_confirmation(account: UserAccount, settings: Settings) -> bool:
+    return settings.require_email_verification and account.email_verified_at is None
+
+
+def email_token(account: UserAccount, settings: Settings) -> str:
+    now = datetime.now(UTC)
+    claims = {
+        "sub": str(account.id),
+        "email": account.email.lower(),
+        "purpose": EMAIL_PURPOSE,
+        "iat": now,
+        "exp": now + timedelta(hours=settings.email_link_ttl_hours),
+    }
+    return jwt.encode(claims, settings.jwt_secret, settings.jwt_algorithm)
+
+
+def confirm_email(session: Session, token: str, settings: Settings) -> UserAccount:
+    """Mark the address confirmed. Opening the link twice is not an error."""
+    try:
+        claims = jwt.decode(token, settings.jwt_secret, algorithms=[settings.jwt_algorithm])
+    except jwt.ExpiredSignatureError as exc:
+        raise ApiError(400, "link_expired", "The confirmation link has expired.") from exc
+    except jwt.InvalidTokenError as exc:
+        raise ApiError(400, "link_invalid", "The confirmation link is not valid.") from exc
+    if claims.get("purpose") != EMAIL_PURPOSE:
+        raise ApiError(400, "link_invalid", "The confirmation link is not valid.")
+    account = session.get(UserAccount, int(claims["sub"])) if str(claims.get("sub", "")).isdigit() else None
+    if account is None or account.email.lower() != claims.get("email") or not account.is_active:
+        raise ApiError(400, "link_invalid", "The confirmation link is not valid.")
+    if account.email_verified_at is None:
+        account.email_verified_at = datetime.now(UTC)
+        session.flush()
+    return account
 
 
 def update_languages(session: Session, account: UserAccount, data: AccountUpdate) -> UserAccount:

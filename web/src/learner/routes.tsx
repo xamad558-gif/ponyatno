@@ -1,5 +1,5 @@
 import { RequireRole } from "../shared/session";
-import { LoginPage, RegisterPage } from "./AuthPages";
+import { LoginPage, RegisterPage, VerifyEmailPage } from "./AuthPages";
 import { AccountPage } from "./AccountPage";
 import { HomeworkPage } from "./HomeworkPage";
 import { ProgressPage } from "./ProgressPage";
@@ -14,6 +14,7 @@ import "./learner.css";
 export const routes = [
   { path: "/login", element: <LoginPage /> },
   { path: "/register", element: <RegisterPage /> },
+  { path: "/verify-email", element: <VerifyEmailPage /> },
   { path: "/progress", element: <RequireRole roles={["student"]}><ProgressPage /></RequireRole> },
   { path: "/homework", element: <RequireRole roles={["student"]}><HomeworkPage /></RequireRole> },
   { path: "/homework/:id/quiz", element: <RequireRole roles={["student"]}><QuizPage /></RequireRole> },
