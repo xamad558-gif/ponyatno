@@ -821,7 +821,19 @@
      "speaker": "Па́па",
      "sentence": "v_gde_mama_6"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l11_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن وأبوه في الشارع أمام بيتهما، والقط بجانب الابن",
+     "en": "The son and his father in the street in front of their house, the cat next to the son",
+     "fr": "Le fils et son père dans la rue devant leur maison, le chat à côté du fils"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

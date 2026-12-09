@@ -66,6 +66,18 @@
     "ar": "النبر على المقطع الأخير: ок-НО́.",
     "en": "Stress on the last syllable: ок-НО́.",
     "fr": "Accent sur la dernière syllabe : ок-НО́."
+   },
+   "image": {
+    "file": "unit2/l8_okno.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "نافذة، شبّاك",
+     "en": "window",
+     "fr": "fenêtre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -138,6 +150,18 @@
     "ar": "النبر على الآخر: ру-КА́.",
     "en": "Stress on the end: ру-КА́.",
     "fr": "Accent à la fin : ру-КА́."
+   },
+   "image": {
+    "file": "unit2/l8_ruka.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "يد",
+     "en": "hand, arm",
+     "fr": "main, bras"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -174,6 +198,18 @@
     "ar": "النبر على الآخر: но-ГА́.",
     "en": "Stress on the end: но-ГА́.",
     "fr": "Accent à la fin : но-ГА́."
+   },
+   "image": {
+    "file": "unit2/l8_noga.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "رِجل، قدم",
+     "en": "leg, foot",
+     "fr": "jambe, pied"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -210,6 +246,18 @@
     "ar": "ثلاثة مقاطع، والنبر على الأول: КО́М-на-та.",
     "en": "Three syllables, stress on the first: КО́М-на-та.",
     "fr": "Trois syllabes, accent sur la première : КО́М-на-та."
+   },
+   "image": {
+    "file": "unit2/l8_komnata.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "غرفة",
+     "en": "room",
+     "fr": "pièce, chambre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -246,6 +294,18 @@
     "ar": "النبر على الأول: МО́-ре.",
     "en": "Stress on the first: МО́-ре.",
     "fr": "Accent sur la première : МО́-ре."
+   },
+   "image": {
+    "file": "unit2/l8_more.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "بحر",
+     "en": "sea",
+     "fr": "mer"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -801,7 +861,19 @@
      "speaker": "Ами́на",
      "sentence": "v_slovo_6"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l8_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "المدرّسة أولغا تُري أمينة غرفة في السكن: نافذة يُرى منها البحر، وطاولة قريبة، وخزانة بعيدة",
+     "en": "The teacher Olga shows Amina a dormitory room: a window with a view of the sea, a table close by, a wardrobe further away",
+     "fr": "La professeure Olga montre à Amina une chambre de la résidence : une fenêtre avec vue sur la mer, une table tout près, une armoire plus loin"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [

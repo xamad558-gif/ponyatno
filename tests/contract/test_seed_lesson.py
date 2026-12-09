@@ -505,6 +505,27 @@ def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
 
 
+# --- unit 2 pictures --------------------------------------------------------------------
+
+def test_unit_2_words_and_dialogues_carry_their_pictures(client, db, seeded):
+    body = lesson(client, db, seeded, "fr", slug="reduktsiya")
+    words = {i["lexeme"]["form"]: i for i in body["items"] if i["type"] == "vocabulary"}
+    assert words["молоко"]["image"] and words["молоко"]["image"]["alt_explain"]
+    assert words["хорошо"]["image"] is None         # an abstract word has no picture on purpose
+    assert words["Москва"]["image"] is None         # no picture yet
+    dialogue = next(i for i in body["items"] if i["type"] == "dialogue")
+    assert dialogue["lines"][0]["image"]["alt_explain"].startswith("Le fils")
+
+
+def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded):
+    from server.content.media import media_path
+    rows = db.execute(text("SELECT storage_key, status, source, alt FROM media_asset WHERE storage_key LIKE 'unit2/%'")).all()
+    assert len(rows) == 20                           # 15 words and 5 dialogue scenes
+    for key, status, source, alt in rows:
+        assert status == "published" and source == "ai_generated"
+        assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
+
+
 # --- recordings for units 1 and 2 ----------------------------------------------------
 
 def test_unit_1_words_and_sentences_carry_their_recordings(client, db, seeded):

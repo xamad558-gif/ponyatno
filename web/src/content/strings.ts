@@ -15,7 +15,6 @@ addStrings({
     alphabet_learned: "تعلّمته", alphabet_done: "إلى الدرس الأول", alphabet_skip: "تخطَّ الآن",
     alphabet_all_note: "الحروف الـ33 معًا، مع كلماتها وصورها", alphabet_listen_note: "حرف واحد في كل مرة، مع صوت الحرف والكلمة",
     alphabet_tab_all: "كل الحروف", alphabet_tab_listen: "استمع حرفًا حرفًا",
-    alphabet_no_voice: "لا يوجد صوت روسي في متصفحك، فلا تعمل أزرار الاستماع 🔊. أضف اللغة الروسية في إعدادات الكلام في جهازك، أو افتح الموقع في متصفح Chrome أو Edge.",
   },
   en: {
     level_start: "Not started yet",
@@ -31,7 +30,6 @@ addStrings({
     alphabet_learned: "learned", alphabet_done: "On to lesson 1", alphabet_skip: "Skip for now",
     alphabet_all_note: "All 33 letters at once, with their words and pictures", alphabet_listen_note: "One letter at a time, with the sound of the letter and the word",
     alphabet_tab_all: "All letters", alphabet_tab_listen: "Listen letter by letter",
-    alphabet_no_voice: "Your browser has no Russian voice, so the 🔊 buttons cannot play. Add Russian in your device’s speech settings, or open the site in Chrome or Edge.",
   },
   fr: {
     level_start: "Pas encore commencé",
@@ -47,7 +45,6 @@ addStrings({
     alphabet_learned: "apprise", alphabet_done: "Vers la leçon 1", alphabet_skip: "Passer pour l’instant",
     alphabet_all_note: "Les 33 lettres ensemble, avec leurs mots et images", alphabet_listen_note: "Une lettre à la fois, avec le son de la lettre et du mot",
     alphabet_tab_all: "Toutes les lettres", alphabet_tab_listen: "Écouter lettre par lettre",
-    alphabet_no_voice: "Votre navigateur n’a pas de voix russe : les boutons 🔊 ne peuvent pas lire. Ajoutez le russe dans les réglages vocaux de votre appareil ou ouvrez le site dans Chrome ou Edge.",
   },
   ru: {
     level_start: "Ещё не начат",
@@ -63,7 +60,6 @@ addStrings({
     alphabet_learned: "изучена", alphabet_done: "К уроку 1", alphabet_skip: "Пропустить",
     alphabet_all_note: "Все 33 буквы сразу, со словами и картинками", alphabet_listen_note: "По одной букве, со звуком буквы и слова",
     alphabet_tab_all: "Все буквы", alphabet_tab_listen: "Слушать по одной",
-    alphabet_no_voice: "В браузере нет русского голоса, поэтому кнопки 🔊 не работают. Добавьте русский язык в настройках речи устройства или откройте сайт в Chrome или Edge.",
   },
 });
 

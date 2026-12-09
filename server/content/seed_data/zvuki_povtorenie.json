@@ -794,7 +794,19 @@
      "speaker": "Ами́на",
      "sentence": "v_gde_sobaka_4"
     }
-   ]
+   ],
+   "image": {
+    "file": "unit2/l12_scene.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "توم وأمينة في ساحة السكن، وكلب قريب منهما",
+     "en": "Tom and Amina in the dormitory courtyard, a dog close to them",
+     "fr": "Tom et Amina dans la cour de la résidence, un chien tout près"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
+   }
   }
  ],
  "exercises": [
