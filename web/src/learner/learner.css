@@ -52,6 +52,12 @@
 .hw-form .wide { grid-column: 1 / -1; }
 details.hw-detail summary { cursor: pointer; }
 .hw-form select, .hw-form input { width: 100%; min-width: 0; box-sizing: border-box; }
+/* Who gets the work: the whole group or ticked students. */
+.hw-form .hw-to { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
+.hw-form .hw-to legend { padding: 0; margin-bottom: 4px; }
+.hw-form .hw-to input { width: auto; margin: 0; }
+.hw-form label.inline { display: inline-flex; align-items: center; gap: 6px; }
+.hw-students { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px 18px; padding-inline-start: 22px; }
 
 /* Account settings */
 .account-who { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }

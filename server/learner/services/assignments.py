@@ -6,7 +6,8 @@ Three kinds, one table (``assignment``):
     quiz   — a test drawn from the question bank by grammar topic or by
              lesson, frozen when it is set (see :mod:`quizzes`).
     list   — a lesson's words to review; they become the student's review
-             cards, and the work is done once each word has been reviewed.
+             cards, due at once (cards that already exist are brought
+             forward), and the work is done once each word has been reviewed.
 
 Each recipient gets an ``assignment_user`` row. A student sees only work set
 for them in groups they still belong to; a teacher only work in their own
@@ -107,8 +108,11 @@ def create(session: Session, teacher: UserAccount, group_id: int, data: Any) -> 
         learning_list = _word_list(session, teacher, group, title, data.lesson_id)
         assignment.learning_list_id = learning_list.id
         cards = ReviewCardService(session)
+        words = [item.lexeme_id for item in learning_list.items]
         for user_id in recipients:
-            cards.add_words(user_id, [item.lexeme_id for item in learning_list.items])
+            cards.add_words(user_id, words)
+            # A word met earlier may be scheduled days ahead: the homework is today.
+            cards.due_now(user_id, words)
     assignment.recipients = [AssignmentUser(user_id=u, status=ASSIGNED, created_at=now) for u in recipients]
     session.add(assignment)
     session.flush()
