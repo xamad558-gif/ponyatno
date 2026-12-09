@@ -65,7 +65,7 @@ export function ProgressPage() {
           <div className="row"><h2><Ru>{lv.title}</Ru>{lv.title_explain && <span className="muted"> · {lv.title_explain}</span>}</h2>
             <span className="pct">{pct(lv.completed, lv.total)}%</span></div>
           <div className="progress"><i style={{ width: `${pct(lv.completed, lv.total)}%` }} /></div>
-          <p className="muted small">{lv.completed} / {lv.total} {t("lessons_done")}</p>
+          <p className="muted small"><bdi dir="ltr">{lv.completed} / {lv.total}</bdi> {t("lessons_done")}</p>
         </section>
       ))}
 

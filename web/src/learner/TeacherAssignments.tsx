@@ -123,7 +123,7 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
         <details key={a.id} className="hw hw-detail">
           <summary className="row">
             <span><span className="muted small">{t(`hw_${a.type}`)}{size(a)} · </span>{a.title}</span>
-            <span className="small">{t("done_of")} <b>{a.done} / {a.total}</b> · {t("due")}: {date(a.due_at)}</span>
+            <span className="small">{t("done_of")} <b><bdi dir="ltr">{a.done} / {a.total}</bdi></b> · {t("due")}: {date(a.due_at)}</span>
           </summary>
           <div className="table-wrap"><table className="table">
             <thead><tr><th>{t("student")}</th><th>{t("status")}</th>
@@ -131,7 +131,7 @@ export function TeacherAssignments({ groupId }: { groupId: number }) {
               {a.type !== "list" && <th>{t("best_score")}</th>}</tr></thead>
             <tbody>{a.students.map((s) => (
               <tr key={s.id}><td>{s.name}</td><td>{t(`st_${s.status}`)}</td>
-                <td>{a.type === "list" ? `${s.attempts} / ${a.word_count}` : s.attempts}</td>
+                <td>{a.type === "list" ? <bdi dir="ltr">{s.attempts} / {a.word_count}</bdi> : s.attempts}</td>
                 {a.type !== "list" && <td>{s.best_score ?? "—"}</td>}</tr>
             ))}</tbody>
           </table></div>
