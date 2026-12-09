@@ -22,7 +22,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from ...content.services import question_bank as bank
-from ...core.constants import CardType
+from ...core.constants import CardStatus, CardType
 from ...core.errors import ApiError
 from ...core.models import UserAccount
 from ..models.personal import ReviewCard
@@ -90,14 +90,18 @@ class ReviewCardService:
     def due(self, user: UserAccount, limit: int = SESSION_SIZE) -> list[ReviewCard]:
         return list(self.session.scalars(
             select(ReviewCard)
-            .where(ReviewCard.user_id == user.id, ReviewCard.due_at <= self.now())
+            # A suspended card (its word or rule was withdrawn) keeps its history
+            # but is not offered (Д-61а).
+            .where(ReviewCard.user_id == user.id, ReviewCard.status == CardStatus.ACTIVE,
+                   ReviewCard.due_at <= self.now())
             .order_by(ReviewCard.due_at, ReviewCard.id)
             .limit(limit)
         ))
 
     def counts(self, user: UserAccount) -> tuple[int, int, datetime | None]:
         """(due now, all cards, next due date after now)."""
-        cards = self.session.scalars(select(ReviewCard).where(ReviewCard.user_id == user.id)).all()
+        cards = self.session.scalars(select(ReviewCard).where(ReviewCard.user_id == user.id, ReviewCard.status == CardStatus.ACTIVE)
+        ).all()
         now = self.now()
         later = [c.due_at for c in cards if c.due_at > now]
         return sum(c.due_at <= now for c in cards), len(cards), min(later) if later else None

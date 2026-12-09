@@ -197,7 +197,10 @@ class ListItem(Base, TimestampMixin):
         # Two different rules: the primary key stops the same word appearing
         # twice; this stops two words claiming the same slot, which would make
         # the ordered relationship non-deterministic.
-        UniqueConstraint("learning_list_id", "position"),
+        # DEFERRABLE (Д-57, 005): checked at the end of the statement, so one
+        # UPDATE can swap two words; a real duplicate is still rejected.
+        UniqueConstraint("learning_list_id", "position",
+                         deferrable=True, initially="IMMEDIATE"),
         CheckConstraint("position > 0", name="position_positive"),
         Index("ix_list_item_lexeme_id", "lexeme_id"),
     )
