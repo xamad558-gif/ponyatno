@@ -34,6 +34,17 @@ class Settings(BaseSettings):
     # The built client (web/dist). Set on the server so one process serves
     # the app and the API; unset in development, where Vite serves the client.
     web_dist: str | None = None
+    # E-mail confirmation on sign-up. Off by default so a missing mail service
+    # never locks students out; turned on where BREVO_API_KEY and MAIL_FROM
+    # are set. Without a key the link is written to the log (development).
+    require_email_verification: bool = False
+    email_link_ttl_hours: int = Field(default=24, ge=1, le=7 * 24)
+    brevo_api_key: str | None = None
+    mail_from: str | None = None
+    mail_from_name: str = "Понятно"
+    # Address the confirmation link points to, e.g. https://ponyatno.onrender.com.
+    # Unset: taken from the request.
+    public_url: str | None = None
 
     @property
     def cors_origin_list(self) -> list[str]:

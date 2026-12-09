@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { ApiError, post } from "../shared/api";
 import { dirOf, translator, type Lang } from "../shared/i18n";
 import { homeOf, useSession, type Account } from "../shared/session";
@@ -8,6 +8,7 @@ import "./strings";
 import "./auth.css";
 
 interface TokenResponse { access_token: string; account: Account }
+interface VerificationSent { status: "verification_sent"; email: string }
 
 // Before signing in there is no account to take the language from, so the
 // page offers its own choice (and turns right-to-left for Arabic).
@@ -76,6 +77,62 @@ function PasswordInput({ value, onChange, autoComplete, t, minLength, invalid }:
   );
 }
 
+// After sign-up while e-mail confirmation is on, and after a login refused
+// for an unconfirmed address. The password stays in the page's memory only,
+// so «I have confirmed» can sign in without typing it again.
+function CheckEmail({ email, password, t }: { email: string; password: string; t: (k: string) => string }) {
+  const { signIn } = useSession();
+  const navigate = useNavigate();
+  const [note, setNote] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [wait, setWait] = useState(0);
+  useEffect(() => {
+    if (wait <= 0) return;
+    const id = window.setTimeout(() => setWait((w) => w - 1), 1000);
+    return () => window.clearTimeout(id);
+  }, [wait]);
+
+  async function resend() {
+    setBusy(true);
+    try {
+      await post("/api/v1/auth/resend-verification", { email });
+      setNote(t("resend_done"));
+      setWait(60);
+    } catch (e) {
+      setNote(errorText(e, t));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function proceed() {
+    setBusy(true);
+    try {
+      const body = await post<TokenResponse>("/api/v1/auth/login", { email, password });
+      signIn(body.access_token, body.account);
+      navigate(homeOf(body.account.role), { replace: true });
+    } catch (e) {
+      setNote(e instanceof ApiError && e.code === "email_not_verified" ? t("still_not_verified") : errorText(e, t));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="check-email">
+      <p>{t("check_email_sent")} <bdi dir="ltr"><b>{email}</b></bdi></p>
+      <p className="small muted">{t("check_email_hint")}</p>
+      <div className="check-email-actions">
+        <button type="button" className="btn" onClick={proceed} disabled={busy}>{t("confirmed_continue")}</button>
+        <button type="button" className="btn btn-secondary" onClick={resend} disabled={busy || wait > 0}>
+          {wait > 0 ? `${t("resend_email")} (${wait})` : t("resend_email")}
+        </button>
+      </div>
+      {note && <p role="status" className="small">{note}</p>}
+    </div>
+  );
+}
+
 export function LoginPage() {
   const { signIn } = useSession();
   const { lang, setLang, t } = useGuestLang();
@@ -84,6 +141,7 @@ export function LoginPage() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [unconfirmed, setUnconfirmed] = useState(false);
 
   async function submit(event: FormEvent) {
     event.preventDefault();
@@ -94,21 +152,22 @@ export function LoginPage() {
       signIn(body.access_token, body.account);
       navigate(homeOf(body.account.role), { replace: true });
     } catch (e) {
-      setError(errorText(e, t));
+      if (e instanceof ApiError && e.code === "email_not_verified") setUnconfirmed(true);
+      else setError(errorText(e, t));
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <Shell title={t("login_title")}>
+    <Shell title={unconfirmed ? t("check_email_title") : t("login_title")}>
       <LangSwitch lang={lang} setLang={setLang} label={t("interface_lang")} />
-      <form className="form" onSubmit={submit}>
+      {unconfirmed ? <CheckEmail email={email} password={password} t={t} /> : <form className="form" onSubmit={submit}>
         <label>{t("email")}<input type="email" dir="ltr" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} /></label>
         <label>{t("password")}<PasswordInput value={password} onChange={setPassword} autoComplete="current-password" t={t} /></label>
         {error && <p role="alert" className="error">{error}</p>}
         <button className="btn" disabled={busy}>{t("sign_in")}</button>
-      </form>
+      </form>}
       <p className="small">{t("no_account")} <Link to="/register">{t("sign_up")}</Link></p>
     </Shell>
   );
@@ -145,6 +204,7 @@ export function RegisterPage() {
   const mismatch = repeat.length > 0 && repeat !== form.password;
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [sentTo, setSentTo] = useState<string | null>(null);
   const set = (key: keyof typeof form) => (e: { target: { value: string } }) => setForm({ ...form, [key]: e.target.value });
 
   async function submit(event: FormEvent) {
@@ -154,7 +214,8 @@ export function RegisterPage() {
     setError(null);
     const payload = { ...form, role: "student", ui_lang: form.explain_lang };
     try {
-      const body = await post<TokenResponse>("/api/v1/auth/register", payload);
+      const body = await post<TokenResponse | VerificationSent>("/api/v1/auth/register", payload);
+      if ("status" in body) { setSentTo(body.email); return; }
       signIn(body.access_token, body.account);
       navigate(homeOf(body.account.role), { replace: true });
     } catch (e) {
@@ -165,9 +226,9 @@ export function RegisterPage() {
   }
 
   return (
-    <Shell title={t("register_title")}>
+    <Shell title={sentTo ? t("check_email_title") : t("register_title")}>
       <LangSwitch lang={lang} setLang={setLang} label={t("interface_lang")} />
-      <form className="form" onSubmit={submit}>
+      {sentTo ? <CheckEmail email={sentTo} password={form.password} t={t} /> : <form className="form" onSubmit={submit}>
         <label>{t("full_name")}<input required autoComplete="name" value={form.full_name} onChange={set("full_name")} /></label>
         <label>{t("email")}<input type="email" dir="ltr" required autoComplete="username" value={form.email} onChange={set("email")} /></label>
         <label>{t("password")}<PasswordInput value={form.password} onChange={(v) => setForm((f) => ({ ...f, password: v }))} autoComplete="new-password" minLength={8} t={t} />
@@ -184,8 +245,33 @@ export function RegisterPage() {
         </label>
         {error && <p role="alert" className="error">{error}</p>}
         <button className="btn" disabled={busy}>{t("sign_up")}</button>
-      </form>
+      </form>}
       <p className="small">{t("have_account")} <Link to="/login">{t("sign_in")}</Link></p>
+    </Shell>
+  );
+}
+
+// The link in the letter opens here: the address is confirmed and the
+// student is signed in at once.
+export function VerifyEmailPage() {
+  const { signIn } = useSession();
+  const { t } = useGuestLang();
+  const navigate = useNavigate();
+  const [params] = useSearchParams();
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    const token = params.get("token");
+    if (!token) { setError(t("err_link_invalid")); return; }
+    post<TokenResponse>("/api/v1/auth/verify-email", { token })
+      .then((body) => { signIn(body.access_token, body.account); navigate(homeOf(body.account.role), { replace: true }); })
+      .catch((e) => setError(errorText(e, t)));
+  }, []);
+  return (
+    <Shell title={t("check_email_title")}>
+      {error ? <>
+        <p role="alert" className="error">{error}</p>
+        <p className="small">{t("link_problem_hint")} <Link to="/login">{t("sign_in")}</Link></p>
+      </> : <p>{t("verifying")}</p>}
     </Shell>
   );
 }

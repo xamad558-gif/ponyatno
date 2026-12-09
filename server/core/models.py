@@ -10,7 +10,9 @@ progress, attempts or review data.
 
 from __future__ import annotations
 
-from sqlalchemy import Boolean, CheckConstraint, Index, Text, text
+from datetime import datetime
+
+from sqlalchemy import Boolean, CheckConstraint, DateTime, Index, Text, func, text
 from sqlalchemy.orm import Mapped, mapped_column
 
 from .base import Base, IdMixin, TimestampMixin
@@ -49,6 +51,13 @@ class UserAccount(Base, IdMixin, TimestampMixin):
     )
     is_active: Mapped[bool] = mapped_column(
         Boolean, nullable=False, default=True, server_default="true"
+    )
+    # When the owner proved the e-mail is theirs. NULL only for a student who
+    # signed up while e-mail confirmation is on and has not opened the link
+    # yet. Every other account (made by an administrator, the demo or the
+    # seed) is confirmed on creation by the server default.
+    email_verified_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), nullable=True, server_default=func.now()
     )
 
     __table_args__ = (
