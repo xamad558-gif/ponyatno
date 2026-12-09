@@ -19,7 +19,7 @@ type Item =
   | { type: "sentence"; item_id: number; target: Target; explain: Explain | null }
   | { type: "grammar"; item_id: number; title_target: string; title_explain: string | null; explanation_explain: string | null }
   | { type: "dialogue"; item_id: number; title_target: string; title_explain: string | null; lines: { speaker: string; target: Target; explain: Explain | null; image?: Picture | null }[] }
-  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string> }
+  | { type: "exercise"; item_id: number; exercise_id: number; exercise_type: string; prompt_target: string | null; prompt_explain: string | null; hint_explain: string | null; options: Option[]; validation: Record<string, unknown> | null; blank_feedback_explain?: Record<string, string>; image?: Picture | null; rows?: { text: string; image: Picture | null }[] }
   | { type: "verb"; item_id: number; lexeme: { form: string; stressed_form: string | null }; explanations: { form: string }[]; forms: { form: string; stressed_form: string | null; person: number | null; number: string; tense: string }[] }
   | { type: "scene"; item_id: number };
 interface Lesson { lesson_id: number; title_target: string; title_explain: string | null; objective_explain: string | null; topic: { id: number }; items: Item[] }
@@ -77,7 +77,6 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const [blanks, setBlanks] = useState<Record<string, string>>({});
   const [result, setResult] = useState<Result | null>(null);
   const [token] = useState(newToken);
-  const parts = useMemo(() => (item.prompt_target ?? "").split(/(\{\d+\})/), [item.prompt_target]);
   const isFill = item.exercise_type === "fill_blank";
   const options = useMemo(() => mixed(item.options, item.exercise_id), [item]);
 
@@ -101,19 +100,36 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
   const expectedOption = result && !result.is_correct && typeof result.expected?.id === "string"
     ? optionLabel(item.options.find((o) => o.id === result.expected!.id)) : null;
 
+  // A text with {1}-style gaps, each gap an input.
+  function gaps(text: string) {
+    return (
+      <p className="ru fill" dir="ltr">
+        {text.split(/(\{\d+\})/).map((part, i) => {
+          const m = part.match(/^\{(\d+)\}$/);
+          if (!m) return <span key={i}>{part}</span>;
+          return <input key={i} className="blank" aria-label={`${t("type_here")} ${m[1]}`} disabled={!!result}
+            value={blanks[m[1]] ?? ""} onChange={(e) => setBlanks({ ...blanks, [m[1]]: e.target.value })} />;
+        })}
+      </p>
+    );
+  }
+
   return (
     <div className="exercise">
-      {item.prompt_explain && <p className="muted">{item.prompt_explain}</p>}
-      {isFill ? (
-        <p className="ru fill" dir="ltr">
-          {parts.map((part, i) => {
-            const m = part.match(/^\{(\d+)\}$/);
-            if (!m) return <span key={i}>{part}</span>;
-            return <input key={i} className="blank" aria-label={`${t("type_here")} ${m[1]}`} disabled={!!result}
-              value={blanks[m[1]] ?? ""} onChange={(e) => setBlanks({ ...blanks, [m[1]]: e.target.value })} />;
-          })}
-        </p>
-      ) : (
+      {/* The scene the question is about: a hint, not the answer itself. */}
+      {item.image && <LessonPicture picture={item.image} className="scene-pic" />}
+      {item.prompt_explain && <p className="muted"><Mixed text={item.prompt_explain} /></p>}
+      {isFill && item.rows?.length ? (
+        // One word per line, with a picture of its meaning beside it.
+        <ol className="fill-rows">
+          {item.rows.map((row, i) => (
+            <li key={i} className="fill-row">
+              {row.image ? <LessonPicture picture={row.image} className="row-pic" /> : <span className="row-pic none" aria-hidden="true" />}
+              {gaps(row.text)}
+            </li>
+          ))}
+        </ol>
+      ) : isFill ? gaps(item.prompt_target ?? "") : (
         <>
           {item.prompt_target && <p className="prompt"><Ru>{item.prompt_target}</Ru></p>}
           <div className="options">
@@ -121,25 +137,33 @@ function Exercise({ item, attemptId, ready, onAnswered }: { item: Extract<Item, 
               <button key={o.id} type="button" disabled={!!result}
                 className={`option ${choice === o.id ? "chosen" : ""} ${result && result.expected?.id === o.id ? "right" : ""}`}
                 onClick={() => setChoice(o.id)}>
-                {o.text_target ? <Ru>{o.text_target}</Ru> : <bdi>{o.text_explain}</bdi>}
+                {o.text_target ? <Ru>{o.text_target}</Ru> : <bdi><Mixed text={o.text_explain ?? ""} /></bdi>}
               </button>
             ))}
           </div>
         </>
       )}
-      {item.hint_explain && !result && <p className="small muted">{item.hint_explain}</p>}
+      {item.hint_explain && !result && <p className="small muted"><Mixed text={item.hint_explain} /></p>}
+      {!isFill && !choice && !result && <p className="small muted">{t("choose_first")}</p>}
       {/* Until the attempt exists an answer could only be checked locally and would be lost. */}
       {!result && <button className="btn" disabled={!ready || (isFill ? Object.keys(blanks).length === 0 : !choice)} onClick={submit}>{t("check")}</button>}
       {result && (
         <div className={`verdict ${result.is_correct ? "ok" : "bad"}`} role="status">
           <strong>{result.is_correct ? t("correct") : t("wrong")}</strong>
-          {result.feedback && <p>{result.feedback}</p>}
+          {result.feedback && <p><Mixed text={result.feedback} /></p>}
           {expectedOption && <p>{t("expected")}: <bdi className="ru">{expectedOption}</bdi></p>}
           {!result.saved && <p className="small muted">{t("offline_check")}</p>}
         </div>
       )}
     </div>
   );
+}
+
+// Text in the student's language with Russian words in it. Each Russian run is
+// isolated left to right, so «До́ма? Сейча́с?» keeps its order in an Arabic line.
+const RUSSIAN_RUN = /([Ѐ-ӿ][Ѐ-ӿ̀-ͯ\s.,!?—–-]*[Ѐ-ӿ̀-ͯ.!?]|[Ѐ-ӿ])/;
+function Mixed({ text }: { text: string }) {
+  return <>{text.split(RUSSIAN_RUN).map((part, i) => (i % 2 ? <bdi key={i} dir="ltr">{part}</bdi> : part))}</>;
 }
 
 // A lesson picture: the alt text is in the student's language; the size, when
@@ -291,7 +315,7 @@ export function LessonPlayer() {
     <div className="stack player">
       <div>
         <h1><Ru>{lesson.title_target}</Ru></h1>
-        {lesson.objective_explain && <p className="muted">{lesson.objective_explain}</p>}
+        {lesson.objective_explain && <p className="muted"><Mixed text={lesson.objective_explain} /></p>}
         <div className="progress" aria-hidden="true"><i style={{ width: `${(100 * index) / items.length}%` }} /></div>
       </div>
       <section className="card">

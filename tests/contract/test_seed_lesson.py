@@ -139,8 +139,12 @@ def test_it_passes_the_contract(client, db, seeded):
 def test_it_follows_the_lesson_steps_in_order(client, db, seeded):
     types = [i["type"] for i in lesson(client, db, seeded, "ar")["items"]]
     assert types == (
-        ["vocabulary"] * 8 + ["sentence"] * 5 + ["verb"] * 2 + ["grammar", "dialogue"]
-        + ["sentence"] * 3 + ["exercise"] * 11
+        ["vocabulary"] * 8 + ["sentence"] * 5                # 1 words, 2 sentences
+        + ["verb"] * 2 + ["exercise"] * 2                    # 3 the verbs
+        + ["grammar", "exercise"]                             # 4 the rule
+        + ["dialogue"] + ["exercise"] * 3                     # 5 listening
+        + ["sentence"] * 3                                    # 6 repeat after
+        + ["exercise"] * 5                                    # 7 writing
     )
 
 
@@ -154,12 +158,10 @@ def test_arabic_is_complete_too(client, db, seeded):
     assert lesson(client, db, seeded, "ar")["lang"]["missing_explanations"] == []
 
 
-def test_french_falls_back_to_english_and_declares_it(client, db, seeded):
+def test_french_is_complete_too(client, db, seeded):
     body = lesson(client, db, seeded, "fr")
-    assert body["title_explain"] == "At university"
-    entries = body["lang"]["missing_explanations"]
-    assert entries
-    assert {e["used_lang"] for e in entries} == {"en"}
+    assert body["title_explain"] == "À l’université"
+    assert body["lang"]["missing_explanations"] == []
 
 
 def test_marked_text_reaches_the_client(client, db, seeded):
@@ -206,6 +208,24 @@ def test_each_exercise_grades_its_own_answer(client, db, seeded, session):
 
 def test_an_old_client_reads_it_through_v1(client, db, seeded):
     OldLesson.model_validate(lesson(client, db, seeded, "ar", "v1"))
+
+
+def test_every_word_and_the_dialogue_have_a_picture(client, db, seeded):
+    items = lesson(client, db, seeded, "fr")["items"]
+    words = [i for i in items if i["type"] == "vocabulary"]
+    assert len(words) == 8 and all(w["image"] and w["image"]["alt_explain"] for w in words)
+    dialogue = next(i for i in items if i["type"] == "dialogue")
+    assert dialogue["lines"][0]["image"]["alt_explain"].startswith("Tom au décanat")
+
+
+def test_every_word_and_sentence_has_a_recording(db, seeded):
+    from server.content.media import media_path
+    keys = db.execute(text(
+        "SELECT x.audio_key FROM lexeme x JOIN concept k ON k.id = x.concept_id "
+        "JOIN topic t ON t.id = k.topic_id WHERE t.slug = 'university' AND x.lang = 'ru' "
+        "UNION ALL SELECT s.audio_key FROM sentence s WHERE s.lang = 'ru' AND s.level_code = 'a1'"
+    )).scalars().all()
+    assert len(keys) == 24 and all(k and k.startswith("audio/a1/") and media_path(k) for k in keys)
 
 
 # --- the first lesson of the course -------------------------------------------
@@ -473,12 +493,23 @@ def _missing_fields(body: dict) -> list[str]:
     return [m["field"] for m in body["lang"]["missing_explanations"]]
 
 
+def _drop_french_feedback(db, lesson_id: int) -> None:
+    """Every lesson is complete in French now: take one explanation away."""
+    db.execute(text(
+        "UPDATE exercise SET payload = jsonb_set(payload, '{options}', ("
+        "  SELECT jsonb_agg(CASE WHEN o ? 'feedback' THEN jsonb_set(o, '{feedback}', (o->'feedback') - 'fr') ELSE o END)"
+        "  FROM jsonb_array_elements(payload->'options') o))"
+        " WHERE id = (SELECT min(id) FROM exercise WHERE lesson_id = :l AND kind = 'mcq')"
+    ), {"l": lesson_id})
+
+
 def test_v2_reports_a_missing_explanation_of_a_wrong_answer(client, db, seeded):
-    """The A1 lesson has no French explanations of wrong answers."""
+    _drop_french_feedback(db, seeded.lessons[UNIVERSITY])
     assert any(f.endswith(".feedback") for f in _missing_fields(lesson(client, db, seeded, "fr", slug=UNIVERSITY)))
 
 
 def test_v1_does_not_report_gaps_in_explanations_it_never_carries(client, db, seeded):
+    _drop_french_feedback(db, seeded.lessons[UNIVERSITY])
     assert not any(f.endswith(".feedback") for f in _missing_fields(lesson(client, db, seeded, "fr", "v1", slug=UNIVERSITY)))
 
 
@@ -499,7 +530,7 @@ def test_unit_1_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_1_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, license, alt FROM media_asset WHERE storage_key LIKE 'unit1/%'")).all()
-    assert len(rows) == 31                           # 24 words and 7 dialogue scenes
+    assert len(rows) == 44                           # 24 words, 7 dialogue scenes and 13 pictures for questions
     for key, status, source, license_, alt in rows:
         assert status == "published" and source == "ai_generated" and license_.strip()
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
@@ -520,12 +551,10 @@ def test_unit_2_words_and_dialogues_carry_their_pictures(client, db, seeded):
 def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded):
     from server.content.media import media_path
     rows = db.execute(text("SELECT storage_key, status, source, alt FROM media_asset WHERE storage_key LIKE 'unit2/%'")).all()
-    assert len(rows) == 20                           # 15 words and 5 dialogue scenes
+    assert len(rows) == 31                           # 15 words, 5 dialogue scenes, 9 for questions, 2 for words
     for key, status, source, alt in rows:
         assert status == "published" and source == "ai_generated"
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
-
-
 # --- recordings for units 1 and 2 ----------------------------------------------------
 
 def test_unit_1_words_and_sentences_carry_their_recordings(client, db, seeded):
@@ -544,6 +573,89 @@ def test_every_recording_of_units_1_and_2_has_its_file(db, seeded):
     sentences = db.execute(text("SELECT DISTINCT audio_key FROM sentence WHERE audio_key LIKE 'audio/pre_a1/%'")).scalars().all()
     assert len(words) == 64 and len(sentences) == 125
     assert all(media_path(key) is not None for key in [*words, *sentences])
+
+
+# --- pictures on questions -------------------------------------------------------------
+
+def _questions(body: dict) -> dict[str, dict]:
+    return {i["prompt_explain"]: i for i in body["items"] if i["type"] == "exercise"}
+
+
+def test_a_question_about_the_dialogue_shows_a_picture_that_hints_at_its_answer(client, db, seeded):
+    body = first(client, db, seeded, "ar")
+    scene = next(i for i in body["items"] if i["type"] == "dialogue")["lines"][0]["image"]
+    questions = _questions(body)
+    assert questions["مَن يسأل: «Кто там?»"]["image"]["asset_id"] == scene["asset_id"]   # Tom asking at the door
+    cat = questions["أين القط؟"]["image"]                                                 # the cat is «тут»
+    assert cat["asset_id"] != scene["asset_id"] and "عند قدميه" in cat["alt_explain"]
+    assert questions["أي حرف يُقرأ مثل «م»؟"]["image"] is None    # a letter question has nothing to look at
+
+
+def test_units_1_and_2_have_a_picture_on_every_question_about_their_dialogue(db, seeded):
+    keys = db.execute(text(
+        "SELECT m.storage_key FROM exercise e JOIN media_asset m ON m.id = e.image_id"
+        " WHERE m.storage_key ~ '^unit[12]/'"
+    )).scalars().all()
+    assert len(keys) == 34
+    assert sum(k.split("/")[1].startswith("q_") for k in keys) == 22      # made for one question each
+    # a picture reused from a word or a dialogue stays one file, not a copy
+    assert db.execute(text("SELECT count(*) FROM media_asset WHERE storage_key LIKE '%l1_mama%'")).scalar_one() == 1
+
+
+def test_seeding_again_puts_a_lost_question_picture_back(session, db):
+    seed(session)
+    session.flush()
+    before = db.execute(text("SELECT count(*) FROM media_asset")).scalar_one()
+    db.execute(text("UPDATE exercise SET image_id = NULL WHERE image_id IS NOT NULL"))
+    seed(session)
+    session.flush()
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE image_id IS NOT NULL")).scalar_one() == 34
+    assert db.execute(text("SELECT count(*) FROM media_asset")).scalar_one() == before
+
+
+# --- fill-ins one word per line ---------------------------------------------------------
+
+def _fill(body: dict) -> dict:
+    return next(i for i in body["items"] if i["type"] == "exercise" and i["exercise_type"] == "fill_blank")
+
+
+def test_a_fill_in_comes_one_word_per_line_with_a_picture_of_it(client, db, seeded):
+    body = first(client, db, seeded, "ar")
+    fill = _fill(body)
+    assert [row["text"] for row in fill["rows"]] == ["{1}то там?", "Ма́м{2}", "К{3}т там?", "К{4}т", "т{5}т"]
+    assert all(row["image"]["url"] and row["image"]["alt_explain"] for row in fill["rows"])
+    words = {i["lexeme"]["form"]: i for i in body["items"] if i["type"] == "vocabulary"}
+    assert fill["rows"][1]["image"]["asset_id"] == words["мама"]["image"]["asset_id"]   # the word's own picture
+    # the rows hold the same gaps as the sentence, so grading is unchanged
+    assert sorted(g for row in fill["rows"] for g in __import__("re").findall(r"\{(\d+)\}", row["text"]))         == sorted(fill["validation"]["blanks"])
+
+
+def test_every_fill_in_of_units_1_and_2_is_split_into_lines(db, seeded):
+    rows = db.execute(text(
+        "SELECT jsonb_array_length(e.payload->'rows') FROM exercise e"
+        " WHERE e.kind = 'fill_blank' AND e.payload ? 'rows'"
+    )).scalars().all()
+    assert len(rows) == 12 and sum(rows) == 65
+
+
+def test_v1_does_not_carry_the_lines(client, db, seeded):
+    assert _fill(first(client, db, seeded, "ar", "v1"))["rows"] == []
+
+
+def test_a_fill_in_whose_lines_lose_a_gap_is_refused():
+    from server.content.importers.rki_lesson import LessonFileError, RkiLessonImporter
+    entry = {"slug": "x", "payload": {"text": "{1}о{2}", "blanks": ["1", "2"], "rows": [{"text": "{1}о"}]}}
+    with pytest.raises(LessonFileError):
+        RkiLessonImporter._rows(object(), entry)
+
+
+def test_seeding_again_gives_an_old_fill_in_its_lines(session, db):
+    seed(session)
+    session.flush()
+    db.execute(text("UPDATE exercise SET payload = payload - 'rows' WHERE kind = 'fill_blank'"))
+    seed(session)
+    session.flush()
+    assert db.execute(text("SELECT count(*) FROM exercise WHERE payload ? 'rows'")).scalar_one() == 12
 
 
 def test_seeding_again_adds_no_picture_twice(session, db):

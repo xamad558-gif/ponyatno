@@ -959,6 +959,18 @@
      "fr": "Maman dit « Да, банк там. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l7_bank_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأم تشير إلى بنك بعيد في آخر الشارع، والابن ينظر",
+     "en": "Mum points at a bank far down the street; her son looks",
+     "fr": "Maman montre une banque au bout de la rue ; son fils regarde"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1004,6 +1016,18 @@
      "fr": "Pas de thé ici. Maman dit « Нет, тут хлеб. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/q_l7_khleb_tut.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأم وابنها أمام واجهة مخبز مليئة بالخبز",
+     "en": "Mum and her son right in front of a bakery window full of bread",
+     "fr": "Maman et son fils juste devant la vitrine d’une boulangerie pleine de pain"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1039,6 +1063,18 @@
      "fr": "Le fils dit « Ма́ма, тут банк ? »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit1/l1_mama.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أم",
+     "en": "mum, mother",
+     "fr": "maman, mère"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1064,6 +1100,68 @@
      "2",
      "3",
      "4"
+    ],
+    "rows": [
+     {
+      "text": "А Б {1} Г",
+      "image": {
+       "file": "unit1/l3_voda.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "ماء",
+        "en": "water",
+        "fr": "eau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Ё {2} З",
+      "image": {
+       "file": "unit1/l5_zhurnal.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مجلة",
+        "en": "magazine",
+        "fr": "magazine, revue"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Ф {3} Ц",
+      "image": {
+       "file": "unit1/l6_khleb.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "خبز",
+        "en": "bread",
+        "fr": "pain"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Э Ю {4}",
+      "image": {
+       "file": "unit1/q_l5_eto_ya.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "أمينة تفتح الباب، وتوم يشير إلى نفسه",
+        "en": "Amina opens the door; Tom points at himself",
+        "fr": "Amina ouvre la porte ; Tom se montre du doigt"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

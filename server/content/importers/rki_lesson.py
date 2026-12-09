@@ -11,13 +11,14 @@ the lesson but gets no lesson item: quiz questions are served by
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from datetime import UTC, datetime
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from ..models.curriculum import Lesson, Level, Topic
+from ..models.curriculum import Lesson, LessonItem, Level, Topic
 from ..models.lexical import (
     Concept,
     Lexeme,
@@ -198,6 +199,8 @@ class RkiLessonImporter:
                     lang="ru",
                     text=ru["text"],
                     stressed_text=ru.get("stressed_text"),
+                    # «[..]» around the part that changes, as in «университе́т[е]»
+                    **present(marked_text=ru.get("marked_text")),
                     level_code=self.level.code,
                     status="published",
                 )
@@ -266,6 +269,8 @@ class RkiLessonImporter:
             correct = {"id": entry["correct"]["option_id"]}
         elif kind in COPIED_KINDS:
             payload, correct = dict(source), dict(entry["correct"])
+            if "rows" in payload:
+                payload["rows"] = self._rows(entry)
             if entry.get("feedback"):
                 payload["feedback"] = entry["feedback"]
         else:
@@ -337,7 +342,18 @@ class RkiLessonImporter:
             )
         )
 
-    def _attach_pictures(self) -> None:
+    def _rows(self, entry: dict) -> list[dict]:
+        """A fill-in's words, each with its gaps and the id of its picture."""
+        rows = entry["payload"]["rows"]
+        found = [gap for row in rows for gap in re.findall(r"\{(\w+)\}", row["text"])]
+        if sorted(found) != sorted(entry["payload"]["blanks"]):
+            raise LessonFileError(f"exercise {entry['slug']!r}: the rows must hold each gap exactly once")
+        return [
+            {"text": row["text"], "image_id": self._picture(row["image"]).id if row.get("image") else None}
+            for row in rows
+        ]
+
+    def _attach_pictures(self, lesson: Lesson) -> None:
         for entry in self.doc.get("concepts", []):
             if not entry.get("image"):
                 continue
@@ -353,6 +369,27 @@ class RkiLessonImporter:
             first = self._one(DialogueLine, dialogue_id=dialogue.id, position=1)
             if first is not None and first.image_id is None:
                 first.image_id = self._picture(entry["image"]).id
+        # An exercise is found through its lesson item: exercises have no slug of their own.
+        positions = {
+            item["ref"]: item["position"]
+            for item in self.doc["items"]
+            if item["item_type"] == "exercise" and item["step"] != TEST_STEP
+        }
+        for entry in self.doc.get("exercises", []):
+            if not entry.get("image") or entry["slug"] not in positions:
+                continue
+            item = self._one(LessonItem, lesson_id=lesson.id, position=positions[entry["slug"]])
+            exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
+            if exercise is not None and exercise.image_id is None:
+                exercise.image_id = self._picture(entry["image"]).id
+        # A fill-in imported before it was split into rows gets its rows.
+        for entry in self.doc.get("exercises", []):
+            if "rows" not in entry.get("payload", {}) or entry["slug"] not in positions:
+                continue
+            item = self._one(LessonItem, lesson_id=lesson.id, position=positions[entry["slug"]])
+            exercise = self.session.get(Exercise, item.exercise_id) if item and item.exercise_id else None
+            if exercise is not None and "rows" not in exercise.payload:
+                exercise.payload = {**exercise.payload, "rows": self._rows(entry)}
         self.session.flush()
 
     # Recordings: ``ru.audio`` on a concept or a sentence names a file under
@@ -383,7 +420,7 @@ class RkiLessonImporter:
 
         found = self._one(Lesson, topic_id=self.topic.id, slug=self.meta["slug"])
         if found:
-            self._attach_pictures()
+            self._attach_pictures(found)
             self._attach_audio()
             return ImportResult(lesson_id=found.id, created=False)
 
@@ -420,7 +457,7 @@ class RkiLessonImporter:
                 options={**(item.get("options") or {}), "step": item["step"]},
                 **self._item_refs(item),
             )
-        self._attach_pictures()
+        self._attach_pictures(self.lesson)
         self._attach_audio()
         return ImportResult(lesson_id=self.lesson.id, created=True)
 

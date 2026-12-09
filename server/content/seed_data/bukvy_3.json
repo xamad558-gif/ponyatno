@@ -1084,6 +1084,18 @@
      "error_code": "wrong_word",
      "fr": "Cela répond à une autre question. Pour la banque, Papa dit « Да, э́то банк. »"
     }
+   },
+   "image": {
+    "file": "unit1/l3_bank.jpg",
+    "width": 741,
+    "height": 702,
+    "alt": {
+     "ar": "بنك",
+     "en": "bank",
+     "fr": "banque"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1129,6 +1141,18 @@
      "error_code": "wrong_word",
      "fr": "Papa dit « Там ма́ма. »"
     }
+   },
+   "image": {
+    "file": "unit1/q_l3_tam_mama.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأب يشير إلى الأم بعيدًا في الشارع",
+     "en": "Dad points at Mum far down the street",
+     "fr": "Papa montre Maman loin dans la rue"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1164,6 +1188,18 @@
      "error_code": "wrong_word",
      "fr": "Le fils dit « Па́па, э́то банк? » ; Maman est seulement là-bas."
     }
+   },
+   "image": {
+    "file": "unit1/q_l3_syn_papa.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الابن يتكلم مع أبيه في الشارع",
+     "en": "The son talks to his dad in the street",
+     "fr": "Le fils parle à son papa dans la rue"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1191,6 +1227,83 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "{1}а",
+      "image": {
+       "file": "unit1/l3_scene.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "الابن وأبوه في شارع المدينة أمام بنك، وبيت في الخلف",
+        "en": "A boy and his father in a city street by a bank, a house behind them",
+        "fr": "Un garçon et son père dans une rue, devant une banque, une maison derrière"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}анк",
+      "image": {
+       "file": "unit1/l3_bank.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بنك",
+        "en": "bank",
+        "fr": "banque"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{3}ода́",
+      "image": {
+       "file": "unit1/l3_voda.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "ماء",
+        "en": "water",
+        "fr": "eau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{4}о́ро{5}",
+      "image": {
+       "file": "unit1/l3_gorod.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "مدينة",
+        "en": "city, town",
+        "fr": "ville"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "сто{6}",
+      "image": {
+       "file": "unit1/l3_stol.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "طاولة",
+        "en": "table, desk",
+        "fr": "table, bureau"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

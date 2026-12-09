@@ -983,6 +983,18 @@
      "fr": "Papa dit « Ма́ма до́ма. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l11_mama_doma.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأم في البيت تقرأ كتابًا",
+     "en": "Mum at home, reading a book",
+     "fr": "Maman à la maison, en train de lire un livre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1018,6 +1030,18 @@
      "fr": "« Вот дом ! » parle de la maison. Pour le chat : « Кот здесь. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l11_kot_zdes.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأب يشير إلى القط بجانب ابنه مباشرة",
+     "en": "Dad points at the cat right next to his son",
+     "fr": "Papa montre le chat juste à côté de son fils"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1087,6 +1111,83 @@
      "3",
      "4",
      "5"
+    ],
+    "rows": [
+     {
+      "text": "{1}де банк?",
+      "image": {
+       "file": "unit1/q_l7_bank_tam.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الأم تشير إلى بنك بعيد في آخر الشارع، والابن ينظر",
+        "en": "Mum points at a bank far down the street; her son looks",
+        "fr": "Maman montre une banque au bout de la rue ; son fils regarde"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "{2}от банк",
+      "image": {
+       "file": "unit1/l3_bank.jpg",
+       "width": 741,
+       "height": 702,
+       "alt": {
+        "ar": "بنك",
+        "en": "bank",
+        "fr": "banque"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "д{3}ма",
+      "image": {
+       "file": "unit2/l9_scene.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الابن وأمه في المطبخ: حليب وخبز على الطاولة، والقط قريب منهما، والكلب بعيد عند الباب",
+        "en": "The son and his mother in the kitchen: milk and bread on the table, the cat close to them, the dog far away by the door",
+        "fr": "Le fils et sa mère dans la cuisine : du lait et du pain sur la table, le chat tout près, le chien loin, près de la porte"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "зд{4}сь",
+      "image": {
+       "file": "unit2/q_l11_kot_zdes.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "الأب يشير إلى القط بجانب ابنه مباشرة",
+        "en": "Dad points at the cat right next to his son",
+        "fr": "Papa montre le chat juste à côté de son fils"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Сей{5}а́с",
+      "image": {
+       "file": "unit2/w_seychas.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "ساعة حائط: الوقت الآن",
+        "en": "A wall clock: the time now",
+        "fr": "Une horloge murale : l’heure maintenant"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

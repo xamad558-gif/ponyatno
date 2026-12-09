@@ -982,6 +982,18 @@
      "fr": "Maman dit « Да, молоко́. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l9_moloko.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "حليب",
+     "en": "milk",
+     "fr": "lait"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1017,6 +1029,18 @@
      "fr": "Maman dit « Нет, соба́ка там. » C’est le chat qui est ici.",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l9_sobaka_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "الأم تشير إلى كلب بعيد عند الباب، والابن ينظر",
+     "en": "Mum points at a dog far away by the door; her son looks",
+     "fr": "Maman montre un chien loin, près de la porte ; son fils regarde"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1052,6 +1076,18 @@
      "fr": "Maman dit « Тут хлеб. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l9_moloko_khleb.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "زجاجة حليب ورغيف خبز معًا على الطاولة",
+     "en": "A bottle of milk and a loaf of bread together on the table",
+     "fr": "Une bouteille de lait et un pain côte à côte sur la table"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1079,6 +1115,87 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "мол{1}ко́",
+      "image": {
+       "file": "unit2/l9_moloko.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "حليب",
+        "en": "milk",
+        "fr": "lait"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Х{2}рошо́!",
+      "image": {
+       "file": "unit2/w_khorosho.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "توم يرفع إبهامه مبتسمًا: جيد",
+        "en": "Tom smiles and gives a thumbs up: good",
+        "fr": "Tom sourit et lève le pouce : bien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "с{3}ба́ка",
+      "image": {
+       "file": "unit2/l9_sobaka.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "كلب",
+        "en": "dog",
+        "fr": "chien"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "г{4}лова́",
+      "image": {
+       "file": "unit2/l9_golova.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "رأس",
+        "en": "head",
+        "fr": "tête"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "М{5}сква́",
+      "image": null
+     },
+     {
+      "text": "Д{6}ро́га",
+      "image": {
+       "file": "unit2/l9_doroga.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "طريق",
+        "en": "road, way",
+        "fr": "route, chemin"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     }
     ]
    },
    "correct": {

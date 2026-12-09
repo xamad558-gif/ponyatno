@@ -125,20 +125,20 @@
    "feedback": {
     "a": {"ar": "في мёд الحرف Ё، لا Й.", "en": "мёд has Ё, not Й.", "fr": "мёд contient Ё, pas Й.", "error_code": "wrong_letter"},
     "b": {"ar": "في нет الحرف Е، لا Й.", "en": "нет has Е, not Й.", "fr": "нет contient Е, pas Й.", "error_code": "wrong_letter"}}},
-  {"slug": "ex_d1", "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": "Ма́ма, э́то мёд?",
+  {"slug": "ex_d1", "image": {"file": "unit1/l2_ris.jpg", "width": 741, "height": 702, "alt": {"ar": "أرز", "en": "rice", "fr": "riz"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": "Ма́ма, э́то мёд?",
    "prompt_explain": {"ar": "أجب حسب الحوار.", "en": "Answer from the dialogue.", "fr": "Répondez d’après le dialogue."},
    "payload": {"options": [{"id": "a", "text": "Нет, э́то рис."}, {"id": "b", "text": "Да, э́то мёд."}, {"id": "c", "text": "Да, мой сын."}]},
    "correct": {"option_id": "a"},
    "feedback": {
     "b": {"ar": "ماما تقول: «Нет, э́то рис.»", "en": "Mum says «Нет, э́то рис.»", "fr": "Maman dit « Нет, э́то рис. »", "error_code": "wrong_word"},
     "c": {"ar": "هذا آخر الحوار. عن العسل تقول ماما: «Нет, э́то рис.»", "en": "That is the end of the dialogue. About the honey Mum says «Нет, э́то рис.»", "fr": "C’est la fin du dialogue. Pour le miel, Maman dit « Нет, э́то рис. »", "error_code": "wrong_word"}}},
-  {"slug": "ex_d2", "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
+  {"slug": "ex_d2", "image": {"file": "unit1/q_l4_myod_tam.jpg", "width": 800, "height": 800, "alt": {"ar": "الأم تشير إلى العسل على رف بعيد في المتجر", "en": "Mum points at the honey on a far shelf in the shop", "fr": "Maman montre le miel sur une étagère au fond du magasin"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
    "prompt_explain": {"ar": "أين العسل؟", "en": "Where is the honey?", "fr": "Où est le miel ?"},
    "payload": {"options": [{"id": "a", "text": "Мёд тут."}, {"id": "b", "text": "Мёд там."}]},
    "correct": {"option_id": "b"},
    "feedback": {
     "a": {"ar": "ماما تقول: «Да, мёд там.» — هناك.", "en": "Mum says «Да, мёд там.» — over there.", "fr": "Maman dit « Да, мёд там. » — là-bas.", "error_code": "wrong_word"}}},
-  {"slug": "ex_d3", "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
+  {"slug": "ex_d3", "image": {"file": "unit1/l1_mama.jpg", "width": 800, "height": 800, "alt": {"ar": "أم", "en": "mum, mother", "fr": "maman, mère"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}, "kind": "mcq", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
    "prompt_explain": {"ar": "مع مَن يتكلم الابن؟", "en": "Who is the son talking to?", "fr": "À qui parle le fils ?"},
    "payload": {"options": [{"id": "a", "text": "Па́па"}, {"id": "b", "text": "Ма́ма"}]},
    "correct": {"option_id": "b"},
@@ -147,7 +147,7 @@
   {"slug": "ex_write_letters", "kind": "fill_blank", "answer_mode": "client", "grammar_code": "phon_iotated", "prompt_target": null,
    "prompt_explain": {"ar": "اكتب الحروف الناقصة بلوحة المفاتيح الروسية.", "en": "Type the missing letters on a Russian keyboard.", "fr": "Tapez les lettres manquantes sur un clavier russe."},
    "hint_explain": {"ar": "كل الحروف الناقصة من هذا الدرس: Я، Й، Ё، Е، Ю.", "en": "All missing letters are from this lesson: Я, Й, Ё, Е, Ю.", "fr": "Toutes les lettres manquantes sont de cette leçon : Я, Й, Ё, Е, Ю."},
-   "payload": {"text": "{1} тут. Э́то мо{2} дом. М{3}д там. Н{4}т, э́то рис. Э́то {5}г. Э́то ма{6}.", "blanks": ["1", "2", "3", "4", "5", "6"]},
+   "payload": {"text": "{1} тут. Э́то мо{2} дом. М{3}д там. Н{4}т, э́то рис. Э́то {5}г. Э́то ма{6}.", "blanks": ["1", "2", "3", "4", "5", "6"], "rows": [{"text": "{1} тут", "image": {"file": "unit1/q_l5_eto_ya.jpg", "width": 800, "height": 800, "alt": {"ar": "أمينة تفتح الباب، وتوم يشير إلى نفسه", "en": "Amina opens the door; Tom points at himself", "fr": "Amina ouvre la porte ; Tom se montre du doigt"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}}, {"text": "мо{2} дом", "image": {"file": "unit1/l3_dom.jpg", "width": 741, "height": 702, "alt": {"ar": "بيت", "en": "house, home", "fr": "maison"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}}, {"text": "М{3}д", "image": {"file": "unit1/l4_myod.jpg", "width": 741, "height": 702, "alt": {"ar": "عسل", "en": "honey", "fr": "miel"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}}, {"text": "Н{4}т, э́то рис", "image": {"file": "unit1/l2_ris.jpg", "width": 741, "height": 702, "alt": {"ar": "أرز", "en": "rice", "fr": "riz"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}}, {"text": "Э́то {5}г", "image": {"file": "unit2/l8_more.jpg", "width": 800, "height": 800, "alt": {"ar": "بحر", "en": "sea", "fr": "mer"}, "source": "ai_generated", "license": "Generated for the Понятно project; for use in its lessons only."}}, {"text": "Э́то ма{6}", "image": null}]},
    "correct": {"blanks": {"1": ["Я", "я"], "2": ["й"], "3": ["ё"], "4": ["е"], "5": ["ю"], "6": ["й"]}},
    "feedback": {
     "2": {"ar": "мой بالحرف Й، وليس И: مقطع واحد.", "en": "мой is spelt with Й, not И: one syllable.", "fr": "мой s’écrit avec Й, pas И : une seule syllabe.", "error_code": "wrong_letter"},

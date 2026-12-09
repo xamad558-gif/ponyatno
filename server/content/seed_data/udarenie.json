@@ -1057,6 +1057,18 @@
      "fr": "La mer vient à la fin. D’abord : « Э́то окно́. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l8_okno.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أولغا تشير إلى النافذة، وأمينة تنظر",
+     "en": "Olga points at the window; Amina looks",
+     "fr": "Olga montre la fenêtre ; Amina regarde"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1092,6 +1104,18 @@
      "fr": "Olga dit « Да, ко́мната. »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/l8_komnata.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "غرفة",
+     "en": "room",
+     "fr": "pièce, chambre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1127,6 +1151,18 @@
      "fr": "La table est ici : « Тут стол. » Là-bas : « Там мо́ре ! »",
      "error_code": "wrong_word"
     }
+   },
+   "image": {
+    "file": "unit2/q_l8_more_tam.jpg",
+    "width": 800,
+    "height": 800,
+    "alt": {
+     "ar": "أولغا تشير إلى البحر بعيدًا من النافذة",
+     "en": "Olga points at the sea far away through the window",
+     "fr": "Olga montre la mer au loin par la fenêtre"
+    },
+    "source": "ai_generated",
+    "license": "Generated for the Понятно project; for use in its lessons only."
    }
   },
   {
@@ -1154,6 +1190,87 @@
      "4",
      "5",
      "6"
+    ],
+    "rows": [
+     {
+      "text": "ок{1}о́",
+      "image": {
+       "file": "unit2/l8_okno.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "نافذة، شبّاك",
+        "en": "window",
+        "fr": "fenêtre"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "р{2}ка́",
+      "image": {
+       "file": "unit2/l8_ruka.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "يد",
+        "en": "hand, arm",
+        "fr": "main, bras"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "н{3}га́",
+      "image": {
+       "file": "unit2/l8_noga.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "رِجل، قدم",
+        "en": "leg, foot",
+        "fr": "jambe, pied"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "к{4}мната",
+      "image": {
+       "file": "unit2/l8_komnata.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "غرفة",
+        "en": "room",
+        "fr": "pièce, chambre"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "Мо́р{5}",
+      "image": {
+       "file": "unit2/l8_more.jpg",
+       "width": 800,
+       "height": 800,
+       "alt": {
+        "ar": "بحر",
+        "en": "sea",
+        "fr": "mer"
+       },
+       "source": "ai_generated",
+       "license": "Generated for the Понятно project; for use in its lessons only."
+      }
+     },
+     {
+      "text": "сл{6}во",
+      "image": null
+     }
     ]
    },
    "correct": {
