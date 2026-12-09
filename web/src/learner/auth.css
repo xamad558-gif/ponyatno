@@ -2,7 +2,13 @@
 .lang-switch { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
 .lang-switch select { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 7px; background: #fff; }
 fieldset.choice { border: 0; padding: 0; margin: 0; }
-.native-picker { display: grid; gap: 6px; }
-.native-picker input, .native-picker select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 7px; background: #fff; width: 100%; box-sizing: border-box; }
+select.native-picker { width: 100%; box-sizing: border-box; }
 .native-picker optgroup { font-style: normal; color: var(--muted, #666); }
-.native-picker option { color: #111; padding: 2px 4px; }
+.native-picker option { color: #111; }
+.pw-field { position: relative; display: block; }
+.pw-field input { width: 100%; box-sizing: border-box; padding-inline-end: 42px; }
+.pw-field input[aria-invalid] { border-color: #b3261e; }
+.pw-eye { position: absolute; inset-block: 0; inset-inline-end: 4px; display: flex; align-items: center; justify-content: center;
+  width: 36px; border: 0; background: none; color: var(--muted, #666); cursor: pointer; padding: 0; }
+.pw-eye[aria-pressed="true"] { color: var(--ink, #111); }
+.error-text { color: #b3261e; }

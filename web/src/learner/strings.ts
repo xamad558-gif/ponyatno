@@ -320,3 +320,10 @@ addStrings({
   en: { words_forgotten: "Not recalled", none_forgotten: "—" },
   fr: { words_forgotten: "Pas retenus", none_forgotten: "—" },
 });
+
+addStrings({
+  ru: { password_repeat: "Повторите пароль", password_mismatch: "Пароли не совпадают", show_password: "Показать пароль", hide_password: "Скрыть пароль" },
+  ar: { password_repeat: "أعد كتابة كلمة المرور", password_mismatch: "كلمتا المرور غير متطابقتين", show_password: "إظهار كلمة المرور", hide_password: "إخفاء كلمة المرور" },
+  en: { password_repeat: "Repeat password", password_mismatch: "The passwords do not match", show_password: "Show password", hide_password: "Hide password" },
+  fr: { password_repeat: "Répétez le mot de passe", password_mismatch: "Les mots de passe ne correspondent pas", show_password: "Afficher le mot de passe", hide_password: "Masquer le mot de passe" },
+});
