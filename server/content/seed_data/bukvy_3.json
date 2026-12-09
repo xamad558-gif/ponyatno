@@ -42,7 +42,8 @@
     "transliteration": {
      "lat": "da",
      "ar": "دا"
-    }
+    },
+    "audio": "audio/pre_a1/w_da.mp3"
    },
    "ar": [
     {
@@ -72,7 +73,8 @@
     "transliteration": {
      "lat": "bank",
      "ar": "بانك"
-    }
+    },
+    "audio": "audio/pre_a1/w_bank.mp3"
    },
    "ar": [
     {
@@ -117,7 +119,8 @@
     "transliteration": {
      "lat": "dom",
      "ar": "دوم"
-    }
+    },
+    "audio": "audio/pre_a1/w_dom.mp3"
    },
    "ar": [
     {
@@ -168,7 +171,8 @@
     "transliteration": {
      "lat": "voda",
      "ar": "ڤادا"
-    }
+    },
+    "audio": "audio/pre_a1/w_voda.mp3"
    },
    "ar": [
     {
@@ -216,7 +220,8 @@
     "transliteration": {
      "lat": "gorod",
      "ar": "گورات"
-    }
+    },
+    "audio": "audio/pre_a1/w_gorod.mp3"
    },
    "ar": [
     {
@@ -263,7 +268,8 @@
     "transliteration": {
      "lat": "zal",
      "ar": "زال"
-    }
+    },
+    "audio": "audio/pre_a1/w_zal.mp3"
    },
    "ar": [
     {
@@ -308,7 +314,8 @@
     "transliteration": {
      "lat": "stol",
      "ar": "ستول"
-    }
+    },
+    "audio": "audio/pre_a1/w_stol.mp3"
    },
    "ar": [
     {
@@ -538,7 +545,8 @@
    "slug": "s_eto_dom",
    "ru": {
     "text": "Это дом. Мама тут.",
-    "stressed_text": "Э́то дом. Ма́ма тут."
+    "stressed_text": "Э́то дом. Ма́ма тут.",
+    "audio": "audio/pre_a1/s_f3a79b7bfb.mp3"
    },
    "ar": {
     "text": "هذا البيت. ماما هنا."
@@ -565,7 +573,8 @@
    "slug": "s_da_bank",
    "ru": {
     "text": "Да, это банк.",
-    "stressed_text": "Да, э́то банк."
+    "stressed_text": "Да, э́то банк.",
+    "audio": "audio/pre_a1/s_69323aa815.mp3"
    },
    "ar": {
     "text": "نعم، هذا بنك."
@@ -592,7 +601,8 @@
    "slug": "s_voda_tut",
    "ru": {
     "text": "Вода тут, рис там.",
-    "stressed_text": "Вода́ тут, рис там."
+    "stressed_text": "Вода́ тут, рис там.",
+    "audio": "audio/pre_a1/s_df1eb8b0be.mp3"
    },
    "ar": {
     "text": "الماء هنا، والأرز هناك."
@@ -619,7 +629,8 @@
    "slug": "s_gorod",
    "ru": {
     "text": "Это город. Тут банк, там дом.",
-    "stressed_text": "Э́то го́род. Тут банк, там дом."
+    "stressed_text": "Э́то го́род. Тут банк, там дом.",
+    "audio": "audio/pre_a1/s_9c18172bca.mp3"
    },
    "ar": {
     "text": "هذه مدينة. هنا بنك، وهناك بيت."
@@ -650,7 +661,8 @@
    "slug": "s_stol_kot",
    "ru": {
     "text": "Стол тут, кот там.",
-    "stressed_text": "Стол тут, кот там."
+    "stressed_text": "Стол тут, кот там.",
+    "audio": "audio/pre_a1/s_8a48df84f9.mp3"
    },
    "ar": {
     "text": "الطاولة هنا، والقط هناك."
@@ -677,7 +689,8 @@
    "slug": "s_eto_zal",
    "ru": {
     "text": "Это зал? Да, это зал.",
-    "stressed_text": "Э́то зал? Да, э́то зал."
+    "stressed_text": "Э́то зал? Да, э́то зал.",
+    "audio": "audio/pre_a1/s_3307123392.mp3"
    },
    "ar": {
     "text": "هل هذه قاعة؟ نعم، هذه قاعة."
@@ -704,7 +717,8 @@
    "slug": "s_dlg1",
    "ru": {
     "text": "Папа, это банк?",
-    "stressed_text": "Па́па, э́то банк?"
+    "stressed_text": "Па́па, э́то банк?",
+    "audio": "audio/pre_a1/s_388d3b16dd.mp3"
    },
    "ar": {
     "text": "بابا، هل هذا بنك؟"
@@ -721,7 +735,8 @@
    "slug": "s_dlg2",
    "ru": {
     "text": "Да, это банк.",
-    "stressed_text": "Да, э́то банк."
+    "stressed_text": "Да, э́то банк.",
+    "audio": "audio/pre_a1/s_69323aa815.mp3"
    },
    "ar": {
     "text": "نعم، هذا بنك."
@@ -738,7 +753,8 @@
    "slug": "s_dlg3",
    "ru": {
     "text": "Там дом?",
-    "stressed_text": "Там дом?"
+    "stressed_text": "Там дом?",
+    "audio": "audio/pre_a1/s_dc1ec97886.mp3"
    },
    "ar": {
     "text": "وهناك بيت؟"
@@ -755,7 +771,8 @@
    "slug": "s_dlg4",
    "ru": {
     "text": "Да, там дом.",
-    "stressed_text": "Да, там дом."
+    "stressed_text": "Да, там дом.",
+    "audio": "audio/pre_a1/s_c271b553f7.mp3"
    },
    "ar": {
     "text": "نعم، هناك بيت."
@@ -772,7 +789,8 @@
    "slug": "s_dlg5",
    "ru": {
     "text": "Кто там?",
-    "stressed_text": "Кто там?"
+    "stressed_text": "Кто там?",
+    "audio": "audio/pre_a1/s_2bbf914ceb.mp3"
    },
    "ar": {
     "text": "مَن هناك؟"
@@ -789,7 +807,8 @@
    "slug": "s_dlg6",
    "ru": {
     "text": "Там мама.",
-    "stressed_text": "Там ма́ма."
+    "stressed_text": "Там ма́ма.",
+    "audio": "audio/pre_a1/s_f9d8945edd.mp3"
    },
    "ar": {
     "text": "هناك ماما."

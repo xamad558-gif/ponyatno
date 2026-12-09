@@ -526,6 +526,26 @@ def test_every_unit_2_picture_is_published_with_its_origin_and_a_file(db, seeded
         assert {"ar", "en", "fr"} <= set(alt) and media_path(key) is not None
 
 
+# --- recordings for units 1 and 2 ----------------------------------------------------
+
+def test_unit_1_words_and_sentences_carry_their_recordings(client, db, seeded):
+    body = first(client, db, seeded, "ar")
+    word = next(i for i in body["items"] if i["type"] == "vocabulary" and i["lexeme"]["form"] == "мама")
+    assert word["lexeme"]["audio"]["asset_id"].startswith("aud_") and word["lexeme"]["audio"]["url"]
+    sentence = next(i for i in body["items"] if i["type"] == "sentence")
+    assert sentence["target"]["audio"]
+    dialogue = next(i for i in body["items"] if i["type"] == "dialogue")
+    assert all(line["target"]["audio"] for line in dialogue["lines"])
+
+
+def test_every_recording_of_units_1_and_2_has_its_file(db, seeded):
+    from server.content.media import media_path
+    words = db.execute(text("SELECT audio_key FROM lexeme WHERE audio_key LIKE 'audio/pre_a1/%'")).scalars().all()
+    sentences = db.execute(text("SELECT DISTINCT audio_key FROM sentence WHERE audio_key LIKE 'audio/pre_a1/%'")).scalars().all()
+    assert len(words) == 64 and len(sentences) == 125
+    assert all(media_path(key) is not None for key in [*words, *sentences])
+
+
 def test_seeding_again_adds_no_picture_twice(session, db):
     seed(session)
     session.flush()

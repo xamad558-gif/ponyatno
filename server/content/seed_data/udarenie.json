@@ -44,7 +44,8 @@
     "transliteration": {
      "lat": "okno",
      "ar": "أكنو"
-    }
+    },
+    "audio": "audio/pre_a1/w_okno.mp3"
    },
    "ar": [
     {
@@ -91,7 +92,8 @@
     "transliteration": {
      "lat": "slovo",
      "ar": "سلوفا"
-    }
+    },
+    "audio": "audio/pre_a1/w_slovo.mp3"
    },
    "ar": [
     {
@@ -126,7 +128,8 @@
     "transliteration": {
      "lat": "ruka",
      "ar": "روكا"
-    }
+    },
+    "audio": "audio/pre_a1/w_ruka.mp3"
    },
    "ar": [
     {
@@ -173,7 +176,8 @@
     "transliteration": {
      "lat": "noga",
      "ar": "ناغا"
-    }
+    },
+    "audio": "audio/pre_a1/w_noga.mp3"
    },
    "ar": [
     {
@@ -220,7 +224,8 @@
     "transliteration": {
      "lat": "komnata",
      "ar": "كومناتا"
-    }
+    },
+    "audio": "audio/pre_a1/w_komnata.mp3"
    },
    "ar": [
     {
@@ -267,7 +272,8 @@
     "transliteration": {
      "lat": "more",
      "ar": "موريه"
-    }
+    },
+    "audio": "audio/pre_a1/w_more.mp3"
    },
    "ar": [
     {
@@ -502,7 +508,8 @@
    "slug": "s7_okno",
    "ru": {
     "text": "Мой стол тут, окно там.",
-    "stressed_text": "Мой стол тут, окно́ там."
+    "stressed_text": "Мой стол тут, окно́ там.",
+    "audio": "audio/pre_a1/s_c07fd1e580.mp3"
    },
    "ar": {
     "text": "طاولتي هنا، والنافذة هناك."
@@ -533,7 +540,8 @@
    "slug": "s7_ruka_noga",
    "ru": {
     "text": "Тут рука, там нога.",
-    "stressed_text": "Тут рука́, там нога́."
+    "stressed_text": "Тут рука́, там нога́.",
+    "audio": "audio/pre_a1/s_20845be8e9.mp3"
    },
    "ar": {
     "text": "هنا يد، وهناك رِجل."
@@ -560,7 +568,8 @@
    "slug": "s7_komnata",
    "ru": {
     "text": "Это комната. Тут стол, там шкаф.",
-    "stressed_text": "Э́то ко́мната. Тут стол, там шкаф."
+    "stressed_text": "Э́то ко́мната. Тут стол, там шкаф.",
+    "audio": "audio/pre_a1/s_14825eae67.mp3"
    },
    "ar": {
     "text": "هذه غرفة. هنا طاولة، وهناك خزانة."
@@ -591,7 +600,8 @@
    "slug": "s7_more",
    "ru": {
     "text": "Это юг. Море там, мой дом тут.",
-    "stressed_text": "Э́то юг. Мо́ре там, мой дом тут."
+    "stressed_text": "Э́то юг. Мо́ре там, мой дом тут.",
+    "audio": "audio/pre_a1/s_086e899bc1.mp3"
    },
    "ar": {
     "text": "هذا الجنوب. البحر هناك، وبيتي هنا."
@@ -626,7 +636,8 @@
    "slug": "s7_slovo",
    "ru": {
     "text": "«Мама» — это слово. «Чай» — слово.",
-    "stressed_text": "«Ма́ма» — э́то сло́во. «Чай» — сло́во."
+    "stressed_text": "«Ма́ма» — э́то сло́во. «Чай» — сло́во.",
+    "audio": "audio/pre_a1/s_dbfd8705fb.mp3"
    },
    "ar": {
     "text": "«ماما» كلمة. «شاي» كلمة."
@@ -657,7 +668,8 @@
    "slug": "s7_noga_net",
    "ru": {
     "text": "Нога? Нет, рука.",
-    "stressed_text": "Нога́? Нет, рука́."
+    "stressed_text": "Нога́? Нет, рука́.",
+    "audio": "audio/pre_a1/s_b95a6fcd8f.mp3"
    },
    "ar": {
     "text": "رِجل؟ لا، يد."
@@ -688,7 +700,8 @@
    "slug": "v_slovo_1",
    "ru": {
     "text": "Это окно.",
-    "stressed_text": "Э́то окно́."
+    "stressed_text": "Э́то окно́.",
+    "audio": "audio/pre_a1/s_1af23e4def.mp3"
    },
    "ar": {
     "text": "هذه نافذة."
@@ -705,7 +718,8 @@
    "slug": "v_slovo_2",
    "ru": {
     "text": "Окно?",
-    "stressed_text": "Окно́?"
+    "stressed_text": "Окно́?",
+    "audio": "audio/pre_a1/s_9ef3f15afa.mp3"
    },
    "ar": {
     "text": "نافذة؟"
@@ -722,7 +736,8 @@
    "slug": "v_slovo_3",
    "ru": {
     "text": "Да, окно. Тут стол, там шкаф.",
-    "stressed_text": "Да, окно́. Тут стол, там шкаф."
+    "stressed_text": "Да, окно́. Тут стол, там шкаф.",
+    "audio": "audio/pre_a1/s_1ab008aa67.mp3"
    },
    "ar": {
     "text": "نعم، نافذة. هنا طاولة، وهناك خزانة."
@@ -739,7 +754,8 @@
    "slug": "v_slovo_4",
    "ru": {
     "text": "Это комната?",
-    "stressed_text": "Э́то ко́мната?"
+    "stressed_text": "Э́то ко́мната?",
+    "audio": "audio/pre_a1/s_fd04ecd8d4.mp3"
    },
    "ar": {
     "text": "هل هذه غرفة؟"
@@ -756,7 +772,8 @@
    "slug": "v_slovo_5",
    "ru": {
     "text": "Да, комната. Там море!",
-    "stressed_text": "Да, ко́мната. Там мо́ре!"
+    "stressed_text": "Да, ко́мната. Там мо́ре!",
+    "audio": "audio/pre_a1/s_b610baa0f8.mp3"
    },
    "ar": {
     "text": "نعم، غرفة. وهناك البحر!"
@@ -773,7 +790,8 @@
    "slug": "v_slovo_6",
    "ru": {
     "text": "Море? Так!",
-    "stressed_text": "Мо́ре? Так!"
+    "stressed_text": "Мо́ре? Так!",
+    "audio": "audio/pre_a1/s_4992cdedad.mp3"
    },
    "ar": {
     "text": "البحر؟ رائع!"

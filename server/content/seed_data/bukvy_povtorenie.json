@@ -44,7 +44,8 @@
     "transliteration": {
      "lat": "alfavit",
      "ar": "ألفاڤيت"
-    }
+    },
+    "audio": "audio/pre_a1/w_alfavit.mp3"
    },
    "ar": [
     {
@@ -391,7 +392,8 @@
    "slug": "s6_sign_bank",
    "ru": {
     "text": "БАНК",
-    "stressed_text": "БАНК"
+    "stressed_text": "БАНК",
+    "audio": "audio/pre_a1/s_28abf4223b.mp3"
    },
    "ar": {
     "text": "لافتة: بنك"
@@ -414,7 +416,8 @@
    "slug": "s6_sign_tsentr",
    "ru": {
     "text": "ЦЕНТР",
-    "stressed_text": "ЦЕНТР"
+    "stressed_text": "ЦЕНТР",
+    "audio": "audio/pre_a1/s_f322519562.mp3"
    },
    "ar": {
     "text": "لافتة: المركز"
@@ -437,7 +440,8 @@
    "slug": "s6_sign_khleb",
    "ru": {
     "text": "ХЛЕБ",
-    "stressed_text": "ХЛЕБ"
+    "stressed_text": "ХЛЕБ",
+    "audio": "audio/pre_a1/s_97ee142cd8.mp3"
    },
    "ar": {
     "text": "لافتة: خبز (مخبز)"
@@ -460,7 +464,8 @@
    "slug": "s6_sign_chay",
    "ru": {
     "text": "ЧАЙ",
-    "stressed_text": "ЧАЙ"
+    "stressed_text": "ЧАЙ",
+    "audio": "audio/pre_a1/s_d19c68c969.mp3"
    },
    "ar": {
     "text": "لافتة: شاي"
@@ -483,7 +488,8 @@
    "slug": "s6_mama_papa",
    "ru": {
     "text": "Мама тут, папа там.",
-    "stressed_text": "Ма́ма тут, па́па там."
+    "stressed_text": "Ма́ма тут, па́па там.",
+    "audio": "audio/pre_a1/s_98bad0fa60.mp3"
    },
    "ar": {
     "text": "ماما هنا، وبابا هناك."
@@ -518,7 +524,8 @@
    "slug": "s6_moy_gorod",
    "ru": {
     "text": "Это мой город.",
-    "stressed_text": "Э́то мой го́род."
+    "stressed_text": "Э́то мой го́род.",
+    "audio": "audio/pre_a1/s_2fc6fad543.mp3"
    },
    "ar": {
     "text": "هذه مدينتي."
@@ -545,7 +552,8 @@
    "slug": "v_vyveski_1",
    "ru": {
     "text": "Мама, тут банк?",
-    "stressed_text": "Ма́ма, тут банк?"
+    "stressed_text": "Ма́ма, тут банк?",
+    "audio": "audio/pre_a1/s_385f554fe7.mp3"
    },
    "ar": {
     "text": "ماما، هل البنك هنا؟"
@@ -562,7 +570,8 @@
    "slug": "v_vyveski_2",
    "ru": {
     "text": "Нет, тут хлеб.",
-    "stressed_text": "Нет, тут хлеб."
+    "stressed_text": "Нет, тут хлеб.",
+    "audio": "audio/pre_a1/s_57fcde2fb0.mp3"
    },
    "ar": {
     "text": "لا، هنا خبز (مخبز)."
@@ -579,7 +588,8 @@
    "slug": "v_vyveski_3",
    "ru": {
     "text": "Банк там?",
-    "stressed_text": "Банк там?"
+    "stressed_text": "Банк там?",
+    "audio": "audio/pre_a1/s_d800942682.mp3"
    },
    "ar": {
     "text": "هل البنك هناك؟"
@@ -596,7 +606,8 @@
    "slug": "v_vyveski_4",
    "ru": {
     "text": "Да, банк там. Там центр.",
-    "stressed_text": "Да, банк там. Там центр."
+    "stressed_text": "Да, банк там. Там центр.",
+    "audio": "audio/pre_a1/s_d78deadf84.mp3"
    },
    "ar": {
     "text": "نعم، البنك هناك. هناك المركز."
